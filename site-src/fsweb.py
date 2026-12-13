@@ -28,7 +28,8 @@ WIDGET_CSS = (
  '@media (max-width:380px){.fsmenu .lbl{display:none}}'
 )
 
-FS_HEAD = ('<script>(function(d){d.classList.add("js");try{var v=parseFloat(localStorage.getItem("bf-fs"));'
+FS_HEAD = ('<script>if(/\\.pages\\.dev$/.test(location.hostname))location.replace("https://bigfont.app"+location.pathname+location.search+location.hash)</script>\n'
+           '<script>(function(d){d.classList.add("js");try{var v=parseFloat(localStorage.getItem("bf-fs"));'
            'if(v>=0.8&&v<=2)d.style.setProperty("--fs",String(Math.round(v*10)/10))}catch(e){}})(document.documentElement)</script>\n'
            '<script src="/fs.js" defer></script>\n')
 

@@ -2,7 +2,7 @@
 
 Build the site, serve it, then run (from site-src/):
 
-    python3 -I build.py https://bigfont-4f0.pages.dev/ /tmp/site
+    python3 -I build.py https://bigfont.app/ /tmp/site
     SITE=/tmp/site python3 -I tests/test_fs_build.py      # unit: translations (74 langs), CSS scaling, every page has the widget
     node --test tests/fs.test.js                          # unit: fs.js logic (limits, steps, storage)
     (cd /tmp/site && python3 -m http.server 8765 --bind 127.0.0.1) &
