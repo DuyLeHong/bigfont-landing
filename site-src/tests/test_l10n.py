@@ -1,0 +1,89 @@
+"""Localisation tests. Run: SITE=/tmp/site python3 -I tests/test_l10n.py"""
+import os, re, sys, glob, json, unittest
+SRC = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, SRC)
+import l10n_extra as LX
+from fs_i18n import FS
+SITE = os.environ.get('SITE', '/tmp/site')
+EN_TM = LX.TM['en']
+
+class Data(unittest.TestCase):
+    def test_trademark_line_in_every_language(self):
+        self.assertEqual(set(LX.TM), set(FS))
+        for k, v in LX.TM.items():
+            self.assertEqual(v.count('Google Play'), 2, k); self.assertIn('Google LLC', v, k)
+            if k != 'en': self.assertNotEqual(v, EN_TM, k)
+    def test_number_formats(self):
+        self.assertEqual(LX.num100k('en'), '100,000+'); self.assertEqual(LX.num100k('de'), '100.000+')
+        self.assertEqual(LX.num100k('fr'), '100 000+'); self.assertEqual(LX.num100k('hi'), '1,00,000+')
+        self.assertTrue(LX.num100k('ar').endswith('‎')); self.assertEqual(LX.n98('fa'), '۹۸')
+    def test_percent_style(self):
+        self.assertEqual(LX.norm('de', 'bis 1000% und 200 %'), 'bis 1000 % und 200 %')
+        self.assertEqual(LX.norm('es', 'hasta 1000 % y 200%'), 'hasta 1000% y 200%')
+        self.assertEqual(LX.norm('tr', '1000% ve %200'), '%1000 ve %200')
+        self.assertEqual(LX.norm('eu', '1000% arte, %130'), '% 1000 arte, % 130')
+        self.assertEqual(LX.norm('en', 'up to 1000%'), 'up to 1000%')
+    def test_native_digits(self):
+        self.assertEqual(LX.norm('fa', 'از 100% تا 1000% در 30 ثانیه'), 'از ۱۰۰٪ تا ۱۰۰۰٪ در ۳۰ ثانیه')
+        self.assertEqual(LX.norm('fa', 'Android 14 و 8x و Android 7.0+'), 'Android 14 و 8x و Android 7.0+')
+        self.assertEqual(LX.norm('bn', '30 সেকেন্ড 200%'), '৩০ সেকেন্ড ২০০%')
+    def test_rich_desc(self):
+        self.assertEqual(LX.rich_desc('uk', 'Короткий опис', 'Перше речення про Android 7.0 тут. Друге.'), 'Короткий опис. Перше речення про Android 7.0 тут.')
+        self.assertEqual(LX.rich_desc('zh-CN', '短描述', '第一句。第二句。'), '短描述。第一句。')
+
+@unittest.skipUnless(os.path.isdir(SITE), 'built site missing')
+class Built(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.pages = {p: open(p, encoding='utf-8').read() for p in glob.glob(f'{SITE}/**/index.html', recursive=True)}
+    def lang(self, p):
+        rel = os.path.relpath(p, SITE).split('/')
+        return next((k for k in FS if k.lower() == rel[0]), 'en')
+    def test_no_english_trademark_line_outside_english(self):
+        for p, s in self.pages.items():
+            k = self.lang(p)
+            self.assertEqual(EN_TM in s, k == 'en', p)
+    def test_every_guide_has_an_image_that_exists(self):
+        n = 0
+        for p, s in self.pages.items():
+            if '/guides/' not in p: continue
+            m = re.search(r'<figure class="gfig[^"]*"><img src="(/img/[^"]+)"[^>]* alt="([^"]+)"', s)
+            self.assertTrue(m, p); self.assertTrue(os.path.isfile(SITE + m.group(1)), p); n += 1
+        self.assertEqual(n, 74 * 6)
+    def test_no_language_shows_english_screenshots(self):
+        for p, s in self.pages.items():
+            if self.lang(p) != 'en': self.assertNotIn('/img/en-US/', s, p)
+    def test_meta_description_is_full_sentence_pair(self):
+        for p, s in self.pages.items():
+            if '/guides/' in p: continue
+            d = re.search(r'<meta name="description" content="([^"]*)"', s).group(1)
+            self.assertGreaterEqual(len(d), 70, p)
+    def test_language_menu_label_is_a_word(self):
+        for p, s in self.pages.items():
+            self.assertNotIn('aria-label="🌐"', s, p)
+    def test_rtl_pages(self):
+        for k in ('ar', 'he', 'fa', 'ur'):
+            s = self.pages[f'{SITE}/{k}/index.html']
+            self.assertIn('dir="rtl"', s); self.assertIn('+‎</dd>', s)
+            g = self.pages[f'{SITE}/{k}/guides/bigger-text-than-android-maximum/index.html']
+            self.assertIn(' ‹ ', g); self.assertNotIn(' › ', g)
+    def test_persian_and_bengali_use_native_digits(self):
+        for k, rx in (('fa', r'[0-9]+%'), ('bn', r'(?<![A-Za-z] )\b[0-9]+%')):
+            for p, s in self.pages.items():
+                if self.lang(p) != k: continue
+                body = re.sub(r'<(script|style).*?</\1>', '', s[s.index('<main>'):s.index('</main>')], flags=re.S)
+                body = re.sub(r'<div class="fspanel".*?</div>', '', body, flags=re.S)
+                self.assertFalse(re.search(rx, re.sub(r'<[^>]+>', ' ', body)), (p, re.search(rx, re.sub(r'<[^>]+>', ' ', body))))
+    def test_localized_404(self):
+        for k in FS:
+            if k == 'en': continue
+            s = open(f'{SITE}/{k.lower()}/404.html', encoding='utf-8').read()
+            self.assertIn('noindex', s); self.assertIn(LX.TM[k].replace("'", '&#x27;'), s)
+    def test_json_ld_parses(self):
+        for p, s in self.pages.items():
+            for m in re.finditer(r'<script type="application/ld\+json">(.*?)</script>', s, re.S): json.loads(m.group(1))
+    def test_hreflang_reciprocal_count(self):
+        for p, s in self.pages.items():
+            self.assertEqual(len(re.findall(r'<link rel="alternate" hreflang=', s)), 75, p)
+
+if __name__ == '__main__': unittest.main()

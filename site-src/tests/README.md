@@ -7,3 +7,7 @@ Build the site, serve it, then run (from site-src/):
     node --test tests/fs.test.js                          # unit: fs.js logic (limits, steps, storage)
     (cd /tmp/site && python3 -m http.server 8765 --bind 127.0.0.1) &
     npx playwright test -c tests/playwright.config.js     # UI: desktop + mobile, A+/A-, slider, memory across pages, RTL, keyboard, 200% on 360px
+
+# Localisation tests
+
+    SITE=/tmp/site python3 -I tests/test_l10n.py   # trademark line, number/percent/digit formats, a picture in every guide, no English screenshots, RTL, per-language 404

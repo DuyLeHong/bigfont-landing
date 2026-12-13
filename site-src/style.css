@@ -62,3 +62,4 @@ summary h3{display:inline;font-size:19px;margin:0}
 .long details p{font-size:18px;margin:0 0 16px}.long .answer{font-size:20px}.long .rate{font-size:16px}.long .cta{margin:30px 0 0}
 .toc{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 20px;margin:0 0 10px}.toc ul{margin:0;padding:0;list-style:none;columns:2;column-gap:28px}
 .toc li{font-size:16px;margin:4px 0;break-inside:avoid}.toc a{text-decoration:none;font-weight:600}@media (max-width:640px){.toc ul{columns:1}}
+.gfig{margin:0 auto 28px;max-width:340px}.gfig.wide{max-width:620px}.gfig img{border-radius:18px;border:1px solid var(--line);width:100%}.gfig figcaption{font-size:15px;color:var(--muted);text-align:center;margin-top:8px}

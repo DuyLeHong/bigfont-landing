@@ -9,6 +9,8 @@ from ai import A
 LST = json.load(open('/mnt/project-files/aso-new-languages/listings.json'))
 SHORT = json.load(open('/mnt/project-files/aso-short-desc/short.json'))
 FOLD = '/mnt/project-files/PhongChuLonChoThietBi/Dulieu/SC_Fold_All/SC_Fold_'
+# localized phone screenshots for the non-fold languages (made by aso-screens-v2/_generator/shoot3.js)
+I23 = json.load(open('/mnt/project-files/aso-screens-v2/_generator/i18n23.json'))
 # key: (store locale, html_lang/hreflang, og, title, fold?)
 M = {
 'uk':('uk','uk','uk_UA',None,0),'sr':('sr','sr','sr_RS',None,0),'kk':('kk','kk','kk_KZ',None,0),'ky':('ky-KG','ky','ky_KG',None,0),
@@ -55,14 +57,16 @@ for k, v in R.items():
         bl = [l.strip()[1:].strip() for p in parts[1:3] for l in p.split('\n')[1:] if l.strip().startswith('•')]
         feats = [(ICON9[i] if i < 9 else '✓',) + split1(b) for i, b in enumerate(bl)]
         imgs = None
-    shots_alts = [t for _, t, _ in feats]
+    if fold: shots_alts = [h1] * 5          # the fold images are all before/after views: caption them with the headline
+    elif k in I23: shots_alts = [re.sub(r'<[^>]+>', '', I23[k][f's{i}h']) for i in range(1, 7)]
+    else: shots_alts = [t for _, t, _ in feats]
     c = dict(path=k.lower()+'/', hl=HL.get(k, k), html_lang=hlang, dir=v['dir'], og=og, lname=v['lname'], app=app,
              title=f'{app} | {h1}', desc=short if len(short) > 60 else f'{short}. {lead}'[:155],
              kw=f'{app}, Big Font, {h1}', h1=h1, lead=lead, cta=ui[0], free=ui[1], rating='',
              feat_h=ui[2], feats=feats, shots_h=ui[3], shot_alts=shots_alts, how_h=ui[4],
              how=[(how[0], how[1]), (how[2], how[3]), (how[4], how[5])], who_h=None, who=[],
              faq_h=ui[5], faq=[(faq[6], faq[7])], final_h=ui[6], final_p=ui[7], lang_label='🌐',
-             footer='© 2026 FAVAS Group', privacy=ui[9], imgs=imgs, shots=('f-'+k) if fold else 'en-US')
+             footer='© 2026 FAVAS Group', privacy=ui[9], imgs=imgs, shots=('f-'+k) if fold else (k if k in I23 else 'en-US'))
     NEW[k] = c
     NEWA[k] = dict(about_h=ui[8], about=v['about'], labels=lab, free_word=ui[10], upd=ui[11],
                    faq_extra=[(faq[0], faq[1]), (faq[2], faq[3]), (faq[4], faq[5])])

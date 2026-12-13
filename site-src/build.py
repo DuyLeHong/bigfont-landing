@@ -12,6 +12,7 @@ from guides import G, SLUGS, ICONS
 from guides_long import GL, LSLUGS, LICONS
 from fs_i18n import FS
 from fsweb import scale_css, fs_widget, FS_HEAD
+import l10n_extra as LX
 VID='nxiXEP-Y23Y'; VID_DATE='2026-11-16T04:03:15-08:00'
 import re
 import datetime
@@ -33,6 +34,15 @@ for k in C:
     A[k]['faq_extra'] = [(q, unrate(k, x)) for q, x in A[k]['faq_extra']]
     C[k]['faq'] = [(q, unrate(k, x)) for q, x in C[k]['faq']]
     if 'imgs' not in C[k]: C[k]['imgs'] = None
+# ---- localisation pass: meta description, language label, % style, native digits ----
+for k in C:
+    if k in NEW and k != 'zh-HK' and len(C[k]['desc']) < 100:
+        C[k]['desc'] = LX.rich_desc(k, C[k]['desc'], A[k]['about'])
+    if C[k]['lang_label'] == '🌐': C[k]['lang_label'] = LX.LANGW[k]
+    C[k] = LX.norm_tree(k, C[k]); A[k] = LX.norm_tree(k, A[k]); G[k] = LX.norm_tree(k, G[k])
+    if k in GL: GL[k] = LX.norm_tree(k, GL[k])
+    SOC[k] = LX.norm_tree(k, SOC[k])
+    C[k]['sep'] = '‹' if C[k]['dir'] == 'rtl' else '›'
 BASE = sys.argv[1].rstrip('/') + '/'
 OUT = sys.argv[2]
 PKG = 'com.hdpsolutions.bigfont'
@@ -98,11 +108,14 @@ def allg(k,c):
     return r+[(gpath(c,n),ICONS[n],a['title'],a['desc']) for n,a in enumerate(G[k]['arts'])]
 def cards(k,c,skip=None,limit=None):
     L=[x for x in allg(k,c) if x[0]!=skip][:limit]
-    return ''.join(f'<li class="card"><a href="/{pp}"><span class="ic" aria-hidden="true">{ic}</span><h3>{e(t)}</h3><p>{e(d)}</p></a></li>' for pp,ic,t,d in L)
+    return ''.join(f'<li class="card"><a href="/{pp}"><span class="ic" aria-hidden="true">{LX.norm(k,ic)}</span><h3>{e(t)}</h3><p>{e(d)}</p></a></li>' for pp,ic,t,d in L)
 def play(c): return f'https://play.google.com/store/apps/details?id={PKG}&hl={c["hl"]}&referrer=utm_source%3Dbigfont_site%26utm_medium%3Dweb%26utm_campaign%3D{c["hl"]}'
 alts = ''.join(f'<link rel="alternate" hreflang="{HT(k,c)}" href="{url(c)}">\n' for k,c in C.items())
 alts += f'<link rel="alternate" hreflang="x-default" href="{url(C["en"])}">\n'
-CSS = scale_css(open(os.path.join(os.path.dirname(__file__),'style.css')).read())
+# guide -> screenshot index. phone sets: 1 before/after, 2 sizes, 3 eye test, 4 per app, 5 magnifier, 6 family. fold sets: all before/after views
+GPHONE = {'s': [1, 5, 4], 'l': [0, 3, 2]}
+GFOLD = {'s': [1, 2, 0], 'l': [3, 0, 4]}
+CSS = scale_css(open(os.path.join(os.path.dirname(__file__),'style.css')).read()) + LX.script_css()
 for k, c in C.items():
     rtl = c['dir']=='rtl'
     ld_app = {"@context":"https://schema.org","@type":"MobileApplication","@id":BASE+"#app","applicationSubCategory":"Accessibility","softwareVersion":"5.38","operatingSystem":"Android 7.0+","dateModified":TODAY,"keywords":c["kw"],"sameAs":[f"https://play.google.com/store/apps/details?id={PKG}"],"author":{"@id":BASE+"#org"},"name":c['app'],"alternateName":"Big Font","applicationCategory":"UtilitiesApplication","url":url(c),"downloadUrl":f"https://play.google.com/store/apps/details?id={PKG}","installUrl":f"https://play.google.com/store/apps/details?id={PKG}","image":BASE+'icon-512.png',"screenshot":[f"{BASE}img/{c['shots']}/{i}.webp" for i,_,_ in c['imglist']],"inLanguage":c['html_lang'],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@id":BASE+"#org"},"description":A[k]["about"],"featureList":[f[1] for f in c['feats']],"interactionStatistic":{"@type":"InteractionCounter","interactionType":"https://schema.org/DownloadAction","userInteractionCount":100000}}
@@ -115,14 +128,22 @@ for k, c in C.items():
     ogalt = ''.join(f'<meta property="og:locale:alternate" content="{o["og"]}">' for kk,o in C.items() if kk!=k)
     langs = ''.join(f'<a href="/{o["path"]}" hreflang="{HT(kk,o)}" lang="{o["html_lang"]}"{" aria-current=\"page\"" if kk==k else ""}>{e(o["lname"])}</a>' for kk,o in C.items())
     feats = ''.join(f'<li class="card"><span class="ic" aria-hidden="true">{e(i)}</span><h3>{e(t)}</h3><p>{e(p)}</p></li>' for i,t,p in c['feats'])
-    shots = ''.join(f'<figure style="flex-basis:{round(426.7*w/h)}px"><img src="/img/{c["shots"]}/{i}.webp" width="{w}" height="{h}" loading="lazy" alt="{e(a)}"><figcaption>{e(a)}</figcaption></figure>' for (i,w,h),a in zip(c['imglist'], c['shot_alts']))
+    capt = len(set(c['shot_alts'])) > 1
+    shots = ''.join(f'<figure style="flex-basis:{round(426.7*w/h)}px"><img src="/img/{c["shots"]}/{i}.webp" width="{w}" height="{h}" loading="lazy" alt="{e(a)}">{f"<figcaption>{e(a)}</figcaption>" if capt else ""}</figure>' for (i,w,h),a in zip(c['imglist'], c['shot_alts']))
+    def gfig(kind, n, title):
+        # one picture per guide: the screenshot that shows the feature the guide is about
+        pick = (GFOLD if c['imgs'] else GPHONE)[kind][n]
+        i, w, h = c['imglist'][pick]; a = c['shot_alts'][pick]
+        cap = a if a != c['h1'] else title
+        return (f'<figure class="gfig{" wide" if w > h * 0.9 else ""}"><img src="/img/{c["shots"]}/{i}.webp" width="{w}" height="{h}" loading="lazy" alt="{e(a)}"><figcaption>{e(cap)}</figcaption></figure>',
+                f'{BASE}img/{c["shots"]}/{i}.webp')
     how = ''.join(f'<li><b>{n}</b><h3>{e(t)}</h3><p>{e(p)}</p></li>' for n,(t,p) in enumerate(c['how'],1))
     who = ''.join(f'<li>{e(w)}</li>' for w in c['who'])
     whosec = f'<h2>{e(c["who_h"])}</h2><ul class="who">{who}</ul>' if c['who_h'] else ''
     a = A[k]
     allfaq = a['faq_extra'] + c['faq']
     L = a['labels']
-    fv = ['FAVAS Group', a['free_word'], SOC[k][1], '100,000+', 'Android 7.0+', '98', a['upd']]
+    fv = ['FAVAS Group', a['free_word'], SOC[k][1], LX.num100k(k), LX.android_req(k), LX.n98(k), a['upd']]
     facts = ''.join(f'<div><dt>{e(l)}</dt><dd>{e(v)}</dd></div>' for l,v in zip(L,fv))
     faq = ''.join(f'<details{" open" if i<3 else ""}><summary><h3>{e(q)}</h3></summary><p>{e(x)}</p></details>' for i,(q,x) in enumerate(allfaq))
     gcards = cards(k,c)
@@ -186,11 +207,13 @@ for k, c in C.items():
 </main>
 <footer><div class="wrap"><nav class="langs" aria-label="{e(c['lang_label'])}">{langs}</nav>
 <p>{e(c['footer'])} · <a href="{PRIV}" rel="nofollow">{e(c['privacy'])}</a> · <a href="mailto:support@hdpsolutions.com">support@hdpsolutions.com</a></p>
-<p class="small">Google Play and the Google Play logo are trademarks of Google LLC.</p></div></footer>
+<p class="small">{e(LX.TM[k])}</p></div></footer>
 </body></html>
 '''
     os.makedirs(f'{OUT}/{c["path"]}', exist_ok=True)
     open(f'{OUT}/{c["path"]}index.html','w').write(page)
+    # Cloudflare Pages serves the nearest 404.html up the tree: unknown URLs under /xx/ get the page in that language
+    if c['path']: open(f'{OUT}/{c["path"]}404.html','w').write(page.replace('content="index, follow, max-image-preview:large"','content="noindex, follow"'))
 
     # ---- guide articles ----
     for n, g_ in enumerate(G[k]['arts']):
@@ -198,7 +221,8 @@ for k, c in C.items():
         galts = ''.join(f'<link rel="alternate" hreflang="{HT(kk,o)}" href="{gurl(o,n)}">\n' for kk,o in C.items()) + f'<link rel="alternate" hreflang="x-default" href="{gurl(C["en"],n)}">\n'
         glangs = ''.join(f'<a href="/{gpath(o,n)}" hreflang="{HT(kk,o)}" lang="{o["html_lang"]}"{" aria-current=\"page\"" if kk==k else ""}>{e(o["lname"])}</a>' for kk,o in C.items())
         ogimg = f"{BASE}img/{c['shots']}/og.jpg"
-        l_art = {"@context":"https://schema.org","@type":"Article","headline":g_['title'],"description":g_['desc'],"inLanguage":c['html_lang'],"datePublished":"2026-12-12","dateModified":TODAY,"image":ogimg,"mainEntityOfPage":u,"author":{"@id":BASE+"#org"},"publisher":{"@id":BASE+"#org"},"about":{"@id":BASE+"#app"}}
+        fig, figurl = gfig('s', n, g_['title'])
+        l_art = {"@context":"https://schema.org","@type":"Article","headline":g_['title'],"description":g_['desc'],"inLanguage":c['html_lang'],"datePublished":"2026-12-12","dateModified":TODAY,"image":[figurl, ogimg],"mainEntityOfPage":u,"author":{"@id":BASE+"#org"},"publisher":{"@id":BASE+"#org"},"about":{"@id":BASE+"#app"}}
         l_vid = {"@context":"https://schema.org","@type":"VideoObject","name":g_['title']+" – "+c['app'],"description":g_['desc'],"thumbnailUrl":[f"https://i.ytimg.com/vi/{VID}/hqdefault.jpg"],"uploadDate":VID_DATE,"duration":"PT1M1S","embedUrl":f"https://www.youtube.com/embed/{VID}","contentUrl":f"https://www.youtube.com/watch?v={VID}"}
         l_how = {"@context":"https://schema.org","@type":"HowTo","name":g_['title'],"description":g_['answer'],"inLanguage":c['html_lang'],"totalTime":"PT2M","tool":[{"@type":"HowToTool","name":c['app']}],"step":[{"@type":"HowToStep","position":i,"name":t,"text":p_,"url":f"{u}#step{i}"} for i,(t,p_) in enumerate(g_['steps'],1)]}
         l_faq = {"@context":"https://schema.org","@type":"FAQPage","inLanguage":c['html_lang'],"mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":x}} for q,x in g_['faq']]}
@@ -246,10 +270,11 @@ for k, c in C.items():
 <div class="tools">{fs_widget(FS[k])}<details class="langmenu"><summary aria-label="{e(c['lang_label'])}">🌐 {e(c['lname'])}</summary><nav class="langs" aria-label="{e(c['lang_label'])}">{glangs}</nav></details></div></div></header>
 <main>
 <article class="art"><div class="wrap">
-<nav class="crumb"><a href="/{c['path']}">{e(c['app'])}</a> › <a href="/{c['path']}#guides">{e(G[k]['label'])}</a></nav>
+<nav class="crumb"><a href="/{c['path']}">{e(c['app'])}</a> {c['sep']} <a href="/{c['path']}#guides">{e(G[k]['label'])}</a></nav>
 <h1>{e(g_['title'])}</h1>
 <p class="answer">{e(g_['answer'])}</p>
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{VID}?rel=0&amp;hl={c['hl']}" title="{e(g_['title'])}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+{fig}
 <ol class="steps">{gsteps}</ol>
 <p class="tip"><span aria-hidden="true">💡</span> {e(g_['tip'])}</p>
 <p class="cta">{badge}</p>
@@ -261,7 +286,7 @@ for k, c in C.items():
 </main>
 <footer><div class="wrap"><nav class="langs" aria-label="{e(c['lang_label'])}">{glangs}</nav>
 <p>{e(c['footer'])} · <a href="{PRIV}" rel="nofollow">{e(c['privacy'])}</a> · <a href="mailto:support@hdpsolutions.com">support@hdpsolutions.com</a></p>
-<p class="small">Google Play and the Google Play logo are trademarks of Google LLC.</p></div></footer>
+<p class="small">{e(LX.TM[k])}</p></div></footer>
 </body></html>
 """
         os.makedirs(f'{OUT}/{gpath(c,n)}', exist_ok=True)
@@ -276,7 +301,8 @@ for k, c in C.items():
         ogimg = f"{BASE}img/{c['shots']}/og.jpg"
         words = sum(len((v if isinstance(v,str) else ' '.join(v)).split()) for _,v in g_['els'])
         body_txt = ' '.join(v for kd,v in g_['els'] if kd in 'AP')
-        l_art = {"@context":"https://schema.org","@type":"Article","headline":g_['title'],"description":g_['desc'],"inLanguage":c['html_lang'],"datePublished":"2026-12-12","dateModified":TODAY,"image":ogimg,"mainEntityOfPage":u,"wordCount":words,"articleBody":body_txt,"author":{"@id":BASE+"#org"},"publisher":{"@id":BASE+"#org"},"about":{"@id":BASE+"#app"},"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer"]}}
+        fig, figurl = gfig('l', n, g_['title'])
+        l_art = {"@context":"https://schema.org","@type":"Article","headline":g_['title'],"description":g_['desc'],"inLanguage":c['html_lang'],"datePublished":"2026-12-12","dateModified":TODAY,"image":[figurl, ogimg],"mainEntityOfPage":u,"wordCount":words,"articleBody":body_txt,"author":{"@id":BASE+"#org"},"publisher":{"@id":BASE+"#org"},"about":{"@id":BASE+"#app"},"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer"]}}
         l_vid = {"@context":"https://schema.org","@type":"VideoObject","name":g_['title']+" – "+c['app'],"description":g_['desc'],"thumbnailUrl":[f"https://i.ytimg.com/vi/{VID}/hqdefault.jpg"],"uploadDate":VID_DATE,"duration":"PT1M1S","embedUrl":f"https://www.youtube.com/embed/{VID}","contentUrl":f"https://www.youtube.com/watch?v={VID}"}
         l_how = {"@context":"https://schema.org","@type":"HowTo","name":g_['title'],"description":g_['answer'],"inLanguage":c['html_lang'],"totalTime":"PT2M","tool":[{"@type":"HowToTool","name":c['app']}],"step":[{"@type":"HowToStep","position":i,"name":t,"text":p_,"url":f"{u}#step{i}"} for i,(t,p_) in enumerate(g_['steps'],1)]}
         l_faq = {"@context":"https://schema.org","@type":"FAQPage","inLanguage":c['html_lang'],"mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":x}} for q,x in g_['faq']]}
@@ -341,11 +367,12 @@ for k, c in C.items():
 <div class="tools">{fs_widget(FS[k])}<details class="langmenu"><summary aria-label="{e(c['lang_label'])}">🌐 {e(c['lname'])}</summary><nav class="langs" aria-label="{e(c['lang_label'])}">{glangs}</nav></details></div></div></header>
 <main>
 <article class="art long"><div class="wrap">
-<nav class="crumb"><a href="/{c['path']}">{e(c['app'])}</a> › <a href="/{c['path']}#guides">{e(G[k]['label'])}</a></nav>
+<nav class="crumb"><a href="/{c['path']}">{e(c['app'])}</a> {c['sep']} <a href="/{c['path']}#guides">{e(G[k]['label'])}</a></nav>
 <h1>{e(g_['title'])}</h1>
 <p class="answer">{e(g_['answer'])}</p>
 {video}
 <nav class="toc"><ul>{toc}</ul></nav>
+{fig}
 {body}
 <p class="cta">{badge}</p>
 <p class="rate"><b>{e(SOC[k][0])}</b> · {e(SOC[k][1])}</p>
@@ -355,7 +382,7 @@ for k, c in C.items():
 </main>
 <footer><div class="wrap"><nav class="langs" aria-label="{e(c['lang_label'])}">{glangs}</nav>
 <p>{e(c['footer'])} · <a href="{PRIV}" rel="nofollow">{e(c['privacy'])}</a> · <a href="mailto:support@hdpsolutions.com">support@hdpsolutions.com</a></p>
-<p class="small">Google Play and the Google Play logo are trademarks of Google LLC.</p></div></footer>
+<p class="small">{e(LX.TM[k])}</p></div></footer>
 </body></html>
 """
         os.makedirs(f'{OUT}/{lpath(c,n)}', exist_ok=True)
