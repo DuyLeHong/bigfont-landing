@@ -423,6 +423,8 @@ for kk,o in C.items():
 open(f'{OUT}/llms-full.txt','w').write('\n'.join(full)+'\n')
 open(f'{OUT}/{IDXKEY}.txt','w').write(IDXKEY)
 shutil.copy(os.path.join(os.path.dirname(__file__),'fs.js'), f'{OUT}/fs.js')
+# app-ads.txt must be at the root of the Play developer website (bigfont.app) for AdMob
+shutil.copy(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','app-ads.txt'), f'{OUT}/app-ads.txt')
 open(f'{OUT}/_headers','w').write('/img/*\n  Cache-Control: public, max-age=31536000, immutable\n/*.png\n  Cache-Control: public, max-age=604800\n/*.webp\n  Cache-Control: public, max-age=604800\n')
 open(f'{OUT}/404.html','w').write(open(f'{OUT}/index.html').read())
 print('built', BASE)

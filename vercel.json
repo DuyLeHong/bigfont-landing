@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/", "destination": "https://bigfont.app/", "statusCode": 301 },
+    { "source": "/:path((?!app-ads\\.txt$).*)", "destination": "https://bigfont.app/:path", "statusCode": 301 }
+  ]
+}
