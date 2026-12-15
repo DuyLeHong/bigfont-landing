@@ -428,3 +428,6 @@ shutil.copy(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','app-ad
 open(f'{OUT}/_headers','w').write('/img/*\n  Cache-Control: public, max-age=31536000, immutable\n/*.png\n  Cache-Control: public, max-age=604800\n/*.webp\n  Cache-Control: public, max-age=604800\n')
 open(f'{OUT}/404.html','w').write(open(f'{OUT}/index.html').read())
 print('built', BASE)
+
+# brand guides (English) + Guides carousel; see postbuild_brand.py
+import postbuild_brand; postbuild_brand.run(BASE, OUT)
