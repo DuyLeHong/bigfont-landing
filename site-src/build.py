@@ -431,3 +431,6 @@ print('built', BASE)
 
 # brand guides (English) + Guides carousel; see postbuild_brand.py
 import postbuild_brand; postbuild_brand.run(BASE, OUT)
+
+# text size test tool page (/text-size-test/) in every language; see postbuild_text_size_test.py
+import subprocess; subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'postbuild_text_size_test.py'), OUT, OUT], check=True)
