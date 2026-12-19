@@ -1,0 +1,127 @@
+1
+00:00:00,150 --> 00:00:01,360
+Yazılar okumak için çok mu küçük?
+
+2
+00:00:01,360 --> 00:00:03,300
+Tüm uygulamaları yaklaşık bir dakikada daha kolay okunur hale getirmenin yolu.
+
+3
+00:00:03,550 --> 00:00:04,760
+Her uygulamada büyük yazı
+
+4
+00:00:04,760 --> 00:00:06,700
+Aynı telefon, aynı uygulamalar. Sadece daha büyük ve net yazı.
+
+5
+00:00:06,950 --> 00:00:08,640
+Biggy: Büyük Yazı ve Büyüteç
+
+6
+00:00:08,640 --> 00:00:11,300
+Tüm uygulamalarda daha büyük yazı, %1000'e kadar.
+
+7
+00:00:11,550 --> 00:00:13,400
+Adım 1: Kolay kurulumu başlatın
+
+8
+00:00:13,400 --> 00:00:16,300
+Biggy'yi açın ve Başla'ya dokunun. Üç basit adım, yaklaşık bir dakika.
+
+9
+00:00:16,550 --> 00:00:18,640
+Adım 2: Göz testini yapın
+
+10
+00:00:18,640 --> 00:00:21,900
+Rahatça okuyabildiğiniz en küçük satıra dokunun. Biggy en iyi boyutu önerir.
+
+11
+00:00:22,150 --> 00:00:24,400
+Adım 3: Boyut seçin, %1000'e kadar
+
+12
+00:00:24,400 --> 00:00:27,900
+Kaydırıcıyı sürükleyin ya da bir boyuta dokunun. Önizleme yazının nasıl görüneceğini gösterir.
+
+13
+00:00:28,150 --> 00:00:29,520
+Adım 4: Uygula'ya dokunun
+
+14
+00:00:29,520 --> 00:00:31,700
+Yazı her uygulamada büyür: mesajlar, menüler, ayarlar ve dahası.
+
+15
+00:00:31,950 --> 00:00:33,160
+Her uygulama daha kolay okunur
+
+16
+00:00:33,160 --> 00:00:35,100
+Artık gözlerinizi kısmanıza ya da gözlük aramanıza gerek yok.
+
+17
+00:00:35,350 --> 00:00:37,760
+İpucu: her uygulamaya farklı boyut
+
+18
+00:00:37,760 --> 00:00:41,500
+Mesajlar %300, WhatsApp %200. Biggy her uygulamayı açtığınızda boyutu otomatik değiştirir.
+
+19
+00:00:41,750 --> 00:00:43,600
+Büyüteç: telefonunuz bir büyüteç olur
+
+20
+00:00:43,600 --> 00:00:46,500
+Kamerayı küçük yazılara tutun. Yakınlaştırın, ışığı açın ya da görüntüyü dondurun.
+
+21
+00:00:46,750 --> 00:00:48,520
+Küçük yazıları sesli bile okur
+
+22
+00:00:48,520 --> 00:00:51,300
+İlaç prospektüsleri, menüler, faturalar: Biggy sizin için okur.
+
+23
+00:00:51,550 --> 00:00:53,320
+Kısayol: Hızlı Ayarlar'da tek dokunuş
+
+24
+00:00:53,320 --> 00:00:56,100
+Biggy düğmesini Hızlı Ayarlar'a ekleyin, yazı boyutunu her yerden değiştirin.
+
+25
+00:00:56,350 --> 00:00:58,040
+Ya da ana ekran widget'ını kullanın
+
+26
+00:00:58,040 --> 00:01:00,700
+Yazıyı doğrudan ana ekrandan büyütün veya küçültün.
+
+27
+00:01:00,950 --> 00:01:03,120
+Aile için: anne babanız için kurun
+
+28
+00:01:03,120 --> 00:01:06,500
+Bir bağlantı ya da QR kod gönderin. Biggy'yi açtıkları anda yazı boyutları hazır olur.
+
+29
+00:01:06,750 --> 00:01:08,040
+3 dokunuşta hazır
+
+30
+00:01:08,040 --> 00:01:10,100
+Sevdikleriniz için büyük, net isimler ve mesajlar.
+
+31
+00:01:10,350 --> 00:01:12,760
+Biggy: Büyük Yazı ve Büyüteç
+
+32
+00:01:12,760 --> 00:01:16,500
+Google Play'de ücretsiz. bigfont.app adresini ziyaret edin
