@@ -121,6 +121,8 @@ for k, c in C.items():
     else:
         c['imglist'] = [(i, 540, 960) for i in range(1, 7)]
 e = html.escape
+# only blog article pages carry this CSS, so every other page stays byte-identical between builds (small Pages uploads)
+PHOTO_CSS = '.gfig.photo{max-width:100%;margin:0 auto 22px}.gfig.photo img{aspect-ratio:auto;height:auto;border:0;border-radius:18px}.gfig.photo figcaption{font-size:13px}.gfig.photo figcaption a{color:inherit}'
 BLOGSRC = os.environ.get('BLOG_PHOTOS', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'blog_photos'))
 _bp = {}
 def blog_photo(i, title):
@@ -411,7 +413,7 @@ for k, c in C.items():
 <meta name="author" content="FAVAS Group">
 <meta name="msvalidate.01" content="CFE8EEFEFA3812BCB5A4E65E6F46AE80">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-{FS_HEAD}<style>{CSS}</style>
+{FS_HEAD}<style>{CSS}{PHOTO_CSS if blog else ''}</style>
 {glds}</head>
 <body>
 <header class="top"><div class="wrap"><a class="brand" href="/{c['path']}"><img src="/icon-96.webp" width="40" height="40" alt="">{e(c['app'])}</a>

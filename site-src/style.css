@@ -66,4 +66,3 @@ summary h3{display:inline;font-size:19px;margin:0}
 .gfig figcaption{font-size:15px;color:var(--muted);text-align:center;margin-top:8px}
 
 /*guides-carousel*/.glist{display:flex;grid-template-columns:none;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;gap:16px;padding:4px 2px 16px;scrollbar-width:thin}.glist>li{flex:0 0 min(300px,82%);scroll-snap-align:start}@media (min-width:1000px){.glist>li{flex-basis:calc((100% - 32px)/3)}}
-.gfig.photo{max-width:100%;margin:0 auto 22px}.gfig.photo img{aspect-ratio:auto;height:auto;border:0;border-radius:18px}.gfig.photo figcaption{font-size:13px}.gfig.photo figcaption a{color:inherit}
