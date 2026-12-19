@@ -16,7 +16,7 @@ Telefon yang sama, apl yang sama. Cuma teks yang lebih besar dan jelas.
 
 5
 00:00:06,950 --> 00:00:08,640
-Biggy: Fon Besar & Kanta Pembesar
+Biggy: Fon Besar & Pembesar
 
 6
 00:00:08,640 --> 00:00:11,300
@@ -120,7 +120,7 @@ Nama dan mesej yang besar dan jelas untuk orang tersayang.
 
 31
 00:01:10,350 --> 00:01:12,760
-Biggy: Fon Besar & Kanta Pembesar
+Biggy: Fon Besar & Pembesar
 
 32
 00:01:12,760 --> 00:01:16,500

@@ -16,7 +16,7 @@ Ponsel yang sama, aplikasi yang sama. Hanya teks yang lebih besar dan jelas.
 
 5
 00:00:06,950 --> 00:00:08,640
-Biggy: Huruf Besar & Kaca Pembesar
+Biggy: Font Besar & Pembesar
 
 6
 00:00:08,640 --> 00:00:11,300
@@ -120,7 +120,7 @@ Nama dan pesan yang besar dan jelas untuk orang-orang tersayang.
 
 31
 00:01:10,350 --> 00:01:12,760
-Biggy: Huruf Besar & Kaca Pembesar
+Biggy: Font Besar & Pembesar
 
 32
 00:01:12,760 --> 00:01:16,500

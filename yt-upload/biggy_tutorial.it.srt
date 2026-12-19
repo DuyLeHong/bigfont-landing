@@ -16,7 +16,7 @@ Stesso telefono, stesse app. Solo testo più grande e chiaro.
 
 5
 00:00:06,950 --> 00:00:08,640
-Biggy: Caratteri Grandi e Lente
+Biggy: Testo grande e lente
 
 6
 00:00:08,640 --> 00:00:11,300
@@ -120,7 +120,7 @@ Nomi e messaggi grandi e chiari per le persone che ami.
 
 31
 00:01:10,350 --> 00:01:12,760
-Biggy: Caratteri Grandi e Lente
+Biggy: Testo grande e lente
 
 32
 00:01:12,760 --> 00:01:16,500

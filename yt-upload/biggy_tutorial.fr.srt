@@ -16,7 +16,7 @@ Même téléphone, mêmes applis. Juste un texte plus grand et plus net.
 
 5
 00:00:06,950 --> 00:00:08,640
-Biggy : Grande Police & Loupe
+Biggy: Grande police & loupe
 
 6
 00:00:08,640 --> 00:00:11,300
@@ -120,7 +120,7 @@ Des noms et des messages grands et nets pour ceux que vous aimez.
 
 31
 00:01:10,350 --> 00:01:12,760
-Biggy : Grande Police & Loupe
+Biggy: Grande police & loupe
 
 32
 00:01:12,760 --> 00:01:16,500

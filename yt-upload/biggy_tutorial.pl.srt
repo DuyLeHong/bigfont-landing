@@ -16,7 +16,7 @@ Ten sam telefon, te same aplikacje. Po prostu większy, wyraźniejszy tekst.
 
 5
 00:00:06,950 --> 00:00:08,640
-Biggy: Duża Czcionka i Lupa
+Biggy: Duża czcionka i lupa
 
 6
 00:00:08,640 --> 00:00:11,300
@@ -120,7 +120,7 @@ Duże, wyraźne imiona i wiadomości dla bliskich.
 
 31
 00:01:10,350 --> 00:01:12,760
-Biggy: Duża Czcionka i Lupa
+Biggy: Duża czcionka i lupa
 
 32
 00:01:12,760 --> 00:01:16,500

@@ -16,7 +16,7 @@ Vẫn điện thoại đó, vẫn ứng dụng đó. Chỉ là chữ to và rõ 
 
 5
 00:00:06,950 --> 00:00:08,640
-Biggy: Chữ to & Kính lúp
+Biggy: Phóng to chữ & Kính lúp
 
 6
 00:00:08,640 --> 00:00:11,300
@@ -120,7 +120,7 @@ Tên và tin nhắn to, rõ cho những người bạn thương yêu.
 
 31
 00:01:10,350 --> 00:01:12,760
-Biggy: Chữ to & Kính lúp
+Biggy: Phóng to chữ & Kính lúp
 
 32
 00:01:12,760 --> 00:01:16,500

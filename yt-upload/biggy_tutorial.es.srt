@@ -16,7 +16,7 @@ El mismo teléfono, las mismas apps. Solo texto más grande y claro.
 
 5
 00:00:06,950 --> 00:00:08,640
-Biggy: Letra Grande y Lupa
+Biggy: Letra grande y lupa
 
 6
 00:00:08,640 --> 00:00:11,300
@@ -120,7 +120,7 @@ Nombres y mensajes grandes y claros para las personas que quieres.
 
 31
 00:01:10,350 --> 00:01:12,760
-Biggy: Letra Grande y Lupa
+Biggy: Letra grande y lupa
 
 32
 00:01:12,760 --> 00:01:16,500
