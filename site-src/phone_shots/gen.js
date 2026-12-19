@@ -99,6 +99,27 @@ function zoomScreen(s, t) {
   ${s.sample.map((m, i) => `<div class="zb ${i % 2 ? 'me' : ''}">${e(m)}</div>`).join('')}</div></div>
   <div class="grp">${slider({ ...s.slider, plusminus: true }, t)}</div></div>`;
 }
+function bar(s) {
+  return `<div class="hdr-bar"><svg class="back" viewBox="0 0 24 24" width="26" height="26"><path d="M15 4l-8 8 8 8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="bt">${e(s.title)}</span><span></span></div>`;
+}
+function eyeScreen(s, t) {
+  const sz = [11, 13, 15, 18, 22, 27, 33];
+  return bar(s) + `<div class="body app"><div class="eq">${e(s.q)}</div>${sz.map((z, i) => `<div class="el${i === s.pick ? ' hl' : ''}" style="font-size:${z}px">${e(s.line)}${i === s.pick ? tap() : ''}</div>`).join('')}
+  <div class="res"><b>✓</b>${e(s.result)}</div></div>`;
+}
+function perScreen(s, t) {
+  return bar(s) + `<div class="body app"><div class="per big">${s.rows.map(([n, v, c], i) => `<div class="pr${i === s.hl ? ' hl' : ''}"><span class="pi" style="background:${c}">${e([...n][0])}</span><span class="pn">${e(n)}</span><span class="pval">${e(v)}</span>${i === s.hl ? tap() : ''}</div>`).join('')}</div></div>`;
+}
+function magScreen(s, t) {
+  return `<div class="cam-bg"><div class="paper"><div class="lb1">${e(s.lbl)}</div><div class="lb2">${e(s.lbl2)}</div></div>
+  <i class="fc a"></i><i class="fc b"></i><i class="fc c"></i><i class="fc d"></i></div>
+  <div class="tools">${s.tools.map((x, i) => `<div class="tl"><span class="tb${i === 0 ? ' on' : ''}">${i === 0 ? '8x' : `<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">${[
+  '', ICON.sun, '<path d="M8 5v14M16 5v14" stroke-width="3.2"/>', '<circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/>'][i]}</svg>`}</span><span>${e(x)}</span></div>`).join('')}</div>`;
+}
+function contactsScreen(s, t) {
+  const cols = ['#3E7BFA', '#10B981', '#E5484D', '#F59E0B', '#8B5CF6', '#14B8A6'];
+  return bar(s) + `<div class="body app">${s.pill ? `<div class="okpill"><b>✓</b>${e(s.pill)}</div>` : ''}${s.names.map((n, i) => `<div class="ct"><span class="cav" style="background:${cols[i % 6]}">${e([...n][0])}</span><span>${e(n)}</span></div>`).join('')}</div>`;
+}
 function chatScreen(s, t) {
   return `<div class="cbar"><svg viewBox="0 0 24 24" width="24" height="24"><path d="M15 4l-8 8 8 8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span class="av">${e(s.who[0])}</span><span>${e(s.who)}</span></div>
   <div class="chat" style="font-size:${s.size || 17}px">${s.msgs.map((m, i) => `<div class="msg ${i % 2 ? 'me' : ''}">${e(m)}</div>`).join('')}</div>`;
@@ -107,7 +128,8 @@ function chatScreen(s, t) {
 function page(sp, fontsCss, iconData) {
   const t = THEMES[sp.theme], s = sp.screen;
   let inner = s.type === 'list' ? header(s, t) + `<div class="body">${groups(s.groups, t)}</div>`
-    : s.type === 'font' ? fontScreen(s, t) : s.type === 'app' ? appScreen(s, t) : s.type === 'zoom' ? zoomScreen(s, t) : chatScreen(s, t);
+    : s.type === 'font' ? fontScreen(s, t) : s.type === 'app' ? appScreen(s, t) : s.type === 'zoom' ? zoomScreen(s, t) : s.type === 'eye' ? eyeScreen(s, t)
+    : s.type === 'perapp' ? perScreen(s, t) : s.type === 'mag' ? magScreen(s, t) : s.type === 'contacts' ? contactsScreen(s, t) : chatScreen(s, t);
   inner = inner.replace('src="ICON"', `src="${iconData}"`);
   const F = sp.font || "'Roboto','Noto Sans'";
   return `<!DOCTYPE html><html dir="${sp.dir || 'ltr'}" lang="${sp.lang || 'en'}"><head><meta charset="utf-8"><style>${fontsCss}
@@ -123,7 +145,7 @@ body{width:${W + 2 * M}px;height:${H + 2 * M}px;font-family:${F},sans-serif;-web
 .sicons{display:flex;align-items:center;gap:5px}
 .bat{width:24px;height:12px;border:1.6px solid currentColor;border-radius:3.5px;padding:1.4px;position:relative}.bat i{display:block;height:100%;width:80%;background:currentColor;border-radius:1px}
 .pct{font-size:13px}
-.gest{position:absolute;bottom:9px;left:50%;width:120px;height:5px;margin-left:-60px;border-radius:3px;background:${s.type === 'app' || s.type === 'chat' ? '#1b1b1b' : t.ink};opacity:.55}
+.gest{position:absolute;bottom:9px;left:50%;width:120px;height:5px;margin-left:-60px;border-radius:3px;background:${s.type === 'mag' ? '#fff' : (s.type === 'app' || s.type === 'chat' ? '#1b1b1b' : t.ink)};opacity:.55;z-index:4}
 .hdr-big{padding:${t.bigTitle === 'center' ? '86px 24px 64px' : '6px 24px 18px'};text-align:${t.bigTitle === 'center' ? 'center' : 'start'}}
 .hdr-big .ttl{font-size:${t.bigTitle === 'center' ? 34 : (t.m3 ? 34 : 32)}px;font-weight:${t.m3 ? 400 : 700};line-height:1.15}
 .hdr-bar{height:52px;display:flex;align-items:center;justify-content:space-between;padding:0 18px;color:${t.ink}}
@@ -184,9 +206,27 @@ body{width:${W + 2 * M}px;height:${H + 2 * M}px;font-family:${F},sans-serif;-web
 .sbox{flex:1;margin-inline-start:12px;height:44px;border-radius:22px;background:#E9EBEF;display:flex;align-items:center;gap:10px;padding:0 16px;font-size:17px;color:${t.ink}}
 .sbox svg{color:${t.sub};flex:none}.caret{width:2px;height:22px;background:${t.acc};margin-inline-start:-8px}
 .rtt mark{background:none;color:${t.acc};font-weight:700}
+.bt{flex:1;font-size:20px;font-weight:700;margin-inline-start:14px}
+.eq{font-size:15px;color:${t.sub};margin:8px 2px 14px;line-height:1.35}
+.el{position:relative;padding:10px 14px;border-radius:12px;margin-bottom:6px;line-height:1.2;color:${t.ink};white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.el .tap{right:14px}[dir=rtl] .el .tap{right:auto;left:14px}
+.el.hl{border:2px solid ${t.acc};background:#F1FAF0;overflow:visible}
+.res{margin-top:16px;display:inline-flex;gap:10px;align-items:center;background:#fff;border-radius:22px;padding:10px 18px;font-weight:700;font-size:16px;box-shadow:0 4px 14px rgba(0,0,0,.12)}
+.res b,.okpill b{width:24px;height:24px;border-radius:50%;background:${t.acc};color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:14px}
+.per.big .pr{padding:15px 14px;font-size:17.5px;position:relative}.per.big .pr.hl{background:#F1FAF0}.per.big .pi{width:38px;height:38px;font-size:18px}
+.pr .tap{right:96px}[dir=rtl] .pr .tap{right:auto;left:96px}
+.cam-bg{position:absolute;left:0;right:0;top:0;bottom:0;background:radial-gradient(ellipse at 50% 40%,#5b5348 0,#2a2622 60%,#141210 100%)}
+.paper{position:absolute;left:34px;right:30px;top:170px;background:#FBFAF6;border-radius:6px;padding:28px 24px 34px;transform:rotate(-3deg);box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.lb1{font-size:34px;font-weight:800;color:#C62828;line-height:1.1;margin-bottom:14px}.lb2{font-size:22px;font-weight:500;color:#1a1a1a;line-height:1.35}
+.fc{position:absolute;width:38px;height:38px;border:4px solid rgba(255,255,255,.85)}.fc.a{left:20px;top:140px;border-right:0;border-bottom:0}.fc.b{right:18px;top:140px;border-left:0;border-bottom:0}
+.fc.c{left:20px;top:560px;border-right:0;border-top:0}.fc.d{right:18px;top:560px;border-left:0;border-top:0}
+.tools{position:absolute;left:0;right:0;bottom:0;height:150px;background:rgba(10,10,10,.82);display:flex;justify-content:space-around;align-items:flex-start;padding-top:22px;color:#fff;font-size:14px}
+.tl{display:flex;flex-direction:column;align-items:center;gap:8px;width:25%;text-align:center}.tb{width:56px;height:56px;border-radius:50%;background:rgba(255,255,255,.16);display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:800}.tb.on{background:#FFC83D;color:#13203B}
+.okpill{display:inline-flex;gap:10px;align-items:center;background:#F1FAF0;border:1.5px solid #CDEBCB;border-radius:22px;padding:8px 16px;font-weight:700;font-size:15px;margin:6px 0 12px}
+.ct{display:flex;align-items:center;gap:16px;padding:14px 4px;font-size:24px;font-weight:500;border-bottom:1px solid #EEF0F3}.cav{flex:none;width:50px;height:50px;border-radius:50%;color:#fff;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:700}
 ${sp.css || ''}
 </style></head><body><div class="btn" style="top:${M + 170}px;height:70px"></div><div class="btn" style="top:${M + 260}px;height:44px"></div>
-<div class="dev"><div class="scr">${statusBar(s)}${inner}<div class="gest"></div></div></div><div class="cam"></div></body></html>`;
+<div class="dev"><div class="scr">${s.type === 'mag' ? statusBar(s).replace('class="sbar"', 'class="sbar" style="position:relative;z-index:3;color:#fff"') : statusBar(s)}${inner}<div class="gest"></div></div></div><div class="cam"></div></body></html>`;
 }
 const W = 412, H = 880, M = 28;
 

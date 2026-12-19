@@ -114,6 +114,8 @@ alts = ''.join(f'<link rel="alternate" hreflang="{HT(k,c)}" href="{url(c)}">\n' 
 alts += f'<link rel="alternate" hreflang="x-default" href="{url(C["en"])}">\n'
 # guide -> screenshot index. phone sets: 1 before/after, 2 sizes, 3 eye test, 4 per app, 5 magnifier, 6 family. fold sets: all before/after views
 GPHONE = {'s': [1, 5, 4], 'l': [0, 3, 2]}
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'phone_shots')); import shots_guides as PS
+PSDIR = os.environ.get('PHONE_SHOTS', '/mnt/project-files/seo-site/phone-shots')
 GFOLD = {'s': [1, 2, 0], 'l': [3, 0, 4]}
 CSS = scale_css(open(os.path.join(os.path.dirname(__file__),'style.css')).read()) + LX.script_css()
 for k, c in C.items():
@@ -131,12 +133,14 @@ for k, c in C.items():
     capt = len(set(c['shot_alts'])) > 1
     shots = ''.join(f'<figure style="flex-basis:{round(426.7*w/h)}px"><img src="/img/{c["shots"]}/{i}.webp" width="{w}" height="{h}" loading="lazy" alt="{e(a)}">{f"<figcaption>{e(a)}</figcaption>" if capt else ""}</figure>' for (i,w,h),a in zip(c['imglist'], c['shot_alts']))
     def gfig(kind, n, title):
-        # one picture per guide: the screenshot that shows the feature the guide is about
-        pick = (GFOLD if c['imgs'] else GPHONE)[kind][n]
-        i, w, h = c['imglist'][pick]; a = c['shot_alts'][pick]
-        cap = a if a != c['h1'] else title
-        return (f'<figure class="gfig{" wide" if w > h * 0.9 else ""}"><img src="/img/{c["shots"]}/{i}.webp" width="{w}" height="{h}" loading="lazy" alt="{e(a)}"><figcaption>{e(cap)}</figcaption></figure>',
-                f'{BASE}img/{c["shots"]}/{i}.webp')
+        # one picture per guide: a drawn phone screen (phone_shots/shots_guides.py) that shows the feature the guide is about
+        pick = GPHONE[kind][n]
+        caps = PS.S[k]['caps'] or c['shot_alts']; a = caps[pick] if PS.S[k]['caps'] or c['shot_alts'][pick] != c['h1'] else title
+        fo = PS.folder(k); src = f'{PSDIR}/{fo}/{pick}.webp'
+        os.makedirs(f'{OUT}/img/guide/{fo}', exist_ok=True); shutil.copyfile(src, f'{OUT}/img/guide/{fo}/{pick}.webp')
+        w, h = Image.open(src).size
+        return (f'<figure class="gfig ph{" wide" if w > h * 0.8 else ""}"><img src="/img/guide/{fo}/{pick}.webp" width="{w}" height="{h}" loading="lazy" decoding="async" alt="{e(a)}"><figcaption>{e(a)}</figcaption></figure>',
+                f'{BASE}img/guide/{fo}/{pick}.webp')
     how = ''.join(f'<li><b>{n}</b><h3>{e(t)}</h3><p>{e(p)}</p></li>' for n,(t,p) in enumerate(c['how'],1))
     who = ''.join(f'<li>{e(w)}</li>' for w in c['who'])
     whosec = f'<h2>{e(c["who_h"])}</h2><ul class="who">{who}</ul>' if c['who_h'] else ''

@@ -49,7 +49,7 @@ class Built(unittest.TestCase):
             if '/guides/' not in p: continue
             m = re.search(r'<figure class="gfig[^"]*"><img src="(/img/[^"]+)"[^>]* alt="([^"]+)"', s)
             self.assertTrue(m, p); self.assertTrue(os.path.isfile(SITE + m.group(1)), p); n += 1
-        self.assertEqual(n, 74 * 6)
+        self.assertEqual(n, 74 * 6 + 5)  # + the 5 English brand guides (postbuild_brand.py)
     def test_no_language_shows_english_screenshots(self):
         for p, s in self.pages.items():
             if self.lang(p) != 'en': self.assertNotIn('/img/en-US/', s, p)
@@ -84,6 +84,7 @@ class Built(unittest.TestCase):
             for m in re.finditer(r'<script type="application/ld\+json">(.*?)</script>', s, re.S): json.loads(m.group(1))
     def test_hreflang_reciprocal_count(self):
         for p, s in self.pages.items():
-            self.assertEqual(len(re.findall(r'<link rel="alternate" hreflang=', s)), 75, p)
+            brand = '/guides/bigger-text-' in p and not re.search(r'/guides/bigger-text-than', p)  # English-only brand guides: en + x-default
+            self.assertEqual(len(re.findall(r'<link rel="alternate" hreflang=', s)), 2 if brand else 75, p)
 
 if __name__ == '__main__': unittest.main()

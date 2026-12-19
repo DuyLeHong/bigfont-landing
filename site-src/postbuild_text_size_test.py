@@ -5,7 +5,8 @@ Or BASE OUT DATE: copies BASE to OUT first and writes OUT/../changed.txt.
 Strings for every language are in text_size_test/<code>.json."""
 import json, re, os, sys, shutil, html, hashlib
 BASE, OUT = sys.argv[1], sys.argv[2]
-DATE = sys.argv[3] if len(sys.argv) > 3 else '2026-12-18'
+import datetime
+DATE = sys.argv[3] if len(sys.argv) > 3 else datetime.date.today().isoformat()  # build date (rule: lastmod = build date)
 INPLACE = os.path.abspath(BASE) == os.path.abspath(OUT)
 W = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'text_size_test')
 LANGS = json.load(open(f'{W}/langs.json'))['bigfont']

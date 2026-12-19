@@ -1,0 +1,66 @@
+# -*- coding: utf-8 -*-
+"""Localized phone screenshots for the 6 multilingual guides (3 short + 3 long), one set per site language.
+Picture n matches store screenshot n, so the existing localized shot_alts work as captions:
+ 0 before/after chat, 1 Big Font font size screen, 2 eye check, 3 per-app sizes, 4 camera magnifier, 5 contacts for parents.
+Strings: aso-screens-v2/_generator/i18n.json + i18n23.json (store screenshot strings) and i18n_fold_a/b.py (the rest).
+python3 -I shots_guides.py > guides.json ; node gen.js guides.json <out> ; python3 -I webp.py <out> <phone-shots dir>"""
+import json, os, sys
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.dirname(HERE))
+import l10n_extra as LX
+sys.path.insert(0, HERE)
+from i18n_fold_a import T as TA
+from i18n_fold_b import T as TB
+
+GEN = '/mnt/project-files/aso-screens-v2/_generator/'
+KEYS = ('before after chat m1 m2 m3 size prevtxt apply custom eye eyeq eyeline result perapp a1 a2 a3 a4 a5 a6 '
+        'lbl lbl2 t1 t2 t3 t4 contacts setup names cap1 cap2 cap3 cap4 cap5 cap6').split()
+S = {}
+for txt in (TA, TB):
+    for ln in txt.strip().split('\n'):
+        f = ln.split('|'); k = f[0]; v = f[1:]
+        assert len(v) == len(KEYS), (k, len(v))
+        d = dict(zip(KEYS, v)); d['names'] = d['names'].split(';'); assert len(d['names']) == 6, k
+        d['caps'] = [d.pop(f'cap{i}') for i in range(1, 7)]
+        S[k] = d
+for f in ('i18n.json', 'i18n23.json'):
+    for k, v in json.load(open(GEN + f, encoding='utf-8')).items():
+        assert k not in S, k
+        S[k] = dict(v, caps=None)   # captions come from the site's own shot_alts
+S['zh-HK'] = S['zh-TW']
+
+FONT = {'zh-TW': 'tc', 'zh-HK': 'tc', 'zh-CN': 'sc', 'ja': 'jp', 'ko': 'kr', 'th': 'thai', 'ar': 'arabic', 'fa': 'arabic', 'ur': 'arabic',
+        'he': 'hebrew', 'hi': 'devanagari', 'mr': 'devanagari', 'ne': 'devanagari', 'bn': 'bengali', 'gu': 'gujarati', 'pa': 'gurmukhi',
+        'ta': 'tamil', 'te': 'telugu', 'kn': 'kannada', 'ml': 'malayalam', 'si': 'sinhala', 'my': 'myanmar', 'km': 'khmer', 'lo': 'lao',
+        'ka': 'georgian', 'hy': 'armenian', 'am': 'ethiopic'}
+FNAME = {'tc': 'TC', 'sc': 'SC', 'jp': 'JP', 'kr': 'KR'}
+
+def folder(k):  # same as the site path: '' for English
+    return 'en' if k == 'en' else k.lower()
+
+def specs(k):
+    s = S[k]; n = lambda x: LX.norm(k, x)
+    fk = FONT.get(k); font = f"'Noto Sans {FNAME.get(fk, fk.title())}','Roboto','Noto Sans'" if fk else None
+    base = dict(dir='rtl' if k in LX.RTL else 'ltr', lang=k, fontPkgs=[f'noto-sans-{fk}'] if fk else [])
+    if font: base['font'] = font
+    p = folder(k) + '__'
+    chat = lambda size: dict(type='chat', who=s['chat'], size=size, msgs=[s['m1'], s['m2'], s['m3'], s['m1'], s['m2']][:3 if size > 20 else 3])
+    pct = [n(f'{v}%') for v in (100, 140, 200, 300, 500, 1000)]
+    out = [
+        dict(base, file=p + 'chat-a', theme='pixel', screen=chat(16)),
+        dict(base, file=p + 'chat-b', theme='pixel', screen=chat(32)),
+        dict(base, file=p + '0', compose=dict(imgs=[p + 'chat-a', p + 'chat-b'], labels=[s['before'], s['after']])),
+        dict(base, file=p + '1', theme='app', screen=dict(type='app', app='Big Font', title=s['size'], preview=s['prevtxt'], pvSize=40,
+             val=.22, chips=pct, sel=pct[3], tapApply=True, apply=s['apply'])),
+        dict(base, file=p + '2', theme='app', screen=dict(type='eye', title=s['eye'], q=s['eyeq'], line=s['eyeline'], pick=4, result=n(s['result']))),
+        dict(base, file=p + '3', theme='app', screen=dict(type='perapp', title=s['perapp'], hl=0, rows=[
+             [s['a1'], n('300%'), '#3E7BFA'], [s['a2'], n('200%'), '#22B521'], [s['a3'], n('160%'), '#E5484D'],
+             [s['a4'], n('140%'), '#F59E0B'], [s['a5'], n('120%'), '#8B5CF6'], [s['a6'], n('100%'), '#64748B']])),
+        dict(base, file=p + '4', theme='app', screen=dict(type='mag', lbl=n(s['lbl']), lbl2=n(s['lbl2']), tools=[s['t1'], s['t2'], s['t3'], s['t4']])),
+        dict(base, file=p + '5', theme='app', screen=dict(type='contacts', title=s['contacts'], names=s['names'], pill=n(s['setup']))),
+    ]
+    return out
+
+if __name__ == '__main__':
+    ks = sys.argv[1:] or list(S)
+    print(json.dumps([x for k in ks for x in specs(k)], ensure_ascii=False))
