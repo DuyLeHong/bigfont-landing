@@ -25,6 +25,7 @@ for k, c in C.items():
 from social import S as SOC
 from guides import G, SLUGS, ICONS
 from guides_long import GL, LSLUGS, LICONS
+import guides_blog as BL
 from fs_i18n import FS
 from fsweb import scale_css, fs_widget, FS_HEAD
 import l10n_extra as LX
@@ -112,6 +113,24 @@ for k, c in C.items():
     else:
         c['imglist'] = [(i, 540, 960) for i in range(1, 7)]
 e = html.escape
+BLOGSRC = os.environ.get('BLOG_PHOTOS', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'blog_photos'))
+_bp = {}
+def blog_photo(i, title):
+    """Real photo (Unsplash License) on top of a blog article: /img/blog/<slug>.webp + a 1200x630 jpg for sharing."""
+    slug = BL.BLOG_SLUGS[i]; who, link = BL.BLOG_PHOTOS[i]
+    if i not in _bp:
+        os.makedirs(f'{OUT}/img/blog', exist_ok=True)
+        im = Image.open(f'{BLOGSRC}/{slug}.jpg').convert('RGB')
+        w, h = im.size; th = round(w * 630 / 1200)
+        if th <= h: t0 = (h - th) // 3; og = im.crop((0, t0, w, t0 + th))
+        else: tw = round(h * 1200 / 630); og = im.crop(((w - tw) // 2, 0, (w - tw) // 2 + tw, h))
+        og.resize((1200, 630), Image.LANCZOS).save(f'{OUT}/img/blog/{slug}.jpg', quality=80)
+        im.thumbnail((1240, 1240), Image.LANCZOS); im.save(f'{OUT}/img/blog/{slug}.webp', quality=78, method=6)
+        _bp[i] = im.size
+    w, h = _bp[i]
+    return (f'{BASE}img/blog/{slug}.jpg',
+            f'<figure class="gfig wide photo"><img src="/img/blog/{slug}.webp" width="{w}" height="{h}" alt="{e(title)}" fetchpriority="high">'
+            f'<figcaption>📷 <a href="{link}" rel="nofollow noopener">{e(who)} / Unsplash</a></figcaption></figure>\n')
 def HT(k,c): return {'es':'es','zh-TW':'zh-TW'}.get(k, c['html_lang'])
 def url(c): return BASE + c['path']
 def gpath(c,n): return f'{c["path"]}guides/{SLUGS[n]}/'
@@ -120,6 +139,7 @@ def lpath(c,n): return f'{c["path"]}guides/{LSLUGS[n]}/'
 def lurl(c,n): return BASE + lpath(c,n)
 def allg(k,c):
     r=[(lpath(c,n),LICONS[n],a['title'],a['desc']) for n,a in enumerate(GL.get(k,[]))]
+    r=r[3:]+r[:3]   # newest (blog articles) first in the carousel
     return r+[(gpath(c,n),ICONS[n],a['title'],a['desc']) for n,a in enumerate(G[k]['arts'])]
 def cards(k,c,skip=None,limit=None):
     L=[x for x in allg(k,c) if x[0]!=skip][:limit]
@@ -128,7 +148,7 @@ def play(c): return f'https://play.google.com/store/apps/details?id={PKG}&hl={c[
 alts = ''.join(f'<link rel="alternate" hreflang="{HT(k,c)}" href="{url(c)}">\n' for k,c in C.items())
 alts += f'<link rel="alternate" hreflang="x-default" href="{url(C["en"])}">\n'
 # guide -> screenshot index. phone sets: 1 before/after, 2 sizes, 3 eye test, 4 per app, 5 magnifier, 6 family. fold sets: all before/after views
-GPHONE = {'s': [1, 5, 4], 'l': [0, 3, 2]}
+GPHONE = {'s': [1, 5, 4], 'l': [0, 3, 2, 1, 0, 5, 4, 2]}
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'phone_shots')); import shots_guides as PS
 PSDIR = os.environ.get('PHONE_SHOTS', '/mnt/project-files/seo-site/phone-shots')
 GFOLD = {'s': [1, 2, 0], 'l': [3, 0, 4]}
@@ -314,14 +334,17 @@ for k, c in C.items():
     # ---- long guide articles ----
     for n, g_ in enumerate(GL.get(k, [])):
         u = lurl(c, n)
-        LK = [(kk,o) for kk,o in C.items() if kk in GL]
+        LK = [(kk,o) for kk,o in C.items() if len(GL.get(kk,[])) > n]
         galts = ''.join(f'<link rel="alternate" hreflang="{HT(kk,o)}" href="{lurl(o,n)}">\n' for kk,o in LK) + f'<link rel="alternate" hreflang="x-default" href="{lurl(C["en"],n)}">\n'
         glangs = ''.join(f'<a href="/{lpath(o,n)}" hreflang="{HT(kk,o)}" lang="{o["html_lang"]}"{" aria-current=\"page\"" if kk==k else ""}>{e(o["lname"])}</a>' for kk,o in LK)
         ogimg = f"{BASE}img/{c['shots']}/og.jpg"
         words = sum(len((v if isinstance(v,str) else ' '.join(v)).split()) for _,v in g_['els'])
         body_txt = ' '.join(v for kd,v in g_['els'] if kd in 'AP')
         fig, figurl = gfig('l', n, g_['title'])
-        l_art = {"@context":"https://schema.org","@type":"Article","headline":g_['title'],"description":g_['desc'],"inLanguage":c['html_lang'],"datePublished":"2026-12-12","dateModified":TODAY,"image":[figurl, ogimg],"mainEntityOfPage":u,"wordCount":words,"articleBody":body_txt,"author":{"@id":BASE+"#org"},"publisher":{"@id":BASE+"#org"},"about":{"@id":BASE+"#app"},"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer"]}}
+        blog = n >= 3; pub = BL.BLOG_PUB if blog else "2026-12-12"; photo = ''
+        if blog:
+            ogimg, photo = blog_photo(n - 3, g_['title'])
+        l_art = {"@context":"https://schema.org","@type":"Article","headline":g_['title'],"description":g_['desc'],"inLanguage":c['html_lang'],"datePublished":pub,"dateModified":TODAY,"image":([ogimg, figurl] if blog else [figurl, ogimg]),"mainEntityOfPage":u,"wordCount":words,"articleBody":body_txt,"author":{"@id":BASE+"#org"},"publisher":{"@id":BASE+"#org"},"about":{"@id":BASE+"#app"},"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer"]}}
         l_vid = {"@context":"https://schema.org","@type":"VideoObject","name":g_['title']+" – "+c['app'],"description":g_['desc'],"thumbnailUrl":[f"https://i.ytimg.com/vi/{VID}/hqdefault.jpg"],"uploadDate":VID_DATE,"duration":"PT1M1S","embedUrl":f"https://www.youtube.com/embed/{VID}","contentUrl":f"https://www.youtube.com/watch?v={VID}"}
         l_how = {"@context":"https://schema.org","@type":"HowTo","name":g_['title'],"description":g_['answer'],"inLanguage":c['html_lang'],"totalTime":"PT2M","tool":[{"@type":"HowToTool","name":c['app']}],"step":[{"@type":"HowToStep","position":i,"name":t,"text":p_,"url":f"{u}#step{i}"} for i,(t,p_) in enumerate(g_['steps'],1)]}
         l_faq = {"@context":"https://schema.org","@type":"FAQPage","inLanguage":c['html_lang'],"mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":x}} for q,x in g_['faq']]}
@@ -368,7 +391,7 @@ for k, c in C.items():
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:locale" content="{c['og']}">
 <meta property="og:video" content="https://www.youtube.com/watch?v={VID}">
-<meta property="article:published_time" content="2026-12-12">
+<meta property="article:published_time" content="{pub}">
 <meta property="article:modified_time" content="{TODAY}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{e(g_['title'])}">
@@ -389,7 +412,7 @@ for k, c in C.items():
 <nav class="crumb"><a href="/{c['path']}">{e(c['app'])}</a> {c['sep']} <a href="/{c['path']}#guides">{e(G[k]['label'])}</a></nav>
 <h1>{e(g_['title'])}</h1>
 <p class="answer">{e(g_['answer'])}</p>
-{video}
+{photo}{video}
 <nav class="toc"><ul>{toc}</ul></nav>
 {fig}
 {body}
@@ -417,8 +440,8 @@ for n in range(3):
         sm.append(f'<url><loc>{gurl(c,n)}</loc><lastmod>{TODAY}</lastmod>')
         for kk,o in C.items(): sm.append(f'<xhtml:link rel="alternate" hreflang="{HT(kk,o)}" href="{gurl(o,n)}"/>')
         sm.append(f'<xhtml:link rel="alternate" hreflang="x-default" href="{gurl(C["en"],n)}"/></url>')
-for n in range(3):
-    LK=[(kk,o) for kk,o in C.items() if kk in GL]
+for n in range(len(LSLUGS)):
+    LK=[(kk,o) for kk,o in C.items() if len(GL.get(kk,[])) > n]
     for k,c in LK:
         sm.append(f'<url><loc>{lurl(c,n)}</loc><lastmod>{TODAY}</lastmod>')
         for kk,o in LK: sm.append(f'<xhtml:link rel="alternate" hreflang="{HT(kk,o)}" href="{lurl(o,n)}"/>')
