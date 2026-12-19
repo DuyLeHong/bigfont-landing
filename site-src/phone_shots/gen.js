@@ -1,4 +1,4 @@
-// Draws realistic phone screenshots (Android Settings of each brand + the Big Font app) for the guide articles.
+// Draws realistic phone screenshots (Android Settings of each brand + the Biggy app) for the guide articles.
 // Usage: node gen.js <specs.json> <outdir>    (needs: npm i playwright @fontsource/roboto @fontsource/noto-sans [+ noto-sans-<script>] in NODE_PATH dir)
 // specs.json: [{ "file": "samsung-1", "theme": "oneui", "dir": "ltr", "font": "...", "screen": {...} }, ...]
 // Screen types: list, font, app, zoom, chat. See shots_en.py for examples.

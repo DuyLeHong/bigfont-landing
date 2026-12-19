@@ -5,7 +5,7 @@ Menu names follow the text of each guide, so picture and steps match."""
 import json
 
 def app(theme='app', sel='300%', val=.22, pv=44):
-    return dict(theme='app', screen=dict(type='app', app='Big Font', title='Font size', preview='Big text is easy to read',
+    return dict(theme='app', screen=dict(type='app', app='Biggy', title='Font size', preview='Big text is easy to read',
                 pvSize=pv, val=val, chips=['100%', '140%', '200%', '300%', '500%', '1000%'], sel=sel, tapApply=True,
                 apply='Apply', note='Works in all apps that follow the system font size',
                 per=dict(title='Different size for each app', rows=[['Messages', '300%', '#3E7BFA'], ['Email', '200%', '#E5484D'], ['News', '160%', '#F59E0B'], ['Maps', '100%', '#10B981']])))
