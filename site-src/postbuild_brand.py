@@ -5,7 +5,7 @@
    and adds them to the English home page, sitemap.xml, llms.txt and llms-full.txt.
 Usage: python3 postbuild_brand.py <BASE> <OUT>   (build.py also calls run() at the end)
 Safe to run more than once on the same OUT folder."""
-import sys, os, re, json, html, datetime, glob
+import sys, os, re, json, html, datetime, glob, shutil
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from guides_brand import GB, BSLUGS, BICONS
 
@@ -16,6 +16,9 @@ CAROUSEL = (MARK + '.glist{display:flex;grid-template-columns:none;overflow-x:au
             '@media (min-width:1000px){.glist>li{flex-basis:calc((100% - 32px)/3)}}')
 PUB = '2026-12-15'
 TPL = 'guides/font-size-vs-display-size-android/'
+# phone screenshots drawn by phone_shots/gen.js (see phone_shots/README.md); copied to /img/guide/en/
+SHOTS = os.environ.get('PHONE_SHOTS', '/mnt/project-files/seo-site/phone-shots')
+HERO_ALT = 'The same chat before and after: normal text, then 300% text with Big Font'
 e = html.escape
 
 def carousel(OUT):
@@ -36,6 +39,14 @@ def cut(s, a, b, start=0):
     i = s.index(a, start); j = s.index(b, i)
     return s[i:j]
 
+def shot(OUT, name, cap, cls='gfig ph'):
+    from PIL import Image
+    src = f'{SHOTS}/en/{name}.webp'
+    os.makedirs(f'{OUT}/img/guide/en', exist_ok=True); shutil.copyfile(src, f'{OUT}/img/guide/en/{name}.webp')
+    w, h = Image.open(src).size
+    return (f'<figure class="{cls}{" wide" if w > h * 0.8 else ""}"><img src="/img/guide/en/{name}.webp" width="{w}" height="{h}" '
+            f'loading="lazy" decoding="async" alt="{e(cap)}"><figcaption>{e(cap)}</figcaption></figure>')
+
 def run(BASE, OUT):
     BASE = BASE.rstrip('/') + '/'
     today = datetime.date.today().isoformat()
@@ -49,7 +60,6 @@ def run(BASE, OUT):
         return x.replace(f'href="/{TPL}"', 'href="/"')
     header = relang(cut(T, '<body>', '<main>'))
     footer = relang(T[T.index('<footer'):])
-    fig = cut(T, '<figure class="gfig">', '<h2 id="s1">')
     cta = cut(T, '<p class="cta">', '<h2>', T.index('<p class="cta">'))
     final = cut(T, '<section class="final">', '</main>')
     label = re.search(r'<a href="/#guides">(.*?)</a>', T).group(1)
@@ -70,22 +80,29 @@ def run(BASE, OUT):
             elif kd == 'P': body.append(f'<p>{e(v)}</p>')
             elif kd == 'L': body.append(f'<li>{e(v)}</li>')
             elif kd == 'S': si += 1; body.append(f'<li id="step{si}"><b>{si}</b><h3>{e(v[0])}</h3><p>{e(v[1])}</p></li>')
+            elif kd == 'I': body.append(shot(OUT, v[0], v[1]))
             elif kd == 'Q': body.append(f'<details open><summary><h3>{e(v[0])}</h3></summary><p>{e(v[1])}</p></details>')
         if cur: body.append({'ul': '</ul>', 'ol': '</ol>', 'faq': ''}[cur])
-        words = sum(len((v if isinstance(v, str) else ' '.join(v)).split()) for _, v in g['els'])
+        words = sum(len((v if isinstance(v, str) else ' '.join(v)).split()) for k, v in g['els'] if k != 'I')
+        hero = shot(OUT, 'hero', HERO_ALT)
+        stepimg = {}; si2 = 0  # a picture right after a step belongs to that step (HowTo image)
+        for kd, v in g['els']:
+            if kd == 'S': si2 += 1
+            elif kd == 'I' and si2 and si2 not in stepimg: stepimg[si2] = f'{BASE}img/guide/en/{v[0]}.webp'
+        imgs = [BASE + 'img/guide/en/hero.webp'] + [f'{BASE}img/guide/en/{n_}.webp' for n_, _ in g['imgs']]
         ld = [
             {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
                 {"@type": "ListItem", "position": 1, "name": html.unescape(app), "item": BASE},
                 {"@type": "ListItem", "position": 2, "name": html.unescape(label), "item": BASE + "#guides"},
                 {"@type": "ListItem", "position": 3, "name": g['title'], "item": u}]},
             {"@context": "https://schema.org", "@type": "Article", "headline": g['title'], "description": g['desc'], "inLanguage": "en",
-             "datePublished": PUB, "dateModified": today, "image": [BASE + "img/en-US/1.webp", BASE + "img/en-US/og.jpg"],
+             "datePublished": PUB, "dateModified": today, "image": imgs + [BASE + "img/en-US/og.jpg"],
              "mainEntityOfPage": u, "wordCount": words, "articleBody": ' '.join(v for k, v in g['els'] if k in 'AP'),
              "author": {"@id": BASE + "#org"}, "publisher": {"@id": BASE + "#org"}, "about": {"@id": BASE + "#app"},
              "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".answer"]}},
             {"@context": "https://schema.org", "@type": "HowTo", "name": g['title'], "description": g['answer'], "inLanguage": "en",
-             "totalTime": "PT2M", "step": [{"@type": "HowToStep", "position": i, "name": t, "text": p, "url": f"{u}#step{i}"}
-                                           for i, (t, p) in enumerate(g['steps'], 1)]},
+             "totalTime": "PT2M", "image": imgs[0], "step": [dict({"@type": "HowToStep", "position": i, "name": t, "text": p, "url": f"{u}#step{i}"},
+                                           **({"image": stepimg[i]} if i in stepimg else {})) for i, (t, p) in enumerate(g['steps'], 1)]},
             {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [
                 {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in g['faq']]}]
         glds = ld_org + '\n' + ld_app + '\n' + ''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>\n' for x in ld)
@@ -124,7 +141,7 @@ def run(BASE, OUT):
 <h1>{e(g['title'])}</h1>
 <p class="answer">{e(g['answer'])}</p>
 <nav class="toc"><ul>{toc}</ul></nav>
-{fig}{''.join(body)}
+{hero}{''.join(body)}
 {cta}<h2>{label}</h2><ul class="grid glist">{more}</ul>
 </div></article>
 {final}</main>
