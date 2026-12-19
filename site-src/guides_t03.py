@@ -1,256 +1,256 @@
 # -*- coding: utf-8 -*-
 g('ru', 'Инструкции',
 '''Как сделать шрифт крупнее максимума Android
-|Ползунок размера шрифта в Android заканчивается слишком рано? Рассказываем, как увеличить текст до 1000% во всех приложениях с помощью бесплатного приложения Big Font, без root.
-|В настройках Android есть фиксированный максимум: 200% на Android 14 и новее, на старых телефонах меньше. Чтобы увеличить текст ещё сильнее, установите бесплатное приложение Big Font: оно увеличивает размер шрифта до 1000% во всех приложениях, без root.
-|Установите Big Font|Скачайте его бесплатно из Google Play на телефон или планшет.
+|Ползунок размера шрифта в Android заканчивается слишком рано? Рассказываем, как увеличить текст до 1000% во всех приложениях с помощью бесплатного приложения Biggy, без root.
+|В настройках Android есть фиксированный максимум: 200% на Android 14 и новее, на старых телефонах меньше. Чтобы увеличить текст ещё сильнее, установите бесплатное приложение Biggy: оно увеличивает размер шрифта до 1000% во всех приложениях, без root.
+|Установите Biggy|Скачайте его бесплатно из Google Play на телефон или планшет.
 |Разрешите изменять системные настройки|Android спросит только один раз. Включите переключатель и вернитесь в приложение.
 |Выберите размер|Пройдите 30-секундный тест зрения, выберите размер от 100% до 1000% или введите свой процент. В предпросмотре видно, как будет выглядеть текст.
 |Нажмите «Применить»|Крупный текст сразу появится в сообщениях, контактах, настройках и всех остальных приложениях.
 |При очень крупном шрифте текст в некоторых приложениях может обрезаться. Задайте таким приложениям свой, меньший размер в настройке для отдельных приложений или вернитесь к 100% одним касанием.
-|Какой максимальный размер шрифта в Android?|В настройках Android это 200% на Android 14 и новее и около 130% на более старых версиях. С Big Font можно дойти до 1000%.
-|Нужен ли root?|Нет. Big Font нужно только разрешение на изменение системных настроек, которое выдаётся одним переключателем.''',
+|Какой максимальный размер шрифта в Android?|В настройках Android это 200% на Android 14 и новее и около 130% на более старых версиях. С Biggy можно дойти до 1000%.
+|Нужен ли root?|Нет. Biggy нужно только разрешение на изменение системных настроек, которое выдаётся одним переключателем.''',
 '''Как настроить телефон для пожилых родителей: крупный и удобный для чтения текст
 |Простая настройка в 4 шага для Android-телефона родителей или бабушки с дедушкой: крупный текст во всех приложениях, подходящий размер для каждого приложения и лупа для мелкого шрифта.
-|Самый быстрый способ сделать Android-телефон удобным для чтения родителям или бабушке с дедушкой — увеличить текст во всех приложениях. С бесплатным приложением Big Font это можно сделать на их телефоне за минуту или выбрать размер на своём телефоне и отправить его ссылкой или QR-кодом.
-|Установите Big Font на их телефон|Приложение бесплатно в Google Play и работает на Android 7.0 и новее.
+|Самый быстрый способ сделать Android-телефон удобным для чтения родителям или бабушке с дедушкой — увеличить текст во всех приложениях. С бесплатным приложением Biggy это можно сделать на их телефоне за минуту или выбрать размер на своём телефоне и отправить его ссылкой или QR-кодом.
+|Установите Biggy на их телефон|Приложение бесплатно в Google Play и работает на Android 7.0 и новее.
 |Подберите размер по зрению|Предложите пройти 30-секундный тест зрения: нужно нажать на самую мелкую строку, которую удобно читать, и приложение предложит размер.
-|Или настройте удалённо|В Big Font на своём телефоне выберите настройку для близкого человека, укажите размер и отправьте ссылку или QR-код. Размер будет готов, как только они откроют приложение.
+|Или настройте удалённо|В Biggy на своём телефоне выберите настройку для близкого человека, укажите размер и отправьте ссылку или QR-код. Размер будет готов, как только они откроют приложение.
 |Настройте приложения, которыми они пользуются чаще всего|Задайте мессенджеру или браузеру собственный размер и добавьте виджет на главный экран, чтобы менять размер одним касанием.
 |Покажите им и лупу с камерой: она увеличивает инструкции к лекарствам, счета и меню и может читать текст вслух.
-|Какой размер шрифта лучше всего подходит пожилым людям?|Единого размера нет: всё зависит от зрения и экрана. Начните с теста зрения в Big Font, а если всё ещё приходится щуриться, увеличьте на один шаг.
-|Можно ли это сделать, не держа их телефон в руках?|Да. Отправьте им ссылку или QR-код из Big Font. Когда они установят и откроют приложение, выбранный вами размер будет готов.''',
+|Какой размер шрифта лучше всего подходит пожилым людям?|Единого размера нет: всё зависит от зрения и экрана. Начните с теста зрения в Biggy, а если всё ещё приходится щуриться, увеличьте на один шаг.
+|Можно ли это сделать, не держа их телефон в руках?|Да. Отправьте им ссылку или QR-код из Biggy. Когда они установят и откроют приложение, выбранный вами размер будет готов.''',
 '''Как использовать телефон как лупу, которая читает текст вслух
 |Превратите Android-телефон в лупу: увеличение до 8x для инструкций к лекарствам, меню и счетов, подсветка и контраст, а также чтение текста вслух.
-|Камеру Android-телефона можно использовать как лупу. Лупа в бесплатном приложении Big Font увеличивает до 8x, подсвечивает страницу фонариком, останавливает изображение и читает текст вслух.
-|Откройте лупу|Установите Big Font из Google Play, откройте его и нажмите на лупу. Разрешите доступ к камере, когда Android спросит.
+|Камеру Android-телефона можно использовать как лупу. Лупа в бесплатном приложении Biggy увеличивает до 8x, подсвечивает страницу фонариком, останавливает изображение и читает текст вслух.
+|Откройте лупу|Установите Biggy из Google Play, откройте его и нажмите на лупу. Разрешите доступ к камере, когда Android спросит.
 |Наведите и увеличьте|Держите телефон над текстом и увеличивайте до 8x. При слабом освещении включите фонарик.
 |Остановите изображение|Зафиксируйте картинку, чтобы читать, не удерживая телефон неподвижно, и включите высокий контраст, если печать бледная.
 |Прослушайте текст|Нажмите кнопку чтения вслух, и телефон произнесёт текст, который видит.
 |Удобно для инструкций к лекарствам, меню в ресторане, счетов, ценников и инструкций мелким шрифтом.
-|Есть ли в Android встроенная лупа?|В некоторых телефонах есть, например в новых моделях Pixel и Samsung, но во многих нет, и она не всегда читает текст вслух. Big Font работает на любом телефоне с Android 7.0 или новее.
-|Лупа бесплатная?|Да. Она входит в Big Font: приложение скачивается бесплатно и содержит рекламу.''')
+|Есть ли в Android встроенная лупа?|В некоторых телефонах есть, например в новых моделях Pixel и Samsung, но во многих нет, и она не всегда читает текст вслух. Biggy работает на любом телефоне с Android 7.0 или новее.
+|Лупа бесплатная?|Да. Она входит в Biggy: приложение скачивается бесплатно и содержит рекламу.''')
 
 g('uk', 'Інструкції',
 '''Як зробити шрифт більшим за максимум Android
-|Повзунок розміру шрифту в Android закінчується надто рано? Розповідаємо, як збільшити текст до 1000% в усіх програмах за допомогою безкоштовного застосунку Big Font, без root.
-|У налаштуваннях Android є фіксований максимум: 200% на Android 14 і новіших, на старіших телефонах менше. Щоб збільшити текст ще більше, встановіть безкоштовний застосунок Big Font: він збільшує розмір шрифту до 1000% в усіх програмах, без root.
-|Встановіть Big Font|Завантажте його безкоштовно з Google Play на телефон або планшет.
+|Повзунок розміру шрифту в Android закінчується надто рано? Розповідаємо, як збільшити текст до 1000% в усіх програмах за допомогою безкоштовного застосунку Biggy, без root.
+|У налаштуваннях Android є фіксований максимум: 200% на Android 14 і новіших, на старіших телефонах менше. Щоб збільшити текст ще більше, встановіть безкоштовний застосунок Biggy: він збільшує розмір шрифту до 1000% в усіх програмах, без root.
+|Встановіть Biggy|Завантажте його безкоштовно з Google Play на телефон або планшет.
 |Дозвольте змінювати системні налаштування|Android запитає лише один раз. Увімкніть перемикач і поверніться до застосунку.
 |Виберіть розмір|Пройдіть 30-секундний тест зору, виберіть розмір від 100% до 1000% або введіть власний відсоток. Попередній перегляд показує, як виглядатиме текст.
 |Натисніть «Застосувати»|Більший текст одразу з'явиться в повідомленнях, контактах, налаштуваннях і всіх інших програмах.
 |За дуже великого шрифту текст у деяких програмах може обрізатися. Задайте таким програмам власний, менший розмір у налаштуванні для окремих програм або поверніться до 100% одним дотиком.
-|Який максимальний розмір шрифту в Android?|У налаштуваннях Android це 200% на Android 14 і новіших та приблизно 130% на старіших версіях. З Big Font можна дійти до 1000%.
-|Чи потрібен root?|Ні. Big Font потрібен лише дозвіл на зміну системних налаштувань, який надається одним перемикачем.''',
+|Який максимальний розмір шрифту в Android?|У налаштуваннях Android це 200% на Android 14 і новіших та приблизно 130% на старіших версіях. З Biggy можна дійти до 1000%.
+|Чи потрібен root?|Ні. Biggy потрібен лише дозвіл на зміну системних налаштувань, який надається одним перемикачем.''',
 '''Як налаштувати телефон для літніх батьків: великий текст, який легко читати
 |Просте налаштування в 4 кроки для Android-телефона батьків або бабусі з дідусем: більший текст в усіх програмах, відповідний розмір для кожної програми та лупа для дрібного шрифту.
-|Найшвидший спосіб зробити Android-телефон зручним для читання батькам або бабусі з дідусем — збільшити текст в усіх програмах. З безкоштовним застосунком Big Font це можна зробити на їхньому телефоні за хвилину або вибрати розмір на своєму телефоні й надіслати його посиланням чи QR-кодом.
-|Встановіть Big Font на їхній телефон|Застосунок безкоштовний у Google Play і працює на Android 7.0 і новіших.
+|Найшвидший спосіб зробити Android-телефон зручним для читання батькам або бабусі з дідусем — збільшити текст в усіх програмах. З безкоштовним застосунком Biggy це можна зробити на їхньому телефоні за хвилину або вибрати розмір на своєму телефоні й надіслати його посиланням чи QR-кодом.
+|Встановіть Biggy на їхній телефон|Застосунок безкоштовний у Google Play і працює на Android 7.0 і новіших.
 |Підберіть розмір відповідно до зору|Запропонуйте пройти 30-секундний тест зору: потрібно торкнутися найдрібнішого рядка, який зручно читати, і застосунок запропонує розмір.
-|Або налаштуйте дистанційно|У Big Font на своєму телефоні виберіть налаштування для близької людини, вкажіть розмір і надішліть посилання або QR-код. Розмір буде готовий, щойно вони відкриють застосунок.
+|Або налаштуйте дистанційно|У Biggy на своєму телефоні виберіть налаштування для близької людини, вкажіть розмір і надішліть посилання або QR-код. Розмір буде готовий, щойно вони відкриють застосунок.
 |Налаштуйте програми, якими вони користуються найчастіше|Задайте месенджеру або браузеру власний розмір і додайте віджет на головний екран, щоб змінювати розмір одним дотиком.
 |Покажіть їм також лупу з камерою: вона збільшує інструкції до ліків, рахунки й меню та може читати текст уголос.
-|Який розмір шрифту найкращий для літніх людей?|Єдиного розміру немає: усе залежить від зору та екрана. Почніть із тесту зору в Big Font, а якщо все ще доводиться мружитися, збільште на один крок.
-|Чи можна це зробити, не тримаючи їхній телефон у руках?|Так. Надішліть їм посилання або QR-код із Big Font. Коли вони встановлять і відкриють застосунок, вибраний вами розмір буде готовий.''',
+|Який розмір шрифту найкращий для літніх людей?|Єдиного розміру немає: усе залежить від зору та екрана. Почніть із тесту зору в Biggy, а якщо все ще доводиться мружитися, збільште на один крок.
+|Чи можна це зробити, не тримаючи їхній телефон у руках?|Так. Надішліть їм посилання або QR-код із Biggy. Коли вони встановлять і відкриють застосунок, вибраний вами розмір буде готовий.''',
 '''Як використовувати телефон як лупу, що читає текст уголос
 |Перетворіть Android-телефон на лупу: збільшення до 8x для інструкцій до ліків, меню та рахунків, підсвічування й контраст, а також читання тексту вголос.
-|Камеру Android-телефона можна використовувати як лупу. Лупа в безкоштовному застосунку Big Font збільшує до 8x, підсвічує сторінку ліхтариком, зупиняє зображення та читає текст уголос.
-|Відкрийте лупу|Встановіть Big Font із Google Play, відкрийте його й торкніться лупи. Дозвольте доступ до камери, коли Android запитає.
+|Камеру Android-телефона можна використовувати як лупу. Лупа в безкоштовному застосунку Biggy збільшує до 8x, підсвічує сторінку ліхтариком, зупиняє зображення та читає текст уголос.
+|Відкрийте лупу|Встановіть Biggy із Google Play, відкрийте його й торкніться лупи. Дозвольте доступ до камери, коли Android запитає.
 |Наведіть і збільште|Тримайте телефон над текстом і збільшуйте до 8x. За слабкого освітлення ввімкніть ліхтарик.
 |Зупиніть зображення|Зафіксуйте картинку, щоб читати, не тримаючи телефон нерухомо, і ввімкніть високий контраст, якщо друк блідий.
 |Прослухайте текст|Торкніться кнопки читання вголос, і телефон вимовить текст, який бачить.
 |Зручно для інструкцій до ліків, меню в ресторані, рахунків, цінників та інструкцій дрібним шрифтом.
-|Чи є в Android вбудована лупа?|У деяких телефонах є, наприклад у нових моделях Pixel і Samsung, але в багатьох немає, і вона не завжди читає текст уголос. Big Font працює на будь-якому телефоні з Android 7.0 або новішим.
-|Чи безкоштовна лупа?|Так. Вона входить до Big Font: застосунок завантажується безкоштовно й містить рекламу.''')
+|Чи є в Android вбудована лупа?|У деяких телефонах є, наприклад у нових моделях Pixel і Samsung, але в багатьох немає, і вона не завжди читає текст уголос. Biggy працює на будь-якому телефоні з Android 7.0 або новішим.
+|Чи безкоштовна лупа?|Так. Вона входить до Biggy: застосунок завантажується безкоштовно й містить рекламу.''')
 
 g('pl', 'Poradniki',
 '''Jak ustawić tekst większy niż maksimum Androida
-|Suwak rozmiaru czcionki w Androidzie kończy się za wcześnie? Zobacz, jak dojść do 1000% we wszystkich aplikacjach dzięki bezpłatnej aplikacji Big Font, bez roota.
-|Ustawienia Androida kończą się na stałym maksimum: 200% w Androidzie 14 i nowszych, mniej na starszych telefonach. Aby pójść dalej, zainstaluj bezpłatną aplikację Big Font: zwiększa rozmiar czcionki do 1000% we wszystkich aplikacjach, bez roota.
-|Zainstaluj Big Font|Pobierz ją bezpłatnie z Google Play na telefon lub tablet.
+|Suwak rozmiaru czcionki w Androidzie kończy się za wcześnie? Zobacz, jak dojść do 1000% we wszystkich aplikacjach dzięki bezpłatnej aplikacji Biggy, bez roota.
+|Ustawienia Androida kończą się na stałym maksimum: 200% w Androidzie 14 i nowszych, mniej na starszych telefonach. Aby pójść dalej, zainstaluj bezpłatną aplikację Biggy: zwiększa rozmiar czcionki do 1000% we wszystkich aplikacjach, bez roota.
+|Zainstaluj Biggy|Pobierz ją bezpłatnie z Google Play na telefon lub tablet.
 |Zezwól na zmianę ustawień systemu|Android pyta tylko raz. Włącz przełącznik i wróć do aplikacji.
 |Wybierz rozmiar|Zrób 30-sekundowy test wzroku, wybierz rozmiar od 100% do 1000% albo wpisz własną wartość procentową. Podgląd pokazuje, jak będzie wyglądał tekst.
 |Dotknij Zastosuj|Większy tekst od razu pojawia się w wiadomościach, kontaktach, ustawieniach i wszystkich innych aplikacjach.
 |Przy bardzo dużych rozmiarach tekst w niektórych aplikacjach może być ucinany. Nadaj tym aplikacjom własny, mniejszy rozmiar w ustawieniu dla poszczególnych aplikacji albo wróć do 100% jednym dotknięciem.
-|Jaki jest maksymalny rozmiar czcionki w Androidzie?|W ustawieniach Androida to 200% w Androidzie 14 i nowszych oraz około 130% w starszych wersjach. Z Big Font możesz dojść do 1000%.
-|Czy muszę rootować telefon?|Nie. Big Font potrzebuje tylko uprawnienia do zmiany ustawień systemu, które przyznajesz jednym przełącznikiem.''',
+|Jaki jest maksymalny rozmiar czcionki w Androidzie?|W ustawieniach Androida to 200% w Androidzie 14 i nowszych oraz około 130% w starszych wersjach. Z Biggy możesz dojść do 1000%.
+|Czy muszę rootować telefon?|Nie. Biggy potrzebuje tylko uprawnienia do zmiany ustawień systemu, które przyznajesz jednym przełącznikiem.''',
 '''Jak skonfigurować telefon dla starszych rodziców: duży, czytelny tekst
 |Prosta konfiguracja w 4 krokach dla telefonu z Androidem rodziców lub dziadków: większy tekst we wszystkich aplikacjach, właściwy rozmiar dla każdej aplikacji i lupa do drobnego druku.
-|Najszybszy sposób, by telefon z Androidem był czytelny dla rodzica lub dziadka, to powiększenie tekstu we wszystkich aplikacjach. Dzięki bezpłatnej aplikacji Big Font zrobisz to na ich telefonie w minutę albo wybierzesz rozmiar na swoim telefonie i wyślesz go jako link lub kod QR.
-|Zainstaluj Big Font na ich telefonie|Aplikacja jest bezpłatna w Google Play i działa na Androidzie 7.0 i nowszych.
+|Najszybszy sposób, by telefon z Androidem był czytelny dla rodzica lub dziadka, to powiększenie tekstu we wszystkich aplikacjach. Dzięki bezpłatnej aplikacji Biggy zrobisz to na ich telefonie w minutę albo wybierzesz rozmiar na swoim telefonie i wyślesz go jako link lub kod QR.
+|Zainstaluj Biggy na ich telefonie|Aplikacja jest bezpłatna w Google Play i działa na Androidzie 7.0 i nowszych.
 |Znajdź rozmiar dopasowany do ich wzroku|Poproś, by zrobili 30-sekundowy test wzroku: dotykają najmniejszej linijki, którą czytają wygodnie, a aplikacja proponuje rozmiar.
-|Albo skonfiguruj na odległość|W Big Font na swoim telefonie wybierz opcję konfiguracji dla bliskiej osoby, ustaw rozmiar i wyślij link lub kod QR. Rozmiar jest gotowy, gdy tylko otworzą aplikację.
+|Albo skonfiguruj na odległość|W Biggy na swoim telefonie wybierz opcję konfiguracji dla bliskiej osoby, ustaw rozmiar i wyślij link lub kod QR. Rozmiar jest gotowy, gdy tylko otworzą aplikację.
 |Dostosuj aplikacje, których używają najczęściej|Nadaj komunikatorowi lub przeglądarce własny rozmiar i dodaj widżet do ekranu głównego, aby mogli zmieniać rozmiar jednym dotknięciem.
 |Pokaż im też lupę z aparatem: powiększa ulotki leków, rachunki i menu oraz potrafi czytać tekst na głos.
-|Jaki rozmiar czcionki jest najlepszy dla seniorów?|Nie ma jednego rozmiaru: zależy to od wzroku i ekranu. Zacznij od testu wzroku w Big Font, a jeśli nadal muszą mrużyć oczy, zwiększ o jeden stopień.
-|Czy mogę to zrobić, nie mając ich telefonu w rękach?|Tak. Wyślij im link lub kod QR z Big Font. Gdy zainstalują i otworzą aplikację, wybrany przez ciebie rozmiar będzie gotowy.''',
+|Jaki rozmiar czcionki jest najlepszy dla seniorów?|Nie ma jednego rozmiaru: zależy to od wzroku i ekranu. Zacznij od testu wzroku w Biggy, a jeśli nadal muszą mrużyć oczy, zwiększ o jeden stopień.
+|Czy mogę to zrobić, nie mając ich telefonu w rękach?|Tak. Wyślij im link lub kod QR z Biggy. Gdy zainstalują i otworzą aplikację, wybrany przez ciebie rozmiar będzie gotowy.''',
 '''Jak używać telefonu jako lupy, która czyta tekst na głos
 |Zamień telefon z Androidem w lupę: powiększenie do 8x dla ulotek leków, menu i rachunków, światło i kontrast oraz czytanie tekstu na głos.
-|Aparat telefonu z Androidem może służyć jako lupa. Lupa w bezpłatnej aplikacji Big Font powiększa do 8x, oświetla stronę latarką, zatrzymuje obraz i czyta tekst na głos.
-|Otwórz lupę|Zainstaluj Big Font z Google Play, otwórz aplikację i dotknij lupy. Zezwól na dostęp do aparatu, gdy Android o to zapyta.
+|Aparat telefonu z Androidem może służyć jako lupa. Lupa w bezpłatnej aplikacji Biggy powiększa do 8x, oświetla stronę latarką, zatrzymuje obraz i czyta tekst na głos.
+|Otwórz lupę|Zainstaluj Biggy z Google Play, otwórz aplikację i dotknij lupy. Zezwól na dostęp do aparatu, gdy Android o to zapyta.
 |Wyceluj i powiększ|Trzymaj telefon nad tekstem i powiększ do 8x. Przy słabym świetle włącz latarkę.
 |Zatrzymaj obraz|Zatrzymaj obraz, by czytać bez trzymania telefonu nieruchomo, i włącz wysoki kontrast, jeśli druk jest blady.
 |Posłuchaj tekstu|Dotknij przycisku czytania na głos, a telefon wypowie tekst, który widzi.
 |Przydatne przy ulotkach leków, menu w restauracji, rachunkach, metkach z cenami i instrukcjach drobnym drukiem.
-|Czy Android ma wbudowaną lupę?|Niektóre telefony ją mają, na przykład nowsze modele Pixel i Samsung, ale wiele nie ma, i nie zawsze czyta ona tekst na głos. Big Font działa na każdym telefonie z Androidem 7.0 lub nowszym.
-|Czy lupa jest bezpłatna?|Tak. Jest częścią Big Font, aplikacji bezpłatnej do pobrania i finansowanej z reklam.''')
+|Czy Android ma wbudowaną lupę?|Niektóre telefony ją mają, na przykład nowsze modele Pixel i Samsung, ale wiele nie ma, i nie zawsze czyta ona tekst na głos. Biggy działa na każdym telefonie z Androidem 7.0 lub nowszym.
+|Czy lupa jest bezpłatna?|Tak. Jest częścią Biggy, aplikacji bezpłatnej do pobrania i finansowanej z reklam.''')
 
 g('tr', 'Rehberler',
 '''Yazıları Android'in en büyük yazı tipi boyutundan daha büyük yapma
-|Android'in yazı tipi boyutu kaydırıcısı yetersiz mi kalıyor? Ücretsiz Big Font uygulamasıyla tüm uygulamalarda %1000'e kadar nasıl çıkacağınızı anlatıyoruz, root gerekmez.
-|Android'in kendi ayarları sabit bir üst sınırda durur: Android 14 ve sonrasında %200, eski telefonlarda daha az. Daha fazlası için ücretsiz Big Font uygulamasını yükleyin: yazı tipi boyutunu tüm uygulamalarda %1000'e kadar, root olmadan büyütür.
-|Big Font'u yükleyin|Telefona veya tablete Google Play'den ücretsiz indirin.
+|Android'in yazı tipi boyutu kaydırıcısı yetersiz mi kalıyor? Ücretsiz Biggy uygulamasıyla tüm uygulamalarda %1000'e kadar nasıl çıkacağınızı anlatıyoruz, root gerekmez.
+|Android'in kendi ayarları sabit bir üst sınırda durur: Android 14 ve sonrasında %200, eski telefonlarda daha az. Daha fazlası için ücretsiz Biggy uygulamasını yükleyin: yazı tipi boyutunu tüm uygulamalarda %1000'e kadar, root olmadan büyütür.
+|Biggy'yi yükleyin|Telefona veya tablete Google Play'den ücretsiz indirin.
 |Sistem ayarlarını değiştirmesine izin verin|Android yalnızca bir kez sorar. Anahtarı açın ve uygulamaya dönün.
 |Bir boyut seçin|30 saniyelik göz testini yapın, %100 ile %1000 arasında bir boyut seçin veya kendi yüzdenizi yazın. Önizleme, yazının nasıl görüneceğini gösterir.
 |Uygula'ya dokunun|Büyük yazılar mesajlarda, kişilerde, ayarlarda ve diğer tüm uygulamalarda hemen görünür.
 |Çok büyük boyutlar bazı uygulamalarda yazının kesilmesine yol açabilir. Uygulamaya özel ayarla bu uygulamalara daha küçük bir boyut verin veya tek dokunuşla %100'e dönün.
-|Android'de en büyük yazı tipi boyutu nedir?|Android ayarlarında Android 14 ve sonrasında %200, eski sürümlerde yaklaşık %130'dur. Big Font ile %1000'e kadar çıkabilirsiniz.
-|Telefonu rootlamam gerekir mi?|Hayır. Big Font yalnızca sistem ayarlarını değiştirme iznine ihtiyaç duyar; bu izni tek bir anahtarla verirsiniz.''',
+|Android'de en büyük yazı tipi boyutu nedir?|Android ayarlarında Android 14 ve sonrasında %200, eski sürümlerde yaklaşık %130'dur. Biggy ile %1000'e kadar çıkabilirsiniz.
+|Telefonu rootlamam gerekir mi?|Hayır. Biggy yalnızca sistem ayarlarını değiştirme iznine ihtiyaç duyar; bu izni tek bir anahtarla verirsiniz.''',
 '''Yaşlı anne babalar için telefon ayarlama: büyük ve kolay okunan yazı
 |Anne babanızın veya büyükanne ve büyükbabanızın Android telefonu için 4 adımlı kolay kurulum: tüm uygulamalarda daha büyük yazı, her uygulamaya uygun boyut ve küçük yazılar için büyüteç.
-|Bir Android telefonu anne baba veya büyükanne ve büyükbaba için kolay okunur hale getirmenin en hızlı yolu, tüm uygulamalarda yazıyı büyütmektir. Ücretsiz Big Font uygulamasıyla bunu onların telefonunda bir dakikada yapabilir veya boyutu kendi telefonunuzda seçip bağlantı ya da QR kodu olarak gönderebilirsiniz.
-|Big Font'u onların telefonuna yükleyin|Google Play'de ücretsizdir ve Android 7.0 ve sonrasında çalışır.
+|Bir Android telefonu anne baba veya büyükanne ve büyükbaba için kolay okunur hale getirmenin en hızlı yolu, tüm uygulamalarda yazıyı büyütmektir. Ücretsiz Biggy uygulamasıyla bunu onların telefonunda bir dakikada yapabilir veya boyutu kendi telefonunuzda seçip bağlantı ya da QR kodu olarak gönderebilirsiniz.
+|Biggy'yi onların telefonuna yükleyin|Google Play'de ücretsizdir ve Android 7.0 ve sonrasında çalışır.
 |Gözlerine uygun boyutu bulun|30 saniyelik göz testini yapmalarını isteyin: rahatça okuyabildikleri en küçük satıra dokunurlar ve uygulama bir boyut önerir.
-|Veya uzaktan ayarlayın|Kendi telefonunuzdaki Big Font'ta yakınınız için kurulum seçeneğini seçin, bir boyut belirleyin ve bağlantıyı veya QR kodunu gönderin. Uygulamayı açtıkları anda boyut hazır olur.
+|Veya uzaktan ayarlayın|Kendi telefonunuzdaki Biggy'de yakınınız için kurulum seçeneğini seçin, bir boyut belirleyin ve bağlantıyı veya QR kodunu gönderin. Uygulamayı açtıkları anda boyut hazır olur.
 |En çok kullandıkları uygulamaları ayarlayın|Mesajlaşma uygulamasına veya tarayıcıya ayrı bir boyut verin ve boyutu tek dokunuşla değiştirebilmeleri için ana ekrana widget ekleyin.
 |Kamera büyütecini de gösterin: ilaç prospektüslerini, faturaları ve menüleri büyütür ve yazıyı sesli okuyabilir.
-|Yaşlılar için en iyi yazı tipi boyutu nedir?|Tek bir doğru boyut yoktur: görme durumuna ve ekrana bağlıdır. Big Font'taki göz testiyle başlayın, hâlâ gözlerini kısmaları gerekiyorsa bir kademe büyütün.
-|Telefonları elimde olmadan yapabilir miyim?|Evet. Big Font'tan bağlantıyı veya QR kodunu gönderin. Uygulamayı yükleyip açtıklarında seçtiğiniz boyut hazır olur.''',
+|Yaşlılar için en iyi yazı tipi boyutu nedir?|Tek bir doğru boyut yoktur: görme durumuna ve ekrana bağlıdır. Biggy'deki göz testiyle başlayın, hâlâ gözlerini kısmaları gerekiyorsa bir kademe büyütün.
+|Telefonları elimde olmadan yapabilir miyim?|Evet. Biggy'den bağlantıyı veya QR kodunu gönderin. Uygulamayı yükleyip açtıklarında seçtiğiniz boyut hazır olur.''',
 '''Telefonunuzu yazıları sesli okuyan bir büyüteç olarak kullanma
 |Android telefonu büyütece dönüştürün: ilaç prospektüslerinde, menülerde ve faturalarda 8x'e kadar yakınlaştırın, ışık ve kontrast ekleyin, yazıyı sesli dinleyin.
-|Android telefonun kamerasını büyüteç olarak kullanabilirsiniz. Ücretsiz Big Font uygulamasındaki büyüteç 8x'e kadar yakınlaştırır, sayfayı el feneriyle aydınlatır, görüntüyü dondurur ve yazıyı sesli okur.
-|Büyüteci açın|Big Font'u Google Play'den yükleyin, açın ve büyütece dokunun. Android sorduğunda kamera erişimine izin verin.
+|Android telefonun kamerasını büyüteç olarak kullanabilirsiniz. Ücretsiz Biggy uygulamasındaki büyüteç 8x'e kadar yakınlaştırır, sayfayı el feneriyle aydınlatır, görüntüyü dondurur ve yazıyı sesli okur.
+|Büyüteci açın|Biggy'yi Google Play'den yükleyin, açın ve büyütece dokunun. Android sorduğunda kamera erişimine izin verin.
 |Doğrultun ve yakınlaştırın|Telefonu yazının üzerinde tutun ve 8x'e kadar yakınlaştırın. Loş ışıkta el fenerini açın.
 |Görüntüyü dondurun|Telefonu sabit tutmak zorunda kalmadan okumak için görüntüyü dondurun, baskı soluksa yüksek kontrastı açın.
 |Yazıyı dinleyin|Sesli okuma düğmesine dokunun; telefon gördüğü yazıyı seslendirir.
 |İlaç prospektüsleri, restoran menüleri, faturalar, fiyat etiketleri ve küçük yazılı kullanım talimatları için kullanışlıdır.
-|Android'de yerleşik bir büyüteç var mı?|Bazı telefonlarda vardır, örneğin yeni Pixel ve Samsung modellerinde, ancak birçoğunda yoktur ve yazıyı her zaman sesli okumaz. Big Font, Android 7.0 veya sonrasına sahip her telefonda çalışır.
-|Büyüteç ücretsiz mi?|Evet. Big Font'un bir parçasıdır; uygulama ücretsiz indirilir ve reklamlarla desteklenir.''')
+|Android'de yerleşik bir büyüteç var mı?|Bazı telefonlarda vardır, örneğin yeni Pixel ve Samsung modellerinde, ancak birçoğunda yoktur ve yazıyı her zaman sesli okumaz. Biggy, Android 7.0 veya sonrasına sahip her telefonda çalışır.
+|Büyüteç ücretsiz mi?|Evet. Biggy'nin bir parçasıdır; uygulama ücretsiz indirilir ve reklamlarla desteklenir.''')
 
 g('ar', 'أدلة الاستخدام',
 '''كيف تجعل النص أكبر من الحد الأقصى في أندرويد
-|هل يتوقف شريط حجم الخط في أندرويد قبل أن يكفيك؟ إليك طريقة الوصول إلى 1000% في جميع التطبيقات باستخدام تطبيق Big Font المجاني، بدون روت.
-|تتوقف إعدادات أندرويد عند حد أقصى ثابت: 200% في أندرويد 14 والإصدارات الأحدث، وأقل من ذلك في الهواتف الأقدم. لتجاوز هذا الحد، ثبّت تطبيق Big Font المجاني: يرفع حجم الخط حتى 1000% في جميع التطبيقات، بدون روت.
-|ثبّت Big Font|نزّله مجانًا من Google Play على الهاتف أو الجهاز اللوحي.
+|هل يتوقف شريط حجم الخط في أندرويد قبل أن يكفيك؟ إليك طريقة الوصول إلى 1000% في جميع التطبيقات باستخدام تطبيق Biggy المجاني، بدون روت.
+|تتوقف إعدادات أندرويد عند حد أقصى ثابت: 200% في أندرويد 14 والإصدارات الأحدث، وأقل من ذلك في الهواتف الأقدم. لتجاوز هذا الحد، ثبّت تطبيق Biggy المجاني: يرفع حجم الخط حتى 1000% في جميع التطبيقات، بدون روت.
+|ثبّت Biggy|نزّله مجانًا من Google Play على الهاتف أو الجهاز اللوحي.
 |اسمح بتعديل إعدادات النظام|يسألك أندرويد مرة واحدة فقط. فعّل المفتاح ثم عُد إلى التطبيق.
 |اختر الحجم|أجرِ اختبار النظر في 30 ثانية، أو اختر حجمًا من 100% إلى 1000%، أو اكتب النسبة التي تريدها. تعرض المعاينة شكل النص قبل التطبيق.
 |اضغط على تطبيق|يظهر النص الأكبر فورًا في الرسائل وجهات الاتصال والإعدادات وجميع التطبيقات الأخرى.
 |قد تؤدي الأحجام الكبيرة جدًا إلى اقتطاع النص في بعض التطبيقات. خصّص لتلك التطبيقات حجمًا أصغر من إعداد الحجم لكل تطبيق، أو عُد إلى 100% بضغطة واحدة.
-|ما الحد الأقصى لحجم الخط في أندرويد؟|في إعدادات أندرويد هو 200% في أندرويد 14 والإصدارات الأحدث ونحو 130% في الإصدارات الأقدم. مع Big Font يمكنك الوصول إلى 1000%.
-|هل أحتاج إلى عمل روت للهاتف؟|لا. يحتاج Big Font فقط إلى إذن تعديل إعدادات النظام، وتمنحه بمفتاح واحد.''',
+|ما الحد الأقصى لحجم الخط في أندرويد؟|في إعدادات أندرويد هو 200% في أندرويد 14 والإصدارات الأحدث ونحو 130% في الإصدارات الأقدم. مع Biggy يمكنك الوصول إلى 1000%.
+|هل أحتاج إلى عمل روت للهاتف؟|لا. يحتاج Biggy فقط إلى إذن تعديل إعدادات النظام، وتمنحه بمفتاح واحد.''',
 '''كيف تجهّز هاتفًا لوالديك المسنَّين: نص كبير وسهل القراءة
 |إعداد بسيط من 4 خطوات لهاتف أندرويد الخاص بالوالدين أو الأجداد: نص أكبر في جميع التطبيقات، والحجم المناسب لكل تطبيق، ومكبّر للخط الصغير.
-|أسرع طريقة لجعل هاتف أندرويد سهل القراءة لأحد الوالدين أو الأجداد هي تكبير النص في جميع التطبيقات. مع تطبيق Big Font المجاني يمكنك فعل ذلك على هاتفهم في دقيقة، أو اختيار الحجم على هاتفك وإرساله إليهم عبر رابط أو رمز QR.
-|ثبّت Big Font على هاتفهم|التطبيق مجاني على Google Play ويعمل على أندرويد 7.0 والإصدارات الأحدث.
+|أسرع طريقة لجعل هاتف أندرويد سهل القراءة لأحد الوالدين أو الأجداد هي تكبير النص في جميع التطبيقات. مع تطبيق Biggy المجاني يمكنك فعل ذلك على هاتفهم في دقيقة، أو اختيار الحجم على هاتفك وإرساله إليهم عبر رابط أو رمز QR.
+|ثبّت Biggy على هاتفهم|التطبيق مجاني على Google Play ويعمل على أندرويد 7.0 والإصدارات الأحدث.
 |اعثر على الحجم المناسب لنظرهم|دعهم يجرون اختبار النظر في 30 ثانية: يضغطون على أصغر سطر يقرؤونه براحة فيقترح التطبيق حجمًا مناسبًا.
-|أو جهّزه عن بُعد|في Big Font على هاتفك، اختر خيار الإعداد لأحد الأقارب، وحدّد الحجم، ثم أرسل الرابط أو رمز QR. يكون الحجم جاهزًا لحظة فتحهم التطبيق.
+|أو جهّزه عن بُعد|في Biggy على هاتفك، اختر خيار الإعداد لأحد الأقارب، وحدّد الحجم، ثم أرسل الرابط أو رمز QR. يكون الحجم جاهزًا لحظة فتحهم التطبيق.
 |اضبط التطبيقات التي يستخدمونها أكثر|خصّص لتطبيق المراسلة أو المتصفح حجمًا خاصًا، وأضف الأداة إلى الشاشة الرئيسية ليغيّروا الحجم بضغطة واحدة.
 |عرّفهم أيضًا على مكبّر الكاميرا: يكبّر ملصقات الأدوية والفواتير وقوائم الطعام ويستطيع قراءة النص بصوت عالٍ.
-|ما أفضل حجم خط لكبار السن؟|لا يوجد حجم واحد يناسب الجميع، فالأمر يعتمد على النظر والشاشة. ابدأ باختبار النظر في Big Font، ثم كبّر درجة واحدة إذا كانوا ما زالوا يدقّقون النظر.
-|هل أستطيع فعل ذلك دون أن يكون هاتفهم بين يديّ؟|نعم. أرسل إليهم الرابط أو رمز QR من Big Font. عندما يثبّتون التطبيق ويفتحونه يكون الحجم الذي اخترته جاهزًا.''',
+|ما أفضل حجم خط لكبار السن؟|لا يوجد حجم واحد يناسب الجميع، فالأمر يعتمد على النظر والشاشة. ابدأ باختبار النظر في Biggy، ثم كبّر درجة واحدة إذا كانوا ما زالوا يدقّقون النظر.
+|هل أستطيع فعل ذلك دون أن يكون هاتفهم بين يديّ؟|نعم. أرسل إليهم الرابط أو رمز QR من Biggy. عندما يثبّتون التطبيق ويفتحونه يكون الحجم الذي اخترته جاهزًا.''',
 '''كيف تستخدم هاتفك كعدسة مكبّرة تقرأ النص بصوت عالٍ
 |حوّل هاتف أندرويد إلى مكبّر: تكبير حتى 8 مرات لملصقات الأدوية وقوائم الطعام والفواتير، مع إضاءة وتباين، وقراءة النص بصوت عالٍ.
-|يمكنك استخدام كاميرا هاتف أندرويد كعدسة مكبّرة. المكبّر في تطبيق Big Font المجاني يكبّر حتى 8 مرات، ويضيء الصفحة بالكشّاف، ويثبّت الصورة، ويقرأ النص بصوت عالٍ.
-|افتح المكبّر|ثبّت Big Font من Google Play، وافتحه ثم اضغط على المكبّر. اسمح بالوصول إلى الكاميرا عندما يسألك أندرويد.
+|يمكنك استخدام كاميرا هاتف أندرويد كعدسة مكبّرة. المكبّر في تطبيق Biggy المجاني يكبّر حتى 8 مرات، ويضيء الصفحة بالكشّاف، ويثبّت الصورة، ويقرأ النص بصوت عالٍ.
+|افتح المكبّر|ثبّت Biggy من Google Play، وافتحه ثم اضغط على المكبّر. اسمح بالوصول إلى الكاميرا عندما يسألك أندرويد.
 |وجّه وكبّر|أمسك الهاتف فوق النص وكبّر حتى 8 مرات. شغّل الكشّاف في الإضاءة الخافتة.
 |ثبّت الصورة|ثبّت الصورة لتقرأ دون الحاجة إلى إبقاء الهاتف ثابتًا، وفعّل التباين العالي إذا كانت الطباعة باهتة.
 |استمع إلى النص|اضغط على زر القراءة بصوت عالٍ فينطق الهاتف النص الذي يراه.
 |مفيد لملصقات الأدوية وقوائم المطاعم والفواتير وبطاقات الأسعار والتعليمات المكتوبة بخط صغير.
-|هل في أندرويد مكبّر مدمج؟|بعض الهواتف فيها مكبّر، مثل طرازات Pixel وSamsung الحديثة، لكن كثيرًا منها لا يتضمنه، وهو لا يقرأ النص بصوت عالٍ دائمًا. يعمل Big Font على أي هاتف بنظام أندرويد 7.0 أو أحدث.
-|هل المكبّر مجاني؟|نعم. هو جزء من Big Font، وهو تطبيق مجاني التنزيل ومدعوم بالإعلانات.''')
+|هل في أندرويد مكبّر مدمج؟|بعض الهواتف فيها مكبّر، مثل طرازات Pixel وSamsung الحديثة، لكن كثيرًا منها لا يتضمنه، وهو لا يقرأ النص بصوت عالٍ دائمًا. يعمل Biggy على أي هاتف بنظام أندرويد 7.0 أو أحدث.
+|هل المكبّر مجاني؟|نعم. هو جزء من Biggy، وهو تطبيق مجاني التنزيل ومدعوم بالإعلانات.''')
 
 g('he', 'מדריכים',
 '''איך להגדיל את הטקסט מעבר למקסימום של אנדרואיד
-|מחוון גודל הגופן של אנדרואיד נעצר מוקדם מדי? כך מגיעים עד 1000% בכל האפליקציות עם האפליקציה החינמית Big Font, בלי רוט.
-|ההגדרות של אנדרואיד נעצרות במקסימום קבוע: 200% באנדרואיד 14 ומעלה, ופחות בטלפונים ישנים יותר. כדי להגדיל עוד, התקינו את האפליקציה החינמית Big Font: היא מגדילה את גודל הגופן עד 1000% בכל האפליקציות, בלי רוט.
-|התקינו את Big Font|הורידו אותה בחינם מ-Google Play לטלפון או לטאבלט.
+|מחוון גודל הגופן של אנדרואיד נעצר מוקדם מדי? כך מגיעים עד 1000% בכל האפליקציות עם האפליקציה החינמית Biggy, בלי רוט.
+|ההגדרות של אנדרואיד נעצרות במקסימום קבוע: 200% באנדרואיד 14 ומעלה, ופחות בטלפונים ישנים יותר. כדי להגדיל עוד, התקינו את האפליקציה החינמית Biggy: היא מגדילה את גודל הגופן עד 1000% בכל האפליקציות, בלי רוט.
+|התקינו את Biggy|הורידו אותה בחינם מ-Google Play לטלפון או לטאבלט.
 |אשרו שינוי של הגדרות המערכת|אנדרואיד שואל פעם אחת בלבד. הפעילו את המתג וחזרו לאפליקציה.
 |בחרו גודל|עשו את בדיקת הראייה של 30 שניות, בחרו גודל מ-100% עד 1000% או הקלידו אחוז משלכם. תצוגה מקדימה מראה איך הטקסט ייראה.
 |הקישו על החל|הטקסט הגדול מופיע מיד בהודעות, באנשי הקשר, בהגדרות ובכל שאר האפליקציות.
 |גדלים גדולים מאוד עלולים לחתוך טקסט בחלק מהאפליקציות. תנו לאפליקציות האלה גודל קטן יותר בהגדרה לפי אפליקציה, או חזרו ל-100% בהקשה אחת.
-|מהו גודל הגופן המרבי באנדרואיד?|בהגדרות של אנדרואיד הוא 200% באנדרואיד 14 ומעלה וכ-130% בגרסאות ישנות יותר. עם Big Font אפשר להגיע עד 1000%.
-|האם צריך לעשות רוט לטלפון?|לא. Big Font צריכה רק הרשאה לשנות את הגדרות המערכת, ונותנים אותה במתג אחד.''',
+|מהו גודל הגופן המרבי באנדרואיד?|בהגדרות של אנדרואיד הוא 200% באנדרואיד 14 ומעלה וכ-130% בגרסאות ישנות יותר. עם Biggy אפשר להגיע עד 1000%.
+|האם צריך לעשות רוט לטלפון?|לא. Biggy צריכה רק הרשאה לשנות את הגדרות המערכת, ונותנים אותה במתג אחד.''',
 '''איך להגדיר טלפון להורים מבוגרים: טקסט גדול וקל לקריאה
 |הגדרה פשוטה ב-4 שלבים לטלפון האנדרואיד של ההורים או של סבא וסבתא: טקסט גדול יותר בכל האפליקציות, הגודל הנכון לכל אפליקציה וזכוכית מגדלת לאותיות קטנות.
-|הדרך המהירה ביותר להפוך טלפון אנדרואיד לקל לקריאה עבור הורה או סבא וסבתא היא להגדיל את הטקסט בכל האפליקציות. עם האפליקציה החינמית Big Font אפשר לעשות זאת בטלפון שלהם בתוך דקה, או לבחור את הגודל בטלפון שלכם ולשלוח אותו בקישור או בקוד QR.
-|התקינו את Big Font בטלפון שלהם|היא חינמית ב-Google Play ופועלת באנדרואיד 7.0 ומעלה.
+|הדרך המהירה ביותר להפוך טלפון אנדרואיד לקל לקריאה עבור הורה או סבא וסבתא היא להגדיל את הטקסט בכל האפליקציות. עם האפליקציה החינמית Biggy אפשר לעשות זאת בטלפון שלהם בתוך דקה, או לבחור את הגודל בטלפון שלכם ולשלוח אותו בקישור או בקוד QR.
+|התקינו את Biggy בטלפון שלהם|היא חינמית ב-Google Play ופועלת באנדרואיד 7.0 ומעלה.
 |מצאו את הגודל שמתאים לעיניים שלהם|בקשו מהם לעשות את בדיקת הראייה של 30 שניות: הם מקישים על השורה הקטנה ביותר שנוח להם לקרוא, והאפליקציה מציעה גודל.
-|או הגדירו מרחוק|ב-Big Font בטלפון שלכם, בחרו באפשרות ההגדרה עבור קרוב משפחה, בחרו גודל ושלחו את הקישור או את קוד ה-QR. הגודל מוכן ברגע שהם פותחים את האפליקציה.
+|או הגדירו מרחוק|ב-Biggy בטלפון שלכם, בחרו באפשרות ההגדרה עבור קרוב משפחה, בחרו גודל ושלחו את הקישור או את קוד ה-QR. הגודל מוכן ברגע שהם פותחים את האפליקציה.
 |התאימו את האפליקציות שהם משתמשים בהן הכי הרבה|תנו לאפליקציית ההודעות או לדפדפן גודל משלהם, והוסיפו את הווידג׳ט למסך הבית כדי שיוכלו לשנות את הגודל בהקשה אחת.
 |הראו להם גם את הזכוכית המגדלת במצלמה: היא מגדילה תוויות של תרופות, חשבונות ותפריטים ויכולה להקריא את הטקסט בקול.
-|מהו גודל הגופן הטוב ביותר למבוגרים?|אין גודל אחד שמתאים לכולם: זה תלוי בראייה ובמסך. התחילו בבדיקת הראייה ב-Big Font, ועלו דרגה אחת אם הם עדיין מצמצמים את העיניים.
-|אפשר לעשות את זה בלי שהטלפון שלהם יהיה אצלי ביד?|כן. שלחו להם את הקישור או את קוד ה-QR מ-Big Font. כשהם יתקינו ויפתחו את האפליקציה, הגודל שבחרתם יהיה מוכן.''',
+|מהו גודל הגופן הטוב ביותר למבוגרים?|אין גודל אחד שמתאים לכולם: זה תלוי בראייה ובמסך. התחילו בבדיקת הראייה ב-Biggy, ועלו דרגה אחת אם הם עדיין מצמצמים את העיניים.
+|אפשר לעשות את זה בלי שהטלפון שלהם יהיה אצלי ביד?|כן. שלחו להם את הקישור או את קוד ה-QR מ-Biggy. כשהם יתקינו ויפתחו את האפליקציה, הגודל שבחרתם יהיה מוכן.''',
 '''איך להשתמש בטלפון כזכוכית מגדלת שמקריאה טקסט בקול
 |הפכו טלפון אנדרואיד לזכוכית מגדלת: זום עד פי 8 על תוויות של תרופות, תפריטים וחשבונות, עם תאורה וניגודיות, והקראת הטקסט בקול.
-|אפשר להשתמש במצלמה של טלפון אנדרואיד כזכוכית מגדלת. הזכוכית המגדלת באפליקציה החינמית Big Font מגדילה עד פי 8, מאירה את הדף בפנס, מקפיאה את התמונה ומקריאה את הטקסט בקול.
-|פתחו את הזכוכית המגדלת|התקינו את Big Font מ-Google Play, פתחו אותה והקישו על הזכוכית המגדלת. אשרו גישה למצלמה כשאנדרואיד שואל.
+|אפשר להשתמש במצלמה של טלפון אנדרואיד כזכוכית מגדלת. הזכוכית המגדלת באפליקציה החינמית Biggy מגדילה עד פי 8, מאירה את הדף בפנס, מקפיאה את התמונה ומקריאה את הטקסט בקול.
+|פתחו את הזכוכית המגדלת|התקינו את Biggy מ-Google Play, פתחו אותה והקישו על הזכוכית המגדלת. אשרו גישה למצלמה כשאנדרואיד שואל.
 |כוונו והגדילו|החזיקו את הטלפון מעל הטקסט והגדילו עד פי 8. הדליקו את הפנס בתאורה חלשה.
 |הקפיאו את התמונה|הקפיאו את התמונה כדי לקרוא בלי להחזיק את הטלפון יציב, והפעילו ניגודיות גבוהה אם ההדפסה דהויה.
 |האזינו לטקסט|הקישו על כפתור ההקראה והטלפון יקריא את הטקסט שהוא רואה.
 |שימושי לתוויות של תרופות, תפריטים במסעדה, חשבונות, תוויות מחיר והוראות באותיות קטנות.
-|האם יש באנדרואיד זכוכית מגדלת מובנית?|בחלק מהטלפונים יש, למשל בדגמי Pixel ו-Samsung חדשים, אבל ברבים אין, והיא לא תמיד מקריאה טקסט בקול. Big Font פועלת בכל טלפון עם אנדרואיד 7.0 ומעלה.
-|האם הזכוכית המגדלת חינמית?|כן. היא חלק מ-Big Font, שאפשר להוריד בחינם וכוללת פרסומות.''')
+|האם יש באנדרואיד זכוכית מגדלת מובנית?|בחלק מהטלפונים יש, למשל בדגמי Pixel ו-Samsung חדשים, אבל ברבים אין, והיא לא תמיד מקריאה טקסט בקול. Biggy פועלת בכל טלפון עם אנדרואיד 7.0 ומעלה.
+|האם הזכוכית המגדלת חינמית?|כן. היא חלק מ-Biggy, שאפשר להוריד בחינם וכוללת פרסומות.''')
 
 g('fa', 'راهنماها',
 '''چطور متن را بزرگ‌تر از حداکثر اندروید کنیم
-|نوار اندازه قلم اندروید خیلی زود تمام می‌شود؟ با برنامه رایگان Big Font می‌توانید در همه برنامه‌ها تا 1000% بروید، بدون روت.
-|تنظیمات خود اندروید در یک حداکثر ثابت متوقف می‌شود: 200% در اندروید 14 و بالاتر و کمتر از آن در گوشی‌های قدیمی‌تر. برای بزرگ‌تر کردن، برنامه رایگان Big Font را نصب کنید: اندازه قلم را در همه برنامه‌ها تا 1000% بالا می‌برد، بدون روت.
-|Big Font را نصب کنید|آن را رایگان از Google Play روی گوشی یا تبلت دانلود کنید.
+|نوار اندازه قلم اندروید خیلی زود تمام می‌شود؟ با برنامه رایگان Biggy می‌توانید در همه برنامه‌ها تا 1000% بروید، بدون روت.
+|تنظیمات خود اندروید در یک حداکثر ثابت متوقف می‌شود: 200% در اندروید 14 و بالاتر و کمتر از آن در گوشی‌های قدیمی‌تر. برای بزرگ‌تر کردن، برنامه رایگان Biggy را نصب کنید: اندازه قلم را در همه برنامه‌ها تا 1000% بالا می‌برد، بدون روت.
+|Biggy را نصب کنید|آن را رایگان از Google Play روی گوشی یا تبلت دانلود کنید.
 |اجازه تغییر تنظیمات سیستم را بدهید|اندروید فقط یک بار می‌پرسد. کلید را روشن کنید و به برنامه برگردید.
 |اندازه را انتخاب کنید|آزمون بینایی 30 ثانیه‌ای را انجام دهید، اندازه‌ای از 100% تا 1000% انتخاب کنید یا درصد دلخواه خود را وارد کنید. پیش‌نمایش نشان می‌دهد متن چطور دیده خواهد شد.
 |روی اعمال بزنید|متن بزرگ‌تر بلافاصله در پیام‌ها، مخاطبان، تنظیمات و همه برنامه‌های دیگر ظاهر می‌شود.
 |اندازه‌های خیلی بزرگ ممکن است در بعضی برنامه‌ها باعث بریده شدن متن شود. با تنظیم اندازه برای هر برنامه به آن برنامه‌ها اندازه کوچک‌تری بدهید یا با یک لمس به 100% برگردید.
-|حداکثر اندازه قلم در اندروید چقدر است؟|در تنظیمات اندروید، 200% در اندروید 14 و بالاتر و حدود 130% در نسخه‌های قدیمی‌تر است. با Big Font می‌توانید تا 1000% بروید.
-|آیا باید گوشی را روت کنم؟|نه. Big Font فقط به اجازه تغییر تنظیمات سیستم نیاز دارد که با یک کلید می‌دهید.''',
+|حداکثر اندازه قلم در اندروید چقدر است؟|در تنظیمات اندروید، 200% در اندروید 14 و بالاتر و حدود 130% در نسخه‌های قدیمی‌تر است. با Biggy می‌توانید تا 1000% بروید.
+|آیا باید گوشی را روت کنم؟|نه. Biggy فقط به اجازه تغییر تنظیمات سیستم نیاز دارد که با یک کلید می‌دهید.''',
 '''چطور گوشی را برای پدر و مادر سالمند تنظیم کنیم: متن بزرگ و خوانا
 |تنظیم ساده در 4 مرحله برای گوشی اندروید پدر و مادر یا پدربزرگ و مادربزرگ: متن بزرگ‌تر در همه برنامه‌ها، اندازه مناسب برای هر برنامه و ذره‌بین برای نوشته‌های ریز.
-|سریع‌ترین راه برای خوانا کردن گوشی اندروید برای پدر و مادر یا پدربزرگ و مادربزرگ، بزرگ کردن متن در همه برنامه‌هاست. با برنامه رایگان Big Font می‌توانید این کار را در یک دقیقه روی گوشی آن‌ها انجام دهید، یا اندازه را روی گوشی خودتان انتخاب کنید و با پیوند یا کد QR برایشان بفرستید.
-|Big Font را روی گوشی آن‌ها نصب کنید|در Google Play رایگان است و روی اندروید 7.0 و بالاتر کار می‌کند.
+|سریع‌ترین راه برای خوانا کردن گوشی اندروید برای پدر و مادر یا پدربزرگ و مادربزرگ، بزرگ کردن متن در همه برنامه‌هاست. با برنامه رایگان Biggy می‌توانید این کار را در یک دقیقه روی گوشی آن‌ها انجام دهید، یا اندازه را روی گوشی خودتان انتخاب کنید و با پیوند یا کد QR برایشان بفرستید.
+|Biggy را روی گوشی آن‌ها نصب کنید|در Google Play رایگان است و روی اندروید 7.0 و بالاتر کار می‌کند.
 |اندازه مناسب چشمشان را پیدا کنید|از آن‌ها بخواهید آزمون بینایی 30 ثانیه‌ای را انجام دهند: روی کوچک‌ترین سطری که راحت می‌خوانند می‌زنند و برنامه اندازه‌ای پیشنهاد می‌کند.
-|یا از راه دور تنظیم کنید|در Big Font روی گوشی خودتان، گزینه تنظیم برای بستگان را انتخاب کنید، اندازه را برگزینید و پیوند یا کد QR را بفرستید. همین که برنامه را باز کنند اندازه آماده است.
+|یا از راه دور تنظیم کنید|در Biggy روی گوشی خودتان، گزینه تنظیم برای بستگان را انتخاب کنید، اندازه را برگزینید و پیوند یا کد QR را بفرستید. همین که برنامه را باز کنند اندازه آماده است.
 |برنامه‌های پرکاربردشان را تنظیم کنید|به برنامه پیام‌رسان یا مرورگر اندازه جداگانه بدهید و ابزارک را به صفحه اصلی اضافه کنید تا با یک لمس اندازه را عوض کنند.
 |ذره‌بین دوربین را هم نشانشان دهید: برچسب دارو، قبض و منو را بزرگ می‌کند و می‌تواند متن را با صدای بلند بخواند.
-|بهترین اندازه قلم برای سالمندان چیست؟|یک اندازه برای همه وجود ندارد و به بینایی و صفحه‌نمایش بستگی دارد. با آزمون بینایی Big Font شروع کنید و اگر هنوز چشمشان را تنگ می‌کنند، یک پله بزرگ‌تر کنید.
-|آیا بدون در دست داشتن گوشی آن‌ها هم می‌شود؟|بله. پیوند یا کد QR را از Big Font برایشان بفرستید. وقتی برنامه را نصب و باز کنند، اندازه‌ای که انتخاب کرده‌اید آماده است.''',
+|بهترین اندازه قلم برای سالمندان چیست؟|یک اندازه برای همه وجود ندارد و به بینایی و صفحه‌نمایش بستگی دارد. با آزمون بینایی Biggy شروع کنید و اگر هنوز چشمشان را تنگ می‌کنند، یک پله بزرگ‌تر کنید.
+|آیا بدون در دست داشتن گوشی آن‌ها هم می‌شود؟|بله. پیوند یا کد QR را از Biggy برایشان بفرستید. وقتی برنامه را نصب و باز کنند، اندازه‌ای که انتخاب کرده‌اید آماده است.''',
 '''چطور از گوشی به‌عنوان ذره‌بینی استفاده کنیم که متن را بلند می‌خواند
 |گوشی اندروید را به ذره‌بین تبدیل کنید: بزرگ‌نمایی تا 8 برابر برای برچسب دارو، منو و قبض، همراه با نور و کنتراست و خواندن متن با صدای بلند.
-|می‌توانید از دوربین گوشی اندروید به‌عنوان ذره‌بین استفاده کنید. ذره‌بین برنامه رایگان Big Font تا 8 برابر بزرگ می‌کند، صفحه را با چراغ‌قوه روشن می‌کند، تصویر را ثابت نگه می‌دارد و متن را با صدای بلند می‌خواند.
-|ذره‌بین را باز کنید|Big Font را از Google Play نصب کنید، آن را باز کنید و روی ذره‌بین بزنید. وقتی اندروید پرسید، اجازه دسترسی به دوربین را بدهید.
+|می‌توانید از دوربین گوشی اندروید به‌عنوان ذره‌بین استفاده کنید. ذره‌بین برنامه رایگان Biggy تا 8 برابر بزرگ می‌کند، صفحه را با چراغ‌قوه روشن می‌کند، تصویر را ثابت نگه می‌دارد و متن را با صدای بلند می‌خواند.
+|ذره‌بین را باز کنید|Biggy را از Google Play نصب کنید، آن را باز کنید و روی ذره‌بین بزنید. وقتی اندروید پرسید، اجازه دسترسی به دوربین را بدهید.
 |نشانه بگیرید و بزرگ کنید|گوشی را بالای متن بگیرید و تا 8 برابر بزرگ کنید. در نور کم چراغ‌قوه را روشن کنید.
 |تصویر را ثابت کنید|تصویر را ثابت کنید تا بدون بی‌حرکت نگه داشتن گوشی بخوانید، و اگر چاپ کم‌رنگ است کنتراست بالا را روشن کنید.
 |به متن گوش دهید|روی دکمه خواندن با صدای بلند بزنید تا گوشی متنی را که می‌بیند بخواند.
 |برای برچسب دارو، منوی رستوران، قبض، برچسب قیمت و دستورالعمل‌های ریزنوشته مفید است.
-|آیا اندروید ذره‌بین داخلی دارد؟|بعضی گوشی‌ها دارند، مثلاً مدل‌های جدید Pixel و Samsung، اما بسیاری ندارند و همیشه هم متن را بلند نمی‌خواند. Big Font روی هر گوشی با اندروید 7.0 یا بالاتر کار می‌کند.
-|آیا ذره‌بین رایگان است؟|بله. بخشی از Big Font است که دانلود آن رایگان است و با تبلیغات پشتیبانی می‌شود.''')
+|آیا اندروید ذره‌بین داخلی دارد؟|بعضی گوشی‌ها دارند، مثلاً مدل‌های جدید Pixel و Samsung، اما بسیاری ندارند و همیشه هم متن را بلند نمی‌خواند. Biggy روی هر گوشی با اندروید 7.0 یا بالاتر کار می‌کند.
+|آیا ذره‌بین رایگان است؟|بله. بخشی از Biggy است که دانلود آن رایگان است و با تبلیغات پشتیبانی می‌شود.''')
 
 g('hi', 'गाइड',
 '''Android की अधिकतम सीमा से बड़ा टेक्स्ट कैसे करें
-|Android का फ़ॉन्ट साइज़ स्लाइडर जल्दी रुक जाता है? जानिए मुफ़्त Big Font ऐप से सभी ऐप्स में 1000% तक कैसे पहुँचें, बिना रूट के।
-|Android की अपनी सेटिंग एक तय सीमा पर रुक जाती है: Android 14 और उसके बाद 200%, पुराने फ़ोन में इससे कम। इससे आगे जाने के लिए मुफ़्त Big Font ऐप इंस्टॉल करें: यह सभी ऐप्स में फ़ॉन्ट साइज़ 1000% तक बढ़ाता है, बिना रूट के।
-|Big Font इंस्टॉल करें|फ़ोन या टैबलेट पर Google Play से इसे मुफ़्त डाउनलोड करें।
+|Android का फ़ॉन्ट साइज़ स्लाइडर जल्दी रुक जाता है? जानिए मुफ़्त Biggy ऐप से सभी ऐप्स में 1000% तक कैसे पहुँचें, बिना रूट के।
+|Android की अपनी सेटिंग एक तय सीमा पर रुक जाती है: Android 14 और उसके बाद 200%, पुराने फ़ोन में इससे कम। इससे आगे जाने के लिए मुफ़्त Biggy ऐप इंस्टॉल करें: यह सभी ऐप्स में फ़ॉन्ट साइज़ 1000% तक बढ़ाता है, बिना रूट के।
+|Biggy इंस्टॉल करें|फ़ोन या टैबलेट पर Google Play से इसे मुफ़्त डाउनलोड करें।
 |सिस्टम सेटिंग बदलने की अनुमति दें|Android सिर्फ़ एक बार पूछता है। स्विच चालू करें और ऐप पर लौट आएँ।
 |साइज़ चुनें|30 सेकंड का आई टेस्ट करें, 100% से 1000% तक कोई साइज़ चुनें या अपना प्रतिशत लिखें। प्रीव्यू दिखाता है कि टेक्स्ट कैसा दिखेगा।
 |लागू करें पर टैप करें|बड़ा टेक्स्ट तुरंत मैसेज, कॉन्टैक्ट, सेटिंग और बाकी सभी ऐप्स में दिखने लगता है।
 |बहुत बड़े साइज़ पर कुछ ऐप्स में टेक्स्ट कट सकता है। हर ऐप के लिए अलग साइज़ वाली सेटिंग से उन ऐप्स को छोटा साइज़ दें, या एक टैप में 100% पर लौट आएँ।
-|Android में अधिकतम फ़ॉन्ट साइज़ कितना है?|Android की सेटिंग में यह Android 14 और उसके बाद 200% और पुराने वर्शन में लगभग 130% है। Big Font से आप 1000% तक जा सकते हैं।
-|क्या फ़ोन को रूट करना ज़रूरी है?|नहीं। Big Font को सिर्फ़ सिस्टम सेटिंग बदलने की अनुमति चाहिए, जो आप एक स्विच से देते हैं।''',
+|Android में अधिकतम फ़ॉन्ट साइज़ कितना है?|Android की सेटिंग में यह Android 14 और उसके बाद 200% और पुराने वर्शन में लगभग 130% है। Biggy से आप 1000% तक जा सकते हैं।
+|क्या फ़ोन को रूट करना ज़रूरी है?|नहीं। Biggy को सिर्फ़ सिस्टम सेटिंग बदलने की अनुमति चाहिए, जो आप एक स्विच से देते हैं।''',
 '''बुज़ुर्ग माता-पिता के लिए फ़ोन कैसे सेट करें: बड़ा और पढ़ने में आसान टेक्स्ट
 |माता-पिता या दादा-दादी के Android फ़ोन के लिए 4 आसान चरण: सभी ऐप्स में बड़ा टेक्स्ट, हर ऐप के लिए सही साइज़ और छोटे अक्षरों के लिए मैग्निफ़ायर।
-|माता-पिता या दादा-दादी के लिए Android फ़ोन को पढ़ने में आसान बनाने का सबसे तेज़ तरीका है सभी ऐप्स में टेक्स्ट बड़ा करना। मुफ़्त Big Font ऐप से आप यह उनके फ़ोन पर एक मिनट में कर सकते हैं, या अपने फ़ोन पर साइज़ चुनकर लिंक या QR कोड से उन्हें भेज सकते हैं।
-|उनके फ़ोन पर Big Font इंस्टॉल करें|यह Google Play पर मुफ़्त है और Android 7.0 और उसके बाद के वर्शन पर चलता है।
+|माता-पिता या दादा-दादी के लिए Android फ़ोन को पढ़ने में आसान बनाने का सबसे तेज़ तरीका है सभी ऐप्स में टेक्स्ट बड़ा करना। मुफ़्त Biggy ऐप से आप यह उनके फ़ोन पर एक मिनट में कर सकते हैं, या अपने फ़ोन पर साइज़ चुनकर लिंक या QR कोड से उन्हें भेज सकते हैं।
+|उनके फ़ोन पर Biggy इंस्टॉल करें|यह Google Play पर मुफ़्त है और Android 7.0 और उसके बाद के वर्शन पर चलता है।
 |उनकी आँखों के लिए सही साइज़ ढूँढें|उनसे 30 सेकंड का आई टेस्ट करवाएँ: वे सबसे छोटी लाइन पर टैप करते हैं जिसे आराम से पढ़ सकें और ऐप साइज़ सुझाता है।
-|या दूर से सेट करें|अपने फ़ोन के Big Font में परिवार के सदस्य के लिए सेटअप का विकल्प चुनें, साइज़ चुनें और लिंक या QR कोड भेजें। उनके ऐप खोलते ही साइज़ तैयार रहता है।
+|या दूर से सेट करें|अपने फ़ोन के Biggy में परिवार के सदस्य के लिए सेटअप का विकल्प चुनें, साइज़ चुनें और लिंक या QR कोड भेजें। उनके ऐप खोलते ही साइज़ तैयार रहता है।
 |जिन ऐप्स का वे सबसे ज़्यादा इस्तेमाल करते हैं उन्हें ठीक करें|मैसेजिंग ऐप या ब्राउज़र को अलग साइज़ दें और होम स्क्रीन पर विजेट जोड़ें ताकि वे एक टैप में साइज़ बदल सकें।
 |उन्हें कैमरा मैग्निफ़ायर भी दिखाएँ: यह दवा के लेबल, बिल और मेन्यू को बड़ा करता है और टेक्स्ट को बोलकर पढ़ सकता है।
-|बुज़ुर्गों के लिए सबसे अच्छा फ़ॉन्ट साइज़ क्या है?|कोई एक साइज़ सबके लिए नहीं होता: यह उनकी नज़र और स्क्रीन पर निर्भर करता है। Big Font के आई टेस्ट से शुरू करें, और अगर अब भी आँखें सिकोड़नी पड़ें तो एक स्तर बड़ा करें।
-|क्या मैं उनका फ़ोन हाथ में लिए बिना यह कर सकता हूँ?|हाँ। Big Font से उन्हें लिंक या QR कोड भेजें। जब वे ऐप इंस्टॉल करके खोलेंगे, आपका चुना हुआ साइज़ तैयार मिलेगा।''',
+|बुज़ुर्गों के लिए सबसे अच्छा फ़ॉन्ट साइज़ क्या है?|कोई एक साइज़ सबके लिए नहीं होता: यह उनकी नज़र और स्क्रीन पर निर्भर करता है। Biggy के आई टेस्ट से शुरू करें, और अगर अब भी आँखें सिकोड़नी पड़ें तो एक स्तर बड़ा करें।
+|क्या मैं उनका फ़ोन हाथ में लिए बिना यह कर सकता हूँ?|हाँ। Biggy से उन्हें लिंक या QR कोड भेजें। जब वे ऐप इंस्टॉल करके खोलेंगे, आपका चुना हुआ साइज़ तैयार मिलेगा।''',
 '''फ़ोन को ऐसे मैग्निफ़ायर की तरह कैसे इस्तेमाल करें जो टेक्स्ट बोलकर पढ़े
 |Android फ़ोन को मैग्निफ़ायर बनाएँ: दवा के लेबल, मेन्यू और बिल पर 8x तक ज़ूम, रोशनी और कंट्रास्ट, और टेक्स्ट को बोलकर सुनें।
-|आप Android फ़ोन के कैमरे को मैग्निफ़ायर की तरह इस्तेमाल कर सकते हैं। मुफ़्त Big Font ऐप का मैग्निफ़ायर 8x तक ज़ूम करता है, टॉर्च से पन्ने पर रोशनी डालता है, तस्वीर को फ़्रीज़ करता है और टेक्स्ट बोलकर पढ़ता है।
-|मैग्निफ़ायर खोलें|Google Play से Big Font इंस्टॉल करें, खोलें और मैग्निफ़ायर पर टैप करें। Android के पूछने पर कैमरे की अनुमति दें।
+|आप Android फ़ोन के कैमरे को मैग्निफ़ायर की तरह इस्तेमाल कर सकते हैं। मुफ़्त Biggy ऐप का मैग्निफ़ायर 8x तक ज़ूम करता है, टॉर्च से पन्ने पर रोशनी डालता है, तस्वीर को फ़्रीज़ करता है और टेक्स्ट बोलकर पढ़ता है।
+|मैग्निफ़ायर खोलें|Google Play से Biggy इंस्टॉल करें, खोलें और मैग्निफ़ायर पर टैप करें। Android के पूछने पर कैमरे की अनुमति दें।
 |फ़ोन घुमाएँ और ज़ूम करें|फ़ोन को टेक्स्ट के ऊपर रखें और 8x तक ज़ूम करें। कम रोशनी में टॉर्च चालू करें।
 |तस्वीर फ़्रीज़ करें|तस्वीर फ़्रीज़ करें ताकि फ़ोन को स्थिर पकड़े बिना पढ़ सकें, और छपाई हल्की हो तो हाई कंट्रास्ट चालू करें।
 |टेक्स्ट सुनें|बोलकर पढ़ने वाले बटन पर टैप करें और फ़ोन दिख रहा टेक्स्ट बोल देगा।
 |दवा के लेबल, रेस्टोरेंट के मेन्यू, बिल, कीमत के टैग और छोटे अक्षरों में छपे निर्देशों के लिए उपयोगी।
-|क्या Android में बिल्ट-इन मैग्निफ़ायर होता है?|कुछ फ़ोन में होता है, जैसे हाल के Pixel और Samsung मॉडल, लेकिन कई में नहीं होता, और यह हमेशा टेक्स्ट बोलकर नहीं पढ़ता। Big Font Android 7.0 या उसके बाद वाले किसी भी फ़ोन पर चलता है।
-|क्या मैग्निफ़ायर मुफ़्त है?|हाँ। यह Big Font का हिस्सा है, जो मुफ़्त डाउनलोड होता है और विज्ञापनों से चलता है।''')
+|क्या Android में बिल्ट-इन मैग्निफ़ायर होता है?|कुछ फ़ोन में होता है, जैसे हाल के Pixel और Samsung मॉडल, लेकिन कई में नहीं होता, और यह हमेशा टेक्स्ट बोलकर नहीं पढ़ता। Biggy Android 7.0 या उसके बाद वाले किसी भी फ़ोन पर चलता है।
+|क्या मैग्निफ़ायर मुफ़्त है?|हाँ। यह Biggy का हिस्सा है, जो मुफ़्त डाउनलोड होता है और विज्ञापनों से चलता है।''')

@@ -18,7 +18,7 @@ PUB = '2026-12-15'
 TPL = 'guides/font-size-vs-display-size-android/'
 # phone screenshots drawn by phone_shots/gen.js (see phone_shots/README.md); copied to /img/guide/en/
 SHOTS = os.environ.get('PHONE_SHOTS', '/mnt/project-files/seo-site/phone-shots')
-HERO_ALT = 'The same chat before and after: normal text, then 300% text with Big Font'
+HERO_ALT = 'The same chat before and after: normal text, then 300% text with Biggy'
 e = html.escape
 
 def carousel(OUT):
@@ -112,7 +112,7 @@ def run(BASE, OUT):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{e(g['title'])} | Big Font</title>
+<title>{e(g['title'])} | Biggy</title>
 <meta name="description" content="{e(g['desc'])}">
 <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1">
 <link rel="canonical" href="{u}">
@@ -121,7 +121,7 @@ def run(BASE, OUT):
 <meta name="google-play-app" content="app-id=com.hdpsolutions.bigfont">
 <meta name="theme-color" content="#14213d">
 <meta property="og:type" content="article">
-<meta property="og:site_name" content="Big Font">
+<meta property="og:site_name" content="Biggy">
 <meta property="og:title" content="{e(g['title'])}">
 <meta property="og:description" content="{e(g['desc'])}">
 <meta property="og:url" content="{u}">

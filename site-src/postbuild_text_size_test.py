@@ -1,4 +1,4 @@
-"""Big Font: add the text size test page (/text-size-test/) in every language, link it from
+"""Biggy: add the text size test page (/text-size-test/) in every language, link it from
 home + guide carousels and guide articles, update sitemap + llms.
 build.py runs it on its output: python3 postbuild_text_size_test.py OUT OUT [DATE]
 Or BASE OUT DATE: copies BASE to OUT first and writes OUT/../changed.txt.
@@ -73,7 +73,7 @@ for code, hl, name in LANGS:
     url = f'https://bigfont.app/{p}{SLUG}/'
     # ---- head
     h = shell
-    h = re.sub(r'<title>[^<]*</title>', f'<title>{E(t["title"])} | Big Font</title>', h, 1)
+    h = re.sub(r'<title>[^<]*</title>', f'<title>{E(t["title"])} | Biggy</title>', h, 1)
     for prop, val in [('name="description"', t['meta']), ('property="og:title"', t['title']), ('property="og:description"', t['meta']),
                       ('name="twitter:title"', t['title']), ('name="twitter:description"', t['meta']), ('property="og:url"', url)]:
         h, k = re.subn(rf'(<meta {prop} content=")[^"]*(">)', lambda m: m.group(1) + E(val) + m.group(2), h, 1); assert k == 1, (code, prop)

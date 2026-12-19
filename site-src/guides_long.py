@@ -39,7 +39,7 @@ gl('en',
 '''
 T: Font size vs display size on Android: what is the difference and which one should you change?
 D: Font size, display size, bold text and magnification all make an Android phone easier to read, but they do different things. Here is what each one changes, when to use it and how to go beyond the built-in limit.
-A: Font size changes only the text. Display size makes everything bigger: text, icons, buttons and images. Magnification zooms into part of the screen for a moment. If words are hard to read, raise the font size first. If buttons are also hard to tap, raise the display size too. If the largest font size is still too small, the free Big Font app lifts it up to 1000%.
+A: Font size changes only the text. Display size makes everything bigger: text, icons, buttons and images. Magnification zooms into part of the screen for a moment. If words are hard to read, raise the font size first. If buttons are also hard to tap, raise the display size too. If the largest font size is still too small, the free Biggy app lifts it up to 1000%.
 H: What font size changes
 P: Font size is the setting most people need. It scales the letters in messages, contacts, email, settings and every app that follows the system setting, while icons and pictures stay the same. Because only the words grow, you keep the normal layout of your apps and simply read them more comfortably.
 P: You find it in Settings under Display, usually called Font size or Font size and style. The slider stops at a maximum fixed by Android: 200% on Android 14 and later and about 130% on older versions. Some brands add one or two extra steps, but the ceiling is still low for many people with weak eyesight.
@@ -56,10 +56,10 @@ L: Words are too small but buttons are fine: raise the font size.
 L: Words and buttons are both too small: raise the font size and the display size.
 L: Letters look thin or pale: turn on bold text and high contrast text.
 L: Only a small detail needs a closer look: use magnification.
-L: The maximum font size is still not enough: use Big Font to go beyond it.
+L: The maximum font size is still not enough: use Biggy to go beyond it.
 H: How to go beyond the maximum font size
-P: Big Font is a free Android app that sets the system font size to any value from 100% to 1000%. It works in all apps, needs no root and shows a preview before you apply. It also includes a 30-second eye test that suggests a comfortable size.
-S: Install Big Font :: Download it free from Google Play and open it.
+P: Biggy is a free Android app that sets the system font size to any value from 100% to 1000%. It works in all apps, needs no root and shows a preview before you apply. It also includes a 30-second eye test that suggests a comfortable size.
+S: Install Biggy :: Download it free from Google Play and open it.
 S: Allow it to change system settings :: Android asks once. Turn on the switch and return to the app.
 S: Pick a size :: Take the eye test, choose a size on the list or type your own percentage, then check the preview.
 S: Tap Apply :: The new size appears right away in all apps that follow the system font size.
@@ -68,21 +68,21 @@ H: Frequently asked questions
 Q: Is font size the same as display size? :: No. Font size scales only text. Display size scales the whole interface, including icons and buttons.
 Q: Why do some apps ignore my font size? :: A few apps, mostly games and apps with their own design, use fixed text sizes and do not follow the system setting. Display size or magnification still works in them.
 Q: Will a bigger font slow down my phone or use more battery? :: No. Font size is only a display setting. It has no effect on speed or battery life.
-Q: Can I undo the change? :: Yes. Move the slider back in Settings, or tap reset in Big Font to return to 100% at once.
+Q: Can I undo the change? :: Yes. Move the slider back in Settings, or tap reset in Biggy to return to 100% at once.
 ''',
 '''
 T: How to set a different font size for each app on Android
-D: Android has one font size for the whole phone. Here is how to give each app its own text size, for example bigger text in your chat app and normal text in maps, with the free Big Font app.
-A: Android itself cannot set a font size per app: its font size setting applies to the whole phone. To use a different size in each app, install the free Big Font app, turn on its per-app text size and choose a percentage for every app you want. Big Font then switches the size automatically each time you open one of those apps.
+D: Android has one font size for the whole phone. Here is how to give each app its own text size, for example bigger text in your chat app and normal text in maps, with the free Biggy app.
+A: Android itself cannot set a font size per app: its font size setting applies to the whole phone. To use a different size in each app, install the free Biggy app, turn on its per-app text size and choose a percentage for every app you want. Biggy then switches the size automatically each time you open one of those apps.
 H: Why one size does not fit every app
 P: Apps are designed very differently. A chat app is mostly text, so large letters make it pleasant to read. A banking app, a map or a shopping app packs many numbers and buttons into one screen, and the same large size can push words off the edge or hide a button.
 P: People who need large text therefore often live with a compromise: a size that is too small for reading messages, because anything bigger breaks one or two other apps. A separate size for each app removes that compromise.
 H: What Android offers on its own
 P: In Settings you can change the font size and the display size, but both apply everywhere. Recent Android versions let you choose a language for each app, yet there is no such option for text size. Some apps have their own setting, for example the font size option inside WhatsApp or the text zoom in the Chrome browser, but each one works only inside that app and you have to set them one by one.
-H: How to set a font size for each app with Big Font
-S: Install Big Font :: Download it free from Google Play. It works on Android 7.0 and later and needs no root.
+H: How to set a font size for each app with Biggy
+S: Install Biggy :: Download it free from Google Play. It works on Android 7.0 and later and needs no root.
 S: Choose your general size :: Pick the size you want for the phone as a whole and tap Apply. Allow the app to change system settings when Android asks.
-S: Turn on the per-app text size :: Open the per-app feature and enable the Big Font accessibility service when asked. The app uses it only to see which app is open.
+S: Turn on the per-app text size :: Open the per-app feature and enable the Biggy accessibility service when asked. The app uses it only to see which app is open.
 S: Pick the apps and their sizes :: Choose an app on the list and give it its own percentage. Repeat for each app that needs a different size.
 S: Use your phone as usual :: When you open one of those apps, the text changes to its size. When you leave, the general size comes back.
 H: Sizes that work well in practice
@@ -91,27 +91,27 @@ L: Chat and messaging apps: a large size, for example 160% to 200%, because they
 L: Email and news apps: a medium to large size, for example 140% to 160%.
 L: Browser: a medium size, for example 120% to 140%, because web pages also have their own zoom.
 L: Banking, maps and shopping apps: a smaller size, for example 100% to 120%, so that tables and buttons still fit.
-H: Why Big Font asks for the accessibility service
-P: To change the size at the right moment, Big Font has to know which app is in front. On Android, the reliable way to learn that is an accessibility service. Big Font uses the service only for this optional feature. It does not collect or share what you see or type, and you can switch the service off at any time in Settings under Accessibility. Everything else in the app works without it.
+H: Why Biggy asks for the accessibility service
+P: To change the size at the right moment, Biggy has to know which app is in front. On Android, the reliable way to learn that is an accessibility service. Biggy uses the service only for this optional feature. It does not collect or share what you see or type, and you can switch the service off at any time in Settings under Accessibility. Everything else in the app works without it.
 H: Tips and troubleshooting
 L: If the size does not change when you open an app, check that the accessibility service is still on. Some phones turn it off after an update or a restart.
-L: On phones with aggressive battery saving, allow Big Font to run in the background so the switch stays instant.
+L: On phones with aggressive battery saving, allow Biggy to run in the background so the switch stays instant.
 L: If one screen of an app looks broken, lower the size for that app only and keep the others as they are.
 L: To go back to a single size, turn the per-app feature off. Your general size stays in place.
 H: Frequently asked questions
 Q: Can Android set a font size per app without an extra app? :: No. The system font size applies to all apps. Only some apps have their own text setting.
-Q: Is the per-app text size free? :: Yes. It is part of Big Font, which is free to download and supported by ads.
+Q: Is the per-app text size free? :: Yes. It is part of Biggy, which is free to download and supported by ads.
 Q: Does it work on Samsung, Xiaomi, OPPO and other brands? :: Yes. It works on Android phones and tablets from the main brands, including foldables, with Android 7.0 or later.
-Q: Is it safe to enable the accessibility service? :: Big Font uses it only to detect the open app for this feature and does not collect or share screen content. You can turn it off whenever you like.
+Q: Is it safe to enable the accessibility service? :: Biggy uses it only to detect the open app for this feature and does not collect or share screen content. You can turn it off whenever you like.
 ''',
 '''
 T: Phone text too small? 9 ways to make an Android phone easier to read
 D: A complete guide to making an Android phone easier on the eyes: bigger and bolder text, larger buttons, better contrast, dark theme, zoom, read-aloud and a magnifier for printed small print.
-A: To make an Android phone easier to read, raise the font size first, then add bold text and high contrast, enlarge the display size if buttons are hard to tap, and use dark theme and comfortable brightness to reduce glare. If the largest built-in font is still too small, the free Big Font app raises it up to 1000% and adds a camera magnifier that reads printed text aloud.
+A: To make an Android phone easier to read, raise the font size first, then add bold text and high contrast, enlarge the display size if buttons are hard to tap, and use dark theme and comfortable brightness to reduce glare. If the largest built-in font is still too small, the free Biggy app raises it up to 1000% and adds a camera magnifier that reads printed text aloud.
 H: 1. Raise the font size
 P: This is the change that helps most. Open Settings, go to Display and move the Font size slider to the right. Text in messages, contacts, email and most apps grows at once. Android stops at 200% on version 14 and later and at about 130% on older versions.
 H: 2. Go beyond the built-in maximum
-P: If the last step of the slider is still not enough, install Big Font from Google Play. It sets the font size anywhere from 100% to 1000% in all apps, without root, and its 30-second eye test suggests a size that suits your eyes. Many older users and people with low vision find the built-in maximum too small, and this is the simplest way past it.
+P: If the last step of the slider is still not enough, install Biggy from Google Play. It sets the font size anywhere from 100% to 1000% in all apps, without root, and its 30-second eye test suggests a size that suits your eyes. Many older users and people with low vision find the built-in maximum too small, and this is the simplest way past it.
 H: 3. Turn on bold text and high contrast
 P: In the same Display or Accessibility menu, switch on Bold text and High contrast text. Letters become thicker and darker, which helps a lot with thin grey writing on a white background. These options take no extra space on the screen.
 H: 4. Enlarge the display size
@@ -119,21 +119,21 @@ P: Display size, or Screen zoom on Samsung phones, makes icons, buttons and the 
 H: 5. Reduce glare with dark theme and brightness
 P: A bright white screen is tiring, especially in the evening. Dark theme shows light text on a dark background, and many people with sensitive eyes find it calmer. Keep automatic brightness on so the screen adapts to the room, and try the night light or eye comfort mode after sunset.
 H: 6. Give each app its own size
-P: A size that is perfect in your chat app may be too large for a map or a banking app. With the per-app text size in Big Font you can read messages at 180% and keep other apps at 120%. The app switches automatically when you open each one.
+P: A size that is perfect in your chat app may be too large for a map or a banking app. With the per-app text size in Biggy you can read messages at 180% and keep other apps at 120%. The app switches automatically when you open each one.
 H: 7. Zoom in when you need a closer look
 P: Turn on Magnification in Settings under Accessibility. A shortcut or a triple tap zooms into any part of the screen, which is useful for a photo, a map or an app that ignores the font size. In the browser you can also pinch with two fingers or raise the text zoom in its settings.
 H: 8. Let the phone read to you
 P: When your eyes are tired, listening is easier than reading. Select to Speak, in the Accessibility menu, reads aloud whatever you tap on the screen. TalkBack goes further and describes everything, which is helpful for people who can hardly see the screen.
 H: 9. Use the camera as a magnifier for paper
-P: Small print is not only on the phone. The magnifier in Big Font uses the camera to enlarge medicine labels, bills and menus up to 8x, with a flashlight, a freeze button and high contrast, and it can read the printed text aloud.
+P: Small print is not only on the phone. The magnifier in Biggy uses the camera to enlarge medicine labels, bills and menus up to 8x, with a flashlight, a freeze button and high contrast, and it can read the printed text aloud.
 H: Quick setup in two minutes
-S: Raise the font size :: In Settings under Display, move the font size slider up, or use Big Font if you need more than the maximum.
+S: Raise the font size :: In Settings under Display, move the font size slider up, or use Biggy if you need more than the maximum.
 S: Switch on bold text :: In the same menu, turn on bold text and high contrast text.
 S: Choose dark theme :: Turn on dark theme and automatic brightness.
-S: Add a shortcut :: Put the Big Font widget or Quick Settings tile where you can reach it, so you can change the size with one tap.
+S: Add a shortcut :: Put the Biggy widget or Quick Settings tile where you can reach it, so you can change the size with one tap.
 H: Frequently asked questions
-Q: What is the fastest way to make text bigger on Android? :: Open Settings, go to Display and raise the font size. For more than the maximum, install Big Font and choose a size up to 1000%.
-Q: What font size is best for seniors? :: It depends on eyesight and screen size. Start with the eye test in Big Font and go one step bigger if reading still takes effort.
+Q: What is the fastest way to make text bigger on Android? :: Open Settings, go to Display and raise the font size. For more than the maximum, install Biggy and choose a size up to 1000%.
+Q: What font size is best for seniors? :: It depends on eyesight and screen size. Start with the eye test in Biggy and go one step bigger if reading still takes effort.
 Q: Does dark theme really help the eyes? :: It reduces glare in dim rooms, and many people find it more comfortable. In bright daylight, dark text on a light background can be easier to read, so use what feels best.
 Q: Do these settings work on every Android phone? :: Yes, although the menu names differ slightly between brands. Searching for font size in the Settings app takes you to the right place.
 ''')

@@ -3,7 +3,7 @@ gl('it',
 '''
 T: Dimensione del carattere e dimensione di visualizzazione su Android: qual è la differenza e quale conviene cambiare?
 D: Dimensione del carattere, dimensione di visualizzazione, testo in grassetto e ingrandimento rendono un telefono Android più facile da leggere, ma ognuno fa una cosa diversa. Questa guida spiega che cosa cambia ogni impostazione, quando usarla e come superare il limite integrato.
-A: La dimensione del carattere cambia solo il testo. La dimensione di visualizzazione ingrandisce tutto: testo, icone, pulsanti e immagini. L'ingrandimento avvicina per un momento una parte dello schermo. Se le parole sono difficili da leggere, aumenta prima la dimensione del carattere. Se anche i pulsanti sono difficili da toccare, aumenta pure la dimensione di visualizzazione. Se il carattere più grande è ancora troppo piccolo, l'app gratuita Big Font lo porta fino al 1000%.
+A: La dimensione del carattere cambia solo il testo. La dimensione di visualizzazione ingrandisce tutto: testo, icone, pulsanti e immagini. L'ingrandimento avvicina per un momento una parte dello schermo. Se le parole sono difficili da leggere, aumenta prima la dimensione del carattere. Se anche i pulsanti sono difficili da toccare, aumenta pure la dimensione di visualizzazione. Se il carattere più grande è ancora troppo piccolo, l'app gratuita Biggy lo porta fino al 1000%.
 H: Che cosa cambia la dimensione del carattere
 P: La dimensione del carattere è l'impostazione di cui ha bisogno la maggior parte delle persone. Ingrandisce le lettere nei messaggi, nei contatti, nelle email, nelle impostazioni e in tutte le app che rispettano l'impostazione di sistema, mentre icone e immagini restano uguali. Poiché cresce solo il testo, la disposizione delle app rimane la stessa, soltanto più comoda da leggere.
 P: La trovi in Impostazioni, sotto Schermo, di solito con il nome Dimensione carattere oppure Dimensione e stile carattere. Il cursore si ferma a un massimo stabilito da Android: 200% su Android 14 e versioni successive, e circa 130% sulle versioni precedenti. Alcuni produttori aggiungono uno o due livelli, ma per molte persone ipovedenti il tetto resta basso.
@@ -20,10 +20,10 @@ L: Il testo è troppo piccolo ma i pulsanti vanno bene: aumenta la dimensione de
 L: Testo e pulsanti sono troppo piccoli: aumenta la dimensione del carattere e la dimensione di visualizzazione.
 L: Le lettere sembrano sottili o sbiadite: attiva il testo in grassetto e il testo ad alto contrasto.
 L: Ti serve solo vedere un piccolo dettaglio: usa l'ingrandimento.
-L: La dimensione massima del carattere non basta: usa Big Font per superare il limite.
+L: La dimensione massima del carattere non basta: usa Biggy per superare il limite.
 H: Come superare la dimensione massima del carattere
-P: Big Font è un'app Android gratuita che imposta la dimensione del carattere di sistema su qualsiasi valore tra 100% e 1000%. Funziona in tutte le app, non richiede root e mostra un'anteprima prima di applicare. Include anche un test della vista di 30 secondi che suggerisce una dimensione comoda.
-S: Installa Big Font :: Scaricala gratis da Google Play e aprila.
+P: Biggy è un'app Android gratuita che imposta la dimensione del carattere di sistema su qualsiasi valore tra 100% e 1000%. Funziona in tutte le app, non richiede root e mostra un'anteprima prima di applicare. Include anche un test della vista di 30 secondi che suggerisce una dimensione comoda.
+S: Installa Biggy :: Scaricala gratis da Google Play e aprila.
 S: Consenti la modifica delle impostazioni di sistema :: Android lo chiede una sola volta. Attiva l'interruttore e torna all'app.
 S: Scegli una dimensione :: Fai il test della vista, scegli un livello dall'elenco oppure scrivi la tua percentuale, e guarda l'anteprima.
 S: Tocca Applica :: La nuova dimensione compare subito in tutte le app che rispettano la dimensione del carattere di sistema.
@@ -32,21 +32,21 @@ H: Domande frequenti
 Q: La dimensione del carattere è la stessa cosa della dimensione di visualizzazione? :: No. La dimensione del carattere ridimensiona solo il testo. La dimensione di visualizzazione ridimensiona tutta l'interfaccia, comprese icone e pulsanti.
 Q: Perché alcune app ignorano la mia dimensione del carattere? :: Alcune app, soprattutto giochi e app con un design proprio, usano dimensioni di testo fisse e non seguono l'impostazione di sistema. La dimensione di visualizzazione o l'ingrandimento funzionano comunque anche lì.
 Q: Un carattere più grande rallenta il telefono o consuma più batteria? :: No. La dimensione del carattere è solo un'impostazione di visualizzazione. Non influisce sulla velocità né sulla durata della batteria.
-Q: Posso annullare la modifica? :: Sì. Riporta indietro il cursore in Impostazioni, oppure tocca ripristina in Big Font per tornare subito al 100%.
+Q: Posso annullare la modifica? :: Sì. Riporta indietro il cursore in Impostazioni, oppure tocca ripristina in Biggy per tornare subito al 100%.
 ''',
 '''
 T: Come impostare una dimensione del carattere diversa per ogni app su Android
-D: Android ha una sola dimensione del carattere per tutto il telefono. Questa guida mostra come dare a ogni app la propria dimensione, per esempio testo grande nella messaggistica e testo normale nelle mappe, con l'app gratuita Big Font.
-A: Android da solo non può impostare la dimensione del carattere per singola app: l'impostazione di sistema vale per tutto il telefono. Per usare dimensioni diverse, installa l'app gratuita Big Font, attiva la funzione della dimensione per app e scegli una percentuale per ogni app che vuoi. Da quel momento Big Font cambia dimensione automaticamente ogni volta che apri una di quelle app.
+D: Android ha una sola dimensione del carattere per tutto il telefono. Questa guida mostra come dare a ogni app la propria dimensione, per esempio testo grande nella messaggistica e testo normale nelle mappe, con l'app gratuita Biggy.
+A: Android da solo non può impostare la dimensione del carattere per singola app: l'impostazione di sistema vale per tutto il telefono. Per usare dimensioni diverse, installa l'app gratuita Biggy, attiva la funzione della dimensione per app e scegli una percentuale per ogni app che vuoi. Da quel momento Biggy cambia dimensione automaticamente ogni volta che apri una di quelle app.
 H: Perché una sola dimensione non va bene per tutte le app
 P: Le app sono progettate in modi molto diversi. Un'app di messaggistica è quasi tutta testo, quindi un carattere grande rende comoda la lettura. Un'app bancaria, di mappe o di acquisti concentra molti numeri e pulsanti in un'unica schermata, e lo stesso carattere grande può spingere il testo oltre il bordo o nascondere i pulsanti.
 P: Per questo chi ha bisogno di testo grande finisce spesso con un compromesso: un carattere troppo piccolo per leggere i messaggi, perché uno più grande rovina una o due app. Una dimensione propria per ogni app elimina questo compromesso.
 H: Che cosa offre Android da solo
 P: In Impostazioni puoi cambiare la dimensione del carattere e la dimensione di visualizzazione, ma entrambe valgono ovunque. Le versioni recenti di Android permettono di scegliere una lingua per singola app, ma non esiste un'opzione equivalente per la dimensione del testo. Alcune app hanno una propria impostazione, come la dimensione del carattere in WhatsApp o lo zoom del testo in Chrome, ma ognuna funziona solo dentro quell'app e va regolata una per una.
-H: Come impostare una dimensione per app con Big Font
-S: Installa Big Font :: Scaricala gratis da Google Play. Funziona su Android 7.0 e versioni successive e non richiede root.
+H: Come impostare una dimensione per app con Biggy
+S: Installa Biggy :: Scaricala gratis da Google Play. Funziona su Android 7.0 e versioni successive e non richiede root.
 S: Scegli la dimensione generale :: Seleziona la dimensione del carattere che vuoi per tutto il telefono e tocca Applica. Consenti all'app di modificare le impostazioni di sistema quando Android lo chiede.
-S: Attiva la dimensione per app :: Apri la funzione per app e abilita il servizio di accessibilità di Big Font quando richiesto. L'app lo usa soltanto per sapere quale app è aperta.
+S: Attiva la dimensione per app :: Apri la funzione per app e abilita il servizio di accessibilità di Biggy quando richiesto. L'app lo usa soltanto per sapere quale app è aperta.
 S: Scegli un'app e una dimensione :: Seleziona un'app dall'elenco e imposta la sua percentuale. Ripeti per ogni app che richiede una dimensione diversa.
 S: Usa il telefono normalmente :: Quando apri una di quelle app, il testo passa alla sua dimensione. Quando esci, torna la tua dimensione generale.
 H: Dimensioni che funzionano bene nella pratica
@@ -55,27 +55,27 @@ L: App di chat e messaggistica: una dimensione grande, per esempio dal 160% al 2
 L: App di email e di lettura: una dimensione medio-grande, per esempio dal 140% al 160%.
 L: Browser: una dimensione media, per esempio dal 120% al 140%, perché le pagine web hanno anche un proprio zoom.
 L: App bancarie, di mappe e di acquisti: una dimensione più piccola, per esempio dal 100% al 120%, così tabelle e pulsanti continuano a entrare nello schermo.
-H: Perché Big Font ha bisogno del servizio di accessibilità
-P: Per cambiare dimensione al momento giusto, Big Font deve sapere quale app è in primo piano. Su Android il modo affidabile per saperlo è un servizio di accessibilità. Big Font usa il servizio soltanto per questa funzione facoltativa. Non raccoglie né condivide ciò che vedi o scrivi, e puoi disattivare il servizio quando vuoi in Impostazioni, sotto Accessibilità. Tutte le altre funzioni dell'app funzionano senza di esso.
+H: Perché Biggy ha bisogno del servizio di accessibilità
+P: Per cambiare dimensione al momento giusto, Biggy deve sapere quale app è in primo piano. Su Android il modo affidabile per saperlo è un servizio di accessibilità. Biggy usa il servizio soltanto per questa funzione facoltativa. Non raccoglie né condivide ciò che vedi o scrivi, e puoi disattivare il servizio quando vuoi in Impostazioni, sotto Accessibilità. Tutte le altre funzioni dell'app funzionano senza di esso.
 H: Consigli e risoluzione dei problemi
 L: Se la dimensione non cambia quando apri un'app, controlla che il servizio di accessibilità sia ancora attivo. Alcuni telefoni lo disattivano dopo un aggiornamento o un riavvio.
-L: Sui telefoni con un risparmio energetico aggressivo, consenti a Big Font di funzionare in background perché il cambio resti immediato.
+L: Sui telefoni con un risparmio energetico aggressivo, consenti a Biggy di funzionare in background perché il cambio resti immediato.
 L: Se una schermata di un'app appare scomposta, riduci la dimensione solo per quell'app e lascia le altre come sono.
 L: Per tornare a un'unica dimensione, disattiva la funzione per app. La tua dimensione generale viene mantenuta.
 H: Domande frequenti
 Q: Android può impostare la dimensione del carattere per app senza un'app aggiuntiva? :: No. La dimensione del carattere di sistema vale per tutte le app. Solo alcune hanno una propria impostazione del testo.
-Q: La funzione della dimensione per app è gratuita? :: Sì. Fa parte di Big Font, che si scarica gratis e mostra annunci.
+Q: La funzione della dimensione per app è gratuita? :: Sì. Fa parte di Biggy, che si scarica gratis e mostra annunci.
 Q: Funziona su Samsung, Xiaomi, OPPO e altre marche? :: Sì. Funziona su telefoni e tablet Android delle principali marche, compresi i pieghevoli, con Android 7.0 o versioni successive.
-Q: È sicuro attivare il servizio di accessibilità? :: Big Font usa il servizio solo per rilevare l'app aperta per questa funzione e non raccoglie né condivide il contenuto dello schermo. Puoi disattivarlo quando vuoi.
+Q: È sicuro attivare il servizio di accessibilità? :: Biggy usa il servizio solo per rilevare l'app aperta per questa funzione e non raccoglie né condivide il contenuto dello schermo. Puoi disattivarlo quando vuoi.
 ''',
 '''
 T: Testo del telefono troppo piccolo? 9 modi per rendere un telefono Android più facile da leggere
 D: Una guida completa per rendere un telefono Android più riposante per gli occhi: testo più grande e più marcato, pulsanti più grandi, contrasto migliore, tema scuro, zoom, lettura ad alta voce e una lente per i caratteri piccoli stampati.
-A: Per rendere un telefono Android più facile da leggere, aumenta prima la dimensione del carattere, poi attiva il testo in grassetto e il contrasto elevato, aumenta la dimensione di visualizzazione se i pulsanti sono difficili da toccare e usa il tema scuro con una luminosità comoda per ridurre l'abbagliamento. Se il carattere integrato più grande è ancora troppo piccolo, l'app gratuita Big Font lo porta fino al 1000% e aggiunge una lente con fotocamera che legge ad alta voce il testo stampato.
+A: Per rendere un telefono Android più facile da leggere, aumenta prima la dimensione del carattere, poi attiva il testo in grassetto e il contrasto elevato, aumenta la dimensione di visualizzazione se i pulsanti sono difficili da toccare e usa il tema scuro con una luminosità comoda per ridurre l'abbagliamento. Se il carattere integrato più grande è ancora troppo piccolo, l'app gratuita Biggy lo porta fino al 1000% e aggiunge una lente con fotocamera che legge ad alta voce il testo stampato.
 H: 1. Aumenta la dimensione del carattere
 P: È la modifica che aiuta di più. Apri Impostazioni, vai su Schermo e sposta il cursore Dimensione carattere verso destra. Il testo nei messaggi, nei contatti, nelle email e nella maggior parte delle app cresce subito. Android si ferma al 200% sulla versione 14 e successive, e a circa il 130% sulle versioni precedenti.
 H: 2. Supera il massimo integrato
-P: Se l'ultimo livello del cursore non basta, installa Big Font da Google Play. Imposta la dimensione del carattere su qualsiasi valore dal 100% al 1000% in tutte le app, senza root, e il suo test della vista di 30 secondi suggerisce una dimensione adatta ai tuoi occhi. Molti anziani e ipovedenti trovano troppo piccolo il massimo integrato, e questo è il modo più semplice per superarlo.
+P: Se l'ultimo livello del cursore non basta, installa Biggy da Google Play. Imposta la dimensione del carattere su qualsiasi valore dal 100% al 1000% in tutte le app, senza root, e il suo test della vista di 30 secondi suggerisce una dimensione adatta ai tuoi occhi. Molti anziani e ipovedenti trovano troppo piccolo il massimo integrato, e questo è il modo più semplice per superarlo.
 H: 3. Attiva il testo in grassetto e il contrasto elevato
 P: Nello stesso menu Schermo o Accessibilità, attiva Testo in grassetto e Testo ad alto contrasto. Le lettere diventano più spesse e più scure, il che aiuta molto con il testo sottile e grigio su sfondo bianco. Queste opzioni non occupano altro spazio sullo schermo.
 H: 4. Aumenta la dimensione di visualizzazione
@@ -83,21 +83,21 @@ P: La dimensione di visualizzazione, o Zoom schermo su Samsung, ingrandisce icon
 H: 5. Riduci l'abbagliamento con il tema scuro e la luminosità
 P: Uno schermo bianco e luminoso affatica gli occhi, soprattutto di sera. Il tema scuro mostra testo chiaro su sfondo scuro, e molte persone con occhi sensibili lo trovano più delicato. Tieni attiva la luminosità adattiva perché lo schermo si regoli sulla luce della stanza, e prova la modalità luce notturna o comfort visivo dopo il tramonto.
 H: 6. Dai a ogni app la propria dimensione
-P: Una dimensione perfetta nell'app dei messaggi può essere troppo grande per le mappe o per la banca. Con la funzione della dimensione per app di Big Font puoi leggere i messaggi al 180% e tenere tutto il resto al 120%. L'app cambia da sola quando apri ciascuna di esse.
+P: Una dimensione perfetta nell'app dei messaggi può essere troppo grande per le mappe o per la banca. Con la funzione della dimensione per app di Biggy puoi leggere i messaggi al 180% e tenere tutto il resto al 120%. L'app cambia da sola quando apri ciascuna di esse.
 H: 7. Ingrandisci quando ti serve guardare da vicino
 P: Attiva Ingrandimento in Impostazioni, sotto Accessibilità. Una scorciatoia o tre tocchi ingrandiscono qualsiasi parte dello schermo, cosa comoda per foto, mappe o app che ignorano la dimensione del carattere. In un browser puoi anche pizzicare per ingrandire o aumentare lo zoom del testo nelle sue impostazioni.
 H: 8. Lascia che il telefono legga per te
 P: Quando gli occhi sono stanchi, ascoltare è più facile che leggere. Seleziona per ascoltare, in Accessibilità, legge ad alta voce tutto ciò che tocchi sullo schermo. TalkBack va oltre e descrive ogni cosa, il che aiuta chi vede a malapena lo schermo.
 H: 9. Usa la fotocamera come lente per la carta
-P: I caratteri piccoli non sono solo sul telefono. La lente di Big Font usa la fotocamera per ingrandire fino a 8 volte etichette dei farmaci, bollette e menu, con torcia, pulsante di fermo immagine e contrasto elevato, e può leggere ad alta voce il testo stampato.
+P: I caratteri piccoli non sono solo sul telefono. La lente di Biggy usa la fotocamera per ingrandire fino a 8 volte etichette dei farmaci, bollette e menu, con torcia, pulsante di fermo immagine e contrasto elevato, e può leggere ad alta voce il testo stampato.
 H: Configurazione rapida in due minuti
-S: Aumenta la dimensione del carattere :: In Impostazioni, sotto Schermo, alza il cursore della dimensione del carattere, oppure usa Big Font se ti serve più del massimo.
+S: Aumenta la dimensione del carattere :: In Impostazioni, sotto Schermo, alza il cursore della dimensione del carattere, oppure usa Biggy se ti serve più del massimo.
 S: Attiva il testo in grassetto :: Nello stesso menu, attiva il testo in grassetto e il testo ad alto contrasto.
 S: Scegli il tema scuro :: Attiva il tema scuro e la luminosità adattiva.
-S: Aggiungi una scorciatoia :: Metti il widget o il riquadro delle Impostazioni rapide di Big Font a portata di mano, per cambiare dimensione con un tocco.
+S: Aggiungi una scorciatoia :: Metti il widget o il riquadro delle Impostazioni rapide di Biggy a portata di mano, per cambiare dimensione con un tocco.
 H: Domande frequenti
-Q: Qual è il modo più veloce per ingrandire il testo su Android? :: Apri Impostazioni, vai su Schermo e aumenta la dimensione del carattere. Per superare il massimo, installa Big Font e scegli una dimensione fino al 1000%.
-Q: Quale dimensione del carattere è migliore per gli anziani? :: Dipende dalla vista e dalla grandezza dello schermo. Inizia con il test della vista in Big Font e sali di un livello se leggere richiede ancora sforzo.
+Q: Qual è il modo più veloce per ingrandire il testo su Android? :: Apri Impostazioni, vai su Schermo e aumenta la dimensione del carattere. Per superare il massimo, installa Biggy e scegli una dimensione fino al 1000%.
+Q: Quale dimensione del carattere è migliore per gli anziani? :: Dipende dalla vista e dalla grandezza dello schermo. Inizia con il test della vista in Biggy e sali di un livello se leggere richiede ancora sforzo.
 Q: Il tema scuro fa davvero meglio agli occhi? :: Riduce l'abbagliamento negli ambienti poco illuminati, e molte persone lo trovano più comodo. Alla luce del giorno il testo scuro su sfondo chiaro può essere più leggibile, quindi usa quello che trovi più comodo.
 Q: Queste impostazioni funzionano su tutti i telefoni Android? :: Sì, anche se i nomi dei menu cambiano un po' da una marca all'altra. Cercare dimensione carattere nell'app Impostazioni ti porta nel posto giusto.
 ''')

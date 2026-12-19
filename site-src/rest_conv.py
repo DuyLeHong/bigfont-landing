@@ -24,9 +24,9 @@ M = {
 'eu':('eu-ES','eu','eu_ES','Letra handia - Handitu',1),'be':('be','be','be_BY','Вялікі шрыфт - Павялічыць',1),'bg':('bg','bg','bg_BG','Голям шрифт – Увеличи текст',1),
 'ca':('ca','ca','ca_ES','Lletra gran - Augmenta',1),'zh-CN':('zh-CN','zh-CN','zh_CN','大字体 - 放大字体大小',1),'hr':('hr','hr','hr_HR','Veliki font - Povećaj',1),
 'cs':('cs-CZ','cs','cs_CZ','Velké písmo - Zvětšit',1),'da':('da-DK','da','da_DK','Stor skrift - Forstør',1),'nl':('nl-NL','nl','nl_NL','Groot lettertype - Vergroot',1),
-'et':('et','et','et_EE','Suur font - Suurenda',1),'fil':('fil','fil','fil_PH','Big Font – Palakihin Teksto',1),'fi':('fi-FI','fi','fi_FI','Suuri fontti - Suurenna',1),
+'et':('et','et','et_EE','Suur font - Suurenda',1),'fil':('fil','fil','fil_PH','Biggy – Palakihin Teksto',1),'fi':('fi-FI','fi','fi_FI','Suuri fontti - Suurenna',1),
 'fr':('fr-FR','fr','fr_FR','Grande police - Agrandir',1),'de':('de-DE','de','de_DE','Große Schrift- Text vergrößern',1),'el':('el-GR','el','el_GR','Μεγάλη γραμματοσειρά',1),
-'hu':('hu-HU','hu','hu_HU','Nagy betű - Nagyítás',1),'lv':('lv','lv','lv_LV','Liels fonts - Palielināt',1),'lt':('lt','lt','lt_LT','Didelis šriftas Big Font',1),
+'hu':('hu-HU','hu','hu_HU','Nagy betű - Nagyítás',1),'lv':('lv','lv','lv_LV','Liels fonts - Palielināt',1),'lt':('lt','lt','lt_LT','Didelis šriftas Biggy',1),
 'mk':('mk-MK','mk','mk_MK','Голем фонт - Зголеми',1),'no':('no-NO','no','nb_NO','Stor skrift - Forstørr',1),'fa':('fa','fa','fa_IR','فونت بزرگ - بزرگنمایی',1),
 'pl':('pl-PL','pl','pl_PL','Duża czcionka - Powiększ',1),'pt-PT':('pt-PT','pt-PT','pt_PT','Letra grande - Aumentar',1),'ro':('ro','ro','ro_RO','Font mare - Mărește',1),
 'sk':('sk','sk','sk_SK','Veľké písmo - Zväčšiť',1),'sl':('sl','sl','sl_SI','Velika pisava – Večji tekst',1),'sw':('sw','sw','sw_KE','Herufi kubwa - Panua',1),
@@ -62,7 +62,7 @@ for k, v in R.items():
     else: shots_alts = [t for _, t, _ in feats]
     c = dict(path=k.lower()+'/', hl=HL.get(k, k), html_lang=hlang, dir=v['dir'], og=og, lname=v['lname'], app=app,
              title=f'{app} | {h1}', desc=short if len(short) > 60 else f'{short}. {lead}'[:155],
-             kw=f'{app}, Big Font, {h1}', h1=h1, lead=lead, cta=ui[0], free=ui[1], rating='',
+             kw=f'{app}, Biggy, Big Font, {h1}', h1=h1, lead=lead, cta=ui[0], free=ui[1], rating='',
              feat_h=ui[2], feats=feats, shots_h=ui[3], shot_alts=shots_alts, how_h=ui[4],
              how=[(how[0], how[1]), (how[2], how[3]), (how[4], how[5])], who_h=None, who=[],
              faq_h=ui[5], faq=[(faq[6], faq[7])], final_h=ui[6], final_p=ui[7], lang_label='🌐',
@@ -71,6 +71,6 @@ for k, v in R.items():
     NEWA[k] = dict(about_h=ui[8], about=v['about'], labels=lab, free_word=ui[10], upd=ui[11],
                    faq_extra=[(faq[0], faq[1]), (faq[2], faq[3]), (faq[4], faq[5])])
 # zh-HK: Traditional Chinese content from zh-TW with the HK store title
-hk = copy.deepcopy(C['zh-TW']); hk.update(path='zh-hk/', hl='zh-HK', html_lang='zh-HK', og='zh_HK', app='Big Font – 放大字體')
+hk = copy.deepcopy(C['zh-TW']); hk.update(path='zh-hk/', hl='zh-HK', html_lang='zh-HK', og='zh_HK', app='Biggy – 放大字體')
 hk['title'] = hk['title'].replace(C['zh-TW']['app'], hk['app'])
 NEW['zh-HK'] = hk; NEWA['zh-HK'] = copy.deepcopy(A['zh-TW'])
