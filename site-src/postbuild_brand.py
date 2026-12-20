@@ -49,7 +49,7 @@ def shot(OUT, name, cap, cls='gfig ph'):
 
 def run(BASE, OUT):
     BASE = BASE.rstrip('/') + '/'
-    today = datetime.date.today().isoformat()
+    today = __import__('os').environ.get('BUILD_DATE') or datetime.date.today().isoformat()
     n_css = carousel(OUT)
     T = open(f'{OUT}/{TPL}index.html', encoding='utf-8').read()
     head_static = cut(T, '<link rel="icon"', '<script type="application/ld+json">')

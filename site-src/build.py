@@ -42,7 +42,7 @@ def vld(name,desc,lang):
     return {"@context":"https://schema.org","@type":"VideoObject","name":name,"description":desc,"thumbnailUrl":[f"https://i.ytimg.com/vi/{VID}/maxresdefault.jpg",f"https://i.ytimg.com/vi/{VID}/hqdefault.jpg"],"uploadDate":VID_DATE,"duration":VID_DUR,"inLanguage":"en","embedUrl":f"https://www.youtube.com/embed/{VID}","contentUrl":f"https://www.youtube.com/watch?v={VID}"}
 import re
 import datetime
-TODAY = datetime.date.today().isoformat()
+TODAY = os.environ.get('BUILD_DATE') or datetime.date.today().isoformat()
 RX = re.compile(r'4\s*[.,٫]\s*4|৪\.৪|४\.४|۴٫۴|٤[.,٫]٤|３\.６|\b3[.,\u00a0\u202f ]?6\d\d')
 def unrate(k, s):
     m = RX.search(s)
@@ -522,7 +522,7 @@ print('built', BASE)
 import postbuild_brand; postbuild_brand.run(BASE, OUT)
 
 # text size test tool page (/text-size-test/) in every language; see postbuild_text_size_test.py
-import subprocess; subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'postbuild_text_size_test.py'), OUT, OUT], check=True)
+import subprocess; subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'postbuild_text_size_test.py'), OUT, OUT, TODAY], check=True)
 
 # "More apps" carousel (id="more-apps") on every page, same as capturescreenrecorder.com; see other_apps/other_apps.py
 subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'other_apps', 'other_apps.py'), OUT, 'bigfont'], check=True)
