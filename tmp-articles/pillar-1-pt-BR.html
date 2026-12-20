@@ -1,0 +1,151 @@
+<p><em>Pelo desenvolvedor do Biggy: Big Font &amp; Magnifier · Atualizado em dezembro de 2026</em></p>
+<p><img alt="A mesma conversa no maior tamanho do Android (esquerda) e em um tamanho personalizado maior (direita)" src="https://bigfont.app/img/guide/en/hero.webp" / style="max-width:100%;height:auto"></p>
+<p>Você já colocou o tamanho da fonte do celular no máximo e a letra continua pequena demais? Isso é muito comum. O maior tamanho que o Android oferece foi pensado como um limite razoável para a maioria das pessoas, não para quem tem baixa visão, catarata, vista cansada depois dos 40 ou simplesmente os olhos cansados no fim do dia. Neste guia você vai entender de onde vem esse limite, quais ajustes do próprio Android usar primeiro e como ir além do máximo com segurança, sem root.</p>
+<h2>Por que a maior fonte do Android ainda é pequena para algumas pessoas</h2>
+<p>O Android guarda o tamanho do texto em um único número chamado <em>escala da fonte</em>. O valor 1,0 é o tamanho padrão, e o controle deslizante das Configurações só aumenta ou diminui esse número. Em muitos celulares ele para em cerca de 1,3 (130%). Aparelhos com Android 14 ou mais novo geralmente chegam a 2,0 (200%), e alguns fabricantes acrescentam um ou dois níveis extras.</p>
+<p>Para muita gente isso basta. Para outras pessoas, não, por três motivos:</p>
+<ol>
+<li><strong>O limite é definido pelo fabricante, não pelos seus olhos.</strong> Quem lê sem óculos ou tem degeneração macular pode precisar de letras três ou quatro vezes maiores que o padrão.</li>
+<li><strong>Os apps reduzem de novo as letras grandes.</strong> Desde o Android 14, escalas muito altas são aplicadas de forma não linear: títulos crescem menos que o texto comum para o layout não quebrar. Isso ajuda os designers, mas o tamanho extra que você pediu nem sempre é o que você vê.</li>
+<li><strong>Um tamanho não serve para todos os apps.</strong> Um app de mensagens fica ótimo com letra enorme. O navegador ou o e-mail no mesmo tamanho podem mostrar só três palavras por linha.</li>
+</ol>
+<h2>Passo 1: use primeiro tudo o que o Android já oferece</h2>
+<p>Antes de instalar qualquer coisa, ajuste o que já vem no celular. Os nomes dos menus mudam um pouco entre marcas, mas todo Android tem estas opções.</p>
+<p><img alt="Configurações de Tela em um Samsung, com Tamanho e estilo da fonte em destaque" src="https://bigfont.app/img/guide/en/samsung-1.webp" / style="max-width:100%;height:auto"></p>
+<table border="1" cellpadding="6" style="border-collapse:collapse">
+<thead>
+<tr>
+<th>Ajuste</th>
+<th>O que faz</th>
+<th>Onde fica</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tamanho da fonte</td>
+<td>Aumenta o texto nos apps que respeitam a configuração (a maioria)</td>
+<td>Configurações &gt; Tela &gt; Tamanho da fonte (Samsung: Tela &gt; Tamanho e estilo da fonte)</td>
+</tr>
+<tr>
+<td>Tamanho da exibição / Zoom da tela</td>
+<td>Aumenta tudo: ícones, botões e texto</td>
+<td>Configurações &gt; Tela &gt; Tamanho da exibição (Samsung: Zoom da tela)</td>
+</tr>
+<tr>
+<td>Texto em negrito</td>
+<td>Letras mais grossas, mais fáceis de ler com pouco contraste</td>
+<td>Configurações &gt; Acessibilidade</td>
+</tr>
+<tr>
+<td>Texto em alto contraste</td>
+<td>Coloca um contorno em volta das letras</td>
+<td>Configurações &gt; Acessibilidade</td>
+</tr>
+<tr>
+<td>Ampliação</td>
+<td>Três toques ou um atalho ampliam qualquer parte da tela</td>
+<td>Configurações &gt; Acessibilidade &gt; Ampliação</td>
+</tr>
+<tr>
+<td>Tema escuro</td>
+<td>Reduz o brilho; para alguns ajuda, para outros atrapalha</td>
+<td>Configurações &gt; Tela &gt; Tema escuro</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Tamanho da fonte x tamanho da exibição.</strong> Os dois costumam ser confundidos. O tamanho da fonte muda só o texto. O tamanho da exibição muda a interface inteira, então botões e ícones também crescem e cabe menos coisa na tela. Um bom começo para a maioria das pessoas é a exibição um nível acima do padrão e a fonte no máximo. Para entender a diferença em detalhes, veja <a href="https://bigfont.app/pt-br/guides/font-size-vs-display-size-android/">tamanho da fonte x tamanho da exibição no Android</a>.</p>
+<p><strong>Ampliação não é o mesmo que letra maior.</strong> A lupa da acessibilidade amplia um pedaço da tela, como uma lente. É ótima para ver um detalhe rápido, mas cansa para ler uma conversa inteira, porque é preciso arrastar para os lados.</p>
+<h2>Passo 2: vá além do máximo com segurança</h2>
+<p>O valor da escala da fonte pode ser bem maior do que o controle permite. O Android não mostra uma opção maior, mas aceita um número maior quando um app com a permissão certa o grava. É assim que funcionam os apps de tamanho de letra, e é a mesma configuração que o controle deslizante altera, então tudo é reversível.</p>
+<p>Há duas formas de fazer isso.</p>
+<h3>Opção A: com um computador (grátis, técnica)</h3>
+<p>Se você conhece as ferramentas de desenvolvedor, ative a depuração USB e rode:</p>
+<pre><code>adb shell settings put system font_scale 2.5
+</code></pre>
+<p>Troque 2.5 pelo tamanho que quiser. Para voltar ao normal, rode o mesmo comando com 1.0. A desvantagem é precisar do computador sempre que quiser mudar, e um valor exagerado pode deixar o app Configurações difícil de usar, o que é complicado de corrigir sem o computador.</p>
+<h3>Opção B: com um app (sem computador)</h3>
+<p>Um app de tamanho de letra pede ao Android a permissão <em>Modificar as configurações do sistema</em>, que é um único botão, e depois ajusta a escala da fonte para você com um controle normal. O <a href="https://bigfont.app/pt-br/">Biggy: Big Font &amp; Magnifier</a> é um desses apps (eu sou o desenvolvedor). Ele permite escolher um tamanho muito acima do máximo do Android, ver uma prévia antes de aplicar e voltar com um toque.</p>
+<p><img alt="Escolhendo um tamanho de letra personalizado no Biggy" src="https://bigfont.app/img/guide/en/1.webp" / style="max-width:100%;height:auto"></p>
+<p>Qualquer que seja a ferramenta, siga três regras de segurança:</p>
+<ol>
+<li><strong>Aumente aos poucos.</strong> Vá de 130% para 160%, depois 200%, e use cada nível por um dia.</li>
+<li><strong>Confira os apps que você mais usa.</strong> Abra o app de mensagens, o telefone, o app do banco e o navegador. Se algum botão sumir da tela, volte um nível.</li>
+<li><strong>Saiba como desfazer.</strong> Tenha à mão o botão de restaurar do app ou o comando adb. Um bom app também volta sozinho ao último tamanho que funcionava se algo der errado.</li>
+</ol>
+<p>Para um passo a passo completo com imagens de cada marca, leia <a href="https://bigfont.app/pt-br/guides/bigger-text-than-android-maximum/">como deixar a letra maior que o máximo do Android</a>.</p>
+<h2>Passo 3: use um tamanho de letra diferente para cada app</h2>
+<p>A reclamação mais comum depois de deixar a letra muito grande é que alguns apps ficam estranhos. O WhatsApp fica ótimo em 200%, mas o navegador mostra poucas palavras por linha e o app do banco corta os botões.</p>
+<p>O Android não tem tamanho de fonte por app. Existem duas saídas:</p>
+<ul>
+<li><strong>Ajustes dentro do app.</strong> Chrome (Configurações &gt; Acessibilidade &gt; Dimensionamento de texto), WhatsApp (Configurações &gt; Conversas &gt; Tamanho da fonte), Gmail e muitos leitores de e-book têm zoom próprio. Use-os para ajustar um app específico.</li>
+<li><strong>Troca automática.</strong> Um app com permissão do Serviço de Acessibilidade consegue saber qual app está aberto e mudar a escala da fonte quando você troca. No Biggy isso é o <em>tamanho por app</em>, opcional: por exemplo Mensagens em 300%, WhatsApp em 200% e o navegador em 120%.</li>
+</ul>
+<p><img alt="Tamanhos por app: Mensagens 300%, WhatsApp 200%, E-mail 160%, Navegador 120%" src="https://bigfont.app/img/guide/en/3.webp" / style="max-width:100%;height:auto"></p>
+<p>Sobre a permissão de Acessibilidade: ela é poderosa, então só conceda a apps em que você confia e confira a seção de privacidade na Play Store. Um app de tamanho de letra precisa dela só para saber <em>qual</em> app está na frente, nunca para ler o que você vê ou digita. Mais detalhes em <a href="https://bigfont.app/pt-br/guides/different-font-size-for-each-app-android/">um tamanho de fonte diferente para cada app</a>.</p>
+<h2>Passo 4: quando o problema é o papel, use a câmera</h2>
+<p>Letra maior na tela não ajuda com bula de remédio, cardápio ou conta de luz. Para isso, a câmera do celular pode virar uma lupa:</p>
+<ul>
+<li><strong>Já vem no celular:</strong> muitos Samsung e Pixel têm um app <em>Lupa</em> ou um atalho de zoom da câmera nas configurações de Acessibilidade. O Google Lens também lê textos em voz alta.</li>
+<li><strong>Apps de lupa</strong> acrescentam congelar imagem, lanterna, filtros de alto contraste e leitura em voz alta. O Biggy inclui uma lupa que lê o texto impresso em voz alta.</li>
+</ul>
+<h2>Comparação: cinco formas de deixar o Android mais fácil de ler</h2>
+<table border="1" cellpadding="6" style="border-collapse:collapse">
+<thead>
+<tr>
+<th>Método</th>
+<th>Faixa de tamanho</th>
+<th>Funciona em todos os apps</th>
+<th>Precisa de computador</th>
+<th>Fácil de desfazer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tamanho da fonte do Android</td>
+<td>Até 130–200%</td>
+<td>A maioria</td>
+<td>Não</td>
+<td>Sim</td>
+</tr>
+<tr>
+<td>Tamanho da exibição / zoom da tela</td>
+<td>Poucos níveis</td>
+<td>Sim</td>
+<td>Não</td>
+<td>Sim</td>
+</tr>
+<tr>
+<td>Gesto de ampliação</td>
+<td>Muito alto, parte da tela</td>
+<td>Sim</td>
+<td>Não</td>
+<td>Sim</td>
+</tr>
+<tr>
+<td>adb font_scale</td>
+<td>Qualquer valor</td>
+<td>A maioria</td>
+<td>Sim</td>
+<td>Só com o computador</td>
+</tr>
+<tr>
+<td>App de tamanho de letra (ex.: Biggy)</td>
+<td>Muito acima do máximo, por app</td>
+<td>A maioria</td>
+<td>Não</td>
+<td>Sim, com um toque</td>
+</tr>
+</tbody>
+</table>
+<h2>Perguntas frequentes</h2>
+<p><strong>Aumentar a letra estraga o celular ou anula a garantia?</strong>
+Não. A escala da fonte é uma configuração normal do sistema, a mesma que o controle das Configurações altera. Nada é instalado no sistema e não precisa de root.</p>
+<p><strong>Por que alguns apps não aumentam?</strong>
+Alguns apps, geralmente jogos e alguns bancos, usam tamanhos fixos e ignoram a escala da fonte. Nesses casos, use o gesto de ampliação ou o zoom do próprio app.</p>
+<p><strong>Qual é o melhor tamanho de fonte para idosos?</strong>
+Não existe uma resposta única, porque depende da visão, do tamanho da tela e da distância de leitura. Um jeito rápido de descobrir é ler linhas cada vez menores e escolher a menor que dá para ler com conforto, sem apertar os olhos. O Biggy tem um teste de visão de 30 segundos que faz exatamente isso e sugere um tamanho.</p>
+<p><strong>A configuração continua depois de reiniciar ou atualizar o sistema?</strong>
+Sim. O Android salva a escala da fonte. Depois de uma grande atualização vale conferir uma vez, porque alguns fabricantes redefinem os ajustes de acessibilidade.</p>
+<h2>Resumo</h2>
+<p>Comece pelo tamanho da fonte, tamanho da exibição e texto em negrito do próprio Android. Se o maior tamanho ainda for pequeno, aumente a escala da fonte além do controle, com adb ou com um app, aos poucos e sabendo como desfazer. Use um tamanho separado para apps que não lidam bem com letras enormes, e a câmera para tudo que está no papel.</p>
+<p>Se quiser tudo isso em um lugar só, o <a href="https://bigfont.app/pt-br/">Biggy: Big Font &amp; Magnifier</a> é grátis no <a href="https://play.google.com/store/apps/details?id=com.hdpsolutions.bigfont">Google Play</a> e tem um <a href="https://youtu.be/ktGEbeFkSC8">vídeo tutorial</a>. Mais guias passo a passo em 74 idiomas em <a href="https://bigfont.app/pt-br/">bigfont.app</a>.</p>
