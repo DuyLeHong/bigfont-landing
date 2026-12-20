@@ -1,3 +1,4 @@
+import sys
 """Localisation tests. Run: SITE=/tmp/site python3 -I tests/test_l10n.py"""
 import os, re, sys, glob, json, unittest
 SRC = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -6,6 +7,9 @@ import l10n_extra as LX
 from fs_i18n import FS
 SITE = os.environ.get('SITE', '/tmp/site')
 EN_TM = LX.TM['en']
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+from guides_blog import BLOG_SLUGS as BLOG
 
 class Data(unittest.TestCase):
     def test_trademark_line_in_every_language(self):
@@ -49,7 +53,10 @@ class Built(unittest.TestCase):
             if '/guides/' not in p: continue
             m = re.search(r'<figure class="gfig[^"]*"><img src="(/img/[^"]+)"[^>]* alt="([^"]+)"', s)
             self.assertTrue(m, p); self.assertTrue(os.path.isfile(SITE + m.group(1)), p); n += 1
-        self.assertEqual(n, 74 * 6 + 5)  # + the 5 English brand guides (postbuild_brand.py)
+        blog = sum(1 for p in self.pages if '/guides/' + BLOG[0] + '/' in p)   # languages that have the blog articles
+        self.assertGreaterEqual(blog, 2)
+        news = sum(1 for p in self.pages if '/guides/biggy-5-50-' in p)          # languages that have the 5.50 release article
+        self.assertEqual(n, 74 * 6 + 5 + blog * len(BLOG) + news)  # + the 5 English brand guides (postbuild_brand.py) + blog + release articles
     def test_no_language_shows_english_screenshots(self):
         for p, s in self.pages.items():
             if self.lang(p) != 'en': self.assertNotIn('/img/en-US/', s, p)
@@ -85,6 +92,19 @@ class Built(unittest.TestCase):
     def test_hreflang_reciprocal_count(self):
         for p, s in self.pages.items():
             brand = '/guides/bigger-text-' in p and not re.search(r'/guides/bigger-text-than', p)  # English-only brand guides: en + x-default
-            self.assertEqual(len(re.findall(r'<link rel="alternate" hreflang=', s)), 2 if brand else 75, p)
+            slug = next((x for x in BLOG if '/guides/' + x + '/' in p), None)
+            want = 75
+            if slug:  # a blog article links only the languages it is translated into (+ x-default)
+                want = sum(1 for q in self.pages if '/guides/' + slug + '/' in q) + 1
+            self.assertEqual(len(re.findall(r'<link rel="alternate" hreflang=', s)), 2 if brand else want, p)
+    def test_blog_article_has_photo_with_credit(self):
+        n = 0
+        for p, s in self.pages.items():
+            slug = next((x for x in BLOG if '/guides/' + x + '/' in p), None)
+            if not slug: continue
+            self.assertIn(f'<img src="/img/blog/{slug}.webp"', s, p); self.assertIn('/ Unsplash</a>', s, p)
+            self.assertIn(f'img/blog/{slug}.jpg', s, p); n += 1
+            for f in (f'/img/blog/{slug}.webp', f'/img/blog/{slug}.jpg'): self.assertTrue(os.path.isfile(SITE + f), f)
+        self.assertGreaterEqual(n, 10)
 
 if __name__ == '__main__': unittest.main()

@@ -142,3 +142,15 @@ _here = os.path.dirname(os.path.abspath(__file__))
 for _f in sorted(glob.glob(os.path.join(_here, 'glong_*.py'))):
     exec(compile(open(_f, encoding='utf-8').read(), _f, 'exec'), {'gl': gl})
 if 'zh-TW' in GL and 'zh-HK' not in GL: GL['zh-HK'] = GL['zh-TW']
+# ---- blog articles (guides_blog.py): appended after the 3 long guides, only for languages that have them ----
+import sys as _sys; _sys.path.insert(0, _here)
+import guides_blog as _B
+for _k, _v in _B.load(_parse).items():
+    if _k in GL and len(GL[_k]) == 3: GL[_k] = GL[_k] + _v
+LSLUGS += _B.BLOG_SLUGS; LICONS += _B.BLOG_ICONS
+# ---- release articles (guides_news.py): appended after the blog articles, for languages with a text and screenshots ----
+import guides_news as _N
+NEWS_FIRST = len(LSLUGS)
+for _k, _v in _N.load(_parse, NEWS_FIRST).items():
+    if _k in GL and len(GL[_k]) == NEWS_FIRST and os.path.isdir(_N.shots_dir(0, 'zh-TW' if _k == 'zh-HK' else _k)): GL[_k] = GL[_k] + _v
+LSLUGS += _N.NEWS_SLUGS; LICONS += _N.NEWS_ICONS
