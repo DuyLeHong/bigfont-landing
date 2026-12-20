@@ -148,3 +148,9 @@ import guides_blog as _B
 for _k, _v in _B.load(_parse).items():
     if _k in GL and len(GL[_k]) == 3: GL[_k] = GL[_k] + _v
 LSLUGS += _B.BLOG_SLUGS; LICONS += _B.BLOG_ICONS
+# ---- release articles (guides_news.py): appended after the blog articles, for languages with a text and screenshots ----
+import guides_news as _N
+NEWS_FIRST = len(LSLUGS)
+for _k, _v in _N.load(_parse, NEWS_FIRST).items():
+    if _k in GL and len(GL[_k]) == NEWS_FIRST and os.path.isdir(_N.shots_dir(0, 'zh-TW' if _k == 'zh-HK' else _k)): GL[_k] = GL[_k] + _v
+LSLUGS += _N.NEWS_SLUGS; LICONS += _N.NEWS_ICONS

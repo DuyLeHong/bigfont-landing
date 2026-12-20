@@ -26,6 +26,8 @@ from social import S as SOC
 from guides import G, SLUGS, ICONS
 from guides_long import GL, LSLUGS, LICONS
 import guides_blog as BL
+import guides_news as NW
+from guides_long import NEWS_FIRST as NF
 from fs_i18n import FS
 from fsweb import scale_css, fs_widget, FS_HEAD
 import l10n_extra as LX
@@ -141,6 +143,30 @@ def blog_photo(i, title):
     return (f'{BASE}img/blog/{slug}.jpg',
             f'<figure class="gfig wide photo"><img src="/img/blog/{slug}.webp" width="{w}" height="{h}" alt="{e(title)}" fetchpriority="high">'
             f'<figcaption>📷 <a href="{link}" rel="nofollow noopener">{e(who)} / Unsplash</a></figcaption></figure>\n')
+# only release article pages carry this CSS (same reason as PHOTO_CSS)
+NEWS_CSS = ('.shots3{display:flex;gap:12px;justify-content:center;margin:0 auto 26px;max-width:720px}.shots3 img{width:100%;height:auto;border-radius:16px;border:1px solid var(--line)}'
+            '.shots3 a{flex:1 1 0;min-width:0}.nfigs{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin:8px 0 24px}'
+            '.nfigs .gfig{margin:0;max-width:300px;flex:1 1 220px}.nfigs .gfig img{border:1px solid var(--line);border-radius:16px;aspect-ratio:auto;height:auto}')
+_ns = {}
+def news_shots(i, k):
+    """Real screenshots of the release (news_shots/<ver>/<lang>/) -> /img/news/<ver>/<lang>/<n>.webp + a 1200x630 share image."""
+    lang = 'zh-TW' if k == 'zh-HK' else k
+    if (i, lang) not in _ns:
+        src = NW.shots_dir(i, lang); dst = f'{OUT}/img/news/{NW.NEWS_VER[i]}/{lang}'; os.makedirs(dst, exist_ok=True)
+        sizes = {}
+        for nm in NW.SHOT_NAMES:
+            n_ = int(nm.split('-')[0]); shutil.copyfile(f'{src}/{nm}.webp', f'{dst}/{n_}.webp'); sizes[n_] = Image.open(f'{src}/{nm}.webp').size
+        bg = Image.open(f'{src}/{NW.SHOT_NAMES[0]}.webp').convert('RGB').getpixel((6, 200))
+        og = Image.new('RGB', (1200, 630), bg)
+        for j, n_ in enumerate(NW.HERO[i]):
+            im = Image.open(f'{dst}/{n_}.webp').convert('RGB'); w = 340; im = im.resize((w, round(im.height * w / im.width)), Image.LANCZOS).crop((0, 0, w, 600))
+            og.paste(im, (60 + j * 370, 30))
+        og.save(f'{dst}/og.jpg', quality=82)
+        _ns[(i, lang)] = sizes
+    return lang, _ns[(i, lang)]
+def news_img(i, lang, sizes, n_, alt, lazy=True):
+    w, h = sizes[n_]
+    return f'<img src="/img/news/{NW.NEWS_VER[i]}/{lang}/{n_}.webp" width="{w}" height="{h}" {"loading=\"lazy\" decoding=\"async\"" if lazy else "fetchpriority=\"high\""} alt="{e(alt)}">'
 def HT(k,c): return {'es':'es','zh-TW':'zh-TW'}.get(k, c['html_lang'])
 def url(c): return BASE + c['path']
 def gpath(c,n): return f'{c["path"]}guides/{SLUGS[n]}/'
@@ -149,7 +175,7 @@ def lpath(c,n): return f'{c["path"]}guides/{LSLUGS[n]}/'
 def lurl(c,n): return BASE + lpath(c,n)
 def allg(k,c):
     r=[(lpath(c,n),LICONS[n],a['title'],a['desc']) for n,a in enumerate(GL.get(k,[]))]
-    r=r[3:]+r[:3]   # newest (blog articles) first in the carousel
+    r=r[NF:]+r[3:NF]+r[:3]   # newest first in the carousel: release article, blog articles, long guides
     return r+[(gpath(c,n),ICONS[n],a['title'],a['desc']) for n,a in enumerate(G[k]['arts'])]
 def cards(k,c,skip=None,limit=None):
     L=[x for x in allg(k,c) if x[0]!=skip][:limit]
@@ -351,8 +377,16 @@ for k, c in C.items():
         ogimg = f"{BASE}img/{c['shots']}/og.jpg"
         words = sum(len((v if isinstance(v,str) else ' '.join(v)).split()) for _,v in g_['els'])
         body_txt = ' '.join(v for kd,v in g_['els'] if kd in 'AP')
-        fig, figurl = gfig('l', n, g_['title'])
-        blog = n >= 3; pub = BL.BLOG_PUB if blog else "2026-12-12"; photo = ''
+        news = n >= NF; blog = 3 <= n < NF; pub = NW.NEWS_PUB if news else BL.BLOG_PUB if blog else "2026-12-12"; photo = ''
+        heads = [v for kd,v in g_['els'] if kd=='H']
+        if news:
+            nl, nsz = news_shots(n - NF, k); nfig = NW.NEWS_FIGS[n - NF]
+            nbase = f"{BASE}img/news/{NW.NEWS_VER[n - NF]}/{nl}/"
+            ogimg = nbase + 'og.jpg'; figurl = nbase + '1.webp'; fig = ''
+            hero_alt = [heads[1], heads[3], heads[2]]
+            photo = '<div class="shots3">' + ''.join(f'<a href="#s{hh}">{news_img(n - NF, nl, nsz, s_, a_, lazy=False)}</a>' for s_, a_, hh in zip(NW.HERO[n - NF], hero_alt, (2, 4, 3))) + '</div>\n'
+        else:
+            fig, figurl = gfig('l', n, g_['title'])
         if blog:
             ogimg, photo = blog_photo(n - 3, g_['title'])
         l_art = {"@context":"https://schema.org","@type":"Article","headline":g_['title'],"description":g_['desc'],"inLanguage":c['html_lang'],"datePublished":pub,"dateModified":TODAY,"image":([ogimg, figurl] if blog else [figurl, ogimg]),"mainEntityOfPage":u,"wordCount":words,"articleBody":body_txt,"author":{"@id":BASE+"#org"},"publisher":{"@id":BASE+"#org"},"about":{"@id":BASE+"#app"},"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer"]}}
@@ -361,10 +395,9 @@ for k, c in C.items():
         l_faq = {"@context":"https://schema.org","@type":"FAQPage","inLanguage":c['html_lang'],"mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":x}} for q,x in g_['faq']]}
         l_bc = {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":c['app'],"item":url(c)},{"@type":"ListItem","position":2,"name":G[k]['label'],"item":url(c)+"#guides"},{"@type":"ListItem","position":3,"name":g_['title'],"item":u}]}
         l_app = {"@context":"https://schema.org","@type":"MobileApplication","@id":BASE+"#app","name":c['app'],"alternateName":["Big Font","Biggy"],"operatingSystem":"Android 7.0+","applicationCategory":"UtilitiesApplication","url":url(c),"installUrl":f"https://play.google.com/store/apps/details?id={PKG}","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@id":BASE+"#org"}}
-        glds = ''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>\n' for x in (ld_org, l_app, l_bc, l_art, l_how, l_faq, l_vid))
-        heads = [v for kd,v in g_['els'] if kd=='H']
+        glds = ''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>\n' for x in (ld_org, l_app, l_bc, l_art, l_how, l_faq) + (() if news else (l_vid,)))
         toc = ''.join(f'<li><a href="#s{i}">{e(h)}</a></li>' for i,h in enumerate(heads,1))
-        video = f'<div class="video"><iframe src="{vsrc(k,c)}" title="{e(g_["title"])}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>'
+        video = '' if news else f'<div class="video"><iframe src="{vsrc(k,c)}" title="{e(g_["title"])}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>'
         body=[]; hi=0; si=0; mode=None
         cur=None
         for kd,v in g_['els']:
@@ -374,7 +407,10 @@ for k, c in C.items():
                 body.append({'ul':'</ul>','ol':'</ol>','faq':''}[cur]); cur=None
             if want and cur!=want:
                 body.append({'ul':'<ul class="who">','ol':'<ol class="steps">','faq':''}[want]); cur=want
-            if kd=='H': hi+=1; body.append(f'<h2 id="s{hi}">{e(v)}</h2>')
+            if kd=='H':
+                hi+=1; body.append(f'<h2 id="s{hi}">{e(v)}</h2>')
+                if news and hi in nfig:
+                    body.append('<div class="nfigs">' + ''.join(f'<figure class="gfig">{news_img(n - NF, nl, nsz, s_, v)}</figure>' for s_ in nfig[hi]) + '</div>')
             elif kd=='P': body.append(f'<p>{e(v)}</p>')
             elif kd=='L': body.append(f'<li>{e(v)}</li>')
             elif kd=='S': si+=1; body.append(f'<li id="step{si}"><b>{si}</b><h3>{e(v[0])}</h3><p>{e(v[1])}</p></li>')
@@ -401,7 +437,7 @@ for k, c in C.items():
 <meta property="og:image" content="{ogimg}">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:locale" content="{c['og']}">
-<meta property="og:video" content="https://www.youtube.com/watch?v={VID}">
+{'' if news else f'<meta property="og:video" content="https://www.youtube.com/watch?v={VID}">'}
 <meta property="article:published_time" content="{pub}">
 <meta property="article:modified_time" content="{TODAY}">
 <meta name="twitter:card" content="summary_large_image">
@@ -413,7 +449,7 @@ for k, c in C.items():
 <meta name="author" content="FAVAS Group">
 <meta name="msvalidate.01" content="CFE8EEFEFA3812BCB5A4E65E6F46AE80">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-{FS_HEAD}<style>{CSS}{PHOTO_CSS if blog else ''}</style>
+{FS_HEAD}<style>{CSS}{PHOTO_CSS if blog else NEWS_CSS if news else ''}</style>
 {glds}</head>
 <body>
 <header class="top"><div class="wrap"><a class="brand" href="/{c['path']}"><img src="/icon-96.webp" width="40" height="40" alt="">{e(c['app'])}</a>
