@@ -15,6 +15,8 @@ NEWS_VER = ['5.50']
 SHOT_NAMES = ['1-home', '2-custom', '3-result', '4-tools', '5-readscreen', '6-settings', '7-dark']
 # heading number (1-based, as in the page: id="s<N>") -> screenshots shown right under that heading
 NEWS_FIGS = [{2: [1], 3: [2, 3], 4: [4], 5: [5], 7: [6, 7]}]
+# shots left out of the article for a language (app preview clips its third chat bubble there in 5.50)
+NEWS_SKIP = {l: (2,) for l in ('ta', 'te', 'ml', 'my', 'km', 'ka')}
 HERO = [[1, 4, 3]]     # three shots side by side on top of the article and in the share image
 GNEWS = {}
 

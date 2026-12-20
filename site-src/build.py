@@ -380,7 +380,7 @@ for k, c in C.items():
         news = n >= NF; blog = 3 <= n < NF; pub = NW.NEWS_PUB if news else BL.BLOG_PUB if blog else "2026-12-12"; photo = ''
         heads = [v for kd,v in g_['els'] if kd=='H']
         if news:
-            nl, nsz = news_shots(n - NF, k); nfig = NW.NEWS_FIGS[n - NF]
+            nl, nsz = news_shots(n - NF, k); nfig = {h: [x for x in v if x not in NW.NEWS_SKIP.get(k, ())] for h, v in NW.NEWS_FIGS[n - NF].items()}
             nbase = f"{BASE}img/news/{NW.NEWS_VER[n - NF]}/{nl}/"
             ogimg = nbase + 'og.jpg'; figurl = nbase + '1.webp'; fig = ''
             hero_alt = [heads[1], heads[3], heads[2]]
