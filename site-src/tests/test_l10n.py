@@ -55,7 +55,8 @@ class Built(unittest.TestCase):
             self.assertTrue(m, p); self.assertTrue(os.path.isfile(SITE + m.group(1)), p); n += 1
         blog = sum(1 for p in self.pages if '/guides/' + BLOG[0] + '/' in p)   # languages that have the blog articles
         self.assertGreaterEqual(blog, 2)
-        self.assertEqual(n, 74 * 6 + 5 + blog * len(BLOG))  # + the 5 English brand guides (postbuild_brand.py) + blog articles
+        news = sum(1 for p in self.pages if '/guides/biggy-5-50-' in p)          # languages that have the 5.50 release article
+        self.assertEqual(n, 74 * 6 + 5 + blog * len(BLOG) + news)  # + the 5 English brand guides (postbuild_brand.py) + blog + release articles
     def test_no_language_shows_english_screenshots(self):
         for p, s in self.pages.items():
             if self.lang(p) != 'en': self.assertNotIn('/img/en-US/', s, p)
