@@ -499,6 +499,7 @@ bots=['GPTBot','OAI-SearchBot','ChatGPT-User','Google-Extended','Googlebot','Bin
 open(f'{OUT}/robots.txt','w').write(''.join(f'User-agent: {b}\nAllow: /\n\n' for b in bots)+f'User-agent: *\nAllow: /\n\nSitemap: {BASE}sitemap.xml\n')
 open(f'{OUT}/BingSiteAuth.xml','w').write('<?xml version="1.0"?>\n<users>\n\t<user>CFE8EEFEFA3812BCB5A4E65E6F46AE80</user>\n</users>')
 open(f'{OUT}/google953fd605cfc9d25e.html','w').write('google-site-verification: google953fd605cfc9d25e.html')
+open(f'{OUT}/naverb8f1576df9d7ca5498351997e30c7c11.html','w').write('naver-site-verification: naverb8f1576df9d7ca5498351997e30c7c11.html')
 en=C['en']; ae=A['en']
 L=['# Biggy: Big Font & Magnifier (Android app, formerly named "Big Font – Enlarge font size")','',f'> {ae["about"]}','',
  f'- Google Play: https://play.google.com/store/apps/details?id={PKG}',f'- Package: {PKG}','- Developer: FAVAS Group (support@hdpsolutions.com)','- Price: free, with ads. No root needed. Android 7.0+.','- Google Play: 100,000+ downloads, lots of positive reviews','- App languages: 98','',
