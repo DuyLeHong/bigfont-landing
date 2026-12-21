@@ -25,13 +25,25 @@ for k, c in C.items():
 from social import S as SOC
 from guides import G, SLUGS, ICONS
 from guides_long import GL, LSLUGS, LICONS
+import guides_blog as BL
+import guides_news as NW
+from guides_long import NEWS_FIRST as NF, ALT_FIRST as AF
+import guides_alt as AL
 from fs_i18n import FS
 from fsweb import scale_css, fs_widget, FS_HEAD
 import l10n_extra as LX
-VID='nxiXEP-Y23Y'; VID_DATE='2026-11-16T04:03:15-08:00'
+# Tutorial video (CodeFresherVN channel, 77 s, 19/12/2026) with captions in 24 languages + English
+VID='ktGEbeFkSC8'; VID_DATE='2026-12-19T00:18:21-08:00'; VID_DUR='PT1M17S'
+CC={'vi':'vi','es':'es','pt-BR':'pt-BR','pt-PT':'pt-BR','fr':'fr','de':'de','it':'it','id':'id','ru':'ru','uk':'uk','tr':'tr','ar':'ar','hi':'hi','th':'th','ja':'ja','ko':'ko',
+    'zh-TW':'zh-TW','zh-HK':'zh-TW','zh-CN':'zh-Hans','pl':'pl','nl':'nl','ms':'ms','fil':'fil','bn':'bn','fa':'fa','he':'iw'}
+def vsrc(k,c):  # embed URL: player UI in the page language, captions on when that language has a track
+    cc = f'&amp;cc_load_policy=1&amp;cc_lang_pref={CC[k]}' if k in CC else ''
+    return f'https://www.youtube-nocookie.com/embed/{VID}?rel=0&amp;hl={c["hl"]}{cc}'
+def vld(name,desc,lang):
+    return {"@context":"https://schema.org","@type":"VideoObject","name":name,"description":desc,"thumbnailUrl":[f"https://i.ytimg.com/vi/{VID}/maxresdefault.jpg",f"https://i.ytimg.com/vi/{VID}/hqdefault.jpg"],"uploadDate":VID_DATE,"duration":VID_DUR,"inLanguage":"en","embedUrl":f"https://www.youtube.com/embed/{VID}","contentUrl":f"https://www.youtube.com/watch?v={VID}"}
 import re
 import datetime
-TODAY = datetime.date.today().isoformat()
+TODAY = os.environ.get('BUILD_DATE') or datetime.date.today().isoformat()
 RX = re.compile(r'4\s*[.,٫]\s*4|৪\.৪|४\.४|۴٫۴|٤[.,٫]٤|３\.６|\b3[.,\u00a0\u202f ]?6\d\d')
 def unrate(k, s):
     m = RX.search(s)
@@ -112,6 +124,50 @@ for k, c in C.items():
     else:
         c['imglist'] = [(i, 540, 960) for i in range(1, 7)]
 e = html.escape
+# only blog article pages carry this CSS, so every other page stays byte-identical between builds (small Pages uploads)
+PHOTO_CSS = '.gfig.photo{max-width:100%;margin:0 auto 22px}.gfig.photo img{aspect-ratio:auto;height:auto;border:0;border-radius:18px}.gfig.photo figcaption{font-size:13px}.gfig.photo figcaption a{color:inherit}'
+BLOGSRC = os.environ.get('BLOG_PHOTOS', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'blog_photos'))
+_bp = {}
+def blog_photo(i, title, slugs=None, photos=None):
+    """Real photo (Unsplash License) on top of a blog article: /img/blog/<slug>.webp + a 1200x630 jpg for sharing."""
+    slug = (slugs or BL.BLOG_SLUGS)[i]; who, link = (photos or BL.BLOG_PHOTOS)[i]; i = slug
+    if i not in _bp:
+        os.makedirs(f'{OUT}/img/blog', exist_ok=True)
+        im = Image.open(f'{BLOGSRC}/{slug}.jpg').convert('RGB')
+        w, h = im.size; th = round(w * 630 / 1200)
+        if th <= h: t0 = (h - th) // 3; og = im.crop((0, t0, w, t0 + th))
+        else: tw = round(h * 1200 / 630); og = im.crop(((w - tw) // 2, 0, (w - tw) // 2 + tw, h))
+        og.resize((1200, 630), Image.LANCZOS).save(f'{OUT}/img/blog/{slug}.jpg', quality=80)
+        im.thumbnail((1240, 1240), Image.LANCZOS); im.save(f'{OUT}/img/blog/{slug}.webp', quality=78, method=6)
+        _bp[i] = im.size
+    w, h = _bp[i]
+    return (f'{BASE}img/blog/{slug}.jpg',
+            f'<figure class="gfig wide photo"><img src="/img/blog/{slug}.webp" width="{w}" height="{h}" alt="{e(title)}" fetchpriority="high">'
+            f'<figcaption>📷 <a href="{link}" rel="nofollow noopener">{e(who)} / Unsplash</a></figcaption></figure>\n')
+# only release article pages carry this CSS (same reason as PHOTO_CSS)
+NEWS_CSS = ('.shots3{display:flex;gap:12px;justify-content:center;margin:0 auto 26px;max-width:720px}.shots3 img{width:100%;height:auto;border-radius:16px;border:1px solid var(--line)}'
+            '.shots3 a{flex:1 1 0;min-width:0}.nfigs{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin:8px 0 24px}'
+            '.nfigs .gfig{margin:0;max-width:300px;flex:1 1 220px}.nfigs .gfig img{border:1px solid var(--line);border-radius:16px;aspect-ratio:auto;height:auto}')
+_ns = {}
+def news_shots(i, k):
+    """Real screenshots of the release (news_shots/<ver>/<lang>/) -> /img/news/<ver>/<lang>/<n>.webp + a 1200x630 share image."""
+    lang = 'zh-TW' if k == 'zh-HK' else k
+    if (i, lang) not in _ns:
+        src = NW.shots_dir(i, lang); dst = f'{OUT}/img/news/{NW.NEWS_VER[i]}/{lang}'; os.makedirs(dst, exist_ok=True)
+        sizes = {}
+        for nm in NW.SHOT_NAMES:
+            n_ = int(nm.split('-')[0]); shutil.copyfile(f'{src}/{nm}.webp', f'{dst}/{n_}.webp'); sizes[n_] = Image.open(f'{src}/{nm}.webp').size
+        bg = Image.open(f'{src}/{NW.SHOT_NAMES[0]}.webp').convert('RGB').getpixel((6, 200))
+        og = Image.new('RGB', (1200, 630), bg)
+        for j, n_ in enumerate(NW.HERO[i]):
+            im = Image.open(f'{dst}/{n_}.webp').convert('RGB'); w = 340; im = im.resize((w, round(im.height * w / im.width)), Image.LANCZOS).crop((0, 0, w, 600))
+            og.paste(im, (60 + j * 370, 30))
+        og.save(f'{dst}/og.jpg', quality=82)
+        _ns[(i, lang)] = sizes
+    return lang, _ns[(i, lang)]
+def news_img(i, lang, sizes, n_, alt, lazy=True):
+    w, h = sizes[n_]
+    return f'<img src="/img/news/{NW.NEWS_VER[i]}/{lang}/{n_}.webp" width="{w}" height="{h}" {"loading=\"lazy\" decoding=\"async\"" if lazy else "fetchpriority=\"high\""} alt="{e(alt)}">'
 def HT(k,c): return {'es':'es','zh-TW':'zh-TW'}.get(k, c['html_lang'])
 def url(c): return BASE + c['path']
 def gpath(c,n): return f'{c["path"]}guides/{SLUGS[n]}/'
@@ -120,6 +176,7 @@ def lpath(c,n): return f'{c["path"]}guides/{LSLUGS[n]}/'
 def lurl(c,n): return BASE + lpath(c,n)
 def allg(k,c):
     r=[(lpath(c,n),LICONS[n],a['title'],a['desc']) for n,a in enumerate(GL.get(k,[]))]
+    r=r[AF:]+r[NF:AF]+r[3:NF]+r[:3]   # newest first in the carousel: alternative articles, release article, blog articles, long guides
     return r+[(gpath(c,n),ICONS[n],a['title'],a['desc']) for n,a in enumerate(G[k]['arts'])]
 def cards(k,c,skip=None,limit=None):
     L=[x for x in allg(k,c) if x[0]!=skip][:limit]
@@ -128,20 +185,20 @@ def play(c): return f'https://play.google.com/store/apps/details?id={PKG}&hl={c[
 alts = ''.join(f'<link rel="alternate" hreflang="{HT(k,c)}" href="{url(c)}">\n' for k,c in C.items())
 alts += f'<link rel="alternate" hreflang="x-default" href="{url(C["en"])}">\n'
 # guide -> screenshot index. phone sets: 1 before/after, 2 sizes, 3 eye test, 4 per app, 5 magnifier, 6 family. fold sets: all before/after views
-GPHONE = {'s': [1, 5, 4], 'l': [0, 3, 2]}
+GPHONE = {'s': [1, 5, 4], 'l': [0, 3, 2, 1, 0, 5, 4, 2]}
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'phone_shots')); import shots_guides as PS
 PSDIR = os.environ.get('PHONE_SHOTS', '/mnt/project-files/seo-site/phone-shots')
 GFOLD = {'s': [1, 2, 0], 'l': [3, 0, 4]}
 CSS = scale_css(open(os.path.join(os.path.dirname(__file__),'style.css')).read()) + LX.script_css()
 for k, c in C.items():
     rtl = c['dir']=='rtl'
-    ld_app = {"@context":"https://schema.org","@type":"MobileApplication","@id":BASE+"#app","applicationSubCategory":"Accessibility","softwareVersion":"5.38","operatingSystem":"Android 7.0+","dateModified":TODAY,"keywords":c["kw"],"sameAs":[f"https://play.google.com/store/apps/details?id={PKG}"],"author":{"@id":BASE+"#org"},"name":c['app'],"alternateName":["Big Font","Biggy"],"applicationCategory":"UtilitiesApplication","url":url(c),"downloadUrl":f"https://play.google.com/store/apps/details?id={PKG}","installUrl":f"https://play.google.com/store/apps/details?id={PKG}","image":BASE+'icon-512.png',"screenshot":[f"{BASE}img/{c['shots']}/{i}.webp" for i,_,_ in c['imglist']],"inLanguage":c['html_lang'],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@id":BASE+"#org"},"description":A[k]["about"],"featureList":[f[1] for f in c['feats']],"interactionStatistic":{"@type":"InteractionCounter","interactionType":"https://schema.org/DownloadAction","userInteractionCount":100000}}
+    ld_app = {"@context":"https://schema.org","@type":"MobileApplication","@id":BASE+"#app","applicationSubCategory":"Accessibility","softwareVersion":"5.39","operatingSystem":"Android 7.0+","dateModified":TODAY,"keywords":c["kw"],"sameAs":[f"https://play.google.com/store/apps/details?id={PKG}"],"author":{"@id":BASE+"#org"},"name":c['app'],"alternateName":["Big Font","Biggy"],"applicationCategory":"UtilitiesApplication","url":url(c),"downloadUrl":f"https://play.google.com/store/apps/details?id={PKG}","installUrl":f"https://play.google.com/store/apps/details?id={PKG}","image":BASE+'icon-512.png',"screenshot":[f"{BASE}img/{c['shots']}/{i}.webp" for i,_,_ in c['imglist']],"inLanguage":c['html_lang'],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@id":BASE+"#org"},"description":A[k]["about"],"featureList":[f[1] for f in c['feats']],"interactionStatistic":{"@type":"InteractionCounter","interactionType":"https://schema.org/DownloadAction","userInteractionCount":100000}}
     ld_faq = {"@context":"https://schema.org","@type":"FAQPage","inLanguage":c["html_lang"],"mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":x}} for q,x in A[k]["faq_extra"]+c["faq"]]}
     ld_how = {"@context":"https://schema.org","@type":"HowTo","name":c["how_h"]+" – "+c["app"],"inLanguage":c["html_lang"],"totalTime":"PT1M","step":[{"@type":"HowToStep","position":i,"name":t,"text":p} for i,(t,p) in enumerate(c["how"],1)]}
     ld_page = {"@context":"https://schema.org","@type":"WebPage","name":c["title"],"url":url(c),"inLanguage":c["html_lang"],"description":A[k]["about"],"dateModified":TODAY,"about":{"@id":BASE+"#app"},"publisher":{"@id":BASE+"#org"}}
     ld_org = {"@context":"https://schema.org","@type":"Organization","@id":BASE+"#org","name":"FAVAS Group","email":"support@hdpsolutions.com","url":BASE,"sameAs":["https://play.google.com/store/apps/dev?id=6952019052350836608"]}
     ld_site = {"@context":"https://schema.org","@type":"WebSite","name":"Biggy","url":BASE,"inLanguage":c['html_lang']}
-    lds = ''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>\n' for x in (ld_site, ld_org, ld_page, ld_app, ld_how, ld_faq))
+    lds = ''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>\n' for x in (ld_site, ld_org, ld_page, ld_app, ld_how, ld_faq, vld(c['how_h']+' – '+c['app'],A[k]['about'],c['html_lang'])))
     ogalt = ''.join(f'<meta property="og:locale:alternate" content="{o["og"]}">' for kk,o in C.items() if kk!=k)
     langs = ''.join(f'<a href="/{o["path"]}" hreflang="{HT(kk,o)}" lang="{o["html_lang"]}"{" aria-current=\"page\"" if kk==k else ""}>{e(o["lname"])}</a>' for kk,o in C.items())
     feats = ''.join(f'<li class="card"><span class="ic" aria-hidden="true">{e(i)}</span><h3>{e(t)}</h3><p>{e(p)}</p></li>' for i,t,p in c['feats'])
@@ -219,6 +276,7 @@ for k, c in C.items():
 <section class="feats"><div class="wrap"><h2>{e(c['feat_h'])}</h2><ul class="grid">{feats}</ul></div></section>
 <section class="shots"><div class="wrap"><h2>{e(c['shots_h'])}</h2><div class="strip">{shots}</div></div></section>
 <section class="how"><div class="wrap"><h2>{e(c['how_h'])}</h2><ol class="steps">{how}</ol>
+<div class="video" style="max-width:860px;margin:32px auto"><iframe src="{vsrc(k,c)}" title="{e(c['how_h']+' – '+c['app'])}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
 {whosec}</div></section>
 {gsec}
 <section class="faq"><div class="wrap"><h2>{e(c['faq_h'])}</h2>{faq}</div></section>
@@ -242,7 +300,7 @@ for k, c in C.items():
         ogimg = f"{BASE}img/{c['shots']}/og.jpg"
         fig, figurl = gfig('s', n, g_['title'])
         l_art = {"@context":"https://schema.org","@type":"Article","headline":g_['title'],"description":g_['desc'],"inLanguage":c['html_lang'],"datePublished":"2026-12-12","dateModified":TODAY,"image":[figurl, ogimg],"mainEntityOfPage":u,"author":{"@id":BASE+"#org"},"publisher":{"@id":BASE+"#org"},"about":{"@id":BASE+"#app"}}
-        l_vid = {"@context":"https://schema.org","@type":"VideoObject","name":g_['title']+" – "+c['app'],"description":g_['desc'],"thumbnailUrl":[f"https://i.ytimg.com/vi/{VID}/hqdefault.jpg"],"uploadDate":VID_DATE,"duration":"PT1M1S","embedUrl":f"https://www.youtube.com/embed/{VID}","contentUrl":f"https://www.youtube.com/watch?v={VID}"}
+        l_vid = vld(g_['title']+" – "+c['app'],g_['desc'],c['html_lang'])
         l_how = {"@context":"https://schema.org","@type":"HowTo","name":g_['title'],"description":g_['answer'],"inLanguage":c['html_lang'],"totalTime":"PT2M","tool":[{"@type":"HowToTool","name":c['app']}],"step":[{"@type":"HowToStep","position":i,"name":t,"text":p_,"url":f"{u}#step{i}"} for i,(t,p_) in enumerate(g_['steps'],1)]}
         l_faq = {"@context":"https://schema.org","@type":"FAQPage","inLanguage":c['html_lang'],"mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":x}} for q,x in g_['faq']]}
         l_bc = {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":c['app'],"item":url(c)},{"@type":"ListItem","position":2,"name":G[k]['label'],"item":url(c)+"#guides"},{"@type":"ListItem","position":3,"name":g_['title'],"item":u}]}
@@ -292,7 +350,7 @@ for k, c in C.items():
 <nav class="crumb"><a href="/{c['path']}">{e(c['app'])}</a> {c['sep']} <a href="/{c['path']}#guides">{e(G[k]['label'])}</a></nav>
 <h1>{e(g_['title'])}</h1>
 <p class="answer">{e(g_['answer'])}</p>
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{VID}?rel=0&amp;hl={c['hl']}" title="{e(g_['title'])}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<div class="video"><iframe src="{vsrc(k,c)}" title="{e(g_['title'])}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
 {fig}
 <ol class="steps">{gsteps}</ol>
 <p class="tip"><span aria-hidden="true">💡</span> {e(g_['tip'])}</p>
@@ -314,23 +372,37 @@ for k, c in C.items():
     # ---- long guide articles ----
     for n, g_ in enumerate(GL.get(k, [])):
         u = lurl(c, n)
-        LK = [(kk,o) for kk,o in C.items() if kk in GL]
+        LK = [(kk,o) for kk,o in C.items() if len(GL.get(kk,[])) > n]
         galts = ''.join(f'<link rel="alternate" hreflang="{HT(kk,o)}" href="{lurl(o,n)}">\n' for kk,o in LK) + f'<link rel="alternate" hreflang="x-default" href="{lurl(C["en"],n)}">\n'
         glangs = ''.join(f'<a href="/{lpath(o,n)}" hreflang="{HT(kk,o)}" lang="{o["html_lang"]}"{" aria-current=\"page\"" if kk==k else ""}>{e(o["lname"])}</a>' for kk,o in LK)
         ogimg = f"{BASE}img/{c['shots']}/og.jpg"
         words = sum(len((v if isinstance(v,str) else ' '.join(v)).split()) for _,v in g_['els'])
         body_txt = ' '.join(v for kd,v in g_['els'] if kd in 'AP')
-        fig, figurl = gfig('l', n, g_['title'])
-        l_art = {"@context":"https://schema.org","@type":"Article","headline":g_['title'],"description":g_['desc'],"inLanguage":c['html_lang'],"datePublished":"2026-12-12","dateModified":TODAY,"image":[figurl, ogimg],"mainEntityOfPage":u,"wordCount":words,"articleBody":body_txt,"author":{"@id":BASE+"#org"},"publisher":{"@id":BASE+"#org"},"about":{"@id":BASE+"#app"},"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer"]}}
-        l_vid = {"@context":"https://schema.org","@type":"VideoObject","name":g_['title']+" – "+c['app'],"description":g_['desc'],"thumbnailUrl":[f"https://i.ytimg.com/vi/{VID}/hqdefault.jpg"],"uploadDate":VID_DATE,"duration":"PT1M1S","embedUrl":f"https://www.youtube.com/embed/{VID}","contentUrl":f"https://www.youtube.com/watch?v={VID}"}
+        alt = n >= AF; news = NF <= n < AF; blog = 3 <= n < NF; pub = AL.ALT_PUB if alt else NW.NEWS_PUB if news else BL.BLOG_PUB if blog else "2026-12-12"; photo = ''
+        heads = [v for kd,v in g_['els'] if kd=='H']
+        if news:
+            nl, nsz = news_shots(n - NF, k); nfig = {h: [x for x in v if x not in NW.NEWS_SKIP.get(k, ())] for h, v in NW.NEWS_FIGS[n - NF].items()}
+            nbase = f"{BASE}img/news/{NW.NEWS_VER[n - NF]}/{nl}/"
+            ogimg = nbase + 'og.jpg'; figurl = nbase + '1.webp'; fig = ''
+            hero_alt = [heads[1], heads[3], heads[2]]
+            photo = '<div class="shots3">' + ''.join(f'<a href="#s{hh}">{news_img(n - NF, nl, nsz, s_, a_, lazy=False)}</a>' for s_, a_, hh in zip(NW.HERO[n - NF], hero_alt, (2, 4, 3))) + '</div>\n'
+        elif alt:
+            nl, nsz = news_shots(0, k); nfig = {h: [x for x in v if x not in NW.NEWS_SKIP.get(k, ())] for h, v in AL.ALT_FIGS[n - AF].items()}
+            fig = ''; figurl = f"{BASE}img/news/{NW.NEWS_VER[0]}/{nl}/{next(x for v in nfig.values() for x in v)}.webp"
+            ogimg, photo = blog_photo(n - AF, g_['title'], AL.ALT_SLUGS, AL.ALT_PHOTOS)
+        else:
+            fig, figurl = gfig('l', n, g_['title'])
+        if blog:
+            ogimg, photo = blog_photo(n - 3, g_['title'])
+        l_art = {"@context":"https://schema.org","@type":"Article","headline":g_['title'],"description":g_['desc'],"inLanguage":c['html_lang'],"datePublished":pub,"dateModified":TODAY,"image":([ogimg, figurl] if blog or alt else [figurl, ogimg]),"mainEntityOfPage":u,"wordCount":words,"articleBody":body_txt,"author":{"@id":BASE+"#org"},"publisher":{"@id":BASE+"#org"},"about":{"@id":BASE+"#app"},"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer"]}}
+        l_vid = vld(g_['title']+" – "+c['app'],g_['desc'],c['html_lang'])
         l_how = {"@context":"https://schema.org","@type":"HowTo","name":g_['title'],"description":g_['answer'],"inLanguage":c['html_lang'],"totalTime":"PT2M","tool":[{"@type":"HowToTool","name":c['app']}],"step":[{"@type":"HowToStep","position":i,"name":t,"text":p_,"url":f"{u}#step{i}"} for i,(t,p_) in enumerate(g_['steps'],1)]}
         l_faq = {"@context":"https://schema.org","@type":"FAQPage","inLanguage":c['html_lang'],"mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":x}} for q,x in g_['faq']]}
         l_bc = {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":c['app'],"item":url(c)},{"@type":"ListItem","position":2,"name":G[k]['label'],"item":url(c)+"#guides"},{"@type":"ListItem","position":3,"name":g_['title'],"item":u}]}
         l_app = {"@context":"https://schema.org","@type":"MobileApplication","@id":BASE+"#app","name":c['app'],"alternateName":["Big Font","Biggy"],"operatingSystem":"Android 7.0+","applicationCategory":"UtilitiesApplication","url":url(c),"installUrl":f"https://play.google.com/store/apps/details?id={PKG}","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@id":BASE+"#org"}}
-        glds = ''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>\n' for x in (ld_org, l_app, l_bc, l_art, l_how, l_faq, l_vid))
-        heads = [v for kd,v in g_['els'] if kd=='H']
+        glds = ''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>\n' for x in (ld_org, l_app, l_bc, l_art, l_how, l_faq) + (() if news else (l_vid,)))
         toc = ''.join(f'<li><a href="#s{i}">{e(h)}</a></li>' for i,h in enumerate(heads,1))
-        video = f'<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{VID}?rel=0&amp;hl={c["hl"]}" title="{e(g_["title"])}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>'
+        video = '' if news else f'<div class="video"><iframe src="{vsrc(k,c)}" title="{e(g_["title"])}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>'
         body=[]; hi=0; si=0; mode=None
         cur=None
         for kd,v in g_['els']:
@@ -340,7 +412,10 @@ for k, c in C.items():
                 body.append({'ul':'</ul>','ol':'</ol>','faq':''}[cur]); cur=None
             if want and cur!=want:
                 body.append({'ul':'<ul class="who">','ol':'<ol class="steps">','faq':''}[want]); cur=want
-            if kd=='H': hi+=1; body.append(f'<h2 id="s{hi}">{e(v)}</h2>')
+            if kd=='H':
+                hi+=1; body.append(f'<h2 id="s{hi}">{e(v)}</h2>')
+                if (news or alt) and hi in nfig:
+                    body.append('<div class="nfigs">' + ''.join(f'<figure class="gfig">{news_img(0 if alt else n - NF, nl, nsz, s_, v)}</figure>' for s_ in nfig[hi]) + '</div>')
             elif kd=='P': body.append(f'<p>{e(v)}</p>')
             elif kd=='L': body.append(f'<li>{e(v)}</li>')
             elif kd=='S': si+=1; body.append(f'<li id="step{si}"><b>{si}</b><h3>{e(v[0])}</h3><p>{e(v[1])}</p></li>')
@@ -367,8 +442,8 @@ for k, c in C.items():
 <meta property="og:image" content="{ogimg}">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:locale" content="{c['og']}">
-<meta property="og:video" content="https://www.youtube.com/watch?v={VID}">
-<meta property="article:published_time" content="2026-12-12">
+{'' if news else f'<meta property="og:video" content="https://www.youtube.com/watch?v={VID}">'}
+<meta property="article:published_time" content="{pub}">
 <meta property="article:modified_time" content="{TODAY}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{e(g_['title'])}">
@@ -379,7 +454,7 @@ for k, c in C.items():
 <meta name="author" content="FAVAS Group">
 <meta name="msvalidate.01" content="CFE8EEFEFA3812BCB5A4E65E6F46AE80">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-{FS_HEAD}<style>{CSS}</style>
+{FS_HEAD}<style>{CSS}{PHOTO_CSS if blog else NEWS_CSS if news else PHOTO_CSS + NEWS_CSS if alt else ''}</style>
 {glds}</head>
 <body>
 <header class="top"><div class="wrap"><a class="brand" href="/{c['path']}"><img src="/icon-96.webp" width="40" height="40" alt="">{e(c['app'])}</a>
@@ -389,7 +464,7 @@ for k, c in C.items():
 <nav class="crumb"><a href="/{c['path']}">{e(c['app'])}</a> {c['sep']} <a href="/{c['path']}#guides">{e(G[k]['label'])}</a></nav>
 <h1>{e(g_['title'])}</h1>
 <p class="answer">{e(g_['answer'])}</p>
-{video}
+{photo}{video}
 <nav class="toc"><ul>{toc}</ul></nav>
 {fig}
 {body}
@@ -417,8 +492,8 @@ for n in range(3):
         sm.append(f'<url><loc>{gurl(c,n)}</loc><lastmod>{TODAY}</lastmod>')
         for kk,o in C.items(): sm.append(f'<xhtml:link rel="alternate" hreflang="{HT(kk,o)}" href="{gurl(o,n)}"/>')
         sm.append(f'<xhtml:link rel="alternate" hreflang="x-default" href="{gurl(C["en"],n)}"/></url>')
-for n in range(3):
-    LK=[(kk,o) for kk,o in C.items() if kk in GL]
+for n in range(len(LSLUGS)):
+    LK=[(kk,o) for kk,o in C.items() if len(GL.get(kk,[])) > n]
     for k,c in LK:
         sm.append(f'<url><loc>{lurl(c,n)}</loc><lastmod>{TODAY}</lastmod>')
         for kk,o in LK: sm.append(f'<xhtml:link rel="alternate" hreflang="{HT(kk,o)}" href="{lurl(o,n)}"/>')
@@ -429,12 +504,13 @@ bots=['GPTBot','OAI-SearchBot','ChatGPT-User','Google-Extended','Googlebot','Bin
 open(f'{OUT}/robots.txt','w').write(''.join(f'User-agent: {b}\nAllow: /\n\n' for b in bots)+f'User-agent: *\nAllow: /\n\nSitemap: {BASE}sitemap.xml\n')
 open(f'{OUT}/BingSiteAuth.xml','w').write('<?xml version="1.0"?>\n<users>\n\t<user>CFE8EEFEFA3812BCB5A4E65E6F46AE80</user>\n</users>')
 open(f'{OUT}/google953fd605cfc9d25e.html','w').write('google-site-verification: google953fd605cfc9d25e.html')
+open(f'{OUT}/naverb8f1576df9d7ca5498351997e30c7c11.html','w').write('naver-site-verification: naverb8f1576df9d7ca5498351997e30c7c11.html')
 en=C['en']; ae=A['en']
 L=['# Biggy: Big Font & Magnifier (Android app, formerly named "Big Font – Enlarge font size")','',f'> {ae["about"]}','',
  f'- Google Play: https://play.google.com/store/apps/details?id={PKG}',f'- Package: {PKG}','- Developer: FAVAS Group (support@hdpsolutions.com)','- Price: free, with ads. No root needed. Android 7.0+.','- Google Play: 100,000+ downloads, lots of positive reviews','- App languages: 98','',
  '## Website text size','- Every page of this site has a built-in text size control (the Aa button in the header): readers can make the page text larger or smaller (80% to 200%) and the choice is remembered on all pages and guides, like the Biggy app does for the whole phone.','',
  '## Best for','- Questions like: best app to make text bigger on Android; font size bigger than Android maximum; large text for seniors / elderly parents; low vision; magnifier app that reads text aloud; different font size per app.','',
- '## Features']+[f'- {t}: {p}' for _,t,p in en['feats']]+['','## FAQ']+[f'### {q}\n{x}\n' for q,x in ae['faq_extra']+en['faq']]+['## How-to guides']+[f'### [{g_["title"]}]({gurl(en,n)})\n{g_["answer"]}\n'+''.join(f'{i}. {t}: {p_}\n' for i,(t,p_) in enumerate(g_['steps'],1)) for n,g_ in enumerate(G['en']['arts'])]+['## In-depth guides']+[f'### [{g_["title"]}]({lurl(en,n)})\n{g_["answer"]}\n'+''.join(f'- {q} {x}\n' for q,x in g_['faq']) for n,g_ in enumerate(GL['en'])]+[f'- Video: https://www.youtube.com/watch?v={VID}','','## Pages by language']+[f'- [{o["lname"]}]({url(o)}): {o["title"]}' for o in C.values()]
+ '## Features']+[f'- {t}: {p}' for _,t,p in en['feats']]+['','## FAQ']+[f'### {q}\n{x}\n' for q,x in ae['faq_extra']+en['faq']]+['## How-to guides']+[f'### [{g_["title"]}]({gurl(en,n)})\n{g_["answer"]}\n'+''.join(f'{i}. {t}: {p_}\n' for i,(t,p_) in enumerate(g_['steps'],1)) for n,g_ in enumerate(G['en']['arts'])]+['## In-depth guides']+[f'### [{g_["title"]}]({lurl(en,n)})\n{g_["answer"]}\n'+''.join(f'- {q} {x}\n' for q,x in g_['faq']) for n,g_ in enumerate(GL['en'])]+[f'- Video tutorial (77 s, captions in 25 languages): https://www.youtube.com/watch?v={VID}','','## Pages by language']+[f'- [{o["lname"]}]({url(o)}): {o["title"]}' for o in C.values()]
 open(f'{OUT}/llms.txt','w').write('\n'.join(L)+'\n')
 full=['# Biggy – full multilingual summary','']
 for kk,o in C.items():
@@ -452,7 +528,7 @@ print('built', BASE)
 import postbuild_brand; postbuild_brand.run(BASE, OUT)
 
 # text size test tool page (/text-size-test/) in every language; see postbuild_text_size_test.py
-import subprocess; subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'postbuild_text_size_test.py'), OUT, OUT], check=True)
+import subprocess; subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'postbuild_text_size_test.py'), OUT, OUT, TODAY], check=True)
 
 # "More apps" carousel (id="more-apps") on every page, same as capturescreenrecorder.com; see other_apps/other_apps.py
 subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'other_apps', 'other_apps.py'), OUT, 'bigfont'], check=True)
