@@ -27,7 +27,8 @@ from guides import G, SLUGS, ICONS
 from guides_long import GL, LSLUGS, LICONS
 import guides_blog as BL
 import guides_news as NW
-from guides_long import NEWS_FIRST as NF
+from guides_long import NEWS_FIRST as NF, ALT_FIRST as AF
+import guides_alt as AL
 from fs_i18n import FS
 from fsweb import scale_css, fs_widget, FS_HEAD
 import l10n_extra as LX
@@ -127,9 +128,9 @@ e = html.escape
 PHOTO_CSS = '.gfig.photo{max-width:100%;margin:0 auto 22px}.gfig.photo img{aspect-ratio:auto;height:auto;border:0;border-radius:18px}.gfig.photo figcaption{font-size:13px}.gfig.photo figcaption a{color:inherit}'
 BLOGSRC = os.environ.get('BLOG_PHOTOS', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'blog_photos'))
 _bp = {}
-def blog_photo(i, title):
+def blog_photo(i, title, slugs=None, photos=None):
     """Real photo (Unsplash License) on top of a blog article: /img/blog/<slug>.webp + a 1200x630 jpg for sharing."""
-    slug = BL.BLOG_SLUGS[i]; who, link = BL.BLOG_PHOTOS[i]
+    slug = (slugs or BL.BLOG_SLUGS)[i]; who, link = (photos or BL.BLOG_PHOTOS)[i]; i = slug
     if i not in _bp:
         os.makedirs(f'{OUT}/img/blog', exist_ok=True)
         im = Image.open(f'{BLOGSRC}/{slug}.jpg').convert('RGB')
@@ -175,7 +176,7 @@ def lpath(c,n): return f'{c["path"]}guides/{LSLUGS[n]}/'
 def lurl(c,n): return BASE + lpath(c,n)
 def allg(k,c):
     r=[(lpath(c,n),LICONS[n],a['title'],a['desc']) for n,a in enumerate(GL.get(k,[]))]
-    r=r[NF:]+r[3:NF]+r[:3]   # newest first in the carousel: release article, blog articles, long guides
+    r=r[AF:]+r[NF:AF]+r[3:NF]+r[:3]   # newest first in the carousel: alternative articles, release article, blog articles, long guides
     return r+[(gpath(c,n),ICONS[n],a['title'],a['desc']) for n,a in enumerate(G[k]['arts'])]
 def cards(k,c,skip=None,limit=None):
     L=[x for x in allg(k,c) if x[0]!=skip][:limit]
@@ -377,7 +378,7 @@ for k, c in C.items():
         ogimg = f"{BASE}img/{c['shots']}/og.jpg"
         words = sum(len((v if isinstance(v,str) else ' '.join(v)).split()) for _,v in g_['els'])
         body_txt = ' '.join(v for kd,v in g_['els'] if kd in 'AP')
-        news = n >= NF; blog = 3 <= n < NF; pub = NW.NEWS_PUB if news else BL.BLOG_PUB if blog else "2026-12-12"; photo = ''
+        alt = n >= AF; news = NF <= n < AF; blog = 3 <= n < NF; pub = AL.ALT_PUB if alt else NW.NEWS_PUB if news else BL.BLOG_PUB if blog else "2026-12-12"; photo = ''
         heads = [v for kd,v in g_['els'] if kd=='H']
         if news:
             nl, nsz = news_shots(n - NF, k); nfig = {h: [x for x in v if x not in NW.NEWS_SKIP.get(k, ())] for h, v in NW.NEWS_FIGS[n - NF].items()}
@@ -385,11 +386,15 @@ for k, c in C.items():
             ogimg = nbase + 'og.jpg'; figurl = nbase + '1.webp'; fig = ''
             hero_alt = [heads[1], heads[3], heads[2]]
             photo = '<div class="shots3">' + ''.join(f'<a href="#s{hh}">{news_img(n - NF, nl, nsz, s_, a_, lazy=False)}</a>' for s_, a_, hh in zip(NW.HERO[n - NF], hero_alt, (2, 4, 3))) + '</div>\n'
+        elif alt:
+            nl, nsz = news_shots(0, k); nfig = {h: [x for x in v if x not in NW.NEWS_SKIP.get(k, ())] for h, v in AL.ALT_FIGS[n - AF].items()}
+            fig = ''; figurl = f"{BASE}img/news/{NW.NEWS_VER[0]}/{nl}/{next(x for v in nfig.values() for x in v)}.webp"
+            ogimg, photo = blog_photo(n - AF, g_['title'], AL.ALT_SLUGS, AL.ALT_PHOTOS)
         else:
             fig, figurl = gfig('l', n, g_['title'])
         if blog:
             ogimg, photo = blog_photo(n - 3, g_['title'])
-        l_art = {"@context":"https://schema.org","@type":"Article","headline":g_['title'],"description":g_['desc'],"inLanguage":c['html_lang'],"datePublished":pub,"dateModified":TODAY,"image":([ogimg, figurl] if blog else [figurl, ogimg]),"mainEntityOfPage":u,"wordCount":words,"articleBody":body_txt,"author":{"@id":BASE+"#org"},"publisher":{"@id":BASE+"#org"},"about":{"@id":BASE+"#app"},"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer"]}}
+        l_art = {"@context":"https://schema.org","@type":"Article","headline":g_['title'],"description":g_['desc'],"inLanguage":c['html_lang'],"datePublished":pub,"dateModified":TODAY,"image":([ogimg, figurl] if blog or alt else [figurl, ogimg]),"mainEntityOfPage":u,"wordCount":words,"articleBody":body_txt,"author":{"@id":BASE+"#org"},"publisher":{"@id":BASE+"#org"},"about":{"@id":BASE+"#app"},"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer"]}}
         l_vid = vld(g_['title']+" – "+c['app'],g_['desc'],c['html_lang'])
         l_how = {"@context":"https://schema.org","@type":"HowTo","name":g_['title'],"description":g_['answer'],"inLanguage":c['html_lang'],"totalTime":"PT2M","tool":[{"@type":"HowToTool","name":c['app']}],"step":[{"@type":"HowToStep","position":i,"name":t,"text":p_,"url":f"{u}#step{i}"} for i,(t,p_) in enumerate(g_['steps'],1)]}
         l_faq = {"@context":"https://schema.org","@type":"FAQPage","inLanguage":c['html_lang'],"mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":x}} for q,x in g_['faq']]}
@@ -409,8 +414,8 @@ for k, c in C.items():
                 body.append({'ul':'<ul class="who">','ol':'<ol class="steps">','faq':''}[want]); cur=want
             if kd=='H':
                 hi+=1; body.append(f'<h2 id="s{hi}">{e(v)}</h2>')
-                if news and hi in nfig:
-                    body.append('<div class="nfigs">' + ''.join(f'<figure class="gfig">{news_img(n - NF, nl, nsz, s_, v)}</figure>' for s_ in nfig[hi]) + '</div>')
+                if (news or alt) and hi in nfig:
+                    body.append('<div class="nfigs">' + ''.join(f'<figure class="gfig">{news_img(0 if alt else n - NF, nl, nsz, s_, v)}</figure>' for s_ in nfig[hi]) + '</div>')
             elif kd=='P': body.append(f'<p>{e(v)}</p>')
             elif kd=='L': body.append(f'<li>{e(v)}</li>')
             elif kd=='S': si+=1; body.append(f'<li id="step{si}"><b>{si}</b><h3>{e(v[0])}</h3><p>{e(v[1])}</p></li>')
@@ -449,7 +454,7 @@ for k, c in C.items():
 <meta name="author" content="FAVAS Group">
 <meta name="msvalidate.01" content="CFE8EEFEFA3812BCB5A4E65E6F46AE80">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-{FS_HEAD}<style>{CSS}{PHOTO_CSS if blog else NEWS_CSS if news else ''}</style>
+{FS_HEAD}<style>{CSS}{PHOTO_CSS if blog else NEWS_CSS if news else PHOTO_CSS + NEWS_CSS if alt else ''}</style>
 {glds}</head>
 <body>
 <header class="top"><div class="wrap"><a class="brand" href="/{c['path']}"><img src="/icon-96.webp" width="40" height="40" alt="">{e(c['app'])}</a>

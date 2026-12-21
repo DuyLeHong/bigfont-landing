@@ -154,3 +154,9 @@ NEWS_FIRST = len(LSLUGS)
 for _k, _v in _N.load(_parse, NEWS_FIRST).items():
     if _k in GL and len(GL[_k]) == NEWS_FIRST and os.path.isdir(_N.shots_dir(0, 'zh-TW' if _k == 'zh-HK' else _k)): GL[_k] = GL[_k] + _v
 LSLUGS += _N.NEWS_SLUGS; LICONS += _N.NEWS_ICONS
+# ---- "alternative to" articles (guides_alt.py): appended after the release article, for languages with a text and the release screenshots ----
+import guides_alt as _ALT
+ALT_FIRST = len(LSLUGS)
+for _k, _v in _ALT.load(_parse, ALT_FIRST).items():
+    if _k in GL and len(GL[_k]) == ALT_FIRST: GL[_k] = GL[_k] + _v
+LSLUGS += _ALT.ALT_SLUGS; LICONS += _ALT.ALT_ICONS
