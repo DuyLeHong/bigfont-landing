@@ -152,7 +152,7 @@ LSLUGS += _B.BLOG_SLUGS; LICONS += _B.BLOG_ICONS
 import guides_news as _N
 NEWS_FIRST = len(LSLUGS)
 for _k, _v in _N.load(_parse, NEWS_FIRST).items():
-    if _k in GL and len(GL[_k]) == NEWS_FIRST and os.path.isdir(_N.shots_dir(0, 'zh-TW' if _k == 'zh-HK' else _k)): GL[_k] = GL[_k] + _v
+    if _k in GL and len(GL[_k]) == NEWS_FIRST and os.path.isdir(_N.shots_dir(0, _k)): GL[_k] = GL[_k] + _v
 LSLUGS += _N.NEWS_SLUGS; LICONS += _N.NEWS_ICONS
 # ---- "alternative to" articles (guides_alt.py): appended after the release article, for languages with a text and the release screenshots ----
 import guides_alt as _ALT
@@ -160,3 +160,9 @@ ALT_FIRST = len(LSLUGS)
 for _k, _v in _ALT.load(_parse, ALT_FIRST).items():
     if _k in GL and len(GL[_k]) == ALT_FIRST: GL[_k] = GL[_k] + _v
 LSLUGS += _ALT.ALT_SLUGS; LICONS += _ALT.ALT_ICONS
+# ---- everyday how-to articles (guides_tips.py): appended after the alternative articles ----
+import guides_tips as _T
+TIPS_FIRST = len(LSLUGS)
+for _k, _v in _T.load(_parse, TIPS_FIRST).items():
+    if _k in GL and len(GL[_k]) == TIPS_FIRST: GL[_k] = GL[_k] + _v
+LSLUGS += _T.TIPS_SLUGS; LICONS += _T.TIPS_ICONS
