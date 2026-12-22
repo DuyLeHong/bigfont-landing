@@ -102,7 +102,7 @@ for code, hl, name in LANGS:
         return u.replace('%26utm_campaign%3D', '%26utm_content%3Dtext_size_test%26utm_campaign%3D') if 'utm_campaign' in u else u
     h = re.sub(r'href="https://play\.google\.com/store/apps/details\?id=com\.hdpsolutions\.bigfont[^"]*"', tag, h)
     # ---- article
-    art = re.search(r'<article class="art">[\s\S]*?</article>', h).group(0)
+    art = re.search(r'<article class="art(?: long)?">[\s\S]*?</article>', h).group(0)
     cta_p = re.search(r'<p class="cta">[\s\S]*?</p>', art).group(0)
     btn = re.search(r'<a class="btn"[\s\S]*?</a>', cta_p).group(0)
     rate = (re.search(r'<p class="rate">[\s\S]*?</p>', art) or re.search(r'x^', '')) 

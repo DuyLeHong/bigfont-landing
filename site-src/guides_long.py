@@ -152,7 +152,7 @@ LSLUGS += _B.BLOG_SLUGS; LICONS += _B.BLOG_ICONS
 import guides_news as _N
 NEWS_FIRST = len(LSLUGS)
 for _k, _v in _N.load(_parse, NEWS_FIRST).items():
-    if _k in GL and len(GL[_k]) == NEWS_FIRST and os.path.isdir(_N.shots_dir(0, 'zh-TW' if _k == 'zh-HK' else _k)): GL[_k] = GL[_k] + _v
+    if _k in GL and len(GL[_k]) == NEWS_FIRST and os.path.isdir(_N.shots_dir(0, _k)): GL[_k] = GL[_k] + _v
 LSLUGS += _N.NEWS_SLUGS; LICONS += _N.NEWS_ICONS
 # ---- "alternative to" articles (guides_alt.py): appended after the release article, for languages with a text and the release screenshots ----
 import guides_alt as _ALT
