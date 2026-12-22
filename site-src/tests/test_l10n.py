@@ -56,7 +56,21 @@ class Built(unittest.TestCase):
         blog = sum(1 for p in self.pages if '/guides/' + BLOG[0] + '/' in p)   # languages that have the blog articles
         self.assertGreaterEqual(blog, 2)
         news = sum(1 for p in self.pages if '/guides/biggy-5-50-' in p)          # languages that have the 5.50 release article
-        self.assertEqual(n, 74 * 6 + 5 + blog * len(BLOG) + news)  # + the 5 English brand guides (postbuild_brand.py) + blog + release articles
+        alt = sum(1 for p in self.pages if '/guides/' in p and ('-alternative' in p.split('/guides/')[1]))  # "alternative to" articles
+        self.assertEqual(n, 74 * 6 + 5 + blog * len(BLOG) + news + alt)  # + the 5 English brand guides (postbuild_brand.py) + blog + release articles
+    def test_how_to_guides_are_long_and_illustrated(self):
+        for p, s in self.pages.items():
+            if any(f'/guides/{g}/' in p for g in ('bigger-text-than-android-maximum', 'set-up-phone-for-elderly-parents', 'phone-camera-magnifier-read-aloud')):
+                art = re.search(r'<article.*?</article>', s, re.S).group(0)
+                self.assertGreaterEqual(len(set(re.findall(r'<img[^>]*src="(/img/[^"]+)', art))), 4, p); self.assertGreaterEqual(art.count('<h2'), 5, p)
+    def test_pictures_are_in_the_language_of_the_page(self):   # Duy, 22/12/2026: never another country's localized picture
+        def own(k): return {k.lower(), 'f-' + k.lower()} | ({'en-us'} if k == 'en' else {'hk'} if k == 'zh-hk' else set())
+        codes = {self.lang(p).lower() for p in self.pages}; every = set().union(*(own(c) for c in codes))
+        for p, s in self.pages.items():
+            k = self.lang(p).lower()
+            for u in set(re.findall(r'/img/([^"\')\s?]+)', s)):
+                for seg in u.lower().split('/')[:-1]:
+                    if seg in every: self.assertIn(seg, own(k), (p, u))
     def test_no_language_shows_english_screenshots(self):
         for p, s in self.pages.items():
             if self.lang(p) != 'en': self.assertNotIn('/img/en-US/', s, p)
