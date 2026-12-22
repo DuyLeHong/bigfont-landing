@@ -10,6 +10,7 @@ EN_TM = LX.TM['en']
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from guides_blog import BLOG_SLUGS as BLOG
+from guides_tips import TIPS_SLUGS as TIPS
 
 class Data(unittest.TestCase):
     def test_trademark_line_in_every_language(self):
@@ -57,7 +58,9 @@ class Built(unittest.TestCase):
         self.assertGreaterEqual(blog, 2)
         news = sum(1 for p in self.pages if '/guides/biggy-5-50-' in p)          # languages that have the 5.50 release article
         alt = sum(1 for p in self.pages if '/guides/' in p and ('-alternative' in p.split('/guides/')[1]))  # "alternative to" articles
-        self.assertEqual(n, 74 * 6 + 5 + blog * len(BLOG) + news + alt)  # + the 5 English brand guides (postbuild_brand.py) + blog + release articles
+        tips = sum(1 for p in self.pages if '/guides/' in p and p.split('/guides/')[1].split('/')[0] in TIPS)  # tips articles (guides_tips.py)
+        self.assertEqual(tips, 74 * len(TIPS))
+        self.assertEqual(n, 74 * 6 + 5 + blog * len(BLOG) + news + alt + tips)  # + the 5 English brand guides (postbuild_brand.py) + blog + release articles
     def test_how_to_guides_are_long_and_illustrated(self):
         for p, s in self.pages.items():
             if any(f'/guides/{g}/' in p for g in ('bigger-text-than-android-maximum', 'set-up-phone-for-elderly-parents', 'phone-camera-magnifier-read-aloud')):
