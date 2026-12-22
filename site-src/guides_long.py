@@ -160,3 +160,9 @@ ALT_FIRST = len(LSLUGS)
 for _k, _v in _ALT.load(_parse, ALT_FIRST).items():
     if _k in GL and len(GL[_k]) == ALT_FIRST: GL[_k] = GL[_k] + _v
 LSLUGS += _ALT.ALT_SLUGS; LICONS += _ALT.ALT_ICONS
+# ---- everyday how-to articles (guides_tips.py): appended after the alternative articles ----
+import guides_tips as _T
+TIPS_FIRST = len(LSLUGS)
+for _k, _v in _T.load(_parse, TIPS_FIRST).items():
+    if _k in GL and len(GL[_k]) == TIPS_FIRST: GL[_k] = GL[_k] + _v
+LSLUGS += _T.TIPS_SLUGS; LICONS += _T.TIPS_ICONS

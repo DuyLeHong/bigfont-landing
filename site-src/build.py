@@ -27,7 +27,8 @@ from guides import G, SLUGS, ICONS
 from guides_long import GL, LSLUGS, LICONS
 import guides_blog as BL
 import guides_news as NW
-from guides_long import NEWS_FIRST as NF, ALT_FIRST as AF
+from guides_long import NEWS_FIRST as NF, ALT_FIRST as AF, TIPS_FIRST as TF
+import guides_tips as TP
 import guides_alt as AL
 from guides_more import MORE, PICK, FIGS as SFIGS, LFIGS
 from fs_i18n import FS
@@ -197,7 +198,7 @@ def lpath(c,n): return f'{c["path"]}guides/{LSLUGS[n]}/'
 def lurl(c,n): return BASE + lpath(c,n)
 def allg(k,c):
     r=[(lpath(c,n),LICONS[n],a['title'],a['desc']) for n,a in enumerate(GL.get(k,[]))]
-    r=r[AF:]+r[NF:AF]+r[3:NF]+r[:3]   # newest first in the carousel: alternative articles, release article, blog articles, long guides
+    r=r[TF:]+r[AF:TF]+r[NF:AF]+r[3:NF]+r[:3]   # newest first in the carousel: everyday how-to articles, alternative articles, release article, blog articles, long guides
     return r+[(gpath(c,n),ICONS[n],a['title'],a['desc']) for n,a in enumerate(G[k]['arts'])]
 def cards(k,c,skip=None,limit=None):
     L=[x for x in allg(k,c) if x[0]!=skip][:limit]
@@ -425,7 +426,7 @@ for k, c in C.items():
         ogimg = f"{BASE}img/{c['shots']}/og.jpg"
         words = sum(len((v if isinstance(v,str) else ' '.join(v)).split()) for _,v in g_['els'])
         body_txt = ' '.join(v for kd,v in g_['els'] if kd in 'AP')
-        alt = n >= AF; news = NF <= n < AF; blog = 3 <= n < NF; pub = AL.ALT_PUB if alt else NW.NEWS_PUB if news else BL.BLOG_PUB if blog else "2026-12-12"; photo = ''
+        tips = n >= TF; alt = AF <= n < TF; news = NF <= n < AF; blog = 3 <= n < NF; pub = TP.TIPS_PUB if tips else AL.ALT_PUB if alt else NW.NEWS_PUB if news else BL.BLOG_PUB if blog else "2026-12-12"; photo = ''
         heads = [v for kd,v in g_['els'] if kd=='H']
         if news:
             nl, nsz = news_shots(n - NF, k); nfig = {h: [x for x in v if x not in NW.NEWS_SKIP.get(k, ())] for h, v in NW.NEWS_FIGS[n - NF].items()}
@@ -437,11 +438,15 @@ for k, c in C.items():
             nl, nsz = news_shots(0, k); nfig = {h: [x for x in v if x not in NW.NEWS_SKIP.get(k, ())] for h, v in AL.ALT_FIGS[n - AF].items()}
             fig = ''; figurl = f"{BASE}img/news/{NW.NEWS_VER[0]}/{nl}/{next(x for v in nfig.values() for x in v)}.webp"
             ogimg, photo = blog_photo(n - AF, g_['title'], AL.ALT_SLUGS, AL.ALT_PHOTOS)
+        elif tips:
+            fx = TP.TIPS_FIGS[n - TF]; first = next(x for v in fx.values() for x in v); pics([first], '')
+            fig = ''; figurl = f"{BASE}img/guide/{PS.folder(k)}/{first[1:]}.webp" if first[0] == 'p' else f"{BASE}img/news/{NW.NEWS_VER[0]}/{k}/{first[1:]}.webp"
+            ogimg, photo = blog_photo(n - TF, g_['title'], TP.TIPS_SLUGS, TP.TIPS_PHOTOS)
         else:
             fig, figurl = gfig('l', n, g_['title'])
         if blog:
             ogimg, photo = blog_photo(n - 3, g_['title'])
-        l_art = {"@context":"https://schema.org","@type":"Article","headline":g_['title'],"description":g_['desc'],"inLanguage":c['html_lang'],"datePublished":pub,"dateModified":TODAY,"image":([ogimg, figurl] if blog or alt else [figurl, ogimg]),"mainEntityOfPage":u,"wordCount":words,"articleBody":body_txt,"author":{"@id":BASE+"#org"},"publisher":{"@id":BASE+"#org"},"about":{"@id":BASE+"#app"},"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer"]}}
+        l_art = {"@context":"https://schema.org","@type":"Article","headline":g_['title'],"description":g_['desc'],"inLanguage":c['html_lang'],"datePublished":pub,"dateModified":TODAY,"image":([ogimg, figurl] if blog or alt or tips else [figurl, ogimg]),"mainEntityOfPage":u,"wordCount":words,"articleBody":body_txt,"author":{"@id":BASE+"#org"},"publisher":{"@id":BASE+"#org"},"about":{"@id":BASE+"#app"},"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer"]}}
         l_vid = vld(g_['title']+" – "+c['app'],g_['desc'],c['html_lang'])
         l_how = {"@context":"https://schema.org","@type":"HowTo","name":g_['title'],"description":g_['answer'],"inLanguage":c['html_lang'],"totalTime":"PT2M","tool":[{"@type":"HowToTool","name":c['app']}],"step":[{"@type":"HowToStep","position":i,"name":t,"text":p_,"url":f"{u}#step{i}"} for i,(t,p_) in enumerate(g_['steps'],1)]}
         l_faq = {"@context":"https://schema.org","@type":"FAQPage","inLanguage":c['html_lang'],"mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":x}} for q,x in g_['faq']]}
@@ -461,7 +466,7 @@ for k, c in C.items():
                 body.append({'ul':'<ul class="who">','ol':'<ol class="steps">','faq':''}[want]); cur=want
             if kd=='H':
                 hi+=1; body.append(f'<h2 id="s{hi}">{e(v)}</h2>')
-                if n < NF: body.append(pics(LFIGS[n].get(hi, []), v))
+                if n < NF or tips: body.append(pics((TP.TIPS_FIGS[n - TF] if tips else LFIGS[n]).get(hi, []), v))
                 elif hi in nfig:
                     body.append('<div class="nfigs">' + ''.join(f'<figure class="gfig">{news_img(0 if alt else n - NF, nl, nsz, s_, v)}</figure>' for s_ in nfig[hi]) + '</div>')
             elif kd=='P': body.append(f'<p>{e(v)}</p>')
@@ -502,7 +507,7 @@ for k, c in C.items():
 <meta name="author" content="FAVAS Group">
 <meta name="msvalidate.01" content="CFE8EEFEFA3812BCB5A4E65E6F46AE80">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-{FS_HEAD}<style>{CSS}{PHOTO_CSS + PIC_CSS if blog else NEWS_CSS if news else PHOTO_CSS + NEWS_CSS if alt else PIC_CSS}</style>
+{FS_HEAD}<style>{CSS}{PHOTO_CSS + PIC_CSS if blog or tips else NEWS_CSS if news else PHOTO_CSS + NEWS_CSS if alt else PIC_CSS}</style>
 {glds}</head>
 <body>
 <header class="top"><div class="wrap"><a class="brand" href="/{c['path']}"><img src="/icon-96.webp" width="40" height="40" alt="">{e(c['app'])}</a>
