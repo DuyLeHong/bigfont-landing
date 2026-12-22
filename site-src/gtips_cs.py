@@ -58,7 +58,7 @@ S: Dejte prohlížeči vlastní velikost :: Potřebují-li jinou velikost jen we
 H: Dlouhé články si nechte přečíst
 P: Dlouhý článek unaví v každé velikosti. Zapněte v Biggy Číst obrazovku a nad aplikacemi zůstane kulaté tlačítko. Klepnete a telefon přečte nahlas, co je na obrazovce, klepnete znovu a ztichne. Funguje to v prohlížeči, ve zpravodajských aplikacích i ve zprávách.
 H: Časté otázky
-Q: Písmo telefonu jsem zvětšil. Proč jsou některé weby pořád malé? :: Některé prohlížeče a weby mají vlastní velikost a nastavení telefonu ignorují. Zvyšte i přiblížení v prohlížeči.
+Q: Písmo telefonu už je větší. Proč jsou některé weby pořád malé? :: Některé prohlížeče a weby mají vlastní velikost a nastavení telefonu ignorují. Zvyšte i přiblížení v prohlížeči.
 Q: Jak se vrátím k běžné velikosti? :: Nastavte přiblížení prohlížeče na 100 %. V Biggy klepněte na Zpět nebo vyberte v seznamu 100 %.
 Q: Spotřebuje přiblížení víc dat? :: Ne. Stránka už v telefonu je. Mění se jen způsob zobrazení.
 Q: Existuje rychlá cesta pro jedno malé slovo? :: Ano. Roztáhněte na stránce dva prsty, podívejte se zblízka a stažením prstů se vraťte.
