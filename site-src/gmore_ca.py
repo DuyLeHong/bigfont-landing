@@ -46,7 +46,7 @@ L: Encén el llum, però amb paper brillant inclina una mica el mòbil perquè n
 L: Neteja la lent de la càmera. Una sola empremta fa borroses totes les lletres.
 L: Amplia només el que calgui. Amb menys zoom veus paraules senceres i no perds la línia.
 H: Escolta una carta o una capsa de medicaments
-P: Obre Llegir papers, enfoca tota la pàgina i fes una foto. També pots triar una foto que ja sigui al mòbil, per exemple una que t'hagi enviat un familiar. Biggy troba les paraules, les mostra en lletra gran i les llegeix en veu alta. Reconeix text imprès en alfabet llatí, xinès, japonès, coreà i devanagari. Sovint no reconeix l'escriptura a mà. Amb els medicaments, compara sempre la dosi amb la capsa o pregunta al farmacèutic.
+P: Obre Llegir papers, enfoca tota la pàgina i fes una foto. També pots triar una foto que ja sigui al mòbil, per exemple una que t'hagi enviat un familiar. Biggy troba les paraules, les mostra en lletra gran i les llegeix en veu alta. Reconeix text imprès en alfabet llatí, xinès, japonès, coreà i devanagari. Amb els medicaments, compara sempre la dosi amb la capsa o pregunta al farmacèutic.
 H: Quan la lletra petita és al mateix mòbil
 P: Una càmera no pot ampliar la seva pròpia pantalla. Augmenta el text de tot el mòbil a la primera pestanya de Biggy i activa Llegir la pantalla per als textos llargs. Un botó rodó es queda sobre les aplicacions. Toca'l per escoltar i torna'l a tocar per aturar-lo.
 Q: La lupa necessita internet? :: No, la lupa funciona sense connexió. Llegir papers pot baixar un petit mòdul de text la primera vegada, així que obre'l un cop quan tinguis Wi-Fi.

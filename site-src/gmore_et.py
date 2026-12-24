@@ -46,7 +46,7 @@ L: Lülita tuli sisse, kuid läikiva paberi puhul kalluta telefoni veidi, et see
 L: Pühi kaamera objektiiv puhtaks. Üks sõrmejälg muudab kõik tähed uduseks.
 L: Suurenda ainult nii palju kui vaja. Väiksema suurendusega näed terveid sõnu ega kaota rida.
 H: Kuula kirja või ravimikarbi teksti
-P: Ava Loe pabereid, suuna kaamera tervele lehele ja tee foto. Võid valida ka foto, mis on juba telefonis, näiteks sugulase saadetud pildi. Biggy leiab sõnad, näitab neid suurelt ja loeb ette. See tunneb ära trükitud teksti ladina tähtedega, hiina, jaapani ja korea keeles ning devanaagari kirjas. Käekirja see sageli ei tunne. Ravimite puhul võrdle annust alati karbiga või küsi apteekrilt.
+P: Ava Loe pabereid, suuna kaamera tervele lehele ja tee foto. Võid valida ka foto, mis on juba telefonis, näiteks sugulase saadetud pildi. Biggy leiab sõnad, näitab neid suurelt ja loeb ette. See tunneb ära trükitud teksti ladina tähtedega, hiina, jaapani ja korea keeles ning devanaagari kirjas. Ravimite puhul võrdle annust alati karbiga või küsi apteekrilt.
 H: Kui väike tekst on telefonis endas
 P: Kaamera ei saa suurendada omaenda ekraani. Suurenda kogu telefoni teksti Biggy esimesel vahekaardil ja lülita pikkade tekstide jaoks sisse Loe ekraani. Rakenduste peale jääb siis ümmargune nupp. Puuduta seda kuulamiseks ja uuesti peatamiseks.
 Q: Kas luup vajab internetti? :: Ei, luup töötab ühenduseta. Loe pabereid võib esimesel korral alla laadida väikese tekstimooduli, seega ava see korra, kui sul on Wi-Fi.

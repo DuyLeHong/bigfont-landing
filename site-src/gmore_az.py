@@ -46,7 +46,7 @@ L: İşığı yandırın, amma parlaq kağızda əks olunmasın deyə telefonu b
 L: Kameranın linzasını silin. Bir barmaq izi bütün hərfləri bulandırır.
 L: Yalnız lazım olduğu qədər böyüdün. Az böyütmədə bütöv sözləri görür və sətri itirmirsiniz.
 H: Məktubu və ya dərman qutusunu dinləyin
-P: Kağızları oxu alətini açın, kameranı bütün səhifəyə tutun və şəkil çəkin. Telefonda olan şəkli də seçə bilərsiniz, məsələn, qohumunuzun göndərdiyini. Biggy sözləri tapır, iri göstərir və ucadan oxuyur. Latın əlifbası, Çin, Yapon, Koreya və devanaqari yazısı ilə çap olunmuş mətni tanıyır. Əl yazısını çox vaxt tanımır. Dərmanlarda dozanı həmişə qutu ilə tutuşdurun və ya əczaçıdan soruşun.
+P: Kağızları oxu alətini açın, kameranı bütün səhifəyə tutun və şəkil çəkin. Telefonda olan şəkli də seçə bilərsiniz, məsələn, qohumunuzun göndərdiyini. Biggy sözləri tapır, iri göstərir və ucadan oxuyur. Latın əlifbası, Çin, Yapon, Koreya və devanaqari yazısı ilə çap olunmuş mətni tanıyır. Dərmanlarda dozanı həmişə qutu ilə tutuşdurun və ya əczaçıdan soruşun.
 H: Xırda yazı telefonun özündədirsə
 P: Kamera öz ekranını böyüdə bilməz. Biggy-nin birinci tabında bütün telefonun yazısını böyüdün, uzun mətnlər üçün Ekranı oxu alətini yandırın. Tətbiqlərin üstündə dairəvi düymə qalır. Dinləmək üçün toxunun, dayandırmaq üçün yenə toxunun.
 Q: Böyüdücüyə internet lazımdır? :: Xeyr, böyüdücü bağlantısız işləyir. Kağızları oxu ilk dəfə kiçik mətn modulu yükləyə bilər, ona görə Wi-Fi olanda onu bir dəfə açın.

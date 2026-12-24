@@ -46,7 +46,7 @@ L: Vklopite lučko, a pri svetlečem papirju telefon malo nagnite, da se ne odbi
 L: Obrišite objektiv kamere. En sam prstni odtis zamegli vse črke.
 L: Povečajte le toliko, kolikor je treba. Pri manjši povečavi vidite cele besede in ne izgubite vrstice.
 H: Poslušajte pismo ali napis na škatlici zdravila
-P: Odprite Beri papirje, kamero usmerite na celo stran in jo fotografirajte. Izberete lahko tudi fotografijo, ki je že na telefonu, na primer tisto, ki jo je poslal sorodnik. Biggy najde besede, jih pokaže v velikem tisku in prebere na glas. Prepozna tiskano besedilo v latinici, kitajščini, japonščini, korejščini in devanagariju. Rokopisa pogosto ne prepozna. Pri zdravilih odmerek vedno primerjajte s škatlico ali vprašajte farmacevta.
+P: Odprite Beri papirje, kamero usmerite na celo stran in jo fotografirajte. Izberete lahko tudi fotografijo, ki je že na telefonu, na primer tisto, ki jo je poslal sorodnik. Biggy najde besede, jih pokaže v velikem tisku in prebere na glas. Prepozna tiskano besedilo v latinici, kitajščini, japonščini, korejščini in devanagariju. Pri zdravilih odmerek vedno primerjajte s škatlico ali vprašajte farmacevta.
 H: Ko je majhno besedilo na samem telefonu
 P: Kamera ne more povečati lastnega zaslona. Povečajte besedilo celega telefona na prvem zavihku aplikacije Biggy, za dolga besedila pa vklopite Beri zaslon. Nad aplikacijami potem ostane okrogel gumb. Dotaknite se ga za poslušanje in znova za ustavitev.
 Q: Ali povečevalo potrebuje internet? :: Ne, povečevalo deluje brez povezave. Beri papirje lahko prvič prenese majhen besedilni modul, zato ga enkrat odprite, ko imate Wi-Fi.

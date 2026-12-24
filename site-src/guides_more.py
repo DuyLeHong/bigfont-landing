@@ -92,7 +92,7 @@ L: Turn on the light, but tilt the phone a little on shiny paper so that the lam
 L: Wipe the camera lens. A fingerprint makes every letter look blurred.
 L: Zoom only as far as you need. At a lower zoom you see whole words and lose the line less often.
 H: Have a letter or a medicine box read aloud
-P: Open Read papers, point the camera at the whole page and take a picture. You can also choose a photo that is already on the phone, for example one that a relative sent you. Biggy finds the words, shows them in large text and reads them aloud. It recognizes printed text in Latin letters, Chinese, Japanese, Korean and Devanagari. Handwriting is often not recognized. For medicines, always compare the dose with the box or ask your pharmacist.
+P: Open Read papers, point the camera at the whole page and take a picture. You can also choose a photo that is already on the phone, for example one that a relative sent you. Biggy finds the words, shows them in large text and reads them aloud. It recognizes printed text in Latin letters, Chinese, Japanese, Korean and Devanagari. For medicines, always compare the dose with the box or ask your pharmacist.
 H: When the small text is on the phone itself
 P: A camera cannot magnify its own screen. Raise the text size of the whole phone on the first tab of Biggy, and turn on Read screen for long texts. A round button then stays on top of your apps. Tap it to listen and tap it again to stop.
 Q: Does the magnifier need the internet? :: No, the magnifier works without a connection. Read papers may download a small text module the first time, so open it once while you have Wi-Fi.

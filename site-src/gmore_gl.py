@@ -46,7 +46,7 @@ L: Acende a luz, pero con papel brillante inclina un pouco o móbil para que non
 L: Limpa a lente da cámara. Unha soa pegada deixa borrosas todas as letras.
 L: Amplía só o necesario. Con menos zoom ves palabras enteiras e non perdes a liña.
 H: Escoita unha carta ou unha caixa de medicamentos
-P: Abre Ler papeis, enfoca toda a páxina e fai unha foto. Tamén podes escoller unha foto que xa estea no móbil, por exemplo unha que che mandase un familiar. Biggy atopa as palabras, móstraas en letra grande e leas en voz alta. Recoñece texto impreso en alfabeto latino, chinés, xaponés, coreano e devanagari. Moitas veces non recoñece a escritura a man. Cos medicamentos, compara sempre a dose coa caixa ou pregunta na farmacia.
+P: Abre Ler papeis, enfoca toda a páxina e fai unha foto. Tamén podes escoller unha foto que xa estea no móbil, por exemplo unha que che mandase un familiar. Biggy atopa as palabras, móstraas en letra grande e leas en voz alta. Recoñece texto impreso en alfabeto latino, chinés, xaponés, coreano e devanagari. Cos medicamentos, compara sempre a dose coa caixa ou pregunta na farmacia.
 H: Cando a letra pequena está no propio móbil
 P: Unha cámara non pode ampliar a súa propia pantalla. Aumenta o texto de todo o móbil na primeira lapela de Biggy e activa Ler a pantalla para os textos longos. Un botón redondo queda sobre as aplicacións. Tócao para escoitar e tócao outra vez para parar.
 Q: A lupa precisa internet? :: Non, a lupa funciona sen conexión. Ler papeis pode descargar un pequeno módulo de texto a primeira vez, así que ábreo unha vez cando teñas wifi.

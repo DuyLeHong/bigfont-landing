@@ -46,7 +46,7 @@ L: Uključite svjetlo, ali na sjajnom papiru malo nagnite telefon da se ne odbij
 L: Obrišite objektiv kamere. Jedan otisak prsta zamuti sva slova.
 L: Povećajte samo koliko treba. S manjim povećanjem vidite cijele riječi i ne gubite redak.
 H: Poslušajte pismo ili tekst s kutije lijeka
-P: Otvorite Čitaj papire, usmjerite kameru na cijelu stranicu i snimite fotografiju. Možete odabrati i fotografiju koja je već na telefonu, na primjer onu koju je poslao netko iz obitelji. Biggy pronađe riječi, prikaže ih velikim slovima i pročita naglas. Prepoznaje tiskani tekst na latinici, kineskom, japanskom, korejskom i devanagariju. Rukopis često ne prepoznaje. Kod lijekova uvijek usporedite dozu s kutijom ili pitajte ljekarnika.
+P: Otvorite Čitaj papire, usmjerite kameru na cijelu stranicu i snimite fotografiju. Možete odabrati i fotografiju koja je već na telefonu, na primjer onu koju je poslao netko iz obitelji. Biggy pronađe riječi, prikaže ih velikim slovima i pročita naglas. Prepoznaje tiskani tekst na latinici, kineskom, japanskom, korejskom i devanagariju. Kod lijekova uvijek usporedite dozu s kutijom ili pitajte ljekarnika.
 H: Kad je sitan tekst na samom telefonu
 P: Kamera ne može povećati vlastiti zaslon. Povećajte tekst cijelog telefona na prvoj kartici Biggyja, a za duge tekstove uključite Čitaj zaslon. Okrugli gumb tada ostaje iznad aplikacija. Dodirnite ga za slušanje i ponovno za zaustavljanje.
 Q: Treba li povećalu internet? :: Ne, povećalo radi bez veze. Čitaj papire može prvi put preuzeti mali tekstni modul, pa ga otvorite jednom dok imate Wi-Fi.

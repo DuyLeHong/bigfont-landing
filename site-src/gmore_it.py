@@ -46,7 +46,7 @@ L: Accendi la luce, ma inclina un po' il telefono sulla carta lucida per evitare
 L: Pulisci l'obiettivo. Un'impronta rende sfocate tutte le lettere.
 L: Ingrandisci solo quanto serve. Con meno zoom vedi parole intere e non perdi la riga.
 H: Ascoltare una lettera o una scatola di medicine
-P: Apri Leggi documenti, inquadra tutta la pagina e scatta una foto. Puoi anche scegliere una foto già sul telefono, per esempio una inviata da un parente. Biggy trova le parole, le mostra in grande e le legge ad alta voce. Riconosce testi stampati in alfabeto latino, cinese, giapponese, coreano e devanagari. La scrittura a mano spesso non viene riconosciuta. Per le medicine confronta sempre la dose con la scatola o chiedi al farmacista.
+P: Apri Leggi documenti, inquadra tutta la pagina e scatta una foto. Puoi anche scegliere una foto già sul telefono, per esempio una inviata da un parente. Biggy trova le parole, le mostra in grande e le legge ad alta voce. Riconosce testi stampati in alfabeto latino, cinese, giapponese, coreano e devanagari. Per le medicine confronta sempre la dose con la scatola o chiedi al farmacista.
 H: Quando il testo piccolo è sul telefono stesso
 P: Una fotocamera non può ingrandire il proprio schermo. Aumenta il testo di tutto il telefono nella prima scheda di Biggy e attiva Leggi schermo per i testi lunghi. Un pulsante rotondo resta sopra le app. Toccalo per ascoltare e toccalo di nuovo per fermare.
 Q: La lente ha bisogno di Internet? :: No, la lente funziona senza connessione. Leggi documenti può scaricare un piccolo modulo di testo la prima volta, quindi aprilo una volta con il Wi-Fi.

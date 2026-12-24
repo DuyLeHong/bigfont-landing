@@ -46,7 +46,7 @@ L: Kveiktu á ljósinu en hallaðu símanum aðeins við glansandi pappír svo �
 L: Þurrkaðu af myndavélarlinsunni. Eitt fingrafar gerir alla stafi óskýra.
 L: Stækkaðu aðeins eins mikið og þarf. Með minni stækkun sérðu heil orð og týnir ekki línunni.
 H: Hlustaðu á bréf eða lyfjakassa
-P: Opnaðu Lesa blöð, beindu myndavélinni að allri síðunni og taktu mynd. Þú getur líka valið mynd sem er þegar í símanum, til dæmis mynd frá ættingja. Biggy finnur orðin, sýnir þau með stóru letri og les þau upphátt. Það þekkir prentaðan texta með latnesku letri, á kínversku, japönsku og kóresku og með devanagari-letri. Handskrift þekkist oft ekki. Berðu lyfjaskammtinn alltaf saman við kassann eða spurðu í apótekinu.
+P: Opnaðu Lesa blöð, beindu myndavélinni að allri síðunni og taktu mynd. Þú getur líka valið mynd sem er þegar í símanum, til dæmis mynd frá ættingja. Biggy finnur orðin, sýnir þau með stóru letri og les þau upphátt. Það þekkir prentaðan texta með latnesku letri, á kínversku, japönsku og kóresku og með devanagari-letri. Berðu lyfjaskammtinn alltaf saman við kassann eða spurðu í apótekinu.
 H: Þegar litli textinn er í símanum sjálfum
 P: Myndavél getur ekki stækkað sinn eigin skjá. Stækkaðu textann í öllum símanum í fyrsta flipa Biggy og kveiktu á Lesa skjáinn fyrir langan texta. Kringlóttur hnappur er þá áfram ofan á forritunum. Ýttu til að hlusta og ýttu aftur til að stoppa.
 Q: Þarf stækkunarglerið nettengingu? :: Nei, stækkunarglerið virkar án tengingar. Lesa blöð gæti sótt litla textaeiningu í fyrsta skipti, svo opnaðu það einu sinni þegar þú ert á Wi-Fi.

@@ -46,7 +46,7 @@ L: Piztu argia, baina paper distiratsuarekin okertu pixka bat mugikorra islarik 
 L: Garbitu kameraren lentea. Hatz-marka bakar batek letra guztiak lausotzen ditu.
 L: Handitu behar adina bakarrik. Zoom txikiagoarekin hitz osoak ikusten dituzu eta ez duzu lerroa galtzen.
 H: Entzun gutun bat edo botika-kutxa bat
-P: Ireki Irakurri paperak, bideratu kamera orri osora eta egin argazkia. Mugikorrean dagoen argazki bat ere aukera dezakezu, adibidez senide batek bidalitakoa. Biggyk hitzak aurkitzen ditu, letra handiz erakusten ditu eta ozen irakurtzen ditu. Latindar alfabetoan, txineraz, japonieraz, koreeraz eta devanagariz inprimatutako testua ezagutzen du. Eskuz idatzitakoa askotan ez du ezagutzen. Botikekin, alderatu beti dosia kutxarekin edo galdetu botikariari.
+P: Ireki Irakurri paperak, bideratu kamera orri osora eta egin argazkia. Mugikorrean dagoen argazki bat ere aukera dezakezu, adibidez senide batek bidalitakoa. Biggyk hitzak aurkitzen ditu, letra handiz erakusten ditu eta ozen irakurtzen ditu. Latindar alfabetoan, txineraz, japonieraz, koreeraz eta devanagariz inprimatutako testua ezagutzen du. Botikekin, alderatu beti dosia kutxarekin edo galdetu botikariari.
 H: Letra txikia mugikorrean bertan dagoenean
 P: Kamera batek ezin du bere pantaila handitu. Handitu mugikor osoko testua Biggyren lehen fitxan eta aktibatu Irakurri pantaila testu luzeetarako. Botoi biribil bat geratzen da aplikazioen gainean. Ukitu entzuteko eta ukitu berriro gelditzeko.
 Q: Lupak internet behar du? :: Ez, lupak konexiorik gabe funtzionatzen du. Irakurri paperak tresnak testu-modulu txiki bat deskarga dezake lehen aldian, beraz ireki behin Wi-Fia duzunean.

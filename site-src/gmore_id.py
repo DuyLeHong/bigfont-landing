@@ -46,7 +46,7 @@ L: Nyalakan lampu, tetapi miringkan HP sedikit di kertas mengilap agar cahayanya
 L: Lap lensa kamera. Satu sidik jari membuat semua huruf kabur.
 L: Perbesar secukupnya saja. Dengan zoom lebih kecil Anda melihat kata utuh dan tidak kehilangan baris.
 H: Dengarkan surat atau kotak obat
-P: Buka Baca kertas, arahkan kamera ke seluruh halaman, dan ambil foto. Anda juga bisa memilih foto yang sudah ada di HP, misalnya kiriman saudara. Biggy menemukan kata-katanya, menampilkannya dengan huruf besar, dan membacakannya. Alat ini mengenali teks cetak dalam huruf Latin, Tionghoa, Jepang, Korea, dan Devanagari. Tulisan tangan sering tidak dikenali. Untuk obat, selalu cocokkan dosis dengan kotaknya atau tanyakan pada apoteker.
+P: Buka Baca kertas, arahkan kamera ke seluruh halaman, dan ambil foto. Anda juga bisa memilih foto yang sudah ada di HP, misalnya kiriman saudara. Biggy menemukan kata-katanya, menampilkannya dengan huruf besar, dan membacakannya. Alat ini mengenali teks cetak dalam huruf Latin, Tionghoa, Jepang, Korea, dan Devanagari. Untuk obat, selalu cocokkan dosis dengan kotaknya atau tanyakan pada apoteker.
 H: Kalau tulisan kecilnya ada di HP itu sendiri
 P: Kamera tidak bisa memperbesar layarnya sendiri. Perbesar teks seluruh HP di tab pertama Biggy, dan nyalakan Baca layar untuk teks panjang. Tombol bulat akan tetap di atas aplikasi. Ketuk untuk mendengarkan dan ketuk lagi untuk berhenti.
 Q: Apakah kaca pembesar butuh internet? :: Tidak, kaca pembesar bekerja tanpa koneksi. Baca kertas mungkin mengunduh modul teks kecil saat pertama kali, jadi buka sekali saat ada Wi-Fi.

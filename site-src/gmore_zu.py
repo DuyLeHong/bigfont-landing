@@ -46,7 +46,7 @@ L: Khanyisa isibani, kodwa tshekisa ifoni kancane ephepheni elicwebezelayo ukuze
 L: Sula ilensi yekhamera. Umunwe owodwa wenza zonke izinhlamvu zibe lufifi.
 L: Khulisa ngokwanele kuphela. Ngokukhulisa okuncane ubona amagama aphelele futhi awulahlekelwa umugqa.
 H: Lalela incwadi noma ibhokisi lomuthi
-P: Vula Funda amaphepha, khomba ikhamera ekhasini lonke uthathe isithombe. Ungakhetha nesithombe esivele sisefonini, isibonelo esithunyelwe isihlobo. I-Biggy ithola amagama, iwabonise ngobukhulu futhi iwafunde ngokuzwakalayo. Ibona umbhalo ophrintiwe ngezinhlamvu zesiLatini, isiShayina, isiJapane, isiKorea neDevanagari. Umbhalo wesandla uvame ukungabonwa. Ngemithi, qhathanisa umthamo nebhokisi njalo noma ubuze usokhemisi.
+P: Vula Funda amaphepha, khomba ikhamera ekhasini lonke uthathe isithombe. Ungakhetha nesithombe esivele sisefonini, isibonelo esithunyelwe isihlobo. I-Biggy ithola amagama, iwabonise ngobukhulu futhi iwafunde ngokuzwakalayo. Ibona umbhalo ophrintiwe ngezinhlamvu zesiLatini, isiShayina, isiJapane, isiKorea neDevanagari. Ngemithi, qhathanisa umthamo nebhokisi njalo noma ubuze usokhemisi.
 H: Uma umbhalo omncane usefonini uqobo
 P: Ikhamera ayikwazi ukukhulisa isikrini sayo. Khulisa umbhalo wefoni yonke kuthebhu yokuqala ye-Biggy, uvule Funda isikrini ukuze uthole imibhalo emide. Inkinobho eyindilinga izohlala phezu kwama-app. Thepha ukuze ulalele, uthephe futhi ukuze ume.
 Q: Ingabe isikhulisi sidinga i-inthanethi? :: Cha, isikhulisi sisebenza ngaphandle koxhumo. Funda amaphepha kungase kulande imojuli encane yombhalo okokuqala, ngakho kuvule kanye uma une-Wi-Fi.

@@ -46,7 +46,7 @@ L: Slå på lyset, men vipp telefonen litt på blankt papir så det ikke gir gje
 L: Tørk av kameralinsen. Et fingeravtrykk gjør alle bokstaver uklare.
 L: Zoom bare så mye du trenger. Med mindre zoom ser du hele ord og mister ikke linjen.
 H: Få et brev eller en medisineske lest opp
-P: Åpne Les opp papirer, rett kameraet mot hele siden og ta et bilde. Du kan også velge et bilde som allerede er på telefonen, for eksempel et du har fått av en slektning. Biggy finner ordene, viser dem stort og leser dem høyt. Det gjenkjenner trykt tekst med latinske bokstaver, kinesisk, japansk, koreansk og devanagari. Håndskrift blir ofte ikke gjenkjent. For medisiner må du alltid sammenligne dosen med esken eller spørre på apoteket.
+P: Åpne Les opp papirer, rett kameraet mot hele siden og ta et bilde. Du kan også velge et bilde som allerede er på telefonen, for eksempel et du har fått av en slektning. Biggy finner ordene, viser dem stort og leser dem høyt. Det gjenkjenner trykt tekst med latinske bokstaver, kinesisk, japansk, koreansk og devanagari. For medisiner må du alltid sammenligne dosen med esken eller spørre på apoteket.
 H: Når den lille teksten er på selve telefonen
 P: Et kamera kan ikke forstørre sin egen skjerm. Gjør teksten større på hele telefonen på den første fanen i Biggy, og slå på Les opp skjermen for lange tekster. Da ligger det en rund knapp oppå appene. Trykk for å lytte og trykk igjen for å stoppe.
 Q: Trenger lupen internett? :: Nei, lupen virker uten tilkobling. Les opp papirer kan laste ned en liten tekstmodul første gang, så åpne det én gang mens du har wifi.

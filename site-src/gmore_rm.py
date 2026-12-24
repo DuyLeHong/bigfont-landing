@@ -46,7 +46,7 @@ L: Envida la glisch, ma inclinescha in pau il telefonin tar palpiri glischant, p
 L: Netegia la lentilla da la camera. In sulet stampat dal det renda nuncler tut ils custabs.
 L: Engrondescha mo tant sco necessari. Cun pauc zoom vesas ti pleds entirs e na perdas betg la lingia.
 H: Taidla ina brev u ina stgatla da medicaments
-P: Avra Leger palpiris, drizza la camera sin l'entira pagina e fa ina foto. Ti pos er tscherner ina foto ch'è gia sin il telefonin, per exempel ina ch'in parent ha tramess. Biggy chatta ils pleds, mussa els en grond e legia els dad aut. Text stampà en custabs latins, chinais, giapunais, coreans u devanagari funcziuna, scrittira a maun per ordinari betg. Cumpareglia la dosa d'in medicament adina cun la stgatla u dumonda la farmacista u il farmacist.
+P: Avra Leger palpiris, drizza la camera sin l'entira pagina e fa ina foto. Ti pos er tscherner ina foto ch'è gia sin il telefonin, per exempel ina ch'in parent ha tramess. Biggy chatta ils pleds, mussa els en grond e legia els dad aut. Text stampà en custabs latins, chinais, giapunais, coreans u devanagari vegn enconuschì. Cumpareglia la dosa d'in medicament adina cun la stgatla u dumonda la farmacista u il farmacist.
 H: Sch'il text pitschen è sin il telefonin sez
 P: Ina camera na po betg engrondir ses agen visur. Engrondescha il text da l'entir telefonin en l'emprim register da Biggy ed activescha Leger il visur per texts lungs. In buttun radund resta sur las apps. Tutga per tadlar, tutga anc ina giada per fermar.
 Q: Dovra la lupa l'internet? :: Na, la lupa funcziuna senza connexiun. Leger palpiris po telechargiar l'emprima giada in pitschen modul da text, avra el perquai ina giada cur che ti has Wi-Fi.

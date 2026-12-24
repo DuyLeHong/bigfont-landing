@@ -46,7 +46,7 @@ L: Sytytä valo, mutta kallista puhelinta hieman kiiltävällä paperilla, jotta
 L: Pyyhi kameran linssi. Yksi sormenjälki sumentaa kaikki kirjaimet.
 L: Suurenna vain sen verran kuin on tarpeen. Pienemmällä zoomilla näet kokonaisia sanoja eikä rivi katoa.
 H: Kuuntele kirje tai lääkepakkaus
-P: Avaa Lue paperit, suuntaa kamera koko sivuun ja ota kuva. Voit valita myös puhelimessa jo olevan kuvan, esimerkiksi sukulaisen lähettämän. Biggy löytää sanat, näyttää ne suurina ja lukee ne ääneen. Se tunnistaa painetun tekstin latinalaisilla kirjaimilla sekä kiinaksi, japaniksi, koreaksi ja devanagarilla. Käsialaa se ei usein tunnista. Vertaa lääkkeen annosta aina pakkaukseen tai kysy apteekista.
+P: Avaa Lue paperit, suuntaa kamera koko sivuun ja ota kuva. Voit valita myös puhelimessa jo olevan kuvan, esimerkiksi sukulaisen lähettämän. Biggy löytää sanat, näyttää ne suurina ja lukee ne ääneen. Se tunnistaa painetun tekstin latinalaisilla kirjaimilla sekä kiinaksi, japaniksi, koreaksi ja devanagarilla. Vertaa lääkkeen annosta aina pakkaukseen tai kysy apteekista.
 H: Kun pieni teksti on puhelimessa itsessään
 P: Kamera ei voi suurentaa omaa näyttöään. Suurenna koko puhelimen tekstiä Biggyn ensimmäisellä välilehdellä ja ota pitkiä tekstejä varten käyttöön Lue näyttö. Pyöreä painike pysyy sovellusten päällä. Napauta sitä kuunnellaksesi ja uudelleen lopettaaksesi.
 Q: Tarvitseeko suurennuslasi internetin? :: Ei, suurennuslasi toimii ilman yhteyttä. Lue paperit voi ladata ensimmäisellä kerralla pienen tekstimoduulin, joten avaa se kerran wifi-yhteydellä.

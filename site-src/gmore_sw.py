@@ -46,7 +46,7 @@ L: Washa taa, lakini inamisha simu kidogo kwenye karatasi inayong'aa ili mwanga 
 L: Futa lenzi ya kamera. Alama moja ya kidole hufanya herufi zote ziwe na ukungu.
 L: Kuza kiasi unachohitaji tu. Kwa ukuzaji mdogo unaona maneno mazima na hupotezi mstari.
 H: Sikiliza barua au boksi la dawa
-P: Fungua Soma karatasi, elekeza kamera kwenye ukurasa mzima na upige picha. Unaweza pia kuchagua picha iliyo tayari kwenye simu, kwa mfano uliyotumiwa na ndugu. Biggy hutafuta maneno, huyaonyesha kwa ukubwa na kuyasoma kwa sauti. Inatambua maandishi yaliyochapishwa kwa herufi za Kilatini, Kichina, Kijapani, Kikorea na Devanagari. Mwandiko wa mkono mara nyingi hautambuliwi. Kwa dawa, linganisha kipimo na boksi kila wakati au muulize mfamasia.
+P: Fungua Soma karatasi, elekeza kamera kwenye ukurasa mzima na upige picha. Unaweza pia kuchagua picha iliyo tayari kwenye simu, kwa mfano uliyotumiwa na ndugu. Biggy hutafuta maneno, huyaonyesha kwa ukubwa na kuyasoma kwa sauti. Inatambua maandishi yaliyochapishwa kwa herufi za Kilatini, Kichina, Kijapani, Kikorea na Devanagari. Kwa dawa, linganisha kipimo na boksi kila wakati au muulize mfamasia.
 H: Maandishi madogo yakiwa kwenye simu yenyewe
 P: Kamera haiwezi kukuza skrini yake yenyewe. Ongeza maandishi ya simu nzima kwenye kichupo cha kwanza cha Biggy, na uwashe Soma skrini kwa maandishi marefu. Kitufe cha duara kitabaki juu ya programu. Gusa kusikiliza na uguse tena kusimamisha.
 Q: Je, kikuzaji kinahitaji intaneti? :: Hapana, kikuzaji hufanya kazi bila muunganisho. Soma karatasi inaweza kupakua sehemu ndogo ya maandishi mara ya kwanza, kwa hiyo ifungue mara moja ukiwa na Wi-Fi.

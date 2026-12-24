@@ -46,7 +46,7 @@ L: Ligue a luz, mas incline um pouco o celular em papel brilhante para evitar o 
 L: Limpe a lente da câmera. Uma marca de dedo deixa todas as letras borradas.
 L: Amplie só o necessário. Com menos zoom você vê palavras inteiras e não se perde na linha.
 H: Ouça uma carta ou uma caixa de remédio
-P: Abra Ler papéis, aponte a câmera para a página inteira e tire uma foto. Você também pode escolher uma foto que já está no celular, por exemplo uma enviada por um parente. O Biggy encontra as palavras, mostra em letra grande e lê em voz alta. Ele reconhece texto impresso em alfabeto latino, chinês, japonês, coreano e devanágari. Letra de mão muitas vezes não é reconhecida. Com remédios, sempre confira a dose na caixa ou pergunte ao farmacêutico.
+P: Abra Ler papéis, aponte a câmera para a página inteira e tire uma foto. Você também pode escolher uma foto que já está no celular, por exemplo uma enviada por um parente. O Biggy encontra as palavras, mostra em letra grande e lê em voz alta. Ele reconhece texto impresso em alfabeto latino, chinês, japonês, coreano e devanágari. Com remédios, sempre confira a dose na caixa ou pergunte ao farmacêutico.
 H: Quando a letra pequena está no próprio celular
 P: Uma câmera não consegue ampliar a própria tela. Aumente a letra do celular inteiro na primeira aba do Biggy e ative Ler a tela para textos longos. Um botão redondo fica sobre os aplicativos. Toque para ouvir e toque de novo para parar.
 Q: A lupa precisa de internet? :: Não, a lupa funciona sem conexão. Ler papéis pode baixar um pequeno módulo de texto na primeira vez, então abra uma vez com Wi-Fi.

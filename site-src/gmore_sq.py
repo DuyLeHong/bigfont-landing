@@ -46,7 +46,7 @@ L: Ndizni dritën, por me letrën me shkëlqim anojeni pak telefonin që të mos
 L: Fshini lenten e kamerës. Një gjurmë gishti i turbullon të gjitha shkronjat.
 L: Zmadhoni vetëm sa duhet. Me më pak zmadhim shihni fjalë të plota dhe nuk e humbni rreshtin.
 H: Dëgjoni një letër ose një kuti ilaçi
-P: Hapni Lexo letrat, drejtojeni kamerën nga e gjithë faqja dhe bëni një foto. Mund të zgjidhni edhe një foto që është tashmë në telefon, për shembull të dërguar nga një i afërm. Biggy i gjen fjalët, i tregon me shkronja të mëdha dhe i lexon me zë. Njeh tekst të shtypur me shkronja latine, kinezisht, japonisht, koreanisht dhe devanagari. Shkrimi i dorës shpesh nuk njihet. Për ilaçet krahasoni gjithmonë dozën me kutinë ose pyesni farmacistin.
+P: Hapni Lexo letrat, drejtojeni kamerën nga e gjithë faqja dhe bëni një foto. Mund të zgjidhni edhe një foto që është tashmë në telefon, për shembull të dërguar nga një i afërm. Biggy i gjen fjalët, i tregon me shkronja të mëdha dhe i lexon me zë. Njeh tekst të shtypur me shkronja latine, kinezisht, japonisht, koreanisht dhe devanagari. Për ilaçet krahasoni gjithmonë dozën me kutinë ose pyesni farmacistin.
 H: Kur teksti i vogël është në vetë telefonin
 P: Kamera nuk mund ta zmadhojë ekranin e vet. Rritni tekstin e gjithë telefonit te skeda e parë e Biggy dhe aktivizoni Lexo ekranin për tekste të gjata. Një buton i rrumbullakët qëndron mbi aplikacionet. Prekeni për të dëgjuar dhe prekeni sërish për ta ndalur.
 Q: A i duhet internet zmadhuesit? :: Jo, zmadhuesi punon pa lidhje. Lexo letrat mund të shkarkojë herën e parë një modul të vogël teksti, prandaj hapeni një herë kur keni Wi-Fi.

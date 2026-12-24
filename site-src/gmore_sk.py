@@ -46,7 +46,7 @@ L: Zapnite svetlo, ale pri lesklom papieri telefón trochu nakloňte, aby sa neo
 L: Utrite objektív. Jediný odtlačok prsta rozmaže všetky písmená.
 L: Zväčšujte len toľko, koľko treba. Pri menšom zväčšení vidíte celé slová a nestrácate riadok.
 H: Nechajte si prečítať list alebo škatuľku od liekov
-P: Otvorte Čítať papiere, namierte fotoaparát na celú stranu a odfoťte ju. Môžete tiež vybrať fotku, ktorá už v telefóne je, napríklad od príbuzných. Biggy nájde slová, ukáže ich veľkým písmom a prečíta nahlas. Rozpozná tlačený text v latinke, čínštine, japončine, kórejčine a dévanágarí. Rukopis často nerozpozná. Pri liekoch vždy porovnajte dávku so škatuľkou alebo sa opýtajte lekárnika.
+P: Otvorte Čítať papiere, namierte fotoaparát na celú stranu a odfoťte ju. Môžete tiež vybrať fotku, ktorá už v telefóne je, napríklad od príbuzných. Biggy nájde slová, ukáže ich veľkým písmom a prečíta nahlas. Rozpozná tlačený text v latinke, čínštine, japončine, kórejčine a dévanágarí. Pri liekoch vždy porovnajte dávku so škatuľkou alebo sa opýtajte lekárnika.
 H: Keď je malý text priamo v telefóne
 P: Fotoaparát nemôže zväčšiť vlastnú obrazovku. Zväčšite písmo celého telefónu na prvej karte Biggy a na dlhé texty zapnite Čítať obrazovku. Nad aplikáciami potom zostáva okrúhle tlačidlo. Ťuknutím počúvate, ďalším ťuknutím čítanie zastavíte.
 Q: Potrebuje lupa internet? :: Nie, lupa funguje bez pripojenia. Čítať papiere si môže prvýkrát stiahnuť malý textový modul, preto ho raz otvorte na Wi-Fi.

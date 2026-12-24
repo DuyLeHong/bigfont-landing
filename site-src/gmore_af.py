@@ -46,7 +46,7 @@ L: Skakel die lig aan, maar kantel die foon effens by blink papier sodat dit nie
 L: Vee die kamera se lens af. Een vingerafdruk maak al die letters dof.
 L: Vergroot net soveel as nodig. Met minder zoem sien jy hele woorde en verloor jy nie die reël nie.
 H: Luister na 'n brief of 'n medisynedosie
-P: Maak Lees papiere oop, rig die kamera op die hele bladsy en neem 'n foto. Jy kan ook 'n foto kies wat reeds op die foon is, byvoorbeeld een wat 'n familielid gestuur het. Biggy vind die woorde, wys dit groot en lees dit hardop. Dit herken gedrukte teks in Latynse letters, Chinees, Japannees, Koreaans en Devanagari. Handskrif word dikwels nie herken nie. Vergelyk by medisyne altyd die dosis met die dosie of vra jou apteker.
+P: Maak Lees papiere oop, rig die kamera op die hele bladsy en neem 'n foto. Jy kan ook 'n foto kies wat reeds op die foon is, byvoorbeeld een wat 'n familielid gestuur het. Biggy vind die woorde, wys dit groot en lees dit hardop. Dit herken gedrukte teks in Latynse letters, Chinees, Japannees, Koreaans en Devanagari. Vergelyk by medisyne altyd die dosis met die dosie of vra jou apteker.
 H: Wanneer die klein teks op die foon self is
 P: 'n Kamera kan nie sy eie skerm vergroot nie. Vergroot die hele foon se teks op Biggy se eerste oortjie, en skakel Lees skerm aan vir lang tekste. 'n Ronde knoppie bly dan bo-oor die toepassings. Tik om te luister en tik weer om te stop.
 Q: Het die vergrootglas internet nodig? :: Nee, die vergrootglas werk sonder 'n verbinding. Lees papiere kan die eerste keer 'n klein teksmodule aflaai, so maak dit een keer oop terwyl jy wi-fi het.

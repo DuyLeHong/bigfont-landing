@@ -46,7 +46,7 @@ L: Hidupkan lampu, tetapi sengetkan telefon sedikit pada kertas berkilat supaya 
 L: Lap kanta kamera. Satu kesan jari mengaburkan semua huruf.
 L: Zum setakat yang perlu sahaja. Dengan zum yang lebih kecil anda nampak perkataan penuh dan tidak hilang baris.
 H: Dengar surat atau kotak ubat dibacakan
-P: Buka Baca kertas, halakan kamera ke seluruh halaman dan ambil foto. Anda juga boleh memilih foto yang sudah ada dalam telefon, contohnya yang dihantar saudara. Biggy mencari perkataan, menunjukkannya dengan huruf besar dan membacanya dengan kuat. Alat ini mengenali teks bercetak dalam huruf Latin, Cina, Jepun, Korea dan Devanagari. Tulisan tangan sering tidak dikenali. Untuk ubat, sentiasa bandingkan dos dengan kotaknya atau tanya ahli farmasi.
+P: Buka Baca kertas, halakan kamera ke seluruh halaman dan ambil foto. Anda juga boleh memilih foto yang sudah ada dalam telefon, contohnya yang dihantar saudara. Biggy mencari perkataan, menunjukkannya dengan huruf besar dan membacanya dengan kuat. Alat ini mengenali teks bercetak dalam huruf Latin, Cina, Jepun, Korea dan Devanagari. Untuk ubat, sentiasa bandingkan dos dengan kotaknya atau tanya ahli farmasi.
 H: Apabila tulisan kecil ada pada telefon itu sendiri
 P: Kamera tidak boleh membesarkan skrinnya sendiri. Besarkan teks seluruh telefon dalam tab pertama Biggy, dan hidupkan Baca skrin untuk teks panjang. Butang bulat kemudian kekal di atas aplikasi. Ketik untuk mendengar dan ketik sekali lagi untuk berhenti.
 Q: Adakah kanta pembesar memerlukan internet? :: Tidak, kanta pembesar berfungsi tanpa sambungan. Baca kertas mungkin memuat turun modul teks kecil pada kali pertama, jadi buka sekali semasa ada Wi-Fi.

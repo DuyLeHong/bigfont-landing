@@ -46,7 +46,7 @@ L: Ligue a luz, mas incline um pouco o telemóvel em papel brilhante para evitar
 L: Limpe a lente da câmara. Uma dedada deixa todas as letras desfocadas.
 L: Amplie só o necessário. Com menos zoom vê palavras inteiras e não se perde na linha.
 H: Ouvir uma carta ou uma caixa de medicamentos
-P: Abra Ler papéis, aponte a câmara para a página inteira e tire uma fotografia. Também pode escolher uma fotografia que já está no telemóvel, por exemplo uma enviada por um familiar. O Biggy encontra as palavras, mostra-as em letra grande e lê-as em voz alta. Reconhece texto impresso em alfabeto latino, chinês, japonês, coreano e devanágari. A letra manuscrita muitas vezes não é reconhecida. Com medicamentos, confirme sempre a dose na caixa ou pergunte ao farmacêutico.
+P: Abra Ler papéis, aponte a câmara para a página inteira e tire uma fotografia. Também pode escolher uma fotografia que já está no telemóvel, por exemplo uma enviada por um familiar. O Biggy encontra as palavras, mostra-as em letra grande e lê-as em voz alta. Reconhece texto impresso em alfabeto latino, chinês, japonês, coreano e devanágari. Com medicamentos, confirme sempre a dose na caixa ou pergunte ao farmacêutico.
 H: Quando a letra pequena está no próprio telemóvel
 P: Uma câmara não consegue ampliar o seu próprio ecrã. Aumente a letra de todo o telemóvel no primeiro separador do Biggy e ative Ler o ecrã para textos longos. Um botão redondo fica por cima das aplicações. Toque para ouvir e toque de novo para parar.
 Q: A lupa precisa de internet? :: Não, a lupa funciona sem ligação. Ler papéis pode transferir um pequeno módulo de texto na primeira vez, por isso abra-o uma vez com Wi-Fi.

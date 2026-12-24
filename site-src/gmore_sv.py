@@ -46,7 +46,7 @@ L: Tänd lampan, men vinkla telefonen lite vid blankt papper så att det inte bl
 L: Torka av kameralinsen. Ett fingeravtryck gör alla bokstäver suddiga.
 L: Zooma bara så mycket som behövs. Med mindre zoom ser du hela ord och tappar inte raden.
 H: Få ett brev eller en medicinförpackning uppläst
-P: Öppna Läs upp papper, rikta kameran mot hela sidan och ta en bild. Du kan också välja en bild som redan finns på telefonen, till exempel en som en anhörig har skickat. Biggy hittar orden, visar dem stort och läser dem högt. Det känner igen tryckt text med latinska bokstäver, kinesiska, japanska, koreanska och devanagari. Handstil känns ofta inte igen. För mediciner ska du alltid jämföra dosen med förpackningen eller fråga på apoteket.
+P: Öppna Läs upp papper, rikta kameran mot hela sidan och ta en bild. Du kan också välja en bild som redan finns på telefonen, till exempel en som en anhörig har skickat. Biggy hittar orden, visar dem stort och läser dem högt. Det känner igen tryckt text med latinska bokstäver, kinesiska, japanska, koreanska och devanagari. För mediciner ska du alltid jämföra dosen med förpackningen eller fråga på apoteket.
 H: När den lilla texten finns på telefonen
 P: En kamera kan inte förstora sin egen skärm. Öka textstorleken för hela telefonen på den första fliken i Biggy och slå på Läs upp skärmen för långa texter. En rund knapp ligger då ovanpå apparna. Tryck för att lyssna och tryck igen för att stoppa.
 Q: Behöver förstoringsglaset internet? :: Nej, det fungerar utan anslutning. Läs upp papper kan ladda ner en liten textmodul första gången, så öppna det en gång när du har wifi.

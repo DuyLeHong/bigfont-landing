@@ -46,7 +46,7 @@ L: Tænd lyset, men vip telefonen lidt ved blankt papir, så det ikke genspejles
 L: Tør kameralinsen af. Et fingeraftryk slører alle bogstaver.
 L: Zoom kun så meget, som du har brug for. Med mindre zoom ser du hele ord og mister ikke linjen.
 H: Få et brev eller en medicinæske læst op
-P: Åbn Læs papirer op, ret kameraet mod hele siden, og tag et billede. Du kan også vælge et billede, der allerede er på telefonen, for eksempel et fra et familiemedlem. Biggy finder ordene, viser dem stort og læser dem højt. Det genkender trykt tekst med latinske bogstaver, kinesisk, japansk, koreansk og devanagari. Håndskrift bliver ofte ikke genkendt. Ved medicin skal du altid sammenligne dosis med æsken eller spørge på apoteket.
+P: Åbn Læs papirer op, ret kameraet mod hele siden, og tag et billede. Du kan også vælge et billede, der allerede er på telefonen, for eksempel et fra et familiemedlem. Biggy finder ordene, viser dem stort og læser dem højt. Det genkender trykt tekst med latinske bogstaver, kinesisk, japansk, koreansk og devanagari. Ved medicin skal du altid sammenligne dosis med æsken eller spørge på apoteket.
 H: Når den lille tekst er på selve telefonen
 P: Et kamera kan ikke forstørre sin egen skærm. Gør teksten større på hele telefonen på den første fane i Biggy, og slå Læs skærmen op til ved lange tekster. Så ligger der en rund knap oven på dine apps. Tryk for at lytte, og tryk igen for at stoppe.
 Q: Skal forstørrelsesglasset bruge internet? :: Nej, det virker uden forbindelse. Læs papirer op henter måske et lille tekstmodul første gang, så åbn det én gang, mens du har wi-fi.

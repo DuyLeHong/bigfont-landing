@@ -46,7 +46,7 @@ L: Işığı açın, ama parlak kâğıtta yansıma olmaması için telefonu bir
 L: Kamera merceğini silin. Tek bir parmak izi bütün harfleri bulanıklaştırır.
 L: Yalnızca gerektiği kadar yakınlaştırın. Daha az yakınlaştırmada kelimelerin tamamını görür, satırı kaybetmezsiniz.
 H: Bir mektubu ya da ilaç kutusunu dinleyin
-P: Kâğıtları oku'yu açın, kamerayı sayfanın tamamına tutun ve fotoğraf çekin. Telefonda zaten olan bir fotoğrafı da seçebilirsiniz, örneğin bir yakınınızın gönderdiğini. Biggy kelimeleri bulur, büyük yazıyla gösterir ve sesli okur. Latin harfli, Çince, Japonca, Korece ve Devanagari basılı metinleri tanır. El yazısı çoğu zaman tanınmaz. İlaçlarda dozu her zaman kutuyla karşılaştırın ya da eczacınıza sorun.
+P: Kâğıtları oku'yu açın, kamerayı sayfanın tamamına tutun ve fotoğraf çekin. Telefonda zaten olan bir fotoğrafı da seçebilirsiniz, örneğin bir yakınınızın gönderdiğini. Biggy kelimeleri bulur, büyük yazıyla gösterir ve sesli okur. Latin harfli, Çince, Japonca, Korece ve Devanagari basılı metinleri tanır. İlaçlarda dozu her zaman kutuyla karşılaştırın ya da eczacınıza sorun.
 H: Küçük yazı telefonun kendisindeyse
 P: Kamera kendi ekranını büyütemez. Biggy'nin ilk sekmesinde bütün telefonun yazısını büyütün, uzun metinler için Ekranı oku'yu açın. Uygulamaların üstünde yuvarlak bir düğme kalır. Dinlemek için dokunun, durdurmak için bir daha dokunun.
 Q: Büyüteç için internet gerekir mi? :: Hayır, büyüteç bağlantı olmadan çalışır. Kâğıtları oku ilk seferde küçük bir metin modülü indirebilir, bu yüzden Wi-Fi varken bir kez açın.

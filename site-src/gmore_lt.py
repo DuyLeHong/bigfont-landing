@@ -46,7 +46,7 @@ L: Įjunkite lemputę, bet ties blizgiu popieriumi telefoną šiek tiek pakreipk
 L: Nuvalykite kameros objektyvą. Vienas piršto atspaudas sulieja visas raides.
 L: Didinkite tik tiek, kiek reikia. Mažiau priartinę matote visus žodžius ir nepametate eilutės.
 H: Išklausykite laišką ar užrašą ant vaistų dėžutės
-P: Atidarykite Skaityti popierius, nukreipkite kamerą į visą puslapį ir nufotografuokite. Taip pat galite pasirinkti telefone jau esančią nuotrauką, pavyzdžiui, atsiųstą giminaičio. „Biggy“ suranda žodžius, parodo juos didelėmis raidėmis ir perskaito balsu. Atpažįstamas spausdintas tekstas lotyniškomis raidėmis, kinų, japonų, korėjiečių kalbomis ir devanagari raštu. Ranka rašytas tekstas dažnai neatpažįstamas. Vaistų dozę visada palyginkite su dėžute arba klauskite vaistininko.
+P: Atidarykite Skaityti popierius, nukreipkite kamerą į visą puslapį ir nufotografuokite. Taip pat galite pasirinkti telefone jau esančią nuotrauką, pavyzdžiui, atsiųstą giminaičio. „Biggy“ suranda žodžius, parodo juos didelėmis raidėmis ir perskaito balsu. Atpažįstamas spausdintas tekstas lotyniškomis raidėmis, kinų, japonų, korėjiečių kalbomis ir devanagari raštu. Vaistų dozę visada palyginkite su dėžute arba klauskite vaistininko.
 H: Kai smulkus tekstas yra pačiame telefone
 P: Kamera negali padidinti savo pačios ekrano. Padidinkite viso telefono tekstą pirmajame „Biggy“ skirtuke, o ilgiems tekstams įjunkite Skaityti ekraną. Virš programų lieka apvalus mygtukas. Bakstelėkite, kad klausytumėtės, ir dar kartą, kad sustabdytumėte.
 Q: Ar didinamajam stiklui reikia interneto? :: Ne, jis veikia be ryšio. Skaityti popierius pirmą kartą gali atsisiųsti nedidelį teksto modulį, todėl vieną kartą atidarykite jį turėdami „Wi-Fi“.

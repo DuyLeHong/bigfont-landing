@@ -46,7 +46,7 @@ L: Doe het lampje aan, maar kantel de telefoon iets bij glanzend papier zodat he
 L: Veeg de cameralens schoon. Eén vingerafdruk maakt elke letter wazig.
 L: Zoom niet verder in dan nodig. Met minder zoom ziet u hele woorden en raakt u de regel minder snel kwijt.
 H: Een brief of medicijndoosje laten voorlezen
-P: Open Papieren voorlezen, richt de camera op de hele pagina en maak een foto. U kunt ook een foto kiezen die al op de telefoon staat, bijvoorbeeld een van familie. Biggy vindt de woorden, toont ze groot en leest ze voor. Het herkent gedrukte tekst in Latijns schrift, Chinees, Japans, Koreaans en Devanagari. Handschrift wordt vaak niet herkend. Vergelijk bij medicijnen de dosis altijd met het doosje of vraag het de apotheker.
+P: Open Papieren voorlezen, richt de camera op de hele pagina en maak een foto. U kunt ook een foto kiezen die al op de telefoon staat, bijvoorbeeld een van familie. Biggy vindt de woorden, toont ze groot en leest ze voor. Het herkent gedrukte tekst in Latijns schrift, Chinees, Japans, Koreaans en Devanagari. Vergelijk bij medicijnen de dosis altijd met het doosje of vraag het de apotheker.
 H: Als de kleine tekst op de telefoon zelf staat
 P: Een camera kan zijn eigen scherm niet vergroten. Maak de tekst van de hele telefoon groter op het eerste tabblad van Biggy en zet Scherm voorlezen aan voor lange teksten. Er blijft dan een ronde knop boven uw apps staan. Tik erop om te luisteren en tik nog eens om te stoppen.
 Q: Heeft het vergrootglas internet nodig? :: Nee, het vergrootglas werkt zonder verbinding. Papieren voorlezen kan de eerste keer een kleine tekstmodule downloaden, dus open het één keer via wifi.

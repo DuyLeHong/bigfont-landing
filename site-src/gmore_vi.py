@@ -46,7 +46,7 @@ L: Bật đèn, nhưng nghiêng máy một chút với giấy bóng để không
 L: Lau ống kính camera. Một dấu vân tay cũng làm mọi chữ bị mờ.
 L: Chỉ phóng to vừa đủ. Phóng ít hơn thì thấy trọn từ và đỡ lạc dòng.
 H: Nghe đọc thư hoặc hộp thuốc
-P: Mở Đọc giấy tờ, hướng camera vào cả trang và chụp. Bạn cũng có thể chọn ảnh có sẵn trong máy, ví dụ ảnh con cháu gửi. Biggy tìm chữ, hiện lại thật to và đọc thành tiếng. Công cụ nhận dạng chữ in Latinh (gồm tiếng Việt), Trung, Nhật, Hàn và Devanagari. Chữ viết tay thường không nhận ra được. Với thuốc, luôn đối chiếu liều dùng trên hộp hoặc hỏi dược sĩ.
+P: Mở Đọc giấy tờ, hướng camera vào cả trang và chụp. Bạn cũng có thể chọn ảnh có sẵn trong máy, ví dụ ảnh con cháu gửi. Biggy tìm chữ, hiện lại thật to và đọc thành tiếng. Công cụ nhận dạng chữ in Latinh (gồm tiếng Việt), Trung, Nhật, Hàn và Devanagari. Với thuốc, luôn đối chiếu liều dùng trên hộp hoặc hỏi dược sĩ.
 H: Khi chữ nhỏ nằm ngay trên điện thoại
 P: Camera không thể soi chính màn hình của nó. Hãy tăng cỡ chữ của cả máy ở thẻ đầu tiên của Biggy và bật Đọc màn hình cho những bài dài. Một nút tròn sẽ nằm trên các ứng dụng. Chạm để nghe, chạm lần nữa để dừng.
 Q: Kính lúp có cần mạng không? :: Không, kính lúp chạy được khi không có mạng. Đọc giấy tờ có thể tải một gói nhận dạng chữ nhỏ trong lần đầu, nên hãy mở thử một lần khi có Wi-Fi.

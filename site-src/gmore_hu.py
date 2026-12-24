@@ -46,7 +46,7 @@ L: Kapcsolja be a lámpát, de fényes papírnál döntse meg kicsit a telefont,
 L: Törölje meg a kamera lencséjét. Egyetlen ujjlenyomat minden betűt elhomályosít.
 L: Csak annyira nagyítson, amennyire kell. Kisebb nagyításnál egész szavakat lát, és nem veszti el a sort.
 H: Hallgasson meg egy levelet vagy gyógyszeres dobozt
-P: Nyissa meg a Papírok felolvasása eszközt, irányítsa a kamerát az egész oldalra, és készítsen fényképet. Választhat a telefonon lévő képet is, például egy rokontól kapottat. A Biggy megkeresi a szavakat, nagy betűvel megmutatja, és felolvassa őket. A latin betűs, kínai, japán, koreai és dévanágari nyomtatott szöveget ismeri fel. A kézírást gyakran nem ismeri fel. Gyógyszernél mindig vesse össze az adagot a dobozzal, vagy kérdezze meg a gyógyszerészt.
+P: Nyissa meg a Papírok felolvasása eszközt, irányítsa a kamerát az egész oldalra, és készítsen fényképet. Választhat a telefonon lévő képet is, például egy rokontól kapottat. A Biggy megkeresi a szavakat, nagy betűvel megmutatja, és felolvassa őket. A latin betűs, kínai, japán, koreai és dévanágari nyomtatott szöveget ismeri fel. Gyógyszernél mindig vesse össze az adagot a dobozzal, vagy kérdezze meg a gyógyszerészt.
 H: Ha a kis betű magán a telefonon van
 P: A kamera nem tudja felnagyítani a saját képernyőjét. Növelje meg az egész telefon betűméretét a Biggy első lapján, a hosszú szövegekhez pedig kapcsolja be a Képernyő felolvasása eszközt. Ekkor egy kerek gomb marad az alkalmazások fölött. Koppintson rá a hallgatáshoz, és még egyszer a leállításhoz.
 Q: Kell internet a nagyítóhoz? :: Nem, a nagyító kapcsolat nélkül is működik. A Papírok felolvasása első alkalommal letölthet egy kis szövegmodult, ezért nyissa meg egyszer, amikor van Wi-Fi.

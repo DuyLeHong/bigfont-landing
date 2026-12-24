@@ -46,7 +46,7 @@ L: Aprinde lumina, dar la hârtia lucioasă înclină puțin telefonul ca să nu
 L: Șterge obiectivul camerei. O singură amprentă încețoșează toate literele.
 L: Mărește doar cât e nevoie. Cu mai puțin zoom vezi cuvinte întregi și nu pierzi rândul.
 H: Ascultă o scrisoare sau o cutie de medicamente
-P: Deschide Citește hârtii, îndreaptă camera spre toată pagina și fă o poză. Poți alege și o poză aflată deja pe telefon, de exemplu una trimisă de o rudă. Biggy găsește cuvintele, le arată cu litere mari și le citește cu voce tare. Recunoaște text tipărit cu litere latine, chineză, japoneză, coreeană și devanagari. Scrisul de mână nu e recunoscut de multe ori. La medicamente, compară mereu doza cu cutia sau întreabă farmacistul.
+P: Deschide Citește hârtii, îndreaptă camera spre toată pagina și fă o poză. Poți alege și o poză aflată deja pe telefon, de exemplu una trimisă de o rudă. Biggy găsește cuvintele, le arată cu litere mari și le citește cu voce tare. Recunoaște text tipărit cu litere latine, chineză, japoneză, coreeană și devanagari. La medicamente, compară mereu doza cu cutia sau întreabă farmacistul.
 H: Când textul mic e chiar pe telefon
 P: O cameră nu își poate mări propriul ecran. Mărește textul întregului telefon în prima filă din Biggy și activează Citește ecranul pentru textele lungi. Un buton rotund rămâne peste aplicații. Atinge-l ca să asculți și atinge-l din nou ca să oprești.
 Q: Lupa are nevoie de internet? :: Nu, lupa funcționează fără conexiune. Citește hârtii poate descărca prima dată un mic modul de text, așa că deschide-l o dată când ai Wi-Fi.

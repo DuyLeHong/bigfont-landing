@@ -46,7 +46,7 @@ L: Ieslēdziet gaismu, bet pie spīdīga papīra tālruni nedaudz sasveriet, lai
 L: Noslaukiet kameras objektīvu. Viens pirksta nospiedums padara neskaidrus visus burtus.
 L: Palieliniet tikai tik, cik vajag. Ar mazāku tālummaiņu redzat veselus vārdus un nepazaudējat rindu.
 H: Noklausieties vēstuli vai tekstu uz zāļu kastītes
-P: Atveriet Lasīt papīrus, pavērsiet kameru pret visu lapu un nofotografējiet. Varat izvēlēties arī fotoattēlu, kas jau ir tālrunī, piemēram, radinieka sūtītu. Biggy atrod vārdus, parāda tos lieliem burtiem un nolasa balsī. Tas atpazīst drukātu tekstu latīņu burtiem, ķīniešu, japāņu un korejiešu valodā, kā arī dēvanāgari rakstā. Rokrakstu bieži neatpazīst. Zāļu devu vienmēr salīdziniet ar kastīti vai jautājiet farmaceitam.
+P: Atveriet Lasīt papīrus, pavērsiet kameru pret visu lapu un nofotografējiet. Varat izvēlēties arī fotoattēlu, kas jau ir tālrunī, piemēram, radinieka sūtītu. Biggy atrod vārdus, parāda tos lieliem burtiem un nolasa balsī. Tas atpazīst drukātu tekstu latīņu burtiem, ķīniešu, japāņu un korejiešu valodā, kā arī dēvanāgari rakstā. Zāļu devu vienmēr salīdziniet ar kastīti vai jautājiet farmaceitam.
 H: Kad mazais teksts ir pašā tālrunī
 P: Kamera nevar palielināt pati savu ekrānu. Palieliniet visa tālruņa tekstu Biggy pirmajā cilnē un gariem tekstiem ieslēdziet Lasīt ekrānu. Virs lietotnēm paliek apaļa poga. Pieskarieties, lai klausītos, un vēlreiz, lai apturētu.
 Q: Vai lupai vajag internetu? :: Nē, lupa darbojas bez savienojuma. Lasīt papīrus pirmajā reizē var lejupielādēt nelielu teksta moduli, tāpēc vienreiz atveriet to, kad ir Wi-Fi.

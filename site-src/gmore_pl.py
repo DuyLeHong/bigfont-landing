@@ -46,7 +46,7 @@ L: Włącz światło, ale przy błyszczącym papierze lekko przechyl telefon, ż
 L: Przetrzyj obiektyw aparatu. Jeden odcisk palca rozmazuje wszystkie litery.
 L: Powiększaj tylko tyle, ile trzeba. Przy mniejszym powiększeniu widzisz całe słowa i nie gubisz wiersza.
 H: Posłuchaj listu lub opakowania leku
-P: Otwórz Czytaj dokumenty, skieruj aparat na całą stronę i zrób zdjęcie. Możesz też wybrać zdjęcie z telefonu, na przykład przysłane przez kogoś z rodziny. Biggy znajduje słowa, pokazuje je dużymi literami i czyta na głos. Rozpoznaje tekst drukowany alfabetem łacińskim oraz po chińsku, japońsku, koreańsku i w dewanagari. Pismo odręczne często nie jest rozpoznawane. Przy lekach zawsze porównaj dawkę z opakowaniem lub zapytaj farmaceutę.
+P: Otwórz Czytaj dokumenty, skieruj aparat na całą stronę i zrób zdjęcie. Możesz też wybrać zdjęcie z telefonu, na przykład przysłane przez kogoś z rodziny. Biggy znajduje słowa, pokazuje je dużymi literami i czyta na głos. Rozpoznaje tekst drukowany alfabetem łacińskim oraz po chińsku, japońsku, koreańsku i w dewanagari. Przy lekach zawsze porównaj dawkę z opakowaniem lub zapytaj farmaceutę.
 H: Gdy mały tekst jest w samym telefonie
 P: Aparat nie powiększy własnego ekranu. Zwiększ tekst w całym telefonie na pierwszej karcie Biggy, a do długich tekstów włącz Czytaj ekran. Okrągły przycisk zostaje nad aplikacjami. Dotknij, żeby słuchać, i dotknij ponownie, żeby zatrzymać.
 Q: Czy lupa potrzebuje internetu? :: Nie, lupa działa bez połączenia. Czytaj dokumenty może za pierwszym razem pobrać mały moduł tekstowy, więc otwórz je raz przy połączeniu z Wi-Fi.
