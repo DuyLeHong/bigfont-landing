@@ -46,7 +46,7 @@ P: Samsung Internet, Firefox, Opera, Edge și majoritatea browserelor au o setar
 H: Când o pagină nu vrea să crească
 P: Unele site-uri blochează zoomul, altele arată textul ca imagine. De obicei ajută următoarele:
 L: Activează opțiunea de forțare a zoomului în setările de accesibilitate ale browserului.
-L: Folosește modul de citire, dacă există. Ascunde reclamele și meniurile și lasă doar articolul.
+L: Folosește modul de citire, dacă există. Ascunde meniurile și lasă doar articolul.
 L: Întoarce telefonul pe orizontală. Rândurile devin mai lungi și deseori și literele mai mari.
 L: Folosește gestul de mărire din Android pentru imagini, tabele și hărți.
 H: Aceeași dimensiune pe tot telefonul

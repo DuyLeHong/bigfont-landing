@@ -46,7 +46,7 @@ P: Samsung Internet, Firefox, Opera, Edge e la gronda part dals navigaturs han i
 H: Sch'ina pagina na vul betg crescher
 P: Inqualas paginas bloccheschan il zoom, autras mussan il text sco maletg. Per il solit gida quai:
 L: Activescha il zoom sfurzà en l'accessibilitad dal navigatur.
-L: Dovra il modus da lectura, sch'el exista. El zuppa reclamas e menus e lascha mo l'artitgel.
+L: Dovra il modus da lectura, sch'el exista. El zuppa ils menus e lascha mo l'artitgel.
 L: Volva il telefonin en furmat travers. Las lingias vegnan pli lungas ed ils custabs savens pli gronds.
 L: Per maletgs, tabellas e chartas dovras ti il gest d'engrondiment dad Android.
 H: La medema grondezza sin l'entir telefonin

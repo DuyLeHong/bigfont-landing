@@ -30,7 +30,7 @@ S: Dodirnite Ažuriraj :: Ako umjesto Ažuriraj vidite Otvori, već imate novu v
 S: Odaberite svoju veličinu :: Otvorite Biggy, odaberite veličinu s popisa ili upotrijebite Prilagođena veličina i dodirnite Primijeni.
 S: Isprobajte nove alate :: Otvorite karticu Alati i isprobajte Čitaj papire, Čitaj zaslon i Nazovi obitelj.
 H: Česta pitanja
-Q: Je li Biggy 5.50 besplatan? :: Da. Biggy se besplatno preuzima i koristi, a financira se oglasima. U ovoj verziji oglas preko cijelog zaslona može se pojaviti samo nakon što završite zadatak, nikad usred njega.
+Q: Je li Biggy 5.50 besplatan? :: Da. Biggy se besplatno preuzima i koristi. Nema plaćenih značajki.
 Q: Koja je najveća veličina teksta u Biggyju 5.50? :: 500 % normalne veličine, a najmanja je 50 %. Veličine iznad 200 % vrlo su velike, pa najprije isprobajte 150 % ili 200 %.
 Q: Vidi li Čitaj zaslon moje lozinke? :: Ne. Biggy čita samo kad dodirnete okrugli gumb, preskače polja za lozinke i ne sprema niti šalje ono što je na zaslonu.
 Q: Koji telefoni dobivaju ažuriranje? :: Android telefoni i tableti s Androidom 7.0 ili novijim, uključujući Samsung, Xiaomi, OPPO, vivo i Pixel, kao i preklopne telefone.

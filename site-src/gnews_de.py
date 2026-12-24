@@ -30,7 +30,7 @@ S: Auf Aktualisieren tippen :: Wenn Sie Öffnen statt Aktualisieren sehen, haben
 S: Größe wählen :: Öffnen Sie Biggy, wählen Sie eine Größe aus der Liste oder nutzen Sie Benutzerdefinierte Größe und tippen Sie auf Anwenden.
 S: Die neuen Werkzeuge ausprobieren :: Öffnen Sie den Tab Werkzeuge und probieren Sie Papiere vorlesen, Bildschirm vorlesen und Familie anrufen aus.
 H: Häufige Fragen
-Q: Ist Biggy 5.50 kostenlos? :: Ja. Biggy lässt sich kostenlos herunterladen und nutzen und wird durch Werbung finanziert. In dieser Version kann eine Vollbildanzeige nur erscheinen, nachdem Sie eine Aufgabe abgeschlossen haben, nie mittendrin.
+Q: Ist Biggy 5.50 kostenlos? :: Ja. Biggy ist kostenlos herunterzuladen und zu nutzen. Es gibt keine kostenpflichtigen Funktionen.
 Q: Was ist die größte Textgröße in Biggy 5.50? :: 500 % der normalen Größe, die kleinste ist 50 %. Größen über 200 % sind sehr groß, probieren Sie also zuerst 150 % oder 200 %.
 Q: Sieht Bildschirm vorlesen meine Passwörter? :: Nein. Biggy liest nur, wenn Sie auf die runde Taste tippen, überspringt Passwortfelder und speichert oder sendet nicht, was auf dem Bildschirm steht.
 Q: Welche Handys bekommen das Update? :: Android-Handys und -Tablets mit Android 7.0 oder neuer, darunter Samsung, Xiaomi, OPPO, vivo und Pixel sowie faltbare Handys.

@@ -5,7 +5,7 @@ T: Het beste gratis alternatief voor Big Font (change font size): Biggy
 D: Op zoek naar een alternatief voor de app Big Font (change font size)? Biggy maakt tekst groter in alle apps, van 50% tot 500%, met elke grootte gratis, Ongedaan maken met één tik, een grootte per app en voorlezen.
 A: Gebruik je Big Font (change font size) en wil je meer, dan is Biggy het gratis alternatief dat alles in één app doet. Het stelt de tekstgrootte van de hele telefoon in van 50% tot 500%, en elke grootte is gratis, zonder PRO-licentie om te kopen. Je ziet eerst een voorbeeld, je maakt een wijziging met één tik ongedaan en je kunt elke app een eigen grootte geven. Biggy leest ook het scherm en papieren brieven voor, belt familie met één tik en is vanaf je eigen telefoon in te stellen voor je ouder.
 H: Waarom mensen een alternatief zoeken
-P: Big Font (change font size) is een van de oudste lettertype-apps op Google Play en doet zijn hoofdtaak goed: het vergroot de systeemtekst van 25% tot 500%. Maar volgens de Google Play-pagina hebben groottes vanaf 251%, en gebruik zonder advertenties, een betaalde PRO-licentie nodig. En wie heel grote letters nodig heeft, gebruikt juist die grote groottes elke dag.
+P: Big Font (change font size) is een van de oudste lettertype-apps op Google Play en doet zijn hoofdtaak goed: het vergroot de systeemtekst van 25% tot 500%. Maar volgens de Google Play-pagina hebben groottes vanaf 251% een betaalde PRO-licentie nodig. En wie heel grote letters nodig heeft, gebruikt juist die grote groottes elke dag.
 P: Anderen willen meer dan een schuifbalk. Ze willen het resultaat zien voordat er iets verandert, makkelijk terug kunnen als de tekst te groot is, en hulp hebben als grotere tekst niet genoeg is, zoals bij een energierekening of de bijsluiter van een medicijn.
 H: Biggy: elke grootte is gratis, en één tik maakt het ongedaan
 P: Open Biggy en het eerste scherm toont je huidige grootte en een lijst met kant-en-klare groottes, elk met een voorbeeldregel. Tik op Toepassen en de hele telefoon verandert: WhatsApp, berichten, instellingen, de browser en elke app die de systeemtekstgrootte volgt. Met Aangepaste grootte kies je alles van 50% tot 500% met een schuifbalk of plus- en minknoppen, en een voorbeeldchat laat meteen het resultaat zien.
@@ -17,7 +17,6 @@ L: Een grootte per app: met Biggy krijgt WhatsApp grote letters en de kaarten-ap
 L: Oogtest: Biggy stelt in 30 seconden een grootte voor die bij je ogen past.
 L: Voorlezen: Biggy leest het scherm en papieren brieven voor. Big Font heeft een vergrootglas maar leest niet voor.
 L: Familie: Biggy is voor een ouder in te stellen met een link of QR-code en belt familie met één tik.
-L: Advertenties: beide apps tonen advertenties. In Biggy komt een advertentie op volledig scherm pas als je een taak hebt afgerond, nooit halverwege.
 P: De gegevens over de andere app komen van de Google Play-pagina in december 2026 en kunnen veranderen.
 H: Meer dan een schuifbalk voor letters
 P: Het tabblad Tools van Biggy bevat alles wat helpt als grotere tekst alleen niet genoeg is. Grootte per app geeft elke app een eigen grootte. Oogtest test je ogen op armlengte en stelt een grootte voor. Vergrootglas maakt van de camera een vergrootglas met lampje. Papieren voorlezen maakt een foto van een brief, een rekening of een medicijndoosje, toont de woorden groot en leest ze voor. Scherm voorlezen zet een ronde knop boven je apps die elk scherm voorleest. Familie bellen belt je dierbaren met één tik.
@@ -30,7 +29,7 @@ S: Sta de instelling één keer toe :: Android vraagt één keer of Biggy systee
 S: Houden of ongedaan maken :: Bekijk je WhatsApp-berichten. Is de grootte goed, tik dan op Klaar; zo niet, tik op Ongedaan maken.
 P: Je kunt beide apps houden, maar laat maar één app de systeemtekstgrootte wijzigen, zodat ze elkaars grootte niet overschrijven. Als je je grootte in Biggy hebt gekozen, kun je de oude app verwijderen als je die niet meer nodig hebt.
 H: Veelgestelde vragen
-Q: Is Biggy echt gratis bij 300%, 400% en 500%? :: Ja. Elke grootte van 50% tot 500% is gratis in Biggy. De app wordt betaald met advertenties en er is geen PRO-versie te koop.
+Q: Is Biggy echt gratis bij 300%, 400% en 500%? :: Ja. Elke grootte van 50% tot 500% is gratis in Biggy. Er is geen PRO-versie te koop.
 Q: Werkt Biggy op telefoons van Samsung, Motorola, OPPO en Google Pixel? :: Ja. Biggy werkt vanaf Android 7.0 op telefoons, tablets en vouwtelefoons van alle grote merken, en heeft geen root nodig.
 Q: Zien mijn apps er bij heel grote tekst raar uit? :: Boven 200% kunnen sommige apps woorden afknippen, daarom waarschuwt Biggy je eerst. Probeer eerst 150% of 200% en gebruik Ongedaan maken als het te groot is.
 Q: Kan ik Biggy en Big Font (change font size) samen gebruiken? :: Je kunt ze allebei installeren, maar laat er maar één de tekstgrootte instellen. Anders kan elke app de grootte veranderen die de andere net heeft ingesteld.
@@ -51,7 +50,7 @@ L: De woorden van een papier in grote letters tonen: Biggy.
 L: Het scherm van de telefoon voorlezen: Biggy, met een ronde knop boven je apps.
 L: De tekst van alle apps groter maken, van 50% tot 500%: Biggy.
 L: Microscoopmodus, kleurfilters en macrofoto's: Cozy, als je die nodig hebt voor een hobby.
-L: Prijs: Biggy is gratis, met advertenties. Cozy toont advertenties en verkoopt items in de app.
+L: Prijs: Biggy is gratis. Cozy verkoopt items in de app.
 P: De gegevens over de andere app komen van de Google Play-pagina in december 2026 en kunnen veranderen.
 H: Het leest ook het scherm voor
 P: Kleine letters staan niet alleen op papier. Zet Scherm voorlezen aan en er blijft een ronde knop boven je apps staan. Tik erop en Biggy leest de woorden op het scherm voor, in een bericht, een nieuwsartikel of een webpagina. Tik nog eens om te stoppen, en sleep de knop waar je wilt. Biggy leest alleen als je op de knop tikt, slaat wachtwoorden over en bewaart of verstuurt niets.
@@ -66,7 +65,7 @@ H: Veelgestelde vragen
 Q: Is Biggy een goed alternatief voor een vergrootglas-app? :: Ja. Biggy heeft een cameravergrootglas met zoom, lampje en stilzetten, en leest ook gedrukte tekst voor, wat de meeste vergrootglas-apps niet kunnen.
 Q: In welke talen leest Biggy voor? :: Biggy spreekt met de stem van je Android-telefoon, dus Scherm voorlezen leest in de talen die je telefoon kan uitspreken. Papieren voorlezen herkent gedrukte tekst in Latijnse letters, zoals het Nederlands, en in het Chinees, Japans, Koreaans en Devanagari.
 Q: Stuurt Papieren voorlezen mijn brieven ergens naartoe? :: Nee. Biggy vindt de woorden op je telefoon met Google Play-services en verstuurt niets. De eerste keer kan de telefoon een kleine tekstmodule downloaden.
-Q: Is Biggy gratis? :: Ja. Biggy is gratis te downloaden en te gebruiken en wordt betaald met advertenties. Er zijn geen betaalde functies.
+Q: Is Biggy gratis? :: Ja. Biggy is gratis te downloaden en te gebruiken. Er zijn geen betaalde functies.
 ''', '''
 T: Een alternatief voor BIG Launcher: een makkelijke telefoon voor senioren zonder nieuw startscherm
 D: Op zoek naar een alternatief voor BIG Launcher voor senioren? Biggy houdt de telefoon die je ouders al kennen en maakt hem makkelijk: grote tekst in alle apps, familie bellen met één tik, voorlezen en instellen vanaf je eigen telefoon. Gratis.
@@ -85,7 +84,7 @@ L: Familie bellen met één tik: beide.
 L: Het scherm en papieren brieven voorlezen: Biggy.
 L: Instellen vanaf je eigen telefoon met een link of QR-code: Biggy.
 L: SOS-knop en een volledig eigen startscherm: BIG Launcher, als je die nodig hebt.
-L: Prijs: Biggy is gratis, met advertenties. BIG Launcher heeft een beperkte gratis versie en een betaalde volledige versie.
+L: Prijs: Biggy is gratis. BIG Launcher heeft een beperkte gratis versie en een betaalde volledige versie.
 P: De gegevens over de andere app komen van de Google Play-pagina in december 2026 en kunnen veranderen.
 H: Stel het in voor je ouder, vanaf je eigen telefoon
 P: Kies de tekstgrootte op je eigen telefoon en stuur die als link of laat een QR-code zien. Opent je ouder Biggy via de link, dan staat de grootte klaar, zonder instellingen die je telefonisch moet uitleggen. Eenvoudig instellen in de app vindt ook een goede grootte in drie simpele stappen. Mijn tekstgrootte behouden zorgt dat de grootte na een herstart terugkomt, en lichte, donkere of automatische kleuren maken het 's avonds prettig.
@@ -98,5 +97,5 @@ H: Veelgestelde vragen
 Q: Is Biggy een launcher? :: Nee. Biggy houdt het gewone startscherm en maakt de telefoon makkelijker te lezen en te gebruiken. Je kunt het samen met een launcher gebruiken als je allebei wilt.
 Q: Heeft Biggy een SOS-knop? :: Nee. Biggy richt zich op lezen, grote tekst en familie bellen met één tik. Is een SOS-knop onmisbaar, dan kan een seniorenlauncher de juiste keuze zijn.
 Q: Kan ik Biggy op afstand voor mijn moeder instellen? :: Ja. Kies de grootte op je telefoon en stuur die als link. Als zij Biggy via de link opent, staat de grootte klaar.
-Q: Is Biggy gratis? :: Ja. Biggy is gratis te downloaden en te gebruiken en wordt betaald met advertenties. Er zijn geen betaalde functies.
+Q: Is Biggy gratis? :: Ja. Biggy is gratis te downloaden en te gebruiken. Er zijn geen betaalde functies.
 ''')

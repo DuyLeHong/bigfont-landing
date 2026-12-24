@@ -30,7 +30,7 @@ S: Tocca Aggiorna :: Se vedi Apri invece di Aggiorna, hai già la nuova versione
 S: Scegli la tua dimensione :: Apri Biggy, scegli una dimensione dall'elenco o usa Dimensione personalizzata, poi tocca Applica.
 S: Prova i nuovi strumenti :: Apri la scheda Strumenti e prova Leggi documenti, Leggi schermo e Chiama la famiglia.
 H: Domande frequenti
-Q: Biggy 5.50 è gratuito? :: Sì. Biggy si scarica e si usa gratis, ed è sostenuto dalla pubblicità. In questa versione un annuncio a schermo intero può comparire solo dopo che hai finito un'operazione, mai a metà.
+Q: Biggy 5.50 è gratuito? :: Sì. Biggy è gratis da scaricare e usare. Non ci sono funzioni a pagamento.
 Q: Qual è la dimensione massima del testo in Biggy 5.50? :: Il 500% della dimensione normale, e la minima è il 50%. Le dimensioni oltre il 200% sono molto grandi, quindi prova prima il 150% o il 200%.
 Q: Leggi schermo vede le mie password? :: No. Biggy legge solo quando tocchi il pulsante rotondo, salta i campi delle password e non salva né invia ciò che è sullo schermo.
 Q: Quali telefoni ricevono l'aggiornamento? :: Telefoni e tablet Android con Android 7.0 o successivo, compresi Samsung, Xiaomi, OPPO, vivo e Pixel, e anche i pieghevoli.

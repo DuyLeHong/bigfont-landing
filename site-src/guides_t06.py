@@ -29,7 +29,7 @@ g('lt', 'Vadovai',
 |Klausykitės teksto|Bakstelėkite skaitymo balsu mygtuką ir telefonas ištars matomą tekstą.
 |Patogu skaitant vaistų etiketes, restoranų meniu, sąskaitas, kainų etiketes ir smulkiu šriftu parašytas instrukcijas.
 |Ar „Android“ turi integruotą didinamąjį stiklą?|Kai kurie telefonai turi, pavyzdžiui, naujesni „Pixel“ ir „Samsung“ modeliai, tačiau daugelis neturi, ir jis ne visada skaito tekstą balsu. „Biggy“ veikia bet kuriame telefone su „Android 7.0“ ar naujesne versija.
-|Ar didinamasis stiklas nemokamas?|Taip. Jis yra „Biggy“ dalis, o programėlę galima atsisiųsti nemokamai, joje rodomos reklamos.''')
+|Ar didinamasis stiklas nemokamas?|Taip. Jis yra „Biggy“ dalis, o programėlę galima atsisiųsti nemokamai.''')
 
 g('lv', 'Pamācības',
 '''Kā padarīt tekstu lielāku par Android maksimumu
@@ -61,7 +61,7 @@ g('lv', 'Pamācības',
 |Klausieties tekstu|Pieskarieties skaļās lasīšanas pogai, un tālrunis izrunās redzamo tekstu.
 |Noderīgi zāļu etiķetēm, restorānu ēdienkartēm, rēķiniem, cenu zīmēm un instrukcijām sīkā drukā.
 |Vai Android ir iebūvēta lupa?|Dažos tālruņos ir, piemēram, jaunākajos Pixel un Samsung modeļos, taču daudzos nav, un tā ne vienmēr nolasa tekstu skaļi. Biggy darbojas jebkurā tālrunī ar Android 7.0 vai jaunāku versiju.
-|Vai lupa ir bez maksas?|Jā. Tā ir daļa no Biggy, ko var lejupielādēt bez maksas un kurā ir reklāmas.''')
+|Vai lupa ir bez maksas?|Jā. Tā ir daļa no Biggy, ko var lejupielādēt bez maksas.''')
 
 g('et', 'Juhendid',
 '''Kuidas teha tekst suuremaks kui Androidi maksimum
@@ -93,7 +93,7 @@ g('et', 'Juhendid',
 |Kuula teksti|Puuduta ettelugemise nuppu ja telefon loeb nähtava teksti ette.
 |Mugav ravimisiltide, restoranimenüüde, arvete, hinnasiltide ja väikeses kirjas juhendite lugemiseks.
 |Kas Androidil on sisseehitatud suurendusklaas?|Mõnel telefonil on, näiteks uuematel Pixeli ja Samsungi mudelitel, kuid paljudel ei ole ning see ei loe alati teksti ette. Biggy töötab igas telefonis, millel on Android 7.0 või uuem.
-|Kas suurendusklaas on tasuta?|Jah. See on osa Biggyst, mille allalaadimine on tasuta ja mis sisaldab reklaame.''')
+|Kas suurendusklaas on tasuta?|Jah. See on osa Biggyst, mille allalaadimine on tasuta.''')
 
 g('af', 'Gidse',
 '''Hoe om teks groter as Android se maksimum te maak
@@ -125,7 +125,7 @@ g('af', 'Gidse',
 |Luister na die teks|Tik op die hardop-lees-knoppie en die foon spreek die teks uit wat dit sien.
 |Handig vir medisyne-etikette, restaurantspyskaarte, rekeninge, pryskaartjies en instruksies in fyn skrif.
 |Het Android 'n ingeboude vergrootglas?|Sommige fone het een, byvoorbeeld onlangse Pixel- en Samsung-modelle, maar baie het nie, en dit lees nie altyd teks hardop nie. Biggy werk op enige foon met Android 7.0 of later.
-|Is die vergrootglas gratis?|Ja. Dit is deel van Biggy, wat gratis afgelaai kan word en deur advertensies ondersteun word.''')
+|Is die vergrootglas gratis?|Ja. Dit is deel van Biggy, wat gratis afgelaai kan word.''')
 
 g('sw', 'Miongozo',
 '''Jinsi ya kufanya maandishi kuwa makubwa kuliko kiwango cha juu cha Android
@@ -157,7 +157,7 @@ g('sw', 'Miongozo',
 |Sikiliza maandishi|Gusa kitufe cha kusoma kwa sauti na simu itatamka maandishi inayoyaona.
 |Inafaa kwa lebo za dawa, menyu za mikahawa, bili, lebo za bei na maelekezo yaliyoandikwa kwa herufi ndogo.
 |Je, Android ina kikuzalenzi kilichojengewa ndani?|Baadhi ya simu zinacho, kwa mfano miundo ya hivi karibuni ya Pixel na Samsung, lakini nyingi hazina, na hakisomi maandishi kwa sauti kila wakati. Biggy inafanya kazi kwenye simu yoyote yenye Android 7.0 au toleo jipya zaidi.
-|Je, kikuzalenzi ni cha bila malipo?|Ndiyo. Ni sehemu ya Biggy, ambayo inapakuliwa bila malipo na inategemea matangazo.''')
+|Je, kikuzalenzi ni cha bila malipo?|Ndiyo. Ni sehemu ya Biggy, ambayo inapakuliwa bila malipo.''')
 
 g('fil', 'Mga Gabay',
 '''Paano palakihin ang text nang higit sa maximum ng Android
@@ -189,7 +189,7 @@ g('fil', 'Mga Gabay',
 |Pakinggan ang text|I-tap ang button na basahin nang malakas at bibigkasin ng telepono ang text na nakikita nito.
 |Madaling gamitin para sa mga label ng gamot, menu ng restaurant, bill, price tag at mga tagubiling maliit ang letra.
 |May built-in bang magnifier ang Android?|May ilang telepono na mayroon, halimbawa ang mga bagong modelo ng Pixel at Samsung, pero marami ang wala, at hindi nito laging binabasa nang malakas ang text. Gumagana ang Biggy sa anumang teleponong may Android 7.0 o mas bago.
-|Libre ba ang magnifier?|Oo. Bahagi ito ng Biggy, na libreng i-download at sinusuportahan ng mga ad.''')
+|Libre ba ang magnifier?|Oo. Bahagi ito ng Biggy, na libreng i-download.''')
 
 g('sq', 'Udhëzues',
 '''Si ta bëni tekstin më të madh se maksimumi i Android-it
@@ -221,7 +221,7 @@ g('sq', 'Udhëzues',
 |Dëgjoni tekstin|Prekni butonin e leximit me zë dhe telefoni e shqipton tekstin që sheh.
 |I dobishëm për etiketat e ilaçeve, menytë e restoranteve, faturat, etiketat e çmimeve dhe udhëzimet me shkronja të vogla.
 |A ka Android-i zmadhues të integruar?|Disa telefona kanë, për shembull modelet e fundit Pixel dhe Samsung, por shumë nuk kanë, dhe ai nuk e lexon gjithmonë tekstin me zë. Biggy punon në çdo telefon me Android 7.0 ose më të ri.
-|A është zmadhuesi falas?|Po. Është pjesë e Biggy, i cili shkarkohet falas dhe mbështetet nga reklamat.''')
+|A është zmadhuesi falas?|Po. Është pjesë e Biggy, i cili shkarkohet falas.''')
 
 g('az', 'Bələdçilər',
 '''Mətni Android-in maksimumundan necə böyük etmək olar
@@ -253,7 +253,7 @@ g('az', 'Bələdçilər',
 |Mətni dinləyin|Səsli oxu düyməsinə toxunun və telefon gördüyü mətni səsləndirəcək.
 |Dərman etiketləri, restoran menyuları, hesablar, qiymət etiketləri və xırda yazılmış təlimatlar üçün əlverişlidir.
 |Android-də daxili böyüdücü var?|Bəzi telefonlarda var, məsələn, yeni Pixel və Samsung modellərində, lakin çoxunda yoxdur və o, mətni həmişə səsli oxumur. Biggy Android 7.0 və ya daha yeni versiyalı istənilən telefonda işləyir.
-|Böyüdücü pulsuzdur?|Bəli. O, Biggy-nin bir hissəsidir, tətbiq pulsuz yüklənir və reklamlarla dəstəklənir.''')
+|Böyüdücü pulsuzdur?|Bəli. O, Biggy-nin bir hissəsidir, tətbiq pulsuz yüklənir.''')
 
 g('eu', 'Gidak',
 '''Nola egin testua Androiden gehienezkoa baino handiagoa
@@ -285,4 +285,4 @@ g('eu', 'Gidak',
 |Entzun testua|Sakatu ozen irakurtzeko botoia eta telefonoak ikusten duen testua esango du.
 |Erabilgarria botiken etiketetarako, jatetxeetako menuetarako, fakturetarako, prezio-etiketetarako eta letra txikiko argibideetarako.
 |Ba al du Androidek lupa integraturik?|Telefono batzuek badute, adibidez Pixel eta Samsung modelo berriek, baina askok ez, eta ez du beti testua ozen irakurtzen. Biggy Android 7.0 edo berriagoa duen edozein telefonotan dabil.
-|Lupa doakoa da?|Bai. Biggy aplikazioaren zati bat da, doan deskargatzen da eta iragarkiak ditu.''')
+|Lupa doakoa da?|Bai. Biggy aplikazioaren zati bat da eta doan deskargatzen da.''')

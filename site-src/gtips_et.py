@@ -46,7 +46,7 @@ P: Samsung Internetil, Firefoxil, Operal, Edge'il ja enamikul brauseritest on sa
 H: Kui leht ei taha suureneda
 P: Mõni sait blokeerib suumi, mõni näitab teksti pildina. Tavaliselt aitab see:
 L: Lülita brauseri hõlbustuse seadetes sisse sundsuum.
-L: Kasuta lugemisrežiimi, kui see on olemas. See peidab reklaamid ja menüüd ning jätab alles ainult artikli.
+L: Kasuta lugemisrežiimi, kui see on olemas. See peidab menüüd ning jätab alles ainult artikli.
 L: Keera telefon külili. Read lähevad pikemaks ja sageli kasvavad ka tähed.
 L: Piltide, tabelite ja kaartide jaoks kasuta Androidi suurendusliigutust.
 H: Sama suurus kogu telefonis

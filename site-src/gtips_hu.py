@@ -46,7 +46,7 @@ P: A Samsung Internetben, a Firefoxban, az Operában, az Edge-ben és a legtöbb
 H: Ha egy oldal nem akar nagyobb lenni
 P: Vannak webhelyek, amelyek tiltják a nagyítást, mások képként mutatják a szöveget. Ezek többnyire segítenek:
 L: Kapcsolja be a böngésző kisegítő beállításaiban a nagyítás kényszerítését.
-L: Használjon olvasó módot, ha van. Elrejti a hirdetéseket és a menüket, csak a cikk marad.
+L: Használjon olvasó módot, ha van. Elrejti a menüket, csak a cikk marad.
 L: Fordítsa fekvőre a telefont. A sorok hosszabbak lesznek, és gyakran a betűk is nagyobbak.
 L: Képekhez, táblázatokhoz és térképekhez használja az Android nagyítási kézmozdulatát.
 H: Egyforma méret az egész telefonon

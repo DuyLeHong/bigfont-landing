@@ -100,7 +100,7 @@ L: If one screen of an app looks broken, lower the size for that app only and ke
 L: To go back to a single size, turn the per-app feature off. Your general size stays in place.
 H: Frequently asked questions
 Q: Can Android set a font size per app without an extra app? :: No. The system font size applies to all apps. Only some apps have their own text setting.
-Q: Is the per-app text size free? :: Yes. It is part of Biggy, which is free to download and supported by ads.
+Q: Is the per-app text size free? :: Yes. It is part of Biggy, which is free to download.
 Q: Does it work on Samsung, Xiaomi, OPPO and other brands? :: Yes. It works on Android phones and tablets from the main brands, including foldables, with Android 7.0 or later.
 Q: Is it safe to enable the accessibility service? :: Biggy uses it only to detect the open app for this feature and does not collect or share screen content. You can turn it off whenever you like.
 ''',

@@ -64,7 +64,7 @@ L: Wenn ein Bildschirm einer App verschoben aussieht, verringern Sie die Größe
 L: Um zu einer einzigen Größe zurückzukehren, schalten Sie die Funktion pro App aus. Ihre allgemeine Größe bleibt erhalten.
 H: Häufig gestellte Fragen
 Q: Kann Android die Schriftgröße pro App ohne zusätzliche App festlegen? :: Nein. Die Systemschriftgröße gilt für alle Apps. Nur einzelne Apps haben eine eigene Texteinstellung.
-Q: Ist die Funktion für die Größe pro App kostenlos? :: Ja. Sie gehört zu Biggy, das kostenlos heruntergeladen werden kann und Werbung zeigt.
+Q: Ist die Funktion für die Größe pro App kostenlos? :: Ja. Sie gehört zu Biggy, das kostenlos heruntergeladen werden kann.
 Q: Funktioniert das auf Samsung, Xiaomi, OPPO und anderen Marken? :: Ja. Die App läuft auf Android-Handys und -Tablets der großen Marken, auch auf Foldables, ab Android 7.0.
 Q: Ist es sicher, den Bedienungshilfen-Dienst zu aktivieren? :: Biggy nutzt den Dienst nur, um für diese Funktion die geöffnete App zu erkennen, und erfasst oder teilt keine Bildschirminhalte. Sie können ihn jederzeit ausschalten.
 ''',

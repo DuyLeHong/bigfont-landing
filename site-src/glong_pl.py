@@ -64,7 +64,7 @@ L: Jeśli jeden z ekranów aplikacji wygląda na rozjechany, zmniejsz rozmiar ty
 L: Aby wrócić do jednego rozmiaru, wyłącz funkcję rozmiaru dla aplikacji. Rozmiar ogólny zostaje zachowany.
 H: Najczęstsze pytania
 Q: Czy Android może ustawić rozmiar czcionki dla aplikacji bez dodatkowej aplikacji? :: Nie. Systemowy rozmiar czcionki dotyczy wszystkich aplikacji. Tylko niektóre mają własne ustawienie tekstu.
-Q: Czy funkcja rozmiaru dla aplikacji jest bezpłatna? :: Tak. Jest częścią Biggy, aplikacji bezpłatnej do pobrania, która wyświetla reklamy.
+Q: Czy funkcja rozmiaru dla aplikacji jest bezpłatna? :: Tak. Jest częścią Biggy, aplikacji bezpłatnej do pobrania.
 Q: Czy działa na telefonach Samsung, Xiaomi, OPPO i innych marek? :: Tak. Działa na telefonach i tabletach z Androidem głównych marek, także składanych, z Androidem 7.0 lub nowszym.
 Q: Czy włączenie usługi ułatwień dostępu jest bezpieczne? :: Biggy używa usługi tylko do wykrywania otwartej aplikacji na potrzeby tej funkcji i nie zbiera ani nie udostępnia zawartości ekranu. Możesz ją wyłączyć w dowolnej chwili.
 ''',

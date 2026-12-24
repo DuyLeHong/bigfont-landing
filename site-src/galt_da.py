@@ -5,7 +5,7 @@ T: Det bedste gratis alternativ til Big Font-skift skriftstørrelse: Biggy
 D: Leder du efter et alternativ til appen Big Font-skift skriftstørrelse? Biggy gør teksten større i alle apps, fra 50 % til 500 %, med alle størrelser gratis, Fortryd med ét tryk, en størrelse til hver app og oplæsning.
 A: Hvis du bruger Big Font-skift skriftstørrelse og vil have mere, er Biggy det gratis alternativ, der klarer det hele i én app. Den indstiller tekststørrelsen på hele telefonen fra 50 % til 500 %, og alle størrelser er gratis, uden nogen PRO-licens at købe. Du ser en forhåndsvisning, før du anvender, fortryder med ét tryk og kan give hver app sin egen størrelse. Biggy læser også skærmen og papirbreve op, ringer til familien med ét tryk og kan sættes op til en forælder fra din egen telefon.
 H: Hvorfor mange leder efter et alternativ
-P: Big Font-skift skriftstørrelse er en af de ældste skrift-apps på Google Play, og den klarer sin hovedopgave godt: den forstørrer systemteksten fra 25 % til 500 %. Men ifølge dens side på Google Play kræver størrelser fra 251 % og opefter, og brug uden reklamer, en betalt PRO-licens. Og dem, der har brug for meget stor tekst, er netop dem, der bruger de store størrelser hver dag.
+P: Big Font-skift skriftstørrelse er en af de ældste skrift-apps på Google Play, og den klarer sin hovedopgave godt: den forstørrer systemteksten fra 25 % til 500 %. Men ifølge dens side på Google Play kræver størrelser fra 251 % og opefter en betalt PRO-licens. Og dem, der har brug for meget stor tekst, er netop dem, der bruger de store størrelser hver dag.
 P: Andre vil have mere end en skyder. De vil se resultatet, før noget ændres, nemt kunne gå tilbage, hvis teksten bliver for stor, og få hjælp, når større tekst ikke er nok, som når de skal læse en elregning eller indlægssedlen til en medicin.
 H: Biggy: alle størrelser er gratis, og ét tryk fortryder
 P: Åbn Biggy, og den første skærm viser den størrelse, du bruger nu, og en liste med færdige størrelser, hver med en eksempellinje. Tryk på Anvend, og hele telefonen ændres: WhatsApp, beskeder, indstillinger, browseren og alle apps, der følger systemets tekststørrelse. Under Brugerdefineret størrelse vælger du en hvilken som helst størrelse fra 50 % til 500 % med en skyder eller plus- og minusknapper, og en eksempelchat viser resultatet med det samme.
@@ -17,7 +17,6 @@ L: En størrelse til hver app: med Biggy kan WhatsApp få stor tekst og kort-app
 L: Synstjek: Biggy foreslår på 30 sekunder en størrelse, der passer til dine øjne.
 L: Oplæsning: Biggy læser skærmen og papirbreve op. Big Font har en lup, men læser ikke op.
 L: Familie: Biggy kan sættes op til en forælder med et link eller en QR-kode og ringer til familien med ét tryk.
-L: Reklamer: begge apps viser reklamer. I Biggy kommer en fuldskærmsreklame først, når du har afsluttet en opgave, aldrig midt i den.
 P: Oplysningerne om den anden app stammer fra dens side på Google Play i december 2026 og kan ændre sig.
 H: Mere end en skriftskyder
 P: Fanen Værktøjer i Biggy samler alt det, der hjælper, når større tekst ikke er nok. Størrelse pr. app giver hver app sin egen størrelse. Synstjekket tester dine øjne på en armslængdes afstand og foreslår en størrelse. Luppen gør kameraet til et forstørrelsesglas med lys. Læs papirer op fotograferer et brev, en regning eller en medicinæske, viser ordene med stor tekst og læser dem op. Læs skærmen op lægger en rund knap oven på dine apps, som læser enhver skærm op. Ring til familien ringer til dem, du holder af, med ét tryk.
@@ -30,7 +29,7 @@ S: Tillad indstillingen én gang :: Android spørger én gang, om Biggy må ænd
 S: Behold eller fortryd :: Se på dine beskeder i WhatsApp. Passer størrelsen, tryk på Færdig; hvis ikke, tryk på Fortryd.
 P: Du kan beholde begge apps, men kun én app bør ændre systemets skriftstørrelse, så størrelserne ikke overskriver hinanden. Når du har valgt din størrelse i Biggy, kan du fjerne den gamle app, hvis du ikke længere har brug for den.
 H: Ofte stillede spørgsmål
-Q: Er Biggy virkelig gratis ved 300 %, 400 % og 500 %? :: Ja. Alle størrelser fra 50 % til 500 % er gratis i Biggy. Appen er finansieret af reklamer, og der er ingen PRO-version at købe.
+Q: Er Biggy virkelig gratis ved 300 %, 400 % og 500 %? :: Ja. Alle størrelser fra 50 % til 500 % er gratis i Biggy. Der er ingen PRO-version at købe.
 Q: Virker Biggy på telefoner fra Samsung, Motorola, OnePlus og Google Pixel? :: Ja. Biggy virker på Android 7.0 og nyere, på telefoner, tablets og foldbare telefoner fra alle store mærker, og kræver ikke root.
 Q: Ser mine apps forkerte ud med meget stor tekst? :: Over 200 % kan nogle apps klippe ord af, derfor advarer Biggy dig først. Prøv 150 % eller 200 % først, og brug Fortryd, hvis størrelsen er for stor.
 Q: Kan jeg bruge Biggy og Big Font-skift skriftstørrelse sammen? :: Du kan installere begge, men lad kun én af dem indstille tekststørrelsen. Ellers kan hver app ændre den størrelse, den anden har sat.
@@ -51,7 +50,7 @@ L: Vise ordene på et papir med stor tekst: Biggy.
 L: Læse telefonens skærm op: Biggy, med en rund knap oven på dine apps.
 L: Gøre teksten i alle apps større, fra 50 % til 500 %: Biggy.
 L: Mikroskoptilstand, farvefiltre og makrofotos: Cozy, hvis du har brug for dem til en hobby.
-L: Pris: Biggy er gratis, med reklamer. Cozy viser reklamer og sælger tilkøb i appen.
+L: Pris: Biggy er gratis. Cozy sælger tilkøb i appen.
 P: Oplysningerne om den anden app stammer fra dens side på Google Play i december 2026 og kan ændre sig.
 H: Den læser også skærmen op
 P: Lille tekst findes ikke kun på papir. Slå Læs skærmen op til, så bliver en rund knap liggende oven på dine apps. Tryk på den, og Biggy læser ordene på skærmen op, i en besked, en nyhedsartikel eller på en webside. Tryk igen for at stoppe, og træk knappen derhen, hvor du vil have den. Biggy læser kun, når du trykker på knappen, springer adgangskoder over og gemmer eller sender intet.
@@ -66,7 +65,7 @@ H: Ofte stillede spørgsmål
 Q: Er Biggy et godt alternativ til en lup-app? :: Ja. Biggy har en kameralup med zoom, lys og frys billede, og den læser desuden trykt tekst op, hvilket de fleste lup-apps ikke kan.
 Q: Hvilke sprog kan Biggy læse op på? :: Biggy taler med stemmen i din Android-telefon, så Læs skærmen op læser på de sprog, telefonen kan tale. Læs papirer op genkender trykt tekst med latinske bogstaver, som dansk, og også kinesisk, japansk, koreansk og devanagari.
 Q: Sender Læs papirer op mine breve nogen steder hen? :: Nej. Biggy finder ordene på telefonen med Google Play-tjenester og sender intet. Første gang kan telefonen hente et lille tekstmodul.
-Q: Er Biggy gratis? :: Ja. Biggy er gratis at hente og bruge og er finansieret af reklamer. Der er ingen betalte funktioner.
+Q: Er Biggy gratis? :: Ja. Biggy er gratis at hente og bruge. Der er ingen betalte funktioner.
 ''', '''
 T: Et alternativ til BIG Launcher: en nem telefon til ældre uden ny startskærm
 D: Leder du efter et alternativ til BIG Launcher til ældre? Biggy beholder den telefon, dine forældre allerede kender, og gør den nem: stor tekst i alle apps, opkald til familien med ét tryk, oplæsning og opsætning fra din egen telefon. Gratis.
@@ -85,7 +84,7 @@ L: Opkald til familien med ét tryk: begge.
 L: Læse skærmen og papirbreve op: Biggy.
 L: Opsætning fra din egen telefon med et link eller en QR-kode: Biggy.
 L: SOS-knap og en helt tilpasset startskærm: BIG Launcher, hvis du har brug for dem.
-L: Pris: Biggy er gratis, med reklamer. BIG Launcher har en begrænset gratis version og en betalt fuld version.
+L: Pris: Biggy er gratis. BIG Launcher har en begrænset gratis version og en betalt fuld version.
 P: Oplysningerne om den anden app stammer fra dens side på Google Play i december 2026 og kan ændre sig.
 H: Sæt den op til en forælder, fra din egen telefon
 P: Vælg tekststørrelsen på din egen telefon, og send den som et link, eller vis en QR-kode. Når din forælder åbner Biggy fra linket, er størrelsen klar, uden indstillinger at forklare i telefonen. Nem opsætning i appen finder også en god størrelse i tre enkle trin. Behold min tekststørrelse sørger for, at størrelsen kommer tilbage efter en genstart, og lyse, mørke eller automatiske farver gør det behageligt om aftenen.
@@ -98,5 +97,5 @@ H: Ofte stillede spørgsmål
 Q: Er Biggy en launcher? :: Nej. Biggy beholder den normale startskærm og gør telefonen lettere at læse og bruge. Du kan bruge den sammen med en launcher, hvis du vil have begge.
 Q: Har Biggy en SOS-knap? :: Nej. Biggy fokuserer på læsning, stor tekst og opkald til familien med ét tryk. Hvis en SOS-knap er nødvendig, kan en launcher til ældre være det rigtige valg.
 Q: Kan jeg sætte Biggy op til min mor på afstand? :: Ja. Vælg størrelsen på din telefon, og send den som et link. Når hun åbner Biggy fra linket, er størrelsen klar.
-Q: Er Biggy gratis? :: Ja. Biggy er gratis at hente og bruge og er finansieret af reklamer. Der er ingen betalte funktioner.
+Q: Er Biggy gratis? :: Ja. Biggy er gratis at hente og bruge. Der er ingen betalte funktioner.
 ''')

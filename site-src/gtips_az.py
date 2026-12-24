@@ -46,7 +46,7 @@ P: Samsung Internet, Firefox, Opera, Edge, Yandex Browser və əksər brauzerlə
 H: Səhifə böyümək istəməyəndə
 P: Bəzi saytlar miqyası bloklayır, bəziləri yazını şəkil kimi göstərir. Adətən bunlar kömək edir:
 L: Brauzerin xüsusi imkanlar bölməsində məcburi miqyası yandırın.
-L: Varsa, oxu rejimindən istifadə edin. O, reklamı və menyunu gizlədir, yalnız məqaləni saxlayır.
+L: Varsa, oxu rejimindən istifadə edin. O, menyunu gizlədir, yalnız məqaləni saxlayır.
 L: Telefonu yan çevirin. Sətirlər uzanır, yazı da çox vaxt böyüyür.
 L: Şəkil, cədvəl və xəritələr üçün Android-in böyütmə jestindən istifadə edin.
 H: Bütün telefonda eyni ölçü

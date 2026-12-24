@@ -46,7 +46,7 @@ P: Samsung Internet, Firefox, Opera, Edge dan kebanyakan pelayar mempunyai tetap
 H: Apabila halaman enggan membesar
 P: Sesetengah laman menyekat zum, dan sesetengahnya memaparkan teks sebagai gambar. Cara ini biasanya membantu:
 L: Hidupkan pilihan memaksa zum dalam tetapan kebolehaksesan pelayar.
-L: Guna mod pembacaan jika ada. Iklan dan menu disembunyikan, tinggal artikel sahaja.
+L: Guna mod pembacaan jika ada. Menu disembunyikan, tinggal artikel sahaja.
 L: Pusingkan telefon melintang. Baris menjadi lebih panjang dan huruf selalunya lebih besar.
 L: Guna gerak isyarat pembesaran Android untuk gambar, jadual dan peta.
 H: Samakan saiz seluruh telefon

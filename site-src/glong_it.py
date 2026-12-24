@@ -64,7 +64,7 @@ L: Se una schermata di un'app appare scomposta, riduci la dimensione solo per qu
 L: Per tornare a un'unica dimensione, disattiva la funzione per app. La tua dimensione generale viene mantenuta.
 H: Domande frequenti
 Q: Android può impostare la dimensione del carattere per app senza un'app aggiuntiva? :: No. La dimensione del carattere di sistema vale per tutte le app. Solo alcune hanno una propria impostazione del testo.
-Q: La funzione della dimensione per app è gratuita? :: Sì. Fa parte di Biggy, che si scarica gratis e mostra annunci.
+Q: La funzione della dimensione per app è gratuita? :: Sì. Fa parte di Biggy, che si scarica gratis.
 Q: Funziona su Samsung, Xiaomi, OPPO e altre marche? :: Sì. Funziona su telefoni e tablet Android delle principali marche, compresi i pieghevoli, con Android 7.0 o versioni successive.
 Q: È sicuro attivare il servizio di accessibilità? :: Biggy usa il servizio solo per rilevare l'app aperta per questa funzione e non raccoglie né condivide il contenuto dello schermo. Puoi disattivarlo quando vuoi.
 ''',

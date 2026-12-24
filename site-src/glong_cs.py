@@ -64,7 +64,7 @@ L: Pokud některá obrazovka aplikace vypadá rozbitě, snižte velikost jen pro
 L: Chcete-li se vrátit k jedné velikosti, funkci podle aplikace vypněte. Obecná velikost zůstane zachována.
 H: Časté dotazy
 Q: Umí Android nastavit velikost písma podle aplikace bez další aplikace? :: Ne. Systémová velikost písma platí pro všechny aplikace. Vlastní nastavení textu mají jen některé.
-Q: Je funkce velikosti podle aplikace zdarma? :: Ano. Je součástí Biggy, který je ke stažení zdarma a zobrazuje reklamy.
+Q: Je funkce velikosti podle aplikace zdarma? :: Ano. Je součástí Biggy, který je ke stažení zdarma.
 Q: Funguje na telefonech Samsung, Xiaomi, OPPO a dalších značek? :: Ano. Funguje na telefonech a tabletech s Androidem od hlavních značek, včetně skládacích, s Androidem 7.0 nebo novějším.
 Q: Je bezpečné službu přístupnosti povolit? :: Biggy používá službu jen ke zjištění otevřené aplikace pro tuto funkci a obsah obrazovky neshromažďuje ani nesdílí. Můžete ji kdykoli vypnout.
 ''',

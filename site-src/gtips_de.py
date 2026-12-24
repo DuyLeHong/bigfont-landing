@@ -46,7 +46,7 @@ P: Samsung Internet, Firefox, Opera, Edge und die meisten anderen Browser haben 
 H: Wenn eine Seite nicht größer werden will
 P: Manche Webseiten sperren den Zoom, andere zeigen Text als Bild. Diese Tricks helfen meistens:
 L: Schalten Sie in den Bedienungshilfen des Browsers die Option ein, die den Zoom erzwingt.
-L: Nutzen Sie den Lesemodus, falls der Browser einen hat. Er blendet Werbung und Menüs aus und zeigt nur den Artikel.
+L: Nutzen Sie den Lesemodus, falls der Browser einen hat. Er blendet Menüs aus und zeigt nur den Artikel.
 L: Drehen Sie das Handy quer. Die Zeilen werden länger und die Buchstaben oft größer.
 L: Nutzen Sie für Bilder, Tabellen und Karten die Vergrößerungsgeste von Android.
 H: Das ganze Handy passend einstellen

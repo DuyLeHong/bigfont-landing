@@ -64,7 +64,7 @@ L: Ef einhver skjár í forriti lítur út fyrir að vera bilaður skaltu minnka
 L: Til að fara aftur í eina stærð skaltu slökkva á eiginleikanum eftir forriti. Almenna stærðin þín helst.
 H: Algengar spurningar
 Q: Getur Android stillt leturstærð eftir forriti án aukaforrits? :: Nei. Leturstærð kerfisins gildir fyrir öll forrit. Aðeins sum forrit hafa sína eigin textastillingu.
-Q: Er eiginleikinn fyrir stærð eftir forriti ókeypis? :: Já. Hann er hluti af Biggy, sem er ókeypis að sækja og sýnir auglýsingar.
+Q: Er eiginleikinn fyrir stærð eftir forriti ókeypis? :: Já. Hann er hluti af Biggy, sem er ókeypis að sækja.
 Q: Virkar þetta í Samsung, Xiaomi, OPPO og öðrum tegundum? :: Já. Það virkar í Android-símum og spjaldtölvum frá helstu framleiðendum, líka samanbrjótanlegum, með Android 7.0 eða nýrra.
 Q: Er öruggt að virkja aðgengisþjónustuna? :: Biggy notar þjónustuna aðeins til að greina opna forritið fyrir þennan eiginleika og safnar hvorki né deilir efni skjásins. Þú getur slökkt á henni hvenær sem þú vilt.
 ''',

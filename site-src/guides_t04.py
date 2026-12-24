@@ -29,7 +29,7 @@ g('sv', 'Guider',
 |Lyssna på texten|Tryck på uppläsningsknappen så läser telefonen upp texten den ser.
 |Praktiskt för läkemedelsetiketter, restaurangmenyer, räkningar, prislappar och bruksanvisningar med finstilt text.
 |Har Android ett inbyggt förstoringsglas?|Vissa telefoner har det, till exempel nyare Pixel- och Samsung-modeller, men många har det inte, och det läser inte alltid upp text. Biggy fungerar på alla telefoner med Android 7.0 eller senare.
-|Är förstoringsglaset gratis?|Ja. Det ingår i Biggy, som är gratis att ladda ner och finansieras med annonser.''')
+|Är förstoringsglaset gratis?|Ja. Det ingår i Biggy, som är gratis att ladda ner.''')
 
 g('da', 'Guider',
 '''Sådan gør du teksten større end Androids maksimum
@@ -61,7 +61,7 @@ g('da', 'Guider',
 |Lyt til teksten|Tryk på oplæsningsknappen, så læser telefonen den tekst op, den ser.
 |Praktisk til medicinetiketter, menukort, regninger, prisskilte og vejledninger med småt.
 |Har Android en indbygget lup?|Nogle telefoner har en, for eksempel nyere Pixel- og Samsung-modeller, men mange har ikke, og den læser ikke altid tekst højt. Biggy virker på enhver telefon med Android 7.0 eller nyere.
-|Er luppen gratis?|Ja. Den er en del af Biggy, som er gratis at hente og er finansieret af annoncer.''')
+|Er luppen gratis?|Ja. Den er en del af Biggy, som er gratis at hente.''')
 
 g('no', 'Veiledninger',
 '''Slik gjør du teksten større enn Androids maksimum
@@ -93,7 +93,7 @@ g('no', 'Veiledninger',
 |Lytt til teksten|Trykk på opplesingsknappen, så leser telefonen opp teksten den ser.
 |Praktisk for medisinetiketter, restaurantmenyer, regninger, prislapper og bruksanvisninger med liten skrift.
 |Har Android en innebygd lupe?|Noen telefoner har det, for eksempel nyere Pixel- og Samsung-modeller, men mange har det ikke, og den leser ikke alltid tekst høyt. Biggy fungerer på alle telefoner med Android 7.0 eller nyere.
-|Er lupen gratis?|Ja. Den er en del av Biggy, som er gratis å laste ned og finansieres av annonser.''')
+|Er lupen gratis?|Ja. Den er en del av Biggy, som er gratis å laste ned.''')
 
 g('fi', 'Oppaat',
 '''Näin teet tekstistä suurempaa kuin Androidin enimmäiskoko
@@ -125,7 +125,7 @@ g('fi', 'Oppaat',
 |Kuuntele teksti|Napauta ääneenlukupainiketta, niin puhelin lukee näkemänsä tekstin.
 |Kätevä lääkepakkauksiin, ravintoloiden ruokalistoihin, laskuihin, hintalappuihin ja pienellä painettuihin ohjeisiin.
 |Onko Androidissa sisäänrakennettu suurennuslasi?|Joissakin puhelimissa on, esimerkiksi uusissa Pixel- ja Samsung-malleissa, mutta monissa ei ole, eikä se aina lue tekstiä ääneen. Biggy toimii kaikissa puhelimissa, joissa on Android 7.0 tai uudempi.
-|Onko suurennuslasi ilmainen?|Kyllä. Se on osa Biggyä, joka on ilmainen ladata ja sisältää mainoksia.''')
+|Onko suurennuslasi ilmainen?|Kyllä. Se on osa Biggyä, joka on ilmainen ladata.''')
 
 g('cs', 'Návody',
 '''Jak nastavit text větší, než je maximum Androidu
@@ -157,7 +157,7 @@ g('cs', 'Návody',
 |Poslechněte si text|Klepněte na tlačítko čtení nahlas a telefon vysloví text, který vidí.
 |Hodí se na příbalové letáky, jídelní lístky, účty, cenovky a návody psané drobným písmem.
 |Má Android vestavěnou lupu?|Některé telefony ji mají, například novější modely Pixel a Samsung, ale mnohé ne, a ne vždy čte text nahlas. Biggy funguje na každém telefonu s Androidem 7.0 nebo novějším.
-|Je lupa zdarma?|Ano. Je součástí aplikace Biggy, která je zdarma ke stažení a obsahuje reklamy.''')
+|Je lupa zdarma?|Ano. Je součástí aplikace Biggy, která je zdarma ke stažení.''')
 
 g('sk', 'Návody',
 '''Ako nastaviť text väčší, než je maximum Androidu
@@ -189,7 +189,7 @@ g('sk', 'Návody',
 |Vypočujte si text|Ťuknite na tlačidlo čítania nahlas a telefón vysloví text, ktorý vidí.
 |Hodí sa na príbalové letáky, jedálne lístky, účty, cenovky a návody písané drobným písmom.
 |Má Android vstavanú lupu?|Niektoré telefóny ju majú, napríklad novšie modely Pixel a Samsung, ale mnohé nie, a nie vždy číta text nahlas. Biggy funguje na každom telefóne s Androidom 7.0 alebo novším.
-|Je lupa zadarmo?|Áno. Je súčasťou aplikácie Biggy, ktorá je zadarmo na stiahnutie a obsahuje reklamy.''')
+|Je lupa zadarmo?|Áno. Je súčasťou aplikácie Biggy, ktorá je zadarmo na stiahnutie.''')
 
 g('hu', 'Útmutatók',
 '''Hogyan legyen a szöveg nagyobb az Android maximumánál
@@ -221,7 +221,7 @@ g('hu', 'Útmutatók',
 |Hallgassa meg a szöveget|Koppintson a felolvasás gombra, és a telefon kimondja a látott szöveget.
 |Hasznos gyógyszercímkékhez, éttermi étlapokhoz, számlákhoz, árcédulákhoz és apró betűs útmutatókhoz.
 |Van az Androidban beépített nagyító?|Egyes telefonokon van, például az újabb Pixel és Samsung modelleken, de sokon nincs, és nem mindig olvassa fel a szöveget. A Biggy minden Android 7.0 vagy újabb rendszerű telefonon működik.
-|Ingyenes a nagyító?|Igen. A Biggy része, amely ingyenesen letölthető, és hirdetéseket tartalmaz.''')
+|Ingyenes a nagyító?|Igen. A Biggy része, amely ingyenesen letölthető.''')
 
 g('ro', 'Ghiduri',
 '''Cum faci textul mai mare decât maximul din Android
@@ -253,4 +253,4 @@ g('ro', 'Ghiduri',
 |Ascultă textul|Atinge butonul de citire cu voce tare, iar telefonul rostește textul pe care îl vede.
 |Util pentru etichete de medicamente, meniuri de restaurant, facturi, etichete de preț și instrucțiuni scrise mărunt.
 |Are Android o lupă integrată?|Unele telefoane au, de exemplu modelele recente Pixel și Samsung, dar multe nu au, iar aceasta nu citește întotdeauna textul cu voce tare. Biggy funcționează pe orice telefon cu Android 7.0 sau o versiune ulterioară.
-|Este lupa gratuită?|Da. Face parte din Biggy, care se descarcă gratuit și este susținută de reclame.''')
+|Este lupa gratuită?|Da. Face parte din Biggy, care se descarcă gratuit.''')

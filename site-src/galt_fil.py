@@ -5,7 +5,7 @@ T: Ang pinakamahusay na libreng alternatibo sa Big Font (change font size): Bigg
 D: Naghahanap ng alternatibo sa app na Big Font (change font size)? Pinalalaki ng Biggy ang text sa lahat ng app mula 50% hanggang 500%, libre ang bawat laki, may I-undo sa isang tap, sariling laki ng bawat app at pagbasa nang malakas.
 A: Kung gumagamit ka ng Big Font (change font size) at gusto mo ng higit pa, ang Biggy ang libreng alternatibo na gumagawa ng lahat sa iisang app. Itinatakda nito ang laki ng text ng buong telepono mula 50% hanggang 500%, at libre ang bawat laki, walang PRO license na bibilhin. May preview bago mo ilapat, nai-undo sa isang tap, at puwede mong bigyan ang bawat app ng sariling laki. Binabasa rin ng Biggy nang malakas ang screen at mga sulat na papel, tumatawag sa pamilya sa isang tap, at puwedeng i-set up para sa magulang mula sa sarili mong telepono.
 H: Bakit naghahanap ng alternatibo ang marami
-P: Ang Big Font (change font size) ay isa sa pinakamatatandang font app sa Google Play, at mahusay nitong ginagawa ang pangunahing trabaho nito: pinalalaki ang system text mula 25% hanggang 500%. Pero ayon sa Google Play page nito, kailangan ng bayad na PRO license ang mga laking 251% pataas at ang paggamit nang walang ads. At ang mga taong nangangailangan ng napakalaking text ang mismong gumagamit ng malalaking laking iyon araw-araw.
+P: Ang Big Font (change font size) ay isa sa pinakamatatandang font app sa Google Play, at mahusay nitong ginagawa ang pangunahing trabaho nito: pinalalaki ang system text mula 25% hanggang 500%. Pero ayon sa Google Play page nito, kailangan ng bayad na PRO license ang mga laking 251% pataas. At ang mga taong nangangailangan ng napakalaking text ang mismong gumagamit ng malalaking laking iyon araw-araw.
 P: Gusto naman ng iba ng higit pa sa slider. Gusto nilang makita ang resulta bago may magbago, madaling makabalik kung masyadong malaki ang text, at may tulong kapag hindi sapat ang malaking text, gaya ng pagbasa ng bill sa kuryente o ng papel na kasama ng gamot.
 H: Biggy: libre ang bawat laki, at isang tap lang para i-undo
 P: Buksan ang Biggy at ipapakita ng unang screen ang laki na gamit mo ngayon at listahan ng mga handang laki, bawat isa may halimbawang linya. I-tap ang Ilapat at magbabago ang buong telepono: Messenger, WhatsApp, mga text, settings, browser at bawat app na sumusunod sa system text size. Sa Pasadyang sukat, pumili ng kahit anong laki mula 50% hanggang 500% gamit ang slider o mga button na plus at minus, at agad ipapakita ng halimbawang chat ang resulta.
@@ -17,7 +17,6 @@ L: Sariling laki ng bawat app: sa Biggy, puwedeng malaki ang text sa Messenger a
 L: Eye check: nagmumungkahi ang Biggy ng laki na bagay sa mata mo sa loob ng 30 segundo.
 L: Pagbasa nang malakas: binabasa ng Biggy ang screen at mga sulat na papel. May magnifier ang Big Font pero hindi nagbabasa nang malakas.
 L: Pamilya: puwedeng i-set up ang Biggy para sa magulang gamit ang link o QR code, at tumatawag ito sa pamilya sa isang tap.
-L: Ads: parehong may ads ang dalawang app. Sa Biggy, lumalabas lang ang full-screen ad pagkatapos mong tapusin ang isang gawain, hindi kailanman sa gitna.
 P: Ang impormasyon tungkol sa kabilang app ay mula sa Google Play page nito noong Disyembre 2026 at maaaring magbago.
 H: Higit pa sa font slider
 P: Nasa tab na Mga Tool ng Biggy ang lahat ng nakakatulong kapag hindi sapat ang malaking text. Binibigyan ng per-app size ang bawat app ng sariling laki. Sinusuri ng eye check ang mata mo sa layong isang braso at nagmumungkahi ng laki. Ginagawang magnifying glass na may ilaw ng Magnifier ang camera. Kinukunan ng litrato ng Basahin ang papel ang sulat, bill o kahon ng gamot, ipinapakita ang mga salita sa malaking text at binabasa nang malakas. Naglalagay ang Basahin ang screen ng bilog na button sa ibabaw ng mga app na nagbabasa nang malakas ng kahit anong screen. Tinatawagan ng Tawagan ang pamilya ang mga mahal mo sa isang tap.
@@ -30,7 +29,7 @@ S: Payagan ang setting nang isang beses :: Isang beses lang magtatanong ang Andr
 S: Panatilihin o i-undo :: Tingnan ang mga mensahe mo sa Messenger. Kung tama ang laki, i-tap ang Tapos; kung hindi, i-tap ang I-undo.
 P: Puwede mong panatilihin ang dalawang app, pero isa lang dapat ang magbago ng system font size para hindi sila nag-aagawan. Kapag napili mo na ang laki sa Biggy, puwede mong i-uninstall ang lumang app kung hindi mo na kailangan.
 H: Mga madalas itanong
-Q: Libre ba talaga ang Biggy sa 300%, 400% at 500%? :: Oo. Libre sa Biggy ang bawat laki mula 50% hanggang 500%. Sinusuportahan ng ads ang app, at walang PRO version na bibilhin.
+Q: Libre ba talaga ang Biggy sa 300%, 400% at 500%? :: Oo. Libre sa Biggy ang bawat laki mula 50% hanggang 500%. Walang PRO version na bibilhin.
 Q: Gumagana ba ang Biggy sa Samsung, realme, OPPO at vivo? :: Oo. Gumagana ang Biggy sa Android 7.0 pataas, sa mga telepono, tablet at foldable ng lahat ng malalaking brand, at hindi kailangan ng root.
 Q: Magmumukha bang sira ang mga app sa napakalaking text? :: Lampas 200%, maaaring maputol ng ilang app ang mga salita, kaya nagbababala muna ang Biggy. Subukan muna ang 150% o 200%, at gamitin ang I-undo kung masyadong malaki.
 Q: Puwede ko bang gamitin nang sabay ang Biggy at Big Font (change font size)? :: Puwede mong i-install ang dalawa, pero isa lang ang hayaang magtakda ng text size. Kung hindi, puwedeng baguhin ng bawat app ang laking itinakda ng isa.
@@ -51,7 +50,7 @@ L: Pagpakita ng mga salita sa papel sa malaking text: Biggy.
 L: Pagbasa nang malakas ng screen ng telepono: Biggy, gamit ang bilog na button sa ibabaw ng mga app.
 L: Pagpapalaki ng text ng lahat ng app, mula 50% hanggang 500%: Biggy.
 L: Microscope mode, color filter at macro photo: Cozy, kung kailangan mo para sa hobby.
-L: Presyo: libre ang Biggy, may ads. May ads ang Cozy at nagbebenta ng in-app items.
+L: Presyo: libre ang Biggy. Nagbebenta ang Cozy ng in-app items.
 P: Ang impormasyon tungkol sa kabilang app ay mula sa Google Play page nito noong Disyembre 2026 at maaaring magbago.
 H: Binabasa rin nito nang malakas ang screen
 P: Hindi lang sa papel ang maliliit na letra. I-on ang Basahin ang screen at mananatili ang isang bilog na button sa ibabaw ng mga app mo. I-tap ito at babasahin ng Biggy nang malakas ang mga salita sa screen, sa mensahe, balita o web page. I-tap ulit para huminto, at i-drag ang button kahit saan mo gusto. Nagbabasa lang ang Biggy kapag tinap mo ang button, nilalaktawan ang mga password, at walang sine-save o ipinapadala.
@@ -66,7 +65,7 @@ H: Mga madalas itanong
 Q: Magandang alternatibo ba ang Biggy sa magnifier app? :: Oo. May camera magnifier ang Biggy na may zoom, ilaw at freeze, at binabasa rin nito nang malakas ang naka-print na text, na hindi kaya ng karamihan ng magnifier app.
 Q: Sa anong mga wika nagbabasa nang malakas ang Biggy? :: Nagsasalita ang Biggy gamit ang boses ng Android phone mo, kaya nagbabasa ang Basahin ang screen sa mga wikang kaya ng telepono mo. Kinikilala ng Basahin ang papel ang naka-print na text sa letrang Latin, gaya ng Filipino at English, pati na Chinese, Japanese, Korean at Devanagari.
 Q: Ipinapadala ba ng Basahin ang papel ang mga sulat ko kung saan? :: Hindi. Hinahanap ng Biggy ang mga salita sa telepono mo gamit ang Google Play services at walang ipinapadala. Sa unang beses, maaaring mag-download ang telepono ng maliit na text module.
-Q: Libre ba ang Biggy? :: Oo. Libreng i-download at gamitin ang Biggy at sinusuportahan ito ng ads. Walang bayad na feature.
+Q: Libre ba ang Biggy? :: Oo. Libreng i-download at gamitin ang Biggy. Walang bayad na feature.
 ''', '''
 T: Alternatibo sa BIG Launcher: madaling telepono para sa senior nang walang bagong home screen
 D: Naghahanap ng alternatibo sa BIG Launcher para sa Senior? Pinananatili ng Biggy ang teleponong kilala na ng mga magulang mo at ginagawa itong madali: malaking text sa lahat ng app, tawag sa pamilya sa isang tap, pagbasa nang malakas at setup mula sa sarili mong telepono. Libre.
@@ -85,7 +84,7 @@ L: Tawag sa pamilya sa isang tap: pareho.
 L: Pagbasa nang malakas ng screen at mga sulat na papel: Biggy.
 L: Setup mula sa sarili mong telepono gamit ang link o QR code: Biggy.
 L: SOS button at ganap na customized na home screen: BIG Launcher, kung kailangan mo.
-L: Presyo: libre ang Biggy, may ads. May limitadong libreng version at bayad na full version ang BIG Launcher.
+L: Presyo: libre ang Biggy. May limitadong libreng version at bayad na full version ang BIG Launcher.
 P: Ang impormasyon tungkol sa kabilang app ay mula sa Google Play page nito noong Disyembre 2026 at maaaring magbago.
 H: I-set up para sa magulang, mula sa sarili mong telepono
 P: Piliin ang text size sa sarili mong telepono, tapos ipadala bilang link sa Messenger o ipakita ang QR code. Kapag binuksan ng magulang mo ang Biggy mula sa link, handa na ang laki, walang settings na kailangang ipaliwanag sa telepono. Nakakahanap din ang Easy setup sa app ng magandang laki sa tatlong simpleng hakbang. Tinitiyak ng Panatilihin ang laki ng text ko na bumabalik ang laki pagkatapos mag-restart, at komportable sa gabi ang light, dark o automatic na kulay.
@@ -98,5 +97,5 @@ H: Mga madalas itanong
 Q: Launcher ba ang Biggy? :: Hindi. Pinananatili ng Biggy ang normal na home screen at ginagawang mas madaling basahin at gamitin ang telepono. Puwede mo itong gamitin kasabay ng launcher kung gusto mo pareho.
 Q: May SOS button ba ang Biggy? :: Wala. Nakatuon ang Biggy sa pagbasa, malaking text at tawag sa pamilya sa isang tap. Kung kailangang-kailangan ang SOS button, maaaring senior launcher ang tamang pili.
 Q: Puwede ko bang i-set up ang Biggy para kay Nanay mula sa malayo? :: Oo. Piliin ang laki sa telepono mo at ipadala bilang link. Kapag binuksan niya ang Biggy mula sa link, handa na ang laki.
-Q: Libre ba ang Biggy? :: Oo. Libreng i-download at gamitin ang Biggy at sinusuportahan ito ng ads. Walang bayad na feature.
+Q: Libre ba ang Biggy? :: Oo. Libreng i-download at gamitin ang Biggy. Walang bayad na feature.
 ''')

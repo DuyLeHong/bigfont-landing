@@ -64,7 +64,7 @@ L: Ja kāds lietotnes ekrāns izskatās salauzts, samaziniet lielumu tikai šai 
 L: Lai atgrieztos pie viena lieluma, izslēdziet funkciju pa lietotnēm. Jūsu vispārīgais lielums saglabājas.
 H: Biežāk uzdotie jautājumi
 Q: Vai Android var iestatīt fonta lielumu pa lietotnēm bez papildu lietotnes? :: Nē. Sistēmas fonta lielums attiecas uz visām lietotnēm. Tikai dažām lietotnēm ir savs teksta iestatījums.
-Q: Vai funkcija lielumam pa lietotnēm ir bez maksas? :: Jā. Tā ir daļa no Biggy, ko var lejupielādēt bez maksas un kas rāda reklāmas.
+Q: Vai funkcija lielumam pa lietotnēm ir bez maksas? :: Jā. Tā ir daļa no Biggy, ko var lejupielādēt bez maksas.
 Q: Vai tā darbojas Samsung, Xiaomi, OPPO un citu zīmolu ierīcēs? :: Jā. Tā darbojas lielāko zīmolu Android tālruņos un planšetdatoros, arī salokāmajos, ar Android 7.0 vai jaunāku versiju.
 Q: Vai ir droši iespējot pieejamības pakalpojumu? :: Biggy pakalpojumu izmanto tikai atvērtās lietotnes noteikšanai šai funkcijai un nevāc un nekopīgo ekrāna saturu. To varat izslēgt, kad vien vēlaties.
 ''',

@@ -64,7 +64,7 @@ L: Dacă un ecran dintr-o aplicație arată stricat, scade dimensiunea doar pent
 L: Ca să revii la o singură dimensiune, dezactivează funcția per aplicație. Dimensiunea generală se păstrează.
 H: Întrebări frecvente
 Q: Poate Android să seteze dimensiunea fontului per aplicație fără o aplicație suplimentară? :: Nu. Dimensiunea fontului de sistem se aplică tuturor aplicațiilor. Doar unele aplicații au propria setare de text.
-Q: Funcția de dimensiune per aplicație este gratuită? :: Da. Face parte din Biggy, care se descarcă gratuit și afișează reclame.
+Q: Funcția de dimensiune per aplicație este gratuită? :: Da. Face parte din Biggy, care se descarcă gratuit.
 Q: Funcționează pe Samsung, Xiaomi, OPPO și alte mărci? :: Da. Funcționează pe telefoane și tablete Android de la mărcile mari, inclusiv pliabile, cu Android 7.0 sau mai nou.
 Q: Este sigur să activez serviciul de accesibilitate? :: Biggy folosește serviciul doar ca să detecteze aplicația deschisă pentru această funcție și nu colectează și nu distribuie conținutul ecranului. Îl poți dezactiva oricând.
 ''',

@@ -30,7 +30,7 @@ S: Thepha Buyekeza :: Uma ubona Vula esikhundleni sokuthi Buyekeza, usuvele unen
 S: Khetha usayizi wakho :: Vula i-Biggy, ukhethe usayizi ohlwini noma usebenzise Usayizi wangokwezifiso, bese uthepha Faka isicelo.
 S: Zama amathuluzi amasha :: Vula ithebhu ethi Amathuluzi bese uzama Funda amaphepha, Funda isikrini noShayela umndeni.
 H: Imibuzo evame ukubuzwa
-Q: Ingabe i-Biggy 5.50 imahhala? :: Yebo. I-Biggy imahhala ukuyilanda nokuyisebenzisa, futhi isekelwa yizikhangiso. Kule nguqulo isikhangiso sesikrini esigcwele singavela kuphela ngemva kokuba uqede umsebenzi, asiveli phakathi nomsebenzi.
+Q: Ingabe i-Biggy 5.50 imahhala? :: Yebo. I-Biggy imahhala ukuyilanda nokuyisebenzisa. Azikho izici ezikhokhelwayo.
 Q: Uyini usayizi wombhalo omkhulu kunayo yonke ku-Biggy 5.50? :: U-500% kasayizi ojwayelekile, kanti omncane kunayo yonke ngu-50%. Amasayizi angaphezu kuka-200% makhulu kakhulu, ngakho zama u-150% noma u-200% kuqala.
 Q: Ingabe Funda isikrini iyawabona amaphasiwedi ami? :: Cha. I-Biggy ifunda kuphela uma uthepha inkinobho eyindilinga, yeqa izinkambu zamaphasiwedi, futhi ayilondolozi noma ithumele okusesikrinini.
 Q: Yimaphi amafoni athola isibuyekezo? :: Amafoni namathebhulethi e-Android ane-Android 7.0 noma entsha, okuhlanganisa i-Samsung, i-Xiaomi, i-OPPO, i-vivo ne-Pixel kanye namafoni agoqekayo.

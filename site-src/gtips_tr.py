@@ -46,7 +46,7 @@ P: Samsung Internet, Yandex, Firefox, Opera, Edge ve çoğu tarayıcıda benzer 
 H: Sayfa bir türlü büyümüyorsa
 P: Bazı siteler yakınlaştırmayı engeller, bazıları yazıyı resim olarak gösterir. Genellikle şunlar işe yarar:
 L: Tarayıcının erişilebilirlik ayarlarında yakınlaştırmayı zorlayan seçeneği açın.
-L: Varsa okuma modunu kullanın. Reklamları ve menüleri gizler, yalnızca yazıyı bırakır.
+L: Varsa okuma modunu kullanın. Menüleri gizler, yalnızca yazıyı bırakır.
 L: Telefonu yan çevirin. Satırlar uzar, harfler de çoğu zaman büyür.
 L: Resim, tablo ve haritalar için Android'in büyütme hareketini kullanın.
 H: Bütün telefonu aynı boyuta getirme

@@ -64,7 +64,7 @@ L: Bir uygulamanın ekranı bozuk görünüyorsa yalnızca o uygulamanın boyutu
 L: Tek bir boyuta dönmek için uygulamaya özel özelliği kapatın. Genel boyutunuz korunur.
 H: Sık sorulan sorular
 Q: Android ek uygulama olmadan uygulamaya özel yazı tipi boyutu ayarlayabilir mi? :: Hayır. Sistem yazı tipi boyutu tüm uygulamalara uygulanır. Yalnızca bazı uygulamaların kendi metin ayarı vardır.
-Q: Uygulamaya özel boyut özelliği ücretsiz mi? :: Evet. İndirmesi ücretsiz olan ve reklam gösteren Biggy'nin bir parçasıdır.
+Q: Uygulamaya özel boyut özelliği ücretsiz mi? :: Evet. İndirmesi ücretsiz olan Biggy'nin bir parçasıdır.
 Q: Samsung, Xiaomi, OPPO ve diğer markalarda çalışır mı? :: Evet. Katlanabilirler dahil büyük markaların Android telefon ve tabletlerinde, Android 7.0 ve sonrasında çalışır.
 Q: Erişilebilirlik hizmetini açmak güvenli mi? :: Biggy hizmeti yalnızca bu özellik için açık uygulamayı algılamak üzere kullanır ve ekran içeriğini toplamaz veya paylaşmaz. İstediğiniz zaman kapatabilirsiniz.
 ''',

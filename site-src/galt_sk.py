@@ -5,7 +5,7 @@ T: Najlepšia bezplatná alternatíva k Big Font (change font size): Biggy
 D: Hľadáte alternatívu k aplikácii Big Font (change font size)? Biggy zväčší text vo všetkých aplikáciách od 50 % do 500 %, každá veľkosť zadarmo, s tlačidlom Späť, vlastnou veľkosťou pre každú aplikáciu a čítaním nahlas.
 A: Ak používate Big Font (change font size) a chcete viac, Biggy je bezplatná alternatíva, ktorá zvládne všetko v jednej aplikácii. Nastaví veľkosť textu celého telefónu od 50 % do 500 % a každá veľkosť je zadarmo, bez licencie PRO na kúpu. Pred použitím vidíte ukážku, zmenu vrátite jedným ťuknutím a každej aplikácii môžete dať vlastnú veľkosť. Biggy tiež číta nahlas obrazovku aj papierové listy, jedným ťuknutím volá rodine a rodičom ho môžete nastaviť z vlastného telefónu.
 H: Prečo ľudia hľadajú alternatívu
-P: Big Font (change font size) patrí k najstarším aplikáciám na písmo v Google Play a svoju hlavnú prácu robí dobre: zväčšuje systémový text od 25 % do 500 %. Podľa jej stránky v Google Play však veľkosti od 251 % vyššie a používanie bez reklám vyžadujú platenú licenciu PRO. A kto potrebuje naozaj veľké písmo, používa práve tieto veľké veľkosti každý deň.
+P: Big Font (change font size) patrí k najstarším aplikáciám na písmo v Google Play a svoju hlavnú prácu robí dobre: zväčšuje systémový text od 25 % do 500 %. Podľa jej stránky v Google Play však veľkosti od 251 % vyššie vyžadujú platenú licenciu PRO. A kto potrebuje naozaj veľké písmo, používa práve tieto veľké veľkosti každý deň.
 P: Iní chcú viac ako posuvník. Chcú vidieť výsledok skôr, než sa niečo zmení, ľahko sa vrátiť, keď je text priveľký, a mať pomoc, keď väčšie písmo nestačí, napríklad pri čítaní vyúčtovania za elektrinu alebo príbalového letáka lieku.
 H: Biggy: každá veľkosť zadarmo a jedno ťuknutie ju vráti
 P: Otvorte Biggy a prvá obrazovka ukáže veľkosť, ktorú teraz používate, a zoznam hotových veľkostí, každú s ukážkovým riadkom. Ťuknite na Použiť a zmení sa celý telefón: WhatsApp, správy, nastavenia, prehliadač a každá aplikácia, ktorá sa riadi systémovou veľkosťou textu. Vo Vlastná veľkosť zvolíte akúkoľvek veľkosť od 50 % do 500 % posuvníkom alebo tlačidlami plus a mínus a ukážkový chat hneď ukáže výsledok.
@@ -17,7 +17,6 @@ L: Veľkosť pre každú aplikáciu: s Biggy môže mať WhatsApp veľké písmo
 L: Kontrola zraku: Biggy za 30 sekúnd navrhne veľkosť, ktorá sedí vašim očiam.
 L: Čítanie nahlas: Biggy číta nahlas obrazovku aj papierové listy. Big Font má lupu, ale nahlas nečíta.
 L: Rodina: Biggy sa dá rodičom nastaviť odkazom alebo QR kódom a rodine volá jedným ťuknutím.
-L: Reklamy: obe aplikácie zobrazujú reklamy. V Biggy sa reklama na celú obrazovku objaví až po dokončení úlohy, nikdy uprostred.
 P: Údaje o druhej aplikácii pochádzajú z jej stránky v Google Play z decembra 2026 a môžu sa zmeniť.
 H: Viac než posuvník písma
 P: Karta Nástroje v Biggy spája všetko, čo pomáha, keď samotné väčšie písmo nestačí. Veľkosti pre aplikácie dajú každej aplikácii vlastnú veľkosť. Kontrola zraku otestuje oči na dĺžku paže a navrhne veľkosť. Lupa urobí z fotoaparátu lupu so svetlom. Čítať papiere odfotí list, účet alebo škatuľku liekov, ukáže slová veľkým písmom a prečíta ich nahlas. Čítať obrazovku pridá nad aplikácie okrúhle tlačidlo, ktoré nahlas prečíta akúkoľvek obrazovku. Zavolať rodine spojí s blízkymi jedným ťuknutím.
@@ -30,7 +29,7 @@ S: Raz povoľte nastavenie :: Android sa raz opýta, či smie Biggy meniť syst�
 S: Nechajte, alebo vráťte :: Pozrite sa na správy vo WhatsAppe. Ak veľkosť sedí, ťuknite na Hotovo; ak nie, ťuknite na Späť.
 P: Môžete si nechať obe aplikácie, ale systémovú veľkosť písma by mala meniť len jedna, aby sa navzájom neprepisovali. Keď si v Biggy vyberiete veľkosť, starú aplikáciu môžete odinštalovať, ak ju už nepotrebujete.
 H: Časté otázky
-Q: Je Biggy naozaj zadarmo aj pri 300 %, 400 % a 500 %? :: Áno. Každá veľkosť od 50 % do 500 % je v Biggy zadarmo. Aplikáciu financujú reklamy a žiadna verzia PRO na kúpu nie je.
+Q: Je Biggy naozaj zadarmo aj pri 300 %, 400 % a 500 %? :: Áno. Každá veľkosť od 50 % do 500 % je v Biggy zadarmo. Žiadna verzia PRO na kúpu nie je.
 Q: Funguje Biggy na telefónoch Samsung, Xiaomi, Motorola a Honor? :: Áno. Biggy funguje na Androide 7.0 a novšom, na telefónoch, tabletoch aj skladacích telefónoch všetkých veľkých značiek, a nepotrebuje root.
 Q: Nebudú aplikácie s veľmi veľkým písmom vyzerať rozbito? :: Nad 200 % môžu niektoré aplikácie orezávať slová, preto vás Biggy vopred upozorní. Skúste najprv 150 % alebo 200 % a keď je veľkosť priveľká, použite Späť.
 Q: Môžem používať Biggy a Big Font (change font size) naraz? :: Nainštalovať môžete obe, ale veľkosť textu nech nastavuje len jedna. Inak môže každá meniť veľkosť, ktorú nastavila tá druhá.
@@ -51,7 +50,7 @@ L: Zobrazenie slov z papiera veľkým písmom: Biggy.
 L: Čítanie obrazovky telefónu nahlas: Biggy, s okrúhlym tlačidlom nad aplikáciami.
 L: Zväčšenie textu vo všetkých aplikáciách od 50 % do 500 %: Biggy.
 L: Režim mikroskopu, farebné filtre a makro fotky: Cozy, ak ich potrebujete na koníček.
-L: Cena: Biggy je zadarmo, s reklamami. Cozy zobrazuje reklamy a predáva položky v aplikácii.
+L: Cena: Biggy je zadarmo. Cozy predáva položky v aplikácii.
 P: Údaje o druhej aplikácii pochádzajú z jej stránky v Google Play z decembra 2026 a môžu sa zmeniť.
 H: Nahlas číta aj obrazovku
 P: Drobné písmo nie je len na papieri. Zapnite Čítať obrazovku a nad aplikáciami zostane okrúhle tlačidlo. Ťuknite naň a Biggy nahlas prečíta slová na obrazovke, v správe, v článku alebo na webovej stránke. Ďalším ťuknutím čítanie zastavíte a tlačidlo môžete presunúť, kam chcete. Biggy číta len po ťuknutí na tlačidlo, preskakuje heslá a nič neukladá ani neodosiela.
@@ -66,7 +65,7 @@ H: Časté otázky
 Q: Je Biggy dobrá alternatíva k aplikácii lupy? :: Áno. Biggy má lupu vo fotoaparáte so zoomom, svetlom a zmrazením obrazu a navyše číta tlačený text nahlas, čo väčšina aplikácií lúp nevie.
 Q: V akých jazykoch Biggy číta nahlas? :: Biggy hovorí hlasom vášho telefónu s Androidom, takže Čítať obrazovku číta v jazykoch, ktoré telefón ovláda. Čítať papiere rozpozná tlačený text latinkou, vrátane slovenčiny, a tiež čínštinu, japončinu, kórejčinu a dévanágarí.
 Q: Posiela Čítať papiere moje listy niekam? :: Nie. Biggy nájde slová priamo v telefóne pomocou služieb Google Play a nič neodosiela. Prvýkrát si telefón môže stiahnuť malý modul pre text.
-Q: Je Biggy zadarmo? :: Áno. Biggy sa dá zadarmo stiahnuť aj používať a financujú ho reklamy. Žiadne platené funkcie nemá.
+Q: Je Biggy zadarmo? :: Áno. Biggy sa dá zadarmo stiahnuť aj používať. Žiadne platené funkcie nemá.
 ''', '''
 T: Alternatíva k BIG Launcher: jednoduchý telefón pre seniorov bez novej plochy
 D: Hľadáte alternatívu k BIG Launcher pre seniorov? Biggy ponechá telefón, ktorý rodičia už poznajú, a urobí ho jednoduchým: veľké písmo vo všetkých aplikáciách, volanie rodine jedným ťuknutím, čítanie nahlas a nastavenie z vášho telefónu. Zadarmo.
@@ -85,7 +84,7 @@ L: Volanie rodine jedným ťuknutím: obe.
 L: Čítanie obrazovky a papierových listov nahlas: Biggy.
 L: Nastavenie z vášho telefónu odkazom alebo QR kódom: Biggy.
 L: Tlačidlo SOS a plne prispôsobená plocha: BIG Launcher, ak ich potrebujete.
-L: Cena: Biggy je zadarmo, s reklamami. BIG Launcher má obmedzenú bezplatnú verziu a platenú plnú verziu.
+L: Cena: Biggy je zadarmo. BIG Launcher má obmedzenú bezplatnú verziu a platenú plnú verziu.
 P: Údaje o druhej aplikácii pochádzajú z jej stránky v Google Play z decembra 2026 a môžu sa zmeniť.
 H: Nastavte ho rodičom z vlastného telefónu
 P: Vyberte veľkosť textu na svojom telefóne a pošlite ju ako odkaz, alebo ukážte QR kód. Keď rodič otvorí Biggy z odkazu, veľkosť je pripravená a nemusíte nič vysvetľovať cez telefón. Jednoduché nastavenie v aplikácii tiež nájde dobrú veľkosť v troch jednoduchých krokoch. Zachovať moju veľkosť textu zabezpečí, že sa veľkosť po reštarte vráti, a svetlé, tmavé alebo automatické farby sú príjemné aj večer.
@@ -98,5 +97,5 @@ H: Časté otázky
 Q: Je Biggy launcher? :: Nie. Biggy ponechá bežnú plochu a uľahčí čítanie aj ovládanie telefónu. Ak chcete oboje, môžete ho používať spolu s launcherom.
 Q: Má Biggy tlačidlo SOS? :: Nie. Biggy sa sústreďuje na čítanie, veľké písmo a volanie rodine jedným ťuknutím. Ak je tlačidlo SOS nevyhnutné, správnou voľbou môže byť launcher pre seniorov.
 Q: Môžem Biggy nastaviť mamke na diaľku? :: Áno. Vyberte veľkosť na svojom telefóne a pošlite ju ako odkaz. Keď mamka otvorí Biggy z odkazu, veľkosť je pripravená.
-Q: Je Biggy zadarmo? :: Áno. Biggy sa dá zadarmo stiahnuť aj používať a financujú ho reklamy. Žiadne platené funkcie nemá.
+Q: Je Biggy zadarmo? :: Áno. Biggy sa dá zadarmo stiahnuť aj používať. Žiadne platené funkcie nemá.
 ''')

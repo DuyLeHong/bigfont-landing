@@ -30,7 +30,7 @@ S: Ketuk Perbarui :: Jika yang terlihat Buka dan bukan Perbarui, Anda sudah memi
 S: Pilih ukuran Anda :: Buka Biggy, pilih ukuran di daftar atau gunakan Ukuran kustom, lalu ketuk Terapkan.
 S: Coba alat baru :: Buka tab Alat dan coba Baca kertas, Baca layar, dan Telepon keluarga.
 H: Pertanyaan yang sering diajukan
-Q: Apakah Biggy 5.50 gratis? :: Ya. Biggy gratis diunduh dan dipakai, dan didukung iklan. Di versi ini iklan layar penuh hanya bisa muncul setelah Anda menyelesaikan sebuah tugas, tidak pernah di tengah-tengahnya.
+Q: Apakah Biggy 5.50 gratis? :: Ya. Biggy gratis diunduh dan dipakai. Tidak ada fitur berbayar.
 Q: Berapa ukuran teks terbesar di Biggy 5.50? :: 500% dari ukuran normal, dan yang terkecil 50%. Ukuran di atas 200% sangat besar, jadi cobalah 150% atau 200% lebih dulu.
 Q: Apakah Baca layar melihat kata sandi saya? :: Tidak. Biggy hanya membaca saat Anda mengetuk tombol bulat, melewati kolom kata sandi, dan tidak menyimpan atau mengirim isi layar.
 Q: Ponsel mana yang mendapat pembaruan? :: Ponsel dan tablet Android dengan Android 7.0 atau lebih baru, termasuk Samsung, Xiaomi, OPPO, vivo, dan Pixel, serta ponsel lipat.

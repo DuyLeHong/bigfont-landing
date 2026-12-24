@@ -30,7 +30,7 @@ S: Touchez Mettre à jour :: Si vous voyez Ouvrir au lieu de Mettre à jour, vou
 S: Choisissez votre taille :: Ouvrez Biggy, choisissez une taille dans la liste ou utilisez Taille personnalisée, puis touchez Appliquer.
 S: Essayez les nouveaux outils :: Ouvrez l’onglet Outils et essayez Lire un papier, Lire l’écran et Appeler la famille.
 H: Questions fréquentes
-Q: Biggy 5.50 est-il gratuit ? :: Oui. Biggy est gratuit à télécharger et à utiliser, et il est financé par la publicité. Dans cette version, une publicité en plein écran ne peut apparaître qu’après la fin d’une tâche, jamais au milieu.
+Q: Biggy 5.50 est-il gratuit ? :: Oui. Biggy est gratuite à télécharger et à utiliser. Aucune fonction n'est payante.
 Q: Quelle est la plus grande taille de texte dans Biggy 5.50 ? :: 500 % de la taille normale, et la plus petite est 50 %. Les tailles au-delà de 200 % sont très grandes : essayez d’abord 150 % ou 200 %.
 Q: Lire l’écran voit-il mes mots de passe ? :: Non. Biggy ne lit que lorsque vous touchez le bouton rond, ignore les champs de mot de passe et n’enregistre ni n’envoie ce qui est à l’écran.
 Q: Quels téléphones reçoivent la mise à jour ? :: Les téléphones et tablettes Android sous Android 7.0 ou version ultérieure, dont Samsung, Xiaomi, OPPO, vivo et Pixel, ainsi que les téléphones pliables.

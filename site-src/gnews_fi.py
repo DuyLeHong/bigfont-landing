@@ -30,7 +30,7 @@ S: Napauta Päivitä :: Jos näet Avaa-painikkeen Päivitä-painikkeen sijaan, s
 S: Valitse kokosi :: Avaa Biggy, valitse koko luettelosta tai käytä Mukautettu koko -toimintoa ja napauta Käytä.
 S: Kokeile uusia työkaluja :: Avaa Työkalut-välilehti ja kokeile Lue paperit-, Lue näyttö- ja Soita perheelle -toimintoja.
 H: Usein kysytyt kysymykset
-Q: Onko Biggy 5.50 ilmainen? :: Kyllä. Biggyn voi ladata ja sitä voi käyttää ilmaiseksi, ja se rahoitetaan mainoksilla. Tässä versiossa koko näytön mainos voi näkyä vain sen jälkeen, kun olet saanut tehtävän valmiiksi, ei koskaan kesken sen.
+Q: Onko Biggy 5.50 ilmainen? :: Kyllä. Biggyn voi ladata ja sitä voi käyttää ilmaiseksi. Maksullisia ominaisuuksia ei ole.
 Q: Mikä on suurin tekstikoko Biggy 5.50:ssä? :: 500 % normaalista koosta, ja pienin on 50 %. Yli 200 %:n koot ovat hyvin suuria, joten kokeile ensin 150 % tai 200 %.
 Q: Näkeekö Lue näyttö salasanani? :: Ei. Biggy lukee vain, kun napautat pyöreää painiketta, ohittaa salasanakentät eikä tallenna tai lähetä näytön sisältöä.
 Q: Mitkä puhelimet saavat päivityksen? :: Android-puhelimet ja -tabletit, joissa on Android 7.0 tai uudempi, mukaan lukien Samsung, Xiaomi, OPPO, vivo ja Pixel sekä taittuvat puhelimet.

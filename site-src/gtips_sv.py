@@ -46,7 +46,7 @@ P: Samsung Internet, Firefox, Opera, Edge och de flesta webbläsare har en likna
 H: När en sida inte vill bli större
 P: En del webbplatser blockerar zoom och andra visar text som bild. Det här brukar hjälpa:
 L: Slå på alternativet som tvingar fram zoom i webbläsarens tillgänglighetsinställningar.
-L: Använd läsläge om det finns. Det döljer annonser och menyer så att bara artikeln blir kvar.
+L: Använd läsläge om det finns. Det döljer menyer så att bara artikeln blir kvar.
 L: Vänd telefonen på sidan. Raderna blir längre och ofta blir bokstäverna större.
 L: Använd Androids förstoringsgest för bilder, tabeller och kartor.
 H: Få hela telefonen i samma storlek

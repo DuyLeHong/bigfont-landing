@@ -29,7 +29,7 @@ g('vi', 'Hướng dẫn',
 |Nghe đọc chữ|Chạm nút đọc to, điện thoại sẽ đọc phần chữ mà nó nhìn thấy.
 |Tiện khi đọc nhãn thuốc, thực đơn nhà hàng, hoá đơn, bảng giá và hướng dẫn sử dụng in chữ nhỏ.
 |Android có sẵn kính lúp không?|Một số máy có sẵn, ví dụ các dòng Pixel và Samsung gần đây, nhưng nhiều máy không có và không phải lúc nào cũng đọc to được chữ. Biggy chạy trên mọi máy Android 7.0 trở lên.
-|Kính lúp có miễn phí không?|Có. Kính lúp là một phần của Biggy, ứng dụng tải miễn phí và có quảng cáo.''')
+|Kính lúp có miễn phí không?|Có. Kính lúp là một phần của Biggy, ứng dụng tải miễn phí.''')
 
 g('fr', 'Guides',
 '''Comment agrandir le texte au-delà du maximum d'Android
@@ -61,7 +61,7 @@ g('fr', 'Guides',
 |Écoutez le texte|Touchez le bouton de lecture à voix haute et le téléphone prononce le texte qu'il voit.
 |Pratique pour les notices de médicaments, les menus de restaurant, les factures, les étiquettes de prix et les modes d'emploi en petits caractères.
 |Android a-t-il une loupe intégrée ?|Certains téléphones en ont une, par exemple les modèles Pixel et Samsung récents, mais beaucoup n'en ont pas, et elle ne lit pas toujours le texte à voix haute. Biggy fonctionne sur tout téléphone sous Android 7.0 ou version ultérieure.
-|La loupe est-elle gratuite ?|Oui. Elle fait partie de Biggy, qui est gratuite à télécharger et financée par la publicité.''')
+|La loupe est-elle gratuite ?|Oui. Elle fait partie de Biggy, qui est gratuite à télécharger.''')
 
 g('de', 'Anleitungen',
 '''So machen Sie die Schrift größer als das Android-Maximum
@@ -93,7 +93,7 @@ g('de', 'Anleitungen',
 |Text anhören|Tippen Sie auf die Vorlesen-Taste und das Handy spricht den Text, den es sieht.
 |Praktisch für Beipackzettel, Speisekarten, Rechnungen, Preisschilder und klein gedruckte Anleitungen.
 |Hat Android eine eingebaute Lupe?|Manche Handys haben eine, zum Beispiel neuere Pixel- und Samsung-Modelle, viele aber nicht, und sie liest Text nicht immer vor. Biggy läuft auf jedem Handy ab Android 7.0.
-|Ist die Lupe kostenlos?|Ja. Sie ist Teil von Biggy. Die App ist kostenlos und wird durch Werbung finanziert.''')
+|Ist die Lupe kostenlos?|Ja. Sie ist Teil von Biggy. Die App ist kostenlos.''')
 
 g('es', 'Guías',
 '''Cómo hacer el texto más grande que el máximo de Android
@@ -125,7 +125,7 @@ g('es', 'Guías',
 |Escucha el texto|Toca el botón de leer en voz alta y el teléfono pronuncia el texto que ve.
 |Útil para etiquetas de medicamentos, menús de restaurante, facturas, etiquetas de precios e instrucciones en letra pequeña.
 |¿Android trae una lupa integrada?|Algunos teléfonos la incluyen, por ejemplo modelos recientes de Pixel y Samsung, pero muchos no, y no siempre lee el texto en voz alta. Biggy funciona en cualquier teléfono con Android 7.0 o posterior.
-|¿La lupa es gratis?|Sí. Forma parte de Biggy, que se descarga gratis y se financia con anuncios.''')
+|¿La lupa es gratis?|Sí. Forma parte de Biggy, que se descarga gratis.''')
 
 g('it', 'Guide',
 '''Come ingrandire il testo oltre il massimo di Android
@@ -157,7 +157,7 @@ g('it', 'Guide',
 |Ascolta il testo|Tocca il pulsante di lettura ad alta voce e il telefono pronuncia il testo che vede.
 |Utile per etichette dei farmaci, menu del ristorante, bollette, cartellini dei prezzi e istruzioni scritte in piccolo.
 |Android ha una lente d'ingrandimento integrata?|Alcuni telefoni ne hanno una, per esempio i modelli Pixel e Samsung recenti, ma molti no, e non sempre legge il testo ad alta voce. Biggy funziona su qualsiasi telefono con Android 7.0 o versioni successive.
-|La lente è gratuita?|Sì. Fa parte di Biggy, che si scarica gratis ed è supportata dalla pubblicità.''')
+|La lente è gratuita?|Sì. Fa parte di Biggy, che si scarica gratis.''')
 
 g('pt-BR', 'Guias',
 '''Como deixar o texto maior que o máximo do Android
@@ -189,7 +189,7 @@ g('pt-BR', 'Guias',
 |Ouça o texto|Toque no botão de leitura em voz alta e o celular fala o texto que está vendo.
 |Útil para bulas de remédio, cardápios de restaurante, contas, etiquetas de preço e instruções em letras miúdas.
 |O Android tem uma lupa integrada?|Alguns celulares têm, como modelos recentes de Pixel e Samsung, mas muitos não, e nem sempre ela lê o texto em voz alta. O Biggy funciona em qualquer celular com Android 7.0 ou posterior.
-|A lupa é gratuita?|Sim. Ela faz parte do Biggy, que é grátis para baixar e mantido por anúncios.''')
+|A lupa é gratuita?|Sim. Ela faz parte do Biggy, que é grátis para baixar.''')
 
 g('pt-PT', 'Guias',
 '''Como tornar o texto maior do que o máximo do Android
@@ -221,7 +221,7 @@ g('pt-PT', 'Guias',
 |Ouça o texto|Toque no botão de leitura em voz alta e o telemóvel diz o texto que está a ver.
 |Útil para folhetos de medicamentos, ementas de restaurante, faturas, etiquetas de preços e instruções em letras pequenas.
 |O Android tem uma lupa integrada?|Alguns telemóveis têm, por exemplo modelos recentes Pixel e Samsung, mas muitos não, e nem sempre lê o texto em voz alta. A Biggy funciona em qualquer telemóvel com Android 7.0 ou posterior.
-|A lupa é gratuita?|Sim. Faz parte da Biggy, que é gratuita para descarregar e suportada por anúncios.''')
+|A lupa é gratuita?|Sim. Faz parte da Biggy, que é gratuita para descarregar.''')
 
 g('nl', 'Handleidingen',
 '''Tekst groter maken dan het maximum van Android
@@ -253,4 +253,4 @@ g('nl', 'Handleidingen',
 |Luister naar de tekst|Tik op de voorleesknop en de telefoon spreekt de tekst uit die hij ziet.
 |Handig voor bijsluiters, menukaarten, rekeningen, prijskaartjes en gebruiksaanwijzingen in kleine lettertjes.
 |Heeft Android een ingebouwd vergrootglas?|Sommige telefoons hebben er een, bijvoorbeeld recente Pixel- en Samsung-modellen, maar veel niet, en het leest tekst niet altijd voor. Biggy werkt op elke telefoon met Android 7.0 of hoger.
-|Is het vergrootglas gratis?|Ja. Het is onderdeel van Biggy. De app is gratis te downloaden en wordt ondersteund door advertenties.''')
+|Is het vergrootglas gratis?|Ja. Het is onderdeel van Biggy. De app is gratis te downloaden.''')

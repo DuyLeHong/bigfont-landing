@@ -46,7 +46,7 @@ P: Samsung Internet, Firefox, Opera, Edge et la plupart des autres ont un régla
 H: Quand une page refuse de grandir
 P: Certains sites bloquent le zoom, d’autres affichent le texte sous forme d’image. Ces astuces aident le plus souvent :
 L: Activez l’option qui force le zoom dans les paramètres d’accessibilité du navigateur.
-L: Utilisez le mode lecture si le navigateur en a un. Il masque les publicités et les menus et ne garde que l’article, bien lisible.
+L: Utilisez le mode lecture si le navigateur en a un. Il masque les menus et ne garde que l’article, bien lisible.
 L: Tournez le téléphone. Les lignes s’allongent et les lettres sont souvent plus grandes.
 L: Utilisez le geste d’agrandissement d’Android pour les images, les tableaux et les cartes.
 H: Mettre tout le téléphone à la même taille

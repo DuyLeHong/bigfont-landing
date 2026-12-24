@@ -46,7 +46,7 @@ P: Samsung Internet, Firefox, Opera, Edge og flestir vafrar eru með svipaða st
 H: Þegar síða vill ekki stækka
 P: Sumir vefir loka á aðdrátt og aðrir sýna textann sem mynd. Þetta hjálpar oftast:
 L: Kveiktu á því að þvinga aðdrátt í aðgengisstillingum vafrans.
-L: Notaðu lestrarham ef hann er til. Hann felur auglýsingar og valmyndir og skilur bara greinina eftir.
+L: Notaðu lestrarham ef hann er til. Hann felur valmyndir og skilur bara greinina eftir.
 L: Snúðu símanum á hlið. Línurnar lengjast og letrið stækkar oft líka.
 L: Fyrir myndir, töflur og kort er best að nota stækkunarbendingu Android.
 H: Sama stærð í öllum símanum

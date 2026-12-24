@@ -30,7 +30,7 @@ S: Gusa Sasisha :: Ukiona Fungua badala ya Sasisha, tayari una toleo jipya, au l
 S: Chagua ukubwa wako :: Fungua Biggy, chagua ukubwa kwenye orodha au tumia Ukubwa wa kawaida, kisha gusa Tumia.
 S: Jaribu zana mpya :: Fungua kichupo cha Zana na ujaribu Soma karatasi, Soma skrini na Pigia familia.
 H: Maswali yanayoulizwa mara kwa mara
-Q: Je, Biggy 5.50 ni bure? :: Ndiyo. Biggy ni bure kupakua na kutumia, na inategemea matangazo. Katika toleo hili tangazo la skrini nzima linaweza kuonekana tu baada ya kumaliza kazi, kamwe si katikati yake.
+Q: Je, Biggy 5.50 ni bure? :: Ndiyo. Biggy ni bure kupakua na kutumia. Hakuna vipengele vya kulipia.
 Q: Ukubwa mkubwa zaidi wa maandishi katika Biggy 5.50 ni upi? :: 500% ya ukubwa wa kawaida, na mdogo zaidi ni 50%. Ukubwa unaozidi 200% ni mkubwa sana, kwa hivyo jaribu 150% au 200% kwanza.
 Q: Je, Soma skrini huona manenosiri yangu? :: Hapana. Biggy husoma tu unapogusa kitufe cha duara, huruka sehemu za manenosiri, na haihifadhi wala kutuma kilicho kwenye skrini.
 Q: Simu zipi hupata sasisho? :: Simu na kompyuta kibao za Android zenye Android 7.0 au mpya zaidi, zikiwemo Samsung, Xiaomi, OPPO, vivo na Pixel, pamoja na simu zinazokunjwa.

@@ -46,7 +46,7 @@ P: Samsung Internetissä, Firefoxissa, Operassa, Edgessä ja useimmissa selaimis
 H: Kun sivu ei suostu suurenemaan
 P: Jotkin sivustot estävät zoomauksen, ja jotkin näyttävät tekstin kuvana. Nämä auttavat yleensä:
 L: Ota selaimen esteettömyysasetuksissa käyttöön zoomauksen pakottaminen.
-L: Käytä lukutilaa, jos sellainen on. Se piilottaa mainokset ja valikot, ja jäljelle jää vain artikkeli.
+L: Käytä lukutilaa, jos sellainen on. Se piilottaa valikot, ja jäljelle jää vain artikkeli.
 L: Käännä puhelin vaakaan. Rivit pitenevät ja usein kirjaimetkin suurenevat.
 L: Käytä Androidin suurennuselettä kuviin, taulukoihin ja karttoihin.
 H: Koko puhelin samaan kokoon

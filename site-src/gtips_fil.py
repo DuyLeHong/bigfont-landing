@@ -46,7 +46,7 @@ P: May katulad na setting ang Samsung Internet, Firefox, Opera, Edge at karamiha
 H: Kapag ayaw lumaki ng page
 P: May mga site na pinipigilan ang zoom, at may mga nagpapakita ng text bilang larawan. Kadalasan, gumagana ang mga ito:
 L: I-on ang opsyong pilitin ang zoom sa accessibility settings ng browser.
-L: Gamitin ang reading mode kung mayroon. Itinatago nito ang mga ad at menu at artikulo lang ang natitira.
+L: Gamitin ang reading mode kung mayroon. Itinatago nito ang mga menu at artikulo lang ang natitira.
 L: Ihiga ang phone. Humahaba ang mga linya at madalas ay lumalaki rin ang mga letra.
 L: Gamitin ang magnification gesture ng Android para sa mga larawan, talahanayan at mapa.
 H: Gawing pare-pareho ang laki sa buong phone

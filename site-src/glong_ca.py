@@ -64,7 +64,7 @@ L: Si alguna pantalla d'una aplicació es veu trencada, reduïu la mida només p
 L: Per tornar a una sola mida, desactiveu la funció per aplicació. La vostra mida general es conserva.
 H: Preguntes freqüents
 Q: Android pot definir la mida de la lletra per aplicació sense una aplicació addicional? :: No. La mida de la lletra del sistema s'aplica a totes les aplicacions. Només algunes tenen una opció de text pròpia.
-Q: La funció de mida per aplicació és gratuïta? :: Sí. Forma part de Biggy, que es baixa gratis i mostra anuncis.
+Q: La funció de mida per aplicació és gratuïta? :: Sí. Forma part de Biggy, que es baixa gratis.
 Q: Funciona en Samsung, Xiaomi, OPPO i altres marques? :: Sí. Funciona en telèfons i tauletes Android de les marques principals, inclosos els plegables, amb Android 7.0 o posterior.
 Q: És segur activar el servei d'accessibilitat? :: Biggy només fa servir el servei per detectar l'aplicació oberta per a aquesta funció i no recull ni comparteix el contingut de la pantalla. El podeu desactivar quan vulgueu.
 ''',

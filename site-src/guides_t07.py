@@ -29,7 +29,7 @@ g('ur', 'رہنما مضامین',
 |متن سنیں|بلند آواز سے پڑھنے کے بٹن پر ٹیپ کریں اور فون نظر آنے والا متن بول دے گا۔
 |دوا کے لیبل، ریستوران کے مینو، بل، قیمت کے ٹیگ اور باریک تحریر میں لکھی ہدایات کے لیے مفید۔
 |کیا اینڈرائیڈ میں پہلے سے میگنیفائر موجود ہے؟|کچھ فونز میں ہوتا ہے، مثلاً حالیہ Pixel اور Samsung ماڈلز میں، مگر بہت سے فونز میں نہیں ہوتا، اور یہ ہمیشہ متن بلند آواز سے نہیں پڑھتا۔ Biggy اینڈرائیڈ 7.0 یا اس کے بعد والے ہر فون پر چلتی ہے۔
-|کیا میگنیفائر مفت ہے؟|جی ہاں۔ یہ Biggy کا حصہ ہے، جو مفت ڈاؤن لوڈ ہوتی ہے اور اشتہارات سے چلتی ہے۔''')
+|کیا میگنیفائر مفت ہے؟|جی ہاں۔ یہ Biggy کا حصہ ہے، جو مفت ڈاؤن لوڈ ہوتی ہے۔''')
 
 g('kk', 'Нұсқаулықтар',
 '''Мәтінді Android-тың ең үлкен өлшемінен қалай үлкейтуге болады
@@ -61,7 +61,7 @@ g('kk', 'Нұсқаулықтар',
 |Мәтінді тыңдаңыз|Дауыстап оқу түймесін түртіңіз, сонда телефон көріп тұрған мәтінді айтып береді.
 |Дәрі жапсырмаларына, мейрамхана мәзірлеріне, шоттарға, баға жапсырмаларына және ұсақ жазылған нұсқаулықтарға ыңғайлы.
 |Android-та кірістірілген ұлғайтқыш бар ма?|Кейбір телефондарда бар, мысалы, жаңа Pixel және Samsung үлгілерінде, бірақ көбінде жоқ және ол мәтінді әрдайым дауыстап оқи бермейді. Biggy Android 7.0 немесе одан кейінгі нұсқасы бар кез келген телефонда жұмыс істейді.
-|Ұлғайтқыш тегін бе?|Иә. Ол Biggy қолданбасының бөлігі, қолданба тегін жүктеледі және жарнамасы бар.''')
+|Ұлғайтқыш тегін бе?|Иә. Ол Biggy қолданбасының бөлігі, қолданба тегін жүктеледі.''')
 
 g('ky', 'Колдонмолор',
 '''Текстти Android'дин эң чоң өлчөмүнөн кантип чоңойтсо болот
@@ -93,7 +93,7 @@ g('ky', 'Колдонмолор',
 |Текстти угуңуз|Үн чыгарып окуу баскычын таптаңыз, ошондо телефон көрүп турган текстти айтып берет.
 |Дары этикеткалары, ресторан менюлары, эсептер, баа этикеткалары жана майда жазылган нускамалар үчүн ыңгайлуу.
 |Android'де камтылган чоңойткуч барбы?|Айрым телефондордо бар, мисалы, жаңы Pixel жана Samsung моделдеринде, бирок көбүндө жок жана ал текстти дайыма эле үн чыгарып окубайт. Biggy Android 7.0 же андан кийинки версиясы бар каалаган телефондо иштейт.
-|Чоңойткуч акысызбы?|Ооба. Ал Biggy колдонмосунун бөлүгү, колдонмо акысыз жүктөлөт жана жарнамасы бар.''')
+|Чоңойткуч акысызбы?|Ооба. Ал Biggy колдонмосунун бөлүгү, колдонмо акысыз жүктөлөт.''')
 
 g('mn', 'Зааврууд',
 '''Текстийг Android-ийн дээд хэмжээнээс хэрхэн томруулах вэ
@@ -125,7 +125,7 @@ g('mn', 'Зааврууд',
 |Текстийг сонсох|Чангаар унших товчийг товшиход утас харж буй текстээ уншиж өгнө.
 |Эмийн шошго, рестораны цэс, төлбөрийн баримт, үнийн шошго болон жижиг бичигтэй зааврыг уншихад тохиромжтой.
 |Android-д суулгагдсан томруулагч байдаг уу?|Зарим утсанд байдаг, жишээ нь сүүлийн үеийн Pixel болон Samsung загварууд, гэхдээ олон утсанд байхгүй бөгөөд текстийг тэр бүр чангаар уншдаггүй. Biggy нь Android 7.0 болон түүнээс хойших хувилбартай ямар ч утсан дээр ажиллана.
-|Томруулагч үнэгүй юу?|Тийм. Энэ нь Biggy-ийн нэг хэсэг бөгөөд апп үнэгүй татагддаг, зар сурталчилгаатай.''')
+|Томруулагч үнэгүй юу?|Тийм. Энэ нь Biggy-ийн нэг хэсэг бөгөөд апп үнэгүй татагддаг.''')
 
 g('ka', 'სახელმძღვანელოები',
 '''როგორ გავზარდოთ ტექსტი Android-ის მაქსიმუმზე მეტად
@@ -157,7 +157,7 @@ g('ka', 'სახელმძღვანელოები',
 |მოუსმინეთ ტექსტს|შეეხეთ ხმამაღლა წაკითხვის ღილაკს და ტელეფონი წარმოთქვამს ტექსტს, რომელსაც ხედავს.
 |მოსახერხებელია წამლის ეტიკეტების, რესტორნის მენიუების, ქვითრების, ფასის ეტიკეტებისა და წვრილი შრიფტით დაწერილი ინსტრუქციებისთვის.
 |აქვს თუ არა Android-ს ჩაშენებული გამადიდებელი?|ზოგ ტელეფონს აქვს, მაგალითად ბოლო Pixel და Samsung მოდელებს, მაგრამ ბევრს არა, და ის ყოველთვის არ კითხულობს ტექსტს ხმამაღლა. Biggy მუშაობს ნებისმიერ ტელეფონზე Android 7.0 ან უფრო ახალი ვერსიით.
-|უფასოა თუ არა გამადიდებელი?|დიახ. ის Biggy-ის ნაწილია, რომელიც უფასოდ ჩამოიტვირთება და რეკლამებს შეიცავს.''')
+|უფასოა თუ არა გამადიდებელი?|დიახ. ის Biggy-ის ნაწილია, რომელიც უფასოდ ჩამოიტვირთება.''')
 
 g('hy', 'Ուղեցույցներ',
 '''Ինչպես տեքստը դարձնել Android-ի առավելագույնից մեծ
@@ -189,7 +189,7 @@ g('hy', 'Ուղեցույցներ',
 |Լսեք տեքստը|Հպեք բարձրաձայն կարդալու կոճակին, և հեռախոսը կարտասանի իր տեսած տեքստը։
 |Հարմար է դեղերի պիտակների, ռեստորանի ճաշացանկերի, հաշիվների, գնապիտակների և մանր տառերով հրահանգների համար։
 |Android-ն ունի՞ ներկառուցված խոշորացույց|Որոշ հեռախոսներ ունեն, օրինակ՝ Pixel-ի և Samsung-ի վերջին մոդելները, բայց շատերը չունեն, և այն միշտ չէ, որ տեքստը բարձրաձայն է կարդում։ Biggy-ն աշխատում է Android 7.0 կամ ավելի նոր տարբերակով ցանկացած հեռախոսում։
-|Խոշորացույցն անվճա՞ր է|Այո։ Այն Biggy-ի մի մասն է, որը ներբեռնվում է անվճար և պարունակում է գովազդ։''')
+|Խոշորացույցն անվճա՞ր է|Այո։ Այն Biggy-ի մի մասն է, որը ներբեռնվում է անվճար։''')
 
 g('is', 'Leiðbeiningar',
 '''Svona gerir þú textann stærri en hámarkið í Android
@@ -221,7 +221,7 @@ g('is', 'Leiðbeiningar',
 |Hlustaðu á textann|Ýttu á upplestrarhnappinn og síminn les upp textann sem hann sér.
 |Hentugt fyrir lyfjamiða, matseðla á veitingastöðum, reikninga, verðmiða og leiðbeiningar með smáu letri.
 |Er innbyggt stækkunargler í Android?|Sumir símar eru með það, til dæmis nýlegar gerðir Pixel og Samsung, en margir ekki, og það les ekki alltaf texta upphátt. Biggy virkar í öllum símum með Android 7.0 eða nýrra.
-|Er stækkunarglerið ókeypis?|Já. Það er hluti af Biggy, sem er ókeypis að sækja og er fjármagnað með auglýsingum.''')
+|Er stækkunarglerið ókeypis?|Já. Það er hluti af Biggy, sem er ókeypis að sækja.''')
 
 g('rm', 'Guidas',
 '''Co far il text pli grond ch'il maximum dad Android
@@ -253,7 +253,7 @@ g('rm', 'Guidas',
 |Tadlar il text|Tutgai il buttun per leger ad auta vusch ed il telefonin di il text ch'el vesa.
 |Pratic per etichettas da medicaments, cartas da menu, quints, etichettas da pretsch ed instrucziuns en scrittira pitschna.
 |Ha Android ina marella integrada?|Tscherts telefonins han ina, per exempel models pli novs da Pixel e Samsung, ma blers betg, ed ella na legia betg adina il text ad auta vusch. Biggy funcziuna sin mintga telefonin cun Android 7.0 u pli nov.
-|È la marella gratuita?|Gea. Ella è ina part da Biggy, ch'ins po telechargiar gratuitamain e che vegn finanziada cun reclama.''')
+|È la marella gratuita?|Gea. Ella è ina part da Biggy, ch'ins po telechargiar gratuitamain.''')
 
 g('zu', 'Imihlahlandlela',
 '''Indlela yokwenza umbhalo ube mkhulu kunomkhawulo we-Android
@@ -285,4 +285,4 @@ g('zu', 'Imihlahlandlela',
 |Lalela umbhalo|Thepha inkinobho yokufunda ngokuzwakalayo bese ifoni isho umbhalo ewubonayo.
 |Kuyasiza kumalebula emithi, kumamenyu ezindawo zokudlela, kuma-akhawunti, kumathegi amanani nasemiyalelweni ebhalwe ngombhalo omncane.
 |Ingabe i-Android inaso isibonakhulu esakhelwe ngaphakathi?|Amanye amafoni anaso, isibonelo amamodeli akamuva e-Pixel ne-Samsung, kodwa amaningi awanaso, futhi asiwufundi njalo umbhalo ngokuzwakalayo. I-Biggy isebenza kunoma iyiphi ifoni ene-Android 7.0 noma ngaphezulu.
-|Ingabe isibonakhulu simahhala?|Yebo. Siyingxenye ye-Biggy, elandwa mahhala futhi esekelwa yizikhangiso.''')
+|Ingabe isibonakhulu simahhala?|Yebo. Siyingxenye ye-Biggy, elandwa mahhala.''')

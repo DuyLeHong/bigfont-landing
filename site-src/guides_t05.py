@@ -29,7 +29,7 @@ g('ca', 'Guies',
 |Escolta el text|Toca el botó de lectura en veu alta i el telèfon pronuncia el text que veu.
 |Útil per a etiquetes de medicaments, cartes de restaurant, factures, etiquetes de preus i instruccions en lletra petita.
 |Android té una lupa integrada?|Alguns telèfons en tenen, per exemple models recents de Pixel i Samsung, però molts no, i no sempre llegeix el text en veu alta. Biggy funciona en qualsevol telèfon amb Android 7.0 o posterior.
-|La lupa és gratuïta?|Sí. Forma part de Biggy, que es baixa gratis i es finança amb anuncis.''')
+|La lupa és gratuïta?|Sí. Forma part de Biggy, que es baixa gratis.''')
 
 g('gl', 'Guías',
 '''Como facer o texto máis grande que o máximo de Android
@@ -61,7 +61,7 @@ g('gl', 'Guías',
 |Escoita o texto|Toca o botón de ler en voz alta e o teléfono pronuncia o texto que ve.
 |Útil para etiquetas de medicamentos, menús de restaurante, facturas, etiquetas de prezos e instrucións en letra pequena.
 |Android ten unha lupa integrada?|Algúns teléfonos inclúena, por exemplo modelos recentes de Pixel e Samsung, pero moitos non, e non sempre le o texto en voz alta. Biggy funciona en calquera teléfono con Android 7.0 ou posterior.
-|A lupa é gratuíta?|Si. Forma parte de Biggy, que se descarga gratis e se financia con anuncios.''')
+|A lupa é gratuíta?|Si. Forma parte de Biggy, que se descarga gratis.''')
 
 g('hr', 'Vodiči',
 '''Kako povećati tekst iznad Androidova maksimuma
@@ -93,7 +93,7 @@ g('hr', 'Vodiči',
 |Poslušajte tekst|Dodirnite gumb za čitanje naglas i telefon će izgovoriti tekst koji vidi.
 |Praktično za upute za lijekove, jelovnike u restoranu, račune, cijene na etiketama i upute pisane sitnim slovima.
 |Ima li Android ugrađeno povećalo?|Neki ga telefoni imaju, na primjer noviji modeli Pixel i Samsung, ali mnogi nemaju, a ono ne čita uvijek tekst naglas. Biggy radi na svakom telefonu s Androidom 7.0 ili novijim.
-|Je li povećalo besplatno?|Da. Dio je aplikacije Biggy, koja se besplatno preuzima i sadrži oglase.''')
+|Je li povećalo besplatno?|Da. Dio je aplikacije Biggy, koja se besplatno preuzima.''')
 
 g('sl', 'Vodniki',
 '''Kako povečati besedilo nad največjo vrednost v Androidu
@@ -125,7 +125,7 @@ g('sl', 'Vodniki',
 |Poslušajte besedilo|Tapnite gumb za branje na glas in telefon bo izgovoril besedilo, ki ga vidi.
 |Priročno za navodila za zdravila, jedilnike v restavracijah, račune, cenovne oznake in navodila v drobnem tisku.
 |Ali ima Android vgrajeno povečevalno steklo?|Nekateri telefoni ga imajo, na primer novejši modeli Pixel in Samsung, številni pa ne, in besedila ne bere vedno na glas. Biggy deluje na vsakem telefonu z Androidom 7.0 ali novejšim.
-|Ali je povečevalno steklo brezplačno?|Da. Je del aplikacije Biggy, ki jo je mogoče prenesti brezplačno in vsebuje oglase.''')
+|Ali je povečevalno steklo brezplačno?|Da. Je del aplikacije Biggy, ki jo je mogoče prenesti brezplačno.''')
 
 g('sr', 'Водичи',
 '''Како повећати текст изнад Android максимума
@@ -157,7 +157,7 @@ g('sr', 'Водичи',
 |Послушајте текст|Додирните дугме за читање наглас и телефон ће изговорити текст који види.
 |Практично за упутства за лекове, јеловнике у ресторану, рачуне, цене на етикетама и упутства писана ситним словима.
 |Да ли Android има уграђену лупу?|Неки телефони је имају, на пример новији модели Pixel и Samsung, али многи немају, а она не чита увек текст наглас. Biggy ради на сваком телефону са Android-ом 7.0 или новијим.
-|Да ли је лупа бесплатна?|Да. Део је апликације Biggy, која се бесплатно преузима и садржи огласе.''')
+|Да ли је лупа бесплатна?|Да. Део је апликације Biggy, која се бесплатно преузима.''')
 
 g('bg', 'Ръководства',
 '''Как да направите текста по-голям от максимума на Android
@@ -189,7 +189,7 @@ g('bg', 'Ръководства',
 |Чуйте текста|Докоснете бутона за четене на глас и телефонът ще произнесе текста, който вижда.
 |Удобно за листовки на лекарства, менюта в ресторант, сметки, етикети с цени и инструкции с дребен шрифт.
 |Има ли Android вградена лупа?|Някои телефони имат, например по-новите модели Pixel и Samsung, но много нямат, а и тя невинаги чете текста на глас. Biggy работи на всеки телефон с Android 7.0 или по-нов.
-|Безплатна ли е лупата?|Да. Тя е част от Biggy, което се изтегля безплатно и съдържа реклами.''')
+|Безплатна ли е лупата?|Да. Тя е част от Biggy, което се изтегля безплатно.''')
 
 g('mk', 'Водичи',
 '''Како да го зголемите текстот над максимумот на Android
@@ -221,7 +221,7 @@ g('mk', 'Водичи',
 |Слушнете го текстот|Допрете го копчето за читање на глас и телефонот ќе го изговори текстот што го гледа.
 |Практично за упатства за лекови, менија во ресторан, сметки, етикети со цени и упатства со ситни букви.
 |Дали Android има вградена лупа?|Некои телефони имаат, на пример поновите модели Pixel и Samsung, но многу немаат, а таа не го чита секогаш текстот на глас. Biggy работи на секој телефон со Android 7.0 или понов.
-|Дали лупата е бесплатна?|Да. Таа е дел од Biggy, која се презема бесплатно и содржи реклами.''')
+|Дали лупата е бесплатна?|Да. Таа е дел од Biggy, која се презема бесплатно.''')
 
 g('be', 'Інструкцыі',
 '''Як зрабіць шрыфт большым за максімум Android
@@ -253,7 +253,7 @@ g('be', 'Інструкцыі',
 |Праслухайце тэкст|Націсніце кнопку чытання ўголас, і тэлефон вымавіць тэкст, які бачыць.
 |Зручна для інструкцый да лекаў, меню ў рэстаране, рахункаў, цэннікаў і інструкцый дробным шрыфтам.
 |Ці ёсць у Android убудаваная лупа?|У некаторых тэлефонах ёсць, напрыклад у новых мадэлях Pixel і Samsung, але ў многіх няма, і яна не заўсёды чытае тэкст уголас. Biggy працуе на любым тэлефоне з Android 7.0 або навейшым.
-|Ці бясплатная лупа?|Так. Яна ўваходзіць у Biggy: праграма спампоўваецца бясплатна і змяшчае рэкламу.''')
+|Ці бясплатная лупа?|Так. Яна ўваходзіць у Biggy: праграма спампоўваецца бясплатна.''')
 
 g('el', 'Οδηγοί',
 '''Πώς να κάνετε το κείμενο μεγαλύτερο από το μέγιστο του Android
@@ -285,4 +285,4 @@ g('el', 'Οδηγοί',
 |Ακούστε το κείμενο|Πατήστε το κουμπί ανάγνωσης φωναχτά και το τηλέφωνο εκφωνεί το κείμενο που βλέπει.
 |Χρήσιμο για ετικέτες φαρμάκων, καταλόγους εστιατορίων, λογαριασμούς, ετικέτες τιμών και οδηγίες με ψιλά γράμματα.
 |Έχει το Android ενσωματωμένο μεγεθυντικό φακό;|Ορισμένα τηλέφωνα έχουν, για παράδειγμα πρόσφατα μοντέλα Pixel και Samsung, αλλά πολλά δεν έχουν, και δεν διαβάζει πάντα το κείμενο φωναχτά. Το Biggy λειτουργεί σε κάθε τηλέφωνο με Android 7.0 ή νεότερο.
-|Είναι δωρεάν ο μεγεθυντικός φακός;|Ναι. Είναι μέρος του Biggy, που κατεβαίνει δωρεάν και υποστηρίζεται από διαφημίσεις.''')
+|Είναι δωρεάν ο μεγεθυντικός φακός;|Ναι. Είναι μέρος του Biggy, που κατεβαίνει δωρεάν.''')

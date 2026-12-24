@@ -46,7 +46,7 @@ P: Samsung Internet, Firefox, Opera, Edge en die meeste blaaiers het 'n soortgel
 H: Wanneer 'n bladsy nie wil groter word nie
 P: Sommige werwe blokkeer zoem en ander wys die teks as 'n prent. Dit help gewoonlik:
 L: Skakel gedwonge zoem in die blaaier se toeganklikheid aan.
-L: Gebruik leesmodus as daar een is. Dit steek advertensies en kieslyste weg en laat net die artikel oor.
+L: Gebruik leesmodus as daar een is. Dit steek kieslyste weg en laat net die artikel oor.
 L: Draai die foon op sy sy. Die lyne word langer en die letters dikwels ook groter.
 L: Vir prente, tabelle en kaarte gebruik jy Android se vergrotingsgebaar.
 H: Dieselfde grootte op die hele foon

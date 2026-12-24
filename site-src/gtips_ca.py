@@ -46,7 +46,7 @@ P: Samsung Internet, Firefox, Opera, Edge i la majoria de navegadors tenen una o
 H: Quan una pàgina no es vol ampliar
 P: Alguns webs bloquen el zoom i d'altres mostren el text com una imatge. Això sol ajudar:
 L: Activa l'opció de forçar el zoom a l'accessibilitat del navegador.
-L: Fes servir el mode de lectura, si n'hi ha. Amaga anuncis i menús i només deixa l'article.
+L: Fes servir el mode de lectura, si n'hi ha. Amaga els menús i només deixa l'article.
 L: Gira el mòbil en horitzontal. Les línies s'allarguen i sovint la lletra també creix.
 L: Per a imatges, taules i mapes, fes servir el gest d'ampliació d'Android.
 H: La mateixa mida a tot el mòbil

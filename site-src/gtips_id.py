@@ -46,7 +46,7 @@ P: Samsung Internet, Firefox, Opera, Edge, dan kebanyakan browser lain punya pen
 H: Kalau halaman tidak mau membesar
 P: Ada situs yang memblokir zoom, ada juga yang menampilkan teks sebagai gambar. Trik ini biasanya membantu:
 L: Nyalakan opsi paksa zoom di setelan aksesibilitas browser.
-L: Pakai mode baca jika tersedia. Iklan dan menu disembunyikan, tinggal artikelnya dengan huruf jelas.
+L: Pakai mode baca jika tersedia. Menu disembunyikan, tinggal artikelnya dengan huruf jelas.
 L: Putar HP ke posisi mendatar. Baris jadi lebih panjang dan huruf sering lebih besar.
 L: Pakai gestur pembesaran Android untuk gambar, tabel, dan peta.
 H: Samakan seluruh HP

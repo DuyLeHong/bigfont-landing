@@ -30,7 +30,7 @@ S: Dotknij Aktualizuj :: Jeśli zamiast Aktualizuj widzisz Otwórz, masz już no
 S: Wybierz swój rozmiar :: Otwórz Biggy, wybierz rozmiar z listy lub użyj opcji Niestandardowy rozmiar i dotknij Zastosuj.
 S: Wypróbuj nowe narzędzia :: Otwórz kartę Narzędzia i wypróbuj Czytaj dokumenty, Czytaj ekran i Zadzwoń do rodziny.
 H: Najczęstsze pytania
-Q: Czy Biggy 5.50 jest bezpłatny? :: Tak. Biggy można pobrać i używać bezpłatnie, a aplikacja utrzymuje się z reklam. W tej wersji reklama pełnoekranowa może pojawić się tylko po zakończeniu zadania, nigdy w jego trakcie.
+Q: Czy Biggy 5.50 jest bezpłatny? :: Tak. Biggy można pobrać i używać za darmo. Nie ma płatnych funkcji.
 Q: Jaki jest największy rozmiar tekstu w Biggy 5.50? :: 500% normalnego rozmiaru, a najmniejszy to 50%. Rozmiary powyżej 200% są bardzo duże, więc najpierw wypróbuj 150% lub 200%.
 Q: Czy Czytaj ekran widzi moje hasła? :: Nie. Biggy czyta tylko wtedy, gdy dotkniesz okrągłego przycisku, pomija pola haseł i nie zapisuje ani nie wysyła tego, co jest na ekranie.
 Q: Które telefony dostaną aktualizację? :: Telefony i tablety z Androidem 7.0 lub nowszym, w tym Samsung, Xiaomi, OPPO, vivo i Pixel, a także telefony składane.

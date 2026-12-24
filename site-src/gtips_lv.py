@@ -46,7 +46,7 @@ P: Samsung Internet, Firefox, Opera, Edge un vairumam pārlūku ir līdzīgs ies
 H: Ja lapa negrib palielināties
 P: Dažas vietnes bloķē tālummaiņu, citas tekstu rāda kā attēlu. Parasti palīdz šādi soļi:
 L: Pārlūka pieejamības iestatījumos ieslēdziet piespiedu tālummaiņu.
-L: Lietojiet lasīšanas režīmu, ja tāds ir. Tas paslēpj reklāmas un izvēlnes un atstāj tikai rakstu.
+L: Lietojiet lasīšanas režīmu, ja tāds ir. Tas paslēpj izvēlnes un atstāj tikai rakstu.
 L: Pagrieziet tālruni horizontāli. Rindas kļūst garākas, un bieži aug arī burti.
 L: Attēliem, tabulām un kartēm lietojiet Android palielināšanas žestu.
 H: Vienāds izmērs visā tālrunī

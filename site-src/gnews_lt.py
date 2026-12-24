@@ -30,7 +30,7 @@ S: Bakstelėkite Atnaujinti :: Jei vietoj Atnaujinti matote Atidaryti, naują ve
 S: Pasirinkite savo dydį :: Atidarykite „Biggy“, pasirinkite dydį iš sąrašo arba naudokite Pasirinktinis dydis ir bakstelėkite Taikyti.
 S: Išbandykite naujus įrankius :: Atidarykite skirtuką Įrankiai ir išbandykite Skaityti popierius, Skaityti ekraną ir Skambinti šeimai.
 H: Dažnai užduodami klausimai
-Q: Ar „Biggy 5.50“ nemokama? :: Taip. „Biggy“ galima nemokamai atsisiųsti ir naudoti, ją išlaiko reklamos. Šioje versijoje viso ekrano reklama gali pasirodyti tik tada, kai užbaigiate užduotį, niekada jos viduryje.
+Q: Ar „Biggy 5.50“ nemokama? :: Taip. Biggy galima nemokamai atsisiųsti ir naudoti. Mokamų funkcijų nėra.
 Q: Koks didžiausias teksto dydis „Biggy 5.50“? :: 500 % įprasto dydžio, o mažiausias yra 50 %. Dydžiai virš 200 % yra labai dideli, todėl pirmiausia išbandykite 150 % arba 200 %.
 Q: Ar Skaityti ekraną mato mano slaptažodžius? :: Ne. „Biggy“ skaito tik tada, kai bakstelite apvalų mygtuką, praleidžia slaptažodžių laukus ir neišsaugo bei nesiunčia to, kas yra ekrane.
 Q: Kurie telefonai gaus atnaujinimą? :: „Android“ telefonai ir planšetės su „Android 7.0“ ar naujesne versija, įskaitant „Samsung“, „Xiaomi“, „OPPO“, „vivo“ ir „Pixel“, taip pat sulankstomi telefonai.

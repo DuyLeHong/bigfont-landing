@@ -30,7 +30,7 @@ S: I-tap ang I-update :: Kung Buksan ang nakikita mo sa halip na I-update, nasa 
 S: Piliin ang laki mo :: Buksan ang Biggy, pumili ng laki sa listahan o gamitin ang Pasadyang sukat, at i-tap ang Ilapat.
 S: Subukan ang mga bagong tool :: Buksan ang tab na Mga Tool at subukan ang Basahin ang papel, Basahin ang screen at Tawagan ang pamilya.
 H: Mga madalas itanong
-Q: Libre ba ang Biggy 5.50? :: Oo. Libreng i-download at gamitin ang Biggy, at sinusuportahan ito ng mga ad. Sa bersyong ito, maaari lang lumabas ang full-screen na ad pagkatapos mong matapos ang isang gawain, hindi kailanman sa gitna nito.
+Q: Libre ba ang Biggy 5.50? :: Oo. Libreng i-download at gamitin ang Biggy. Walang bayad na feature.
 Q: Ano ang pinakamalaking laki ng text sa Biggy 5.50? :: 500% ng normal na laki, at 50% ang pinakamaliit. Napakalaki na ng mga laking higit sa 200%, kaya subukan muna ang 150% o 200%.
 Q: Nakikita ba ng Basahin ang screen ang mga password ko? :: Hindi. Nagbabasa lang ang Biggy kapag tina-tap mo ang bilog na button, nilalaktawan ang mga field ng password, at hindi sine-save o ipinapadala ang nasa screen.
 Q: Aling mga telepono ang makakakuha ng update? :: Mga Android phone at tablet na may Android 7.0 o mas bago, kasama ang Samsung, Xiaomi, OPPO, vivo at Pixel, pati na ang mga foldable.

@@ -46,7 +46,7 @@ P: Samsung Internet, Firefox, Opera, Edge en de meeste andere browsers hebben ee
 H: Als een pagina niet groter wil worden
 P: Sommige websites blokkeren zoomen, andere tonen tekst als afbeelding. Dit helpt meestal:
 L: Zet in de toegankelijkheidsinstellingen van de browser de optie aan om zoomen af te dwingen.
-L: Gebruik de leesmodus als de browser die heeft. Die verbergt reclame en menu's en laat alleen het artikel zien.
+L: Gebruik de leesmodus als de browser die heeft. Die verbergt menu's en laat alleen het artikel zien.
 L: Draai de telefoon een kwartslag. De regels worden langer en de letters vaak groter.
 L: Gebruik het vergrotingsgebaar van Android voor foto's, tabellen en kaarten.
 H: De hele telefoon in dezelfde grootte

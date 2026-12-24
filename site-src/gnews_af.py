@@ -30,7 +30,7 @@ S: Tik op Dateer op :: As jy Maak oop in plaas van Dateer op sien, het jy reeds 
 S: Kies jou grootte :: Maak Biggy oop, kies 'n grootte op die lys of gebruik Pasgemaakte grootte, en tik op Pas toe.
 S: Probeer die nuwe gereedskap :: Maak die oortjie Gereedskap oop en probeer Lees papiere, Lees skerm en Bel familie.
 H: Gereelde vrae
-Q: Is Biggy 5.50 gratis? :: Ja. Biggy is gratis om af te laai en te gebruik, en dit word deur advertensies ondersteun. In hierdie weergawe kan 'n volskermadvertensie net verskyn nadat jy 'n taak voltooi het, nooit in die middel daarvan nie.
+Q: Is Biggy 5.50 gratis? :: Ja. Biggy is gratis om af te laai en te gebruik. Daar is geen betaalde funksies nie.
 Q: Wat is die grootste teksgrootte in Biggy 5.50? :: 500% van die normale grootte, en die kleinste is 50%. Groottes bo 200% is baie groot, so probeer eers 150% of 200%.
 Q: Sien Lees skerm my wagwoorde? :: Nee. Biggy lees net wanneer jy op die ronde knoppie tik, slaan wagwoordvelde oor, en stoor of stuur nie wat op die skerm is nie.
 Q: Watter fone kry die opdatering? :: Android-fone en -tablette met Android 7.0 of later, insluitend Samsung, Xiaomi, OPPO, vivo en Pixel, asook voufone.

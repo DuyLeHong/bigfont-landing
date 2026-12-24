@@ -30,7 +30,7 @@ S: Güncelle'ye dokunun :: Güncelle yerine Aç görüyorsanız yeni sürüm zat
 S: Boyutunuzu seçin :: Biggy'yi açın, listeden bir boyut seçin veya Özel boyut'u kullanın ve Uygula'ya dokunun.
 S: Yeni araçları deneyin :: Araçlar sekmesini açın ve Kâğıtları oku, Ekranı oku ve Aileyi ara'yı deneyin.
 H: Sık sorulan sorular
-Q: Biggy 5.50 ücretsiz mi? :: Evet. Biggy'yi indirmek ve kullanmak ücretsizdir, uygulama reklamlarla desteklenir. Bu sürümde tam ekran reklam yalnızca bir işi bitirdikten sonra görünebilir, asla işin ortasında görünmez.
+Q: Biggy 5.50 ücretsiz mi? :: Evet. Biggy'yi indirmek ve kullanmak ücretsizdir. Ücretli özellik yoktur.
 Q: Biggy 5.50'de en büyük yazı boyutu nedir? :: Normal boyutun %500'ü, en küçüğü ise %50'dir. %200'ün üzerindeki boyutlar çok büyüktür, bu yüzden önce %150 veya %200'ü deneyin.
 Q: Ekranı oku şifrelerimi görür mü? :: Hayır. Biggy yalnızca yuvarlak düğmeye dokunduğunuzda okur, şifre alanlarını atlar ve ekrandakileri kaydetmez veya göndermez.
 Q: Güncellemeyi hangi telefonlar alır? :: Android 7.0 veya üzeri sürüme sahip Android telefonlar ve tabletler; Samsung, Xiaomi, OPPO, vivo ve Pixel ile katlanabilir telefonlar dahil.

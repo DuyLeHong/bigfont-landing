@@ -64,7 +64,7 @@ L: Jika salah satu layar aplikasi tampak berantakan, turunkan ukuran untuk aplik
 L: Untuk kembali ke satu ukuran saja, matikan fitur per aplikasi. Ukuran umum Anda tetap tersimpan.
 H: Pertanyaan umum
 Q: Bisakah Android mengatur ukuran font per aplikasi tanpa aplikasi tambahan? :: Tidak. Ukuran font sistem berlaku untuk semua aplikasi. Hanya beberapa aplikasi yang punya setelan teks sendiri.
-Q: Apakah fitur ukuran per aplikasi gratis? :: Ya. Fitur ini bagian dari Biggy, yang gratis diunduh dan menampilkan iklan.
+Q: Apakah fitur ukuran per aplikasi gratis? :: Ya. Fitur ini bagian dari Biggy, yang gratis diunduh.
 Q: Apakah berfungsi di Samsung, Xiaomi, OPPO, dan merek lain? :: Ya. Aplikasi ini berjalan di ponsel dan tablet Android dari merek-merek besar, termasuk ponsel lipat, dengan Android 7.0 ke atas.
 Q: Amankah mengaktifkan layanan aksesibilitas? :: Biggy memakai layanan itu hanya untuk mendeteksi aplikasi yang terbuka bagi fitur ini dan tidak mengumpulkan atau membagikan isi layar. Anda bisa mematikannya kapan saja.
 ''',

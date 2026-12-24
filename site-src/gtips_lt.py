@@ -46,7 +46,7 @@ P: „Samsung Internet“, „Firefox“, „Opera“, „Edge“ ir dauguma nar
 H: Kai puslapis nesididina
 P: Vienos svetainės blokuoja mastelį, kitos tekstą rodo kaip paveikslėlį. Dažniausiai padeda štai kas:
 L: Naršyklės pritaikomumo nustatymuose įjunkite priverstinį mastelio keitimą.
-L: Naudokite skaitymo režimą, jei jis yra. Jis paslepia reklamas bei meniu ir palieka tik straipsnį.
+L: Naudokite skaitymo režimą, jei jis yra. Jis paslepia meniu ir palieka tik straipsnį.
 L: Pasukite telefoną horizontaliai. Eilutės pailgėja, dažnai padidėja ir raidės.
 L: Paveikslėliams, lentelėms ir žemėlapiams naudokite „Android“ didinimo gestą.
 H: Tas pats dydis visame telefone

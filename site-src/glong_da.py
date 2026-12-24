@@ -64,7 +64,7 @@ L: Hvis en skærm i en app ser ødelagt ud, så sænk størrelsen kun for den ap
 L: Vil du tilbage til én størrelse, slår du funktionen pr. app fra. Din generelle størrelse bevares.
 H: Ofte stillede spørgsmål
 Q: Kan Android indstille skriftstørrelse pr. app uden en ekstra app? :: Nej. Systemets skriftstørrelse gælder for alle apps. Kun nogle apps har deres egen tekstindstilling.
-Q: Er funktionen størrelse pr. app gratis? :: Ja. Den er en del af Biggy, som er gratis at hente og viser annoncer.
+Q: Er funktionen størrelse pr. app gratis? :: Ja. Den er en del af Biggy, som er gratis at hente.
 Q: Virker den på Samsung, Xiaomi, OPPO og andre mærker? :: Ja. Den virker på Android-telefoner og tablets fra de store mærker, også foldbare, med Android 7.0 eller nyere.
 Q: Er det sikkert at aktivere hjælpefunktionstjenesten? :: Biggy bruger kun tjenesten til at registrere den åbne app til denne funktion og indsamler eller deler ikke skærmens indhold. Du kan slå den fra, når du vil.
 ''',

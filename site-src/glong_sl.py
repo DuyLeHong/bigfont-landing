@@ -64,7 +64,7 @@ L: Če je kateri zaslon v aplikaciji videti pokvarjen, zmanjšajte velikost samo
 L: Če se želite vrniti k eni velikosti, izklopite funkcijo po aplikacijah. Vaša splošna velikost se ohrani.
 H: Pogosta vprašanja
 Q: Ali lahko Android nastavi velikost pisave po aplikacijah brez dodatne aplikacije? :: Ne. Sistemska velikost pisave velja za vse aplikacije. Le nekatere imajo svojo nastavitev besedila.
-Q: Ali je funkcija velikosti po aplikacijah brezplačna? :: Da. Je del aplikacije Biggy, ki jo lahko brezplačno prenesete in prikazuje oglase.
+Q: Ali je funkcija velikosti po aplikacijah brezplačna? :: Da. Je del aplikacije Biggy, ki jo lahko brezplačno prenesete.
 Q: Ali deluje na telefonih Samsung, Xiaomi, OPPO in drugih znamk? :: Da. Deluje na telefonih in tablicah Android večjih znamk, tudi zložljivih, z Androidom 7.0 ali novejšim.
 Q: Ali je varno omogočiti storitev za dostopnost? :: Biggy storitev uporablja samo za zaznavanje odprte aplikacije za to funkcijo in ne zbira ali deli vsebine zaslona. Izklopite jo lahko kadar koli.
 ''',

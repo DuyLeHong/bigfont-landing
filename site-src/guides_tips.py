@@ -93,7 +93,7 @@ P: Samsung Internet, Firefox, Opera, Edge and most other browsers have a similar
 H: When a page refuses to grow
 P: Some websites block zooming, and some show text as a picture. These tricks usually help:
 L: Turn on the option to force zoom in the Accessibility settings of the browser.
-L: Use reading mode if the browser offers it. It hides ads and menus and shows only the article in clear text.
+L: Use reading mode if the browser offers it. It hides menus and shows only the article in clear text.
 L: Turn the phone sideways. The lines get longer and the letters often larger.
 L: Use the Android magnification gesture for pictures, tables and maps.
 H: Make the whole phone match

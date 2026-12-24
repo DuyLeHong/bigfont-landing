@@ -30,7 +30,7 @@ S: Klepněte na Aktualizovat :: Pokud místo Aktualizovat vidíte Otevřít, nov
 S: Vyberte si velikost :: Otevřete Biggy, vyberte velikost ze seznamu nebo použijte Vlastní velikost a klepněte na Použít.
 S: Vyzkoušejte nové nástroje :: Otevřete kartu Nástroje a vyzkoušejte Číst papíry, Číst obrazovku a Zavolat rodině.
 H: Časté otázky
-Q: Je Biggy 5.50 zdarma? :: Ano. Biggy lze zdarma stáhnout i používat a je financován reklamou. V této verzi se celoobrazovková reklama může objevit jen po dokončení úkolu, nikdy uprostřed něj.
+Q: Je Biggy 5.50 zdarma? :: Ano. Biggy lze zdarma stáhnout i používat. Žádné placené funkce nemá.
 Q: Jaká je největší velikost textu v Biggy 5.50? :: 500 % normální velikosti a nejmenší je 50 %. Velikosti nad 200 % jsou velmi velké, proto nejprve vyzkoušejte 150 % nebo 200 %.
 Q: Vidí Číst obrazovku moje hesla? :: Ne. Biggy čte jen tehdy, když klepnete na kulaté tlačítko, přeskakuje pole s hesly a neukládá ani neodesílá to, co je na obrazovce.
 Q: Které telefony aktualizaci dostanou? :: Telefony a tablety s Androidem 7.0 nebo novějším, včetně značek Samsung, Xiaomi, OPPO, vivo a Pixel a také skládacích telefonů.

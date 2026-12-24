@@ -46,7 +46,7 @@ P: O Samsung Internet, o Firefox, o Opera, o Edge e quase todos os outros têm u
 H: Quando uma página não quer crescer
 P: Alguns sites bloqueiam o zoom e outros mostram o texto como imagem. Estes truques costumam ajudar:
 L: Ative a opção de forçar o zoom nas definições de acessibilidade do navegador.
-L: Use o modo de leitura, se existir. Esconde anúncios e menus e deixa só o artigo, com letra clara.
+L: Use o modo de leitura, se existir. Esconde os menus e deixa só o artigo, com letra clara.
 L: Rode o telemóvel. As linhas ficam mais compridas e a letra muitas vezes maior.
 L: Use o gesto de ampliação do Android para imagens, tabelas e mapas.
 H: Pôr todo o telemóvel a condizer

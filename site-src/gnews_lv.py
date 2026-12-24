@@ -30,7 +30,7 @@ S: Pieskarieties Atjaunināt :: Ja Atjaunināt vietā redzat Atvērt, jaunā ver
 S: Izvēlieties savu izmēru :: Atveriet Biggy, izvēlieties izmēru sarakstā vai izmantojiet Pielāgots izmērs un pieskarieties Lietot.
 S: Izmēģiniet jaunos rīkus :: Atveriet cilni Rīki un izmēģiniet Lasīt papīrus, Lasīt ekrānu un Zvanīt ģimenei.
 H: Biežāk uzdotie jautājumi
-Q: Vai Biggy 5.50 ir bez maksas? :: Jā. Biggy var lejupielādēt un lietot bez maksas, un to uztur reklāmas. Šajā versijā pilnekrāna reklāma var parādīties tikai pēc tam, kad esat pabeidzis uzdevumu, nekad tā vidū.
+Q: Vai Biggy 5.50 ir bez maksas? :: Jā. Biggy var bez maksas lejupielādēt un lietot. Maksas funkciju nav.
 Q: Kāds ir lielākais teksta izmērs Biggy 5.50? :: 500 % no parastā izmēra, un mazākais ir 50 %. Izmēri virs 200 % ir ļoti lieli, tāpēc vispirms izmēģiniet 150 % vai 200 %.
 Q: Vai Lasīt ekrānu redz manas paroles? :: Nē. Biggy lasa tikai tad, kad pieskaraties apaļajai pogai, izlaiž paroļu laukus un nesaglabā un nesūta to, kas ir ekrānā.
 Q: Kuri tālruņi saņem atjauninājumu? :: Android tālruņi un planšetdatori ar Android 7.0 vai jaunāku versiju, tostarp Samsung, Xiaomi, OPPO, vivo un Pixel, kā arī salokāmie tālruņi.

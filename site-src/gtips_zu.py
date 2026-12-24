@@ -46,7 +46,7 @@ P: I-Samsung Internet, Firefox, Opera, Edge neziphequluli eziningi zinesilungise
 H: Uma ikhasi lingafuni ukukhula
 P: Amanye amasayithi avimba ukusondeza, amanye abonisa umbhalo njengesithombe. Ngokuvamile lokhu kuyasiza:
 L: Vula ukusondeza okuphoqiwe ekufinyelelekeni kwesiphequluli.
-L: Sebenzisa imodi yokufunda uma ikhona. Ifihla izikhangiso namamenyu ishiye isihloko kuphela.
+L: Sebenzisa imodi yokufunda uma ikhona. Ifihla amamenyu ishiye isihloko kuphela.
 L: Phendula ifoni ilale ngecala. Imigqa iba mide nezinhlamvu zivame ukukhula.
 L: Kwizithombe, amathebula namamephu sebenzisa isenzo sokukhulisa se-Android.
 H: Usayizi ofanayo efonini yonke

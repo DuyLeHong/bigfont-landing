@@ -64,7 +64,7 @@ L: Tətbiqin hansısa ekranı pozuq görünürsə, yalnız həmin tətbiq üçü
 L: Bir ölçüyə qayıtmaq üçün tətbiqə görə funksiyasını söndürün. Ümumi ölçünüz saxlanılır.
 H: Tez-tez verilən suallar
 Q: Android əlavə tətbiq olmadan tətbiqə görə şrift ölçüsü təyin edə bilər? :: Xeyr. Sistemin şrift ölçüsü bütün tətbiqlərə aiddir. Yalnız bəzi tətbiqlərin öz mətn ayarı var.
-Q: Tətbiqə görə ölçü funksiyası pulsuzdur? :: Bəli. O, pulsuz yüklənən və reklam göstərən Biggy-nin bir hissəsidir.
+Q: Tətbiqə görə ölçü funksiyası pulsuzdur? :: Bəli. O, pulsuz yüklənən Biggy-nin bir hissəsidir.
 Q: Samsung, Xiaomi, OPPO və digər markalarda işləyir? :: Bəli. Android 7.0 və ya daha yeni versiyalı əsas markaların Android telefon və planşetlərində, o cümlədən qatlanan cihazlarda işləyir.
 Q: Xüsusi imkanlar xidmətini aktivləşdirmək təhlükəsizdir? :: Biggy xidmətdən yalnız bu funksiya üçün açıq tətbiqi tanımaq məqsədilə istifadə edir və ekran məzmununu toplamır və paylaşmır. Onu istədiyiniz vaxt söndürə bilərsiniz.
 ''',

@@ -46,7 +46,7 @@ P: Samsung Internet, Firefox, Opera, Edge a většina prohlížečů má podobn�
 H: Když se stránka nechce zvětšit
 P: Některé weby přiblížení blokují a jiné ukazují text jako obrázek. Obvykle pomůže toto:
 L: V nastavení přístupnosti prohlížeče zapněte vynucení přiblížení.
-L: Použijte režim čtení, pokud je k dispozici. Skryje reklamy a nabídky a nechá jen článek.
+L: Použijte režim čtení, pokud je k dispozici. Skryje nabídky a nechá jen článek.
 L: Otočte telefon na šířku. Řádky se prodlouží a písmena jsou často větší.
 L: Na obrázky, tabulky a mapy použijte gesto zvětšení v Androidu.
 H: Celý telefon ve stejné velikosti

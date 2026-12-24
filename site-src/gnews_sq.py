@@ -30,7 +30,7 @@ S: Prekni Përditëso :: Nëse shihni Hap në vend të Përditëso, e keni tashm
 S: Zgjidhni madhësinë tuaj :: Hapni Biggy, zgjidhni një madhësi nga lista ose përdorni Madhësi e personalizuar dhe prekni Apliko.
 S: Provoni veglat e reja :: Hapni skedën Veglat dhe provoni Lexo letrat, Lexo ekranin dhe Telefono familjen.
 H: Pyetje të shpeshta
-Q: A është Biggy 5.50 falas? :: Po. Biggy shkarkohet dhe përdoret falas dhe mbështetet nga reklamat. Në këtë version një reklamë në ekran të plotë mund të shfaqet vetëm pasi të përfundoni një detyrë, kurrë në mes të saj.
+Q: A është Biggy 5.50 falas? :: Po. Biggy shkarkohet dhe përdoret falas. Nuk ka funksione me pagesë.
 Q: Cila është madhësia më e madhe e tekstit në Biggy 5.50? :: 500% e madhësisë normale, dhe më e vogla është 50%. Madhësitë mbi 200% janë shumë të mëdha, prandaj provoni më parë 150% ose 200%.
 Q: A i sheh Lexo ekranin fjalëkalimet e mia? :: Jo. Biggy lexon vetëm kur prekni butonin e rrumbullakët, i kapërcen fushat e fjalëkalimeve dhe nuk ruan e nuk dërgon atë që është në ekran.
 Q: Cilët telefona e marrin përditësimin? :: Telefonat dhe tabletët Android me Android 7.0 ose më të ri, përfshirë Samsung, Xiaomi, OPPO, vivo dhe Pixel, si dhe telefonat e palosshëm.

@@ -46,7 +46,7 @@ P: Samsung Internet, Cốc Cốc, Firefox, Opera, Edge và đa số trình duy�
 H: Khi trang web không chịu to lên
 P: Một số trang chặn phóng to, một số khác hiện chữ dưới dạng ảnh. Các mẹo sau thường giải quyết được:
 L: Bật tùy chọn buộc thu phóng trong phần Hỗ trợ tiếp cận của trình duyệt.
-L: Dùng chế độ đọc nếu trình duyệt có. Chế độ này ẩn quảng cáo và menu, chỉ còn bài viết với chữ rõ ràng.
+L: Dùng chế độ đọc nếu trình duyệt có. Chế độ này ẩn menu, chỉ còn bài viết với chữ rõ ràng.
 L: Xoay ngang điện thoại. Dòng chữ dài hơn và chữ thường cũng to hơn.
 L: Dùng cử chỉ phóng to của Android cho ảnh, bảng và bản đồ.
 H: Để cả điện thoại cùng to

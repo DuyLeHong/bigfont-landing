@@ -46,7 +46,7 @@ P: Samsung Internet, Firefox, Opera, Edge in večina brskalnikov ima podobno nas
 H: Ko se stran noče povečati
 P: Nekatera spletna mesta povečavo blokirajo, druga prikazujejo besedilo kot sliko. Običajno pomaga to:
 L: V nastavitvah dostopnosti brskalnika vklopite vsiljeno povečavo.
-L: Uporabite bralni način, če je na voljo. Skrije oglase in menije ter pusti samo članek.
+L: Uporabite bralni način, če je na voljo. Skrije menije ter pusti samo članek.
 L: Obrnite telefon ležeče. Vrstice se podaljšajo, črke pa so pogosto večje.
 L: Za slike, tabele in zemljevide uporabite potezo za povečavo v Androidu.
 H: Enaka velikost v celotnem telefonu

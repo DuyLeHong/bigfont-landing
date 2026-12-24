@@ -30,7 +30,7 @@ S: Ketik Kemas kini :: Jika anda nampak Buka dan bukan Kemas kini, anda sudah me
 S: Pilih saiz anda :: Buka Biggy, pilih saiz dalam senarai atau gunakan Saiz tersuai, kemudian ketik Mohon.
 S: Cuba alat baharu :: Buka tab Alat dan cuba Baca kertas, Baca skrin dan Telefon keluarga.
 H: Soalan lazim
-Q: Adakah Biggy 5.50 percuma? :: Ya. Biggy percuma untuk dimuat turun dan digunakan, dan disokong oleh iklan. Dalam versi ini, iklan skrin penuh hanya boleh muncul selepas anda selesai sesuatu tugas, tidak sekali-kali di tengah-tengahnya.
+Q: Adakah Biggy 5.50 percuma? :: Ya. Biggy percuma untuk dimuat turun dan digunakan. Tiada ciri berbayar.
 Q: Apakah saiz teks terbesar dalam Biggy 5.50? :: 500% daripada saiz biasa, dan yang terkecil ialah 50%. Saiz melebihi 200% sangat besar, jadi cuba 150% atau 200% dahulu.
 Q: Adakah Baca skrin melihat kata laluan saya? :: Tidak. Biggy hanya membaca apabila anda mengetik butang bulat, melangkau medan kata laluan, dan tidak menyimpan atau menghantar kandungan skrin.
 Q: Telefon manakah yang mendapat kemas kini? :: Telefon dan tablet Android dengan Android 7.0 atau lebih baharu, termasuk Samsung, Xiaomi, OPPO, vivo dan Pixel, serta telefon boleh lipat.

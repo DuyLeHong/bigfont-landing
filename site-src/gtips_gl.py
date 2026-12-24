@@ -46,7 +46,7 @@ P: Samsung Internet, Firefox, Opera, Edge e a maioría dos navegadores teñen un
 H: Cando unha páxina non quere medrar
 P: Algúns sitios bloquean o zoom e outros amosan o texto como imaxe. Isto adoita axudar:
 L: Activa a opción de forzar o zoom na accesibilidade do navegador.
-L: Usa o modo de lectura, se o hai. Agocha anuncios e menús e só deixa o artigo.
+L: Usa o modo de lectura, se o hai. Agocha os menús e só deixa o artigo.
 L: Xira o móbil en horizontal. As liñas alónganse e moitas veces a letra tamén medra.
 L: Para imaxes, táboas e mapas, usa o xesto de ampliación de Android.
 H: O mesmo tamaño en todo o móbil

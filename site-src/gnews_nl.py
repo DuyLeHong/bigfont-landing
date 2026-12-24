@@ -30,7 +30,7 @@ S: Tik op Updaten :: Ziet u Openen in plaats van Updaten, dan hebt u de nieuwe v
 S: Kies uw grootte :: Open Biggy, kies een grootte in de lijst of gebruik Aangepaste grootte, en tik op Toepassen.
 S: Probeer de nieuwe tools :: Open het tabblad Tools en probeer Papieren voorlezen, Scherm voorlezen en Familie bellen.
 H: Veelgestelde vragen
-Q: Is Biggy 5.50 gratis? :: Ja. Biggy is gratis te downloaden en te gebruiken en wordt ondersteund door advertenties. In deze versie kan een schermvullende advertentie alleen verschijnen nadat u een taak hebt afgerond, nooit middenin.
+Q: Is Biggy 5.50 gratis? :: Ja. Biggy is gratis te downloaden en te gebruiken. Er zijn geen betaalde functies.
 Q: Wat is de grootste tekstgrootte in Biggy 5.50? :: 500% van de normale grootte, en de kleinste is 50%. Groottes boven 200% zijn erg groot, dus probeer eerst 150% of 200%.
 Q: Ziet Scherm voorlezen mijn wachtwoorden? :: Nee. Biggy leest alleen wanneer u op de ronde knop tikt, slaat wachtwoordvelden over en bewaart of verstuurt niet wat er op het scherm staat.
 Q: Welke telefoons krijgen de update? :: Android-telefoons en -tablets met Android 7.0 of hoger, waaronder Samsung, Xiaomi, OPPO, vivo en Pixel, en ook opvouwbare telefoons.

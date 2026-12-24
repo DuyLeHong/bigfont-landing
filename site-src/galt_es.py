@@ -5,7 +5,7 @@ T: La mejor alternativa gratis a Big Font (change font size): Biggy
 D: ¿Buscas una alternativa a la app Big Font (change font size)? Biggy agranda la letra en todas las apps, del 50% al 500%, con todos los tamaños gratis, botón Deshacer, un tamaño para cada app y lectura en voz alta.
 A: Si usas Big Font (change font size) y quieres más, Biggy es la alternativa gratis que lo hace todo en una sola app. Ajusta el tamaño de letra de todo el teléfono del 50% al 500%, y todos los tamaños son gratis, sin licencia PRO que comprar. Ves una vista previa antes de aplicar, deshaces con un toque y puedes darle a cada app su propio tamaño. Biggy también lee la pantalla y los papeles en voz alta, llama a la familia con un toque y se puede configurar para tus padres desde tu propio teléfono.
 H: Por qué tanta gente busca una alternativa
-P: Big Font (change font size) es una de las apps de letra más antiguas de Google Play y hace bien su trabajo principal: agranda el texto del sistema del 25% al 500%. Pero según su página de Google Play, los tamaños a partir del 251% y el uso sin anuncios necesitan una licencia PRO de pago. Y quienes más necesitan letra muy grande son justamente las personas que usan esos tamaños cada día.
+P: Big Font (change font size) es una de las apps de letra más antiguas de Google Play y hace bien su trabajo principal: agranda el texto del sistema del 25% al 500%. Pero según su página de Google Play, los tamaños a partir del 251% necesitan una licencia PRO de pago. Y quienes más necesitan letra muy grande son justamente las personas que usan esos tamaños cada día.
 P: Otras personas quieren algo más que un control deslizante. Quieren ver el resultado antes de cambiar nada, volver atrás fácilmente si la letra queda demasiado grande y tener ayuda cuando la letra grande no basta, como para leer la factura de la luz o el prospecto de un medicamento.
 H: Biggy: todos los tamaños gratis, y un toque lo deshace
 P: Abre Biggy y la primera pantalla muestra el tamaño que usas ahora y una lista de tamaños listos, cada uno con una línea de ejemplo. Toca Aplicar y cambia todo el teléfono: WhatsApp, los mensajes, los ajustes, el navegador y todas las apps que siguen el tamaño de texto del sistema. En Tamaño personalizado eliges cualquier tamaño del 50% al 500% con el control deslizante o con los botones de más y menos, y un chat de ejemplo muestra el resultado al instante.
@@ -17,7 +17,6 @@ L: Un tamaño para cada app: Biggy puede poner WhatsApp con letra grande y el ma
 L: Examen de la vista: Biggy te sugiere en 30 segundos un tamaño que va bien con tus ojos.
 L: Lectura en voz alta: Biggy lee la pantalla y los papeles en voz alta. Big Font tiene lupa, pero no lee en voz alta.
 L: Familia: Biggy se configura para los padres con un enlace o un código QR, y llama a la familia con un toque.
-L: Anuncios: las dos apps tienen anuncios. En Biggy, un anuncio de pantalla completa solo aparece cuando terminas una tarea, nunca a mitad.
 P: Los datos de la otra app vienen de su página de Google Play en diciembre de 2026 y pueden cambiar.
 H: Mucho más que un control de letra
 P: La pestaña Herramientas de Biggy reúne todo lo que ayuda cuando la letra grande no basta. Tamaños por aplicación le da a cada app su propio tamaño. Examen de la vista prueba tus ojos a la distancia del brazo y te sugiere un tamaño. Lupa convierte la cámara en una lupa con luz. Leer papeles toma una foto de una carta, una factura o una caja de medicamentos, muestra las palabras en letra grande y las lee en voz alta. Leer pantalla pone un botón redondo encima de tus apps que lee cualquier pantalla en voz alta. Llamar a la familia llama a las personas que quieres con un toque.
@@ -30,7 +29,7 @@ S: Da el permiso una vez :: Android pregunta una vez si Biggy puede cambiar los 
 S: Quédatelo o deshazlo :: Mira tus mensajes de WhatsApp. Si el tamaño está bien, toca Listo; si no, toca Deshacer.
 P: Puedes tener las dos apps, pero solo una debe cambiar el tamaño de letra del sistema, para que no se pisen el tamaño. Cuando elijas tu tamaño en Biggy, puedes desinstalar la app antigua si ya no la necesitas.
 H: Preguntas frecuentes
-Q: ¿Biggy es gratis de verdad al 300%, 400% y 500%? :: Sí. Todos los tamaños del 50% al 500% son gratis en Biggy. La app se mantiene con anuncios y no hay versión PRO que comprar.
+Q: ¿Biggy es gratis de verdad al 300%, 400% y 500%? :: Sí. Todos los tamaños del 50% al 500% son gratis en Biggy. No hay versión PRO que comprar.
 Q: ¿Biggy funciona en teléfonos Samsung, Xiaomi, Motorola y OPPO? :: Sí. Biggy funciona en Android 7.0 o posterior, en teléfonos, tabletas y plegables de todas las grandes marcas, y no necesita root.
 Q: ¿Las apps se descolocan con letra muy grande? :: Por encima del 200% algunas apps pueden cortar palabras, por eso Biggy te avisa antes. Prueba primero el 150% o el 200%, y usa Deshacer si queda demasiado grande.
 Q: ¿Puedo usar Biggy y Big Font (change font size) a la vez? :: Puedes instalar las dos, pero deja que solo una ajuste el tamaño de letra. Si no, cada app puede cambiar el tamaño que acaba de poner la otra.
@@ -51,7 +50,7 @@ L: Mostrar las palabras de un papel en letra grande: Biggy.
 L: Leer en voz alta la pantalla del teléfono: Biggy, con un botón redondo encima de tus apps.
 L: Agrandar la letra de todas las apps, del 50% al 500%: Biggy.
 L: Modo microscopio, filtros de color y fotos macro: Cozy, si los necesitas para un hobby.
-L: Precio: Biggy es gratis, con anuncios. Cozy tiene anuncios y vende artículos dentro de la app.
+L: Precio: Biggy es gratis. Cozy vende artículos dentro de la app.
 P: Los datos de la otra app vienen de su página de Google Play en diciembre de 2026 y pueden cambiar.
 H: También lee la pantalla en voz alta
 P: La letra pequeña no solo está en el papel. Activa Leer pantalla y un botón redondo se queda encima de tus apps. Tócalo y Biggy lee en voz alta las palabras de la pantalla, ya sea un mensaje de WhatsApp, una noticia o una página web. Toca otra vez para parar, y arrastra el botón adonde quieras. Biggy solo lee cuando tocas el botón, se salta las contraseñas y no guarda ni envía nada.
@@ -66,7 +65,7 @@ H: Preguntas frecuentes
 Q: ¿Biggy es una buena alternativa a una app de lupa? :: Sí. Biggy tiene una lupa con cámara con zoom, luz y congelar imagen, y además lee en voz alta el texto impreso, algo que la mayoría de las apps de lupa no hace.
 Q: ¿En qué idiomas lee Biggy en voz alta? :: Biggy usa la voz de tu teléfono Android, así que Leer pantalla lee en los idiomas que habla tu teléfono, incluido el español. Leer papeles reconoce texto impreso en letras latinas, como el español, y también en chino, japonés, coreano y devanagari.
 Q: ¿Leer papeles envía mis cartas a algún sitio? :: No. Biggy encuentra las palabras en tu propio teléfono con los servicios de Google Play y no envía nada. La primera vez, el teléfono puede descargar un pequeño módulo de texto.
-Q: ¿Biggy es gratis? :: Sí. Biggy es gratis para descargar y usar y se mantiene con anuncios. No hay funciones de pago.
+Q: ¿Biggy es gratis? :: Sí. Biggy es gratis para descargar y usar. No hay funciones de pago.
 ''', '''
 T: Una alternativa a BIG Launcher: un teléfono fácil para mayores sin cambiar la pantalla de inicio
 D: ¿Buscas una alternativa a BIG Launcher para mayores? Biggy mantiene el teléfono que tus padres ya conocen y lo hace fácil: letra grande en todas las apps, llamadas a la familia con un toque, lectura en voz alta y configuración desde tu teléfono. Gratis.
@@ -85,7 +84,7 @@ L: Llamar a la familia con un toque: las dos.
 L: Leer la pantalla y los papeles en voz alta: Biggy.
 L: Configurar desde tu propio teléfono con un enlace o un código QR: Biggy.
 L: Botón SOS y una pantalla de inicio totalmente personalizada: BIG Launcher, si los necesitas.
-L: Precio: Biggy es gratis, con anuncios. BIG Launcher tiene una versión gratis limitada y una versión completa de pago.
+L: Precio: Biggy es gratis. BIG Launcher tiene una versión gratis limitada y una versión completa de pago.
 P: Los datos de la otra app vienen de su página de Google Play en diciembre de 2026 y pueden cambiar.
 H: Configúralo para tus padres desde tu propio teléfono
 P: Elige el tamaño de letra en tu teléfono y envíalo como enlace por WhatsApp o muestra un código QR. Cuando tus padres abren Biggy desde el enlace, el tamaño ya está listo, sin ajustes que explicar por teléfono. La Configuración fácil de la app también encuentra un buen tamaño en tres pasos sencillos. Mantener mi tamaño de texto asegura que el tamaño vuelve después de reiniciar, y los colores claros, oscuros o automáticos hacen que de noche se vea cómodo.
@@ -98,5 +97,5 @@ H: Preguntas frecuentes
 Q: ¿Biggy es un launcher? :: No. Biggy mantiene la pantalla de inicio normal y hace que el teléfono sea más fácil de leer y de usar. Puedes usarlo junto con un launcher si quieres las dos cosas.
 Q: ¿Biggy tiene botón SOS? :: No. Biggy se centra en la lectura, la letra grande y las llamadas a la familia con un toque. Si un botón SOS es imprescindible, un launcher para mayores puede ser la mejor opción.
 Q: ¿Puedo configurar Biggy para mi madre a distancia? :: Sí. Elige el tamaño en tu teléfono y envíalo como enlace. Cuando ella abra Biggy desde el enlace, el tamaño ya estará listo.
-Q: ¿Biggy es gratis? :: Sí. Biggy es gratis para descargar y usar y se mantiene con anuncios. No hay funciones de pago.
+Q: ¿Biggy es gratis? :: Sí. Biggy es gratis para descargar y usar. No hay funciones de pago.
 ''')

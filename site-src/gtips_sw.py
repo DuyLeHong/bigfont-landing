@@ -46,7 +46,7 @@ P: Samsung Internet, Firefox, Opera, Edge na vivinjari vingi vina mpangilio unao
 H: Ukurasa unapokataa kukua
 P: Baadhi ya tovuti huzuia ukuzaji, na nyingine huonyesha maandishi kama picha. Mbinu hizi husaidia mara nyingi:
 L: Washa chaguo la kulazimisha ukuzaji kwenye mipangilio ya ufikivu ya kivinjari.
-L: Tumia hali ya kusoma ikiwepo. Huficha matangazo na menyu na kubakiza makala tu.
+L: Tumia hali ya kusoma ikiwepo. Huficha menyu na kubakiza makala tu.
 L: Geuza simu ilale. Mistari huwa mirefu na mara nyingi herufi huwa kubwa zaidi.
 L: Tumia ishara ya ukuzaji ya Android kwa picha, majedwali na ramani.
 H: Fanya simu nzima iwe na ukubwa mmoja

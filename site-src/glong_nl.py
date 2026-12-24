@@ -64,7 +64,7 @@ L: Ziet één scherm in een app er verschoven uit, verlaag dan alleen voor die a
 L: Wil je terug naar één grootte, zet dan de functie per app uit. Je algemene grootte blijft bewaard.
 H: Veelgestelde vragen
 Q: Kan Android zonder extra app een lettergrootte per app instellen? :: Nee. De lettergrootte van het systeem geldt voor alle apps. Alleen sommige apps hebben een eigen tekstinstelling.
-Q: Is de functie voor grootte per app gratis? :: Ja. Ze hoort bij Biggy, dat gratis te downloaden is en advertenties toont.
+Q: Is de functie voor grootte per app gratis? :: Ja. Ze hoort bij Biggy, dat gratis te downloaden is.
 Q: Werkt het op Samsung, Xiaomi, OPPO en andere merken? :: Ja. De app werkt op Android-telefoons en -tablets van de grote merken, ook op vouwbare toestellen, met Android 7.0 of nieuwer.
 Q: Is het veilig om de toegankelijkheidsservice in te schakelen? :: Biggy gebruikt de service alleen om voor deze functie de geopende app te herkennen en verzamelt of deelt geen scherminhoud. Je kunt de service altijd uitzetten.
 ''',

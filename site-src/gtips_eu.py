@@ -46,7 +46,7 @@ P: Samsung Internet, Firefox, Opera, Edge eta nabigatzaile gehienek antzeko ezar
 H: Orri batek handitu nahi ez duenean
 P: Gune batzuek zooma blokeatzen dute, eta beste batzuek testua irudi gisa erakusten dute. Hau lagungarria izaten da:
 L: Aktibatu zooma behartzeko aukera nabigatzailearen irisgarritasunean.
-L: Erabili irakurketa modua, baldin badago. Iragarkiak eta menuak ezkutatzen ditu, eta artikulua bakarrik uzten du.
+L: Erabili irakurketa modua, baldin badago. Menuak ezkutatzen ditu, eta artikulua bakarrik uzten du.
 L: Jarri mugikorra horizontalean. Lerroak luzatu egiten dira, eta askotan letra ere hazi egiten da.
 L: Irudi, taula eta mapetarako, erabili Android-en handitze-keinua.
 H: Tamaina bera mugikor osoan

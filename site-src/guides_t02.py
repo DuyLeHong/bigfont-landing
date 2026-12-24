@@ -29,7 +29,7 @@ g('zh-TW', '使用教學',
 |聆聽文字|點選朗讀按鈕，手機就會唸出它看到的文字。
 |很適合用來看藥品標示、餐廳菜單、帳單、價格標籤和小字說明書。
 |Android 有內建放大鏡嗎？|部分手機有，例如較新的 Pixel 和 Samsung 機型，但很多手機沒有，而且不一定能朗讀文字。Biggy 可在任何 Android 7.0 以上的手機上使用。
-|放大鏡是免費的嗎？|是的。它是 Biggy 的一部分，Biggy 可免費下載，並含有廣告。''')
+|放大鏡是免費的嗎？|是的。它是 Biggy 的一部分，Biggy 可免費下載。''')
 
 g('zh-CN', '使用教程',
 '''如何把字体放大到超过 Android 的上限
@@ -61,7 +61,7 @@ g('zh-CN', '使用教程',
 |听文字|点击朗读按钮，手机就会读出它看到的文字。
 |很适合用来看药品说明、餐厅菜单、账单、价格标签和小字说明书。
 |Android 有自带的放大镜吗？|部分手机有，例如较新的 Pixel 和三星机型，但很多手机没有，而且不一定能朗读文字。Biggy 可在任何 Android 7.0 及以上的手机上使用。
-|放大镜免费吗？|是的。它是 Biggy 的一部分，Biggy 可免费下载，含有广告。''')
+|放大镜免费吗？|是的。它是 Biggy 的一部分，Biggy 可免费下载。''')
 
 g('ja', '使い方ガイド',
 '''Androidの最大サイズより文字を大きくする方法
@@ -93,7 +93,7 @@ g('ja', '使い方ガイド',
 |文字を聞く|読み上げボタンをタップすると、映っている文字をスマホが読み上げます。
 |薬のラベル、レストランのメニュー、請求書、値札、小さな文字の説明書を読むときに便利です。
 |Androidに拡大鏡は標準搭載されていますか？|最近のPixelやSamsungなど一部の機種には搭載されていますが、ない機種も多く、読み上げに対応しているとは限りません。Biggy は Android 7.0以降のすべてのスマホで使えます。
-|拡大鏡は無料ですか？|はい。Biggy の機能のひとつです。Biggy は無料でダウンロードでき、広告が表示されます。''')
+|拡大鏡は無料ですか？|はい。Biggy の機能のひとつです。Biggy は無料でダウンロードできます。''')
 
 g('ko', '사용 가이드',
 '''Android 최대 글꼴 크기보다 글자를 더 크게 만드는 방법
@@ -125,7 +125,7 @@ g('ko', '사용 가이드',
 |글자 듣기|소리 내어 읽기 버튼을 누르면 휴대폰이 보이는 글자를 읽어 줍니다.
 |약 라벨, 식당 메뉴판, 고지서, 가격표, 작은 글씨의 설명서를 볼 때 유용합니다.
 |Android에 기본 돋보기가 있나요?|최신 Pixel이나 Samsung 모델처럼 일부 휴대폰에는 있지만 없는 기기도 많고, 글자를 항상 읽어 주는 것도 아닙니다. Biggy는 Android 7.0 이상의 모든 휴대폰에서 작동합니다.
-|돋보기는 무료인가요?|네. Biggy에 포함된 기능이며, Biggy는 무료로 다운로드할 수 있고 광고가 표시됩니다.''')
+|돋보기는 무료인가요?|네. Biggy에 포함된 기능이며, Biggy는 무료로 다운로드할 수 있습니다.''')
 
 g('th', 'คู่มือ',
 '''วิธีทำให้ตัวอักษรใหญ่กว่าขนาดสูงสุดของ Android
@@ -157,7 +157,7 @@ g('th', 'คู่มือ',
 |ฟังข้อความ|แตะปุ่มอ่านออกเสียง แล้วโทรศัพท์จะอ่านข้อความที่มองเห็น
 |เหมาะสำหรับฉลากยา เมนูร้านอาหาร ใบแจ้งหนี้ ป้ายราคา และคู่มือที่พิมพ์ตัวเล็ก
 |Android มีแว่นขยายในตัวไหม|โทรศัพท์บางรุ่นมี เช่น Pixel และ Samsung รุ่นใหม่ ๆ แต่หลายรุ่นไม่มี และไม่ได้อ่านข้อความออกเสียงเสมอไป Biggy ใช้ได้กับโทรศัพท์ทุกรุ่นที่เป็น Android 7.0 ขึ้นไป
-|แว่นขยายใช้ฟรีไหม|ฟรี แว่นขยายเป็นส่วนหนึ่งของ Biggy ซึ่งดาวน์โหลดฟรีและมีโฆษณา''')
+|แว่นขยายใช้ฟรีไหม|ฟรี แว่นขยายเป็นส่วนหนึ่งของ Biggy ซึ่งดาวน์โหลดฟรี''')
 
 g('id', 'Panduan',
 '''Cara membuat teks lebih besar dari batas maksimum Android
@@ -189,7 +189,7 @@ g('id', 'Panduan',
 |Dengarkan teksnya|Ketuk tombol baca nyaring dan ponsel akan mengucapkan teks yang dilihatnya.
 |Praktis untuk label obat, menu restoran, tagihan, label harga, dan petunjuk dengan tulisan kecil.
 |Apakah Android punya kaca pembesar bawaan?|Beberapa ponsel punya, misalnya model Pixel dan Samsung terbaru, tetapi banyak yang tidak, dan tidak selalu bisa membacakan teks. Biggy berjalan di ponsel apa pun dengan Android 7.0 ke atas.
-|Apakah kaca pembesarnya gratis?|Ya. Fitur ini bagian dari Biggy, yang gratis diunduh dan didukung iklan.''')
+|Apakah kaca pembesarnya gratis?|Ya. Fitur ini bagian dari Biggy, yang gratis diunduh.''')
 
 g('ms', 'Panduan',
 '''Cara membesarkan teks melebihi had maksimum Android
@@ -221,4 +221,4 @@ g('ms', 'Panduan',
 |Dengar teks|Ketik butang baca kuat dan telefon akan menyebut teks yang dilihatnya.
 |Berguna untuk label ubat, menu restoran, bil, tanda harga dan arahan bertulisan kecil.
 |Adakah Android mempunyai kanta pembesar terbina dalam?|Sesetengah telefon ada, contohnya model Pixel dan Samsung terkini, tetapi banyak yang tiada, dan ia tidak selalu membaca teks dengan kuat. Biggy berfungsi pada mana-mana telefon dengan Android 7.0 atau ke atas.
-|Adakah kanta pembesar ini percuma?|Ya. Ia sebahagian daripada Biggy, yang percuma dimuat turun dan disokong oleh iklan.''')
+|Adakah kanta pembesar ini percuma?|Ya. Ia sebahagian daripada Biggy, yang percuma dimuat turun.''')

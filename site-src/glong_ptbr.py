@@ -64,7 +64,7 @@ L: Se uma tela de um aplicativo ficar desarrumada, diminua o tamanho só para es
 L: Para voltar a um único tamanho, desative o recurso por aplicativo. Seu tamanho geral é mantido.
 H: Perguntas frequentes
 Q: O Android consegue definir o tamanho da fonte por aplicativo sem um aplicativo extra? :: Não. O tamanho da fonte do sistema vale para todos os aplicativos. Só alguns têm ajuste de texto próprio.
-Q: O recurso de tamanho por aplicativo é gratuito? :: Sim. Ele faz parte do Biggy, que é gratuito para baixar e exibe anúncios.
+Q: O recurso de tamanho por aplicativo é gratuito? :: Sim. Ele faz parte do Biggy, que é gratuito para baixar.
 Q: Funciona em Samsung, Xiaomi, OPPO e outras marcas? :: Sim. Funciona em celulares e tablets Android das principais marcas, incluindo dobráveis, com Android 7.0 ou mais recente.
 Q: É seguro ativar o serviço de acessibilidade? :: O Biggy usa o serviço apenas para detectar o aplicativo aberto para este recurso e não coleta nem compartilha o conteúdo da tela. Você pode desativá-lo quando quiser.
 ''',

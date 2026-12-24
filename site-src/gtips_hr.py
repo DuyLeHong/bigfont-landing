@@ -46,7 +46,7 @@ P: Samsung Internet, Firefox, Opera, Edge i većina preglednika imaju sličnu po
 H: Kad se stranica ne želi povećati
 P: Neke web-lokacije blokiraju zumiranje, a neke prikazuju tekst kao sliku. Obično pomaže ovo:
 L: Uključite prisilno zumiranje u postavkama pristupačnosti preglednika.
-L: Koristite način čitanja ako postoji. Skriva oglase i izbornike i ostavlja samo članak.
+L: Koristite način čitanja ako postoji. Skriva izbornike i ostavlja samo članak.
 L: Okrenite telefon vodoravno. Retci postaju duži, a slova često i veća.
 L: Za slike, tablice i karte koristite gestu povećanja u Androidu.
 H: Ista veličina na cijelom telefonu

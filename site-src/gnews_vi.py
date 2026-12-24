@@ -30,7 +30,7 @@ S: Bấm Cập nhật :: Nếu bạn thấy nút Mở thay vì Cập nhật thì
 S: Chọn cỡ chữ :: Mở Biggy, chọn một cỡ trong danh sách hoặc dùng Tùy chỉnh kích thước, rồi bấm Áp dụng.
 S: Thử các công cụ mới :: Mở thẻ Công cụ và thử Đọc giấy tờ, Đọc màn hình và Gọi người thân.
 H: Câu hỏi thường gặp
-Q: Biggy 5.50 có miễn phí không? :: Có. Biggy miễn phí tải và sử dụng, có quảng cáo. Ở bản này, quảng cáo toàn màn hình chỉ có thể hiện sau khi bạn làm xong một việc, không bao giờ chen vào giữa chừng.
+Q: Biggy 5.50 có miễn phí không? :: Có. Biggy miễn phí tải và sử dụng. Không có tính năng nào phải trả tiền.
 Q: Cỡ chữ lớn nhất trong Biggy 5.50 là bao nhiêu? :: 500% so với cỡ bình thường, và nhỏ nhất là 50%. Các cỡ trên 200% là rất to, nên hãy thử 150% hoặc 200% trước.
 Q: Đọc màn hình có thấy mật khẩu của tôi không? :: Không. Biggy chỉ đọc khi bạn chạm vào nút tròn, bỏ qua các ô mật khẩu, và không lưu hay gửi đi nội dung trên màn hình.
 Q: Những máy nào nhận được bản cập nhật? :: Điện thoại và máy tính bảng Android 7.0 trở lên, gồm Samsung, Xiaomi, OPPO, vivo, Pixel và cả điện thoại gập.

@@ -46,7 +46,7 @@ P: Samsung Internet, Firefox, Opera, Edge dhe shumica e shfletuesve kanë një c
 H: Kur faqja nuk do të zmadhohet
 P: Disa faqe e bllokojnë zmadhimin, të tjera e shfaqin tekstin si figurë. Zakonisht ndihmojnë këto:
 L: Aktivizoni zmadhimin e detyruar te cilësimet e qasshmërisë së shfletuesit.
-L: Përdorni mënyrën e leximit nëse ka. Ajo fsheh reklamat dhe menytë dhe lë vetëm artikullin.
+L: Përdorni mënyrën e leximit nëse ka. Ajo fsheh menytë dhe lë vetëm artikullin.
 L: Kthejeni telefonin horizontalisht. Rreshtat zgjaten dhe shpesh rriten edhe shkronjat.
 L: Për figura, tabela dhe harta përdorni gjestin e zmadhimit të Android.
 H: E njëjta madhësi në gjithë telefonin

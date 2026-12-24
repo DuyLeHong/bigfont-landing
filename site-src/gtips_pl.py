@@ -46,7 +46,7 @@ P: Samsung Internet, Firefox, Opera, Edge i większość innych przeglądarek ma
 H: Gdy strona nie chce się powiększyć
 P: Niektóre strony blokują powiększanie, a inne pokazują tekst jako obrazek. Zwykle pomaga to:
 L: Włącz wymuszanie powiększania w ułatwieniach dostępu przeglądarki.
-L: Użyj trybu czytania, jeśli przeglądarka go ma. Ukrywa reklamy i menu, zostaje sam artykuł z wyraźnym tekstem.
+L: Użyj trybu czytania, jeśli przeglądarka go ma. Ukrywa menu, zostaje sam artykuł z wyraźnym tekstem.
 L: Obróć telefon poziomo. Wiersze są dłuższe, a litery często większe.
 L: Do zdjęć, tabel i map użyj gestu powiększenia w Androidzie.
 H: Cały telefon w tym samym rozmiarze

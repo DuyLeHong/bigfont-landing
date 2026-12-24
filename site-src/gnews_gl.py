@@ -30,7 +30,7 @@ S: Toca Actualizar :: Se ves Abrir en lugar de Actualizar, xa tes a nova versió
 S: Escolle o teu tamaño :: Abre Biggy, escolle un tamaño da lista ou usa Tamaño personalizado, e toca Aplicar.
 S: Proba as ferramentas novas :: Abre a lapela Ferramentas e proba Ler papeis, Ler a pantalla e Chamar á familia.
 H: Preguntas frecuentes
-Q: Biggy 5.50 é gratuíto? :: Si. Biggy descárgase e úsase gratis, e finánciase con anuncios. Nesta versión un anuncio a pantalla completa só pode aparecer despois de rematar unha tarefa, nunca no medio dela.
+Q: Biggy 5.50 é gratuíto? :: Si. Biggy é gratis de descargar e usar. Non hai funcións de pagamento.
 Q: Cal é o tamaño de letra máis grande en Biggy 5.50? :: O 500 % do tamaño normal, e o máis pequeno é o 50 %. Os tamaños por riba do 200 % son moi grandes, así que proba primeiro o 150 % ou o 200 %.
 Q: Ler a pantalla ve os meus contrasinais? :: Non. Biggy só le cando tocas o botón redondo, sáltase os campos de contrasinal e non garda nin envía o que hai na pantalla.
 Q: Que teléfonos reciben a actualización? :: Teléfonos e tabletas Android con Android 7.0 ou posterior, incluídos Samsung, Xiaomi, OPPO, vivo e Pixel, e tamén os pregables.

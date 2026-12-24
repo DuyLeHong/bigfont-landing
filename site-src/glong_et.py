@@ -64,7 +64,7 @@ L: Kui mõni rakenduse ekraan näeb katkine välja, vähendage suurust ainult se
 L: Ühe suuruse juurde naasmiseks lülitage rakendusepõhine funktsioon välja. Teie üldine suurus säilib.
 H: Korduma kippuvad küsimused
 Q: Kas Android saab määrata fondi suuruse rakenduste kaupa ilma lisarakenduseta? :: Ei. Süsteemi fondi suurus kehtib kõigile rakendustele. Ainult mõnel rakendusel on oma tekstiseade.
-Q: Kas rakendusepõhise suuruse funktsioon on tasuta? :: Jah. See on osa Biggyst, mille saab tasuta alla laadida ja mis näitab reklaame.
+Q: Kas rakendusepõhise suuruse funktsioon on tasuta? :: Jah. See on osa Biggyst, mille saab tasuta alla laadida.
 Q: Kas see töötab Samsungi, Xiaomi, OPPO ja teiste kaubamärkide seadmetes? :: Jah. See töötab suuremate kaubamärkide Android-telefonides ja -tahvelarvutites, sealhulgas volditavates, Android 7.0 või uuemaga.
 Q: Kas juurdepääsetavuse teenuse lubamine on ohutu? :: Biggy kasutab teenust ainult avatud rakenduse tuvastamiseks selle funktsiooni jaoks ega kogu ega jaga ekraani sisu. Saate selle igal ajal välja lülitada.
 ''',

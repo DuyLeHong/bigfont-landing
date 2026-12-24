@@ -64,7 +64,7 @@ L: Ha egy alkalmazás valamelyik képernyője szétesettnek tűnik, csak annál 
 L: Ha vissza szeretne térni egyetlen mérethez, kapcsolja ki az alkalmazásonkénti funkciót. Az általános mérete megmarad.
 H: Gyakori kérdések
 Q: Be tud állítani az Android alkalmazásonkénti betűméretet külön alkalmazás nélkül? :: Nem. A rendszer betűmérete minden alkalmazásra érvényes. Csak néhány alkalmazásnak van saját szövegbeállítása.
-Q: Ingyenes az alkalmazásonkénti méret funkció? :: Igen. A Biggy része, amely ingyen letölthető, és hirdetéseket jelenít meg.
+Q: Ingyenes az alkalmazásonkénti méret funkció? :: Igen. A Biggy része, amely ingyen letölthető.
 Q: Működik Samsung, Xiaomi, OPPO és más márkájú készülékeken? :: Igen. A nagy márkák androidos telefonjain és táblagépein működik, az összehajthatókon is, Android 7.0 vagy újabb rendszerrel.
 Q: Biztonságos engedélyezni a kisegítő szolgáltatást? :: A Biggy csak arra használja a szolgáltatást, hogy ehhez a funkcióhoz felismerje a megnyitott alkalmazást, és nem gyűjti vagy osztja meg a képernyő tartalmát. Bármikor kikapcsolhatja.
 ''',

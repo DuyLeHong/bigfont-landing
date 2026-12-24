@@ -64,7 +64,7 @@ L: Sch'in visur d'ina app para en dischurden, reducescha la grondezza mo per que
 L: Per turnar ad ina suletta grondezza, deactivescha la funcziun per app. Tia grondezza generala resta tuttina.
 H: Dumondas frequentas
 Q: Po Android fixar la grondezza da la scrittira per app senza ina app supplementara? :: Na. La grondezza da la scrittira dal sistem vala per tut las apps. Mo intginas apps han in agen parameter per il text.
-Q: È la funcziun Grondezza per app gratuita? :: Gea. Ella fa part da Biggy, ch'ins po telechargiar gratuitamain e che mussa reclamas.
+Q: È la funcziun Grondezza per app gratuita? :: Gea. Ella fa part da Biggy, ch'ins po telechargiar gratuitamain.
 Q: Funcziuna ella sin Samsung, Xiaomi, OPPO ed autras marcas? :: Gea. Ella funcziuna sin telefonins e tablets Android da las marcas principalas cun Android 7.0 u pli nov, inclus ils apparats plegabels.
 Q: Èsi segir d'activar il servetsch d'accessibilitad? :: Biggy dovra quest servetsch mo per identifitgar l'app averta per questa funcziun e na rimna e na cundivida betg il cuntegn dal visur. Ti al pos deactivar cura che ti vuls.
 ''',
