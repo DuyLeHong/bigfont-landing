@@ -30,7 +30,7 @@ S: Tryk på Opdater :: Hvis du ser Åbn i stedet for Opdater, har du allerede de
 S: Vælg din størrelse :: Åbn Biggy, vælg en størrelse på listen, eller brug Brugerdefineret størrelse, og tryk på Anvend.
 S: Prøv de nye værktøjer :: Åbn fanen Værktøjer, og prøv Læs papirer op, Læs skærmen op og Ring til familien.
 H: Ofte stillede spørgsmål
-Q: Er Biggy 5.50 gratis? :: Ja. Biggy er gratis at hente og bruge og er finansieret af annoncer. I denne version kan en fuldskærmsannonce kun vises, efter at du har afsluttet en opgave, aldrig midt i den.
+Q: Er Biggy 5.50 gratis? :: Ja. Biggy er gratis at hente og bruge. Der er ingen betalte funktioner.
 Q: Hvad er den største tekststørrelse i Biggy 5.50? :: 500 % af normal størrelse, og den mindste er 50 %. Størrelser over 200 % er meget store, så prøv 150 % eller 200 % først.
 Q: Kan Læs skærmen op se mine adgangskoder? :: Nej. Biggy læser kun, når du trykker på den runde knap, springer adgangskodefelter over og gemmer eller sender ikke det, der er på skærmen.
 Q: Hvilke telefoner får opdateringen? :: Android-telefoner og -tablets med Android 7.0 eller nyere, herunder Samsung, Xiaomi, OPPO, vivo og Pixel samt foldbare telefoner.

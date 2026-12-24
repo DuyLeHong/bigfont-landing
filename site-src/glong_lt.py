@@ -64,7 +64,7 @@ L: Jei kuris nors programos ekranas atrodo sugadintas, sumažinkite dydį tik ta
 L: Norėdami grįžti prie vieno dydžio, išjunkite funkciją pagal programą. Jūsų bendras dydis išlieka.
 H: Dažnai užduodami klausimai
 Q: Ar „Android“ gali nustatyti šrifto dydį pagal programą be papildomos programos? :: Ne. Sistemos šrifto dydis galioja visoms programoms. Tik kai kurios programos turi savo teksto nustatymą.
-Q: Ar dydžio pagal programą funkcija nemokama? :: Taip. Ji yra „Biggy“ dalis, o ši programa atsisiunčiama nemokamai ir rodo reklamas.
+Q: Ar dydžio pagal programą funkcija nemokama? :: Taip. Ji yra „Biggy“ dalis, o ši programa atsisiunčiama nemokamai.
 Q: Ar ji veikia „Samsung“, „Xiaomi“, „OPPO“ ir kitų gamintojų telefonuose? :: Taip. Ji veikia pagrindinių gamintojų „Android“ telefonuose ir planšetėse, įskaitant sulankstomus, su „Android 7.0“ arba naujesne versija.
 Q: Ar saugu įgalinti pritaikymo neįgaliesiems paslaugą? :: „Biggy“ naudoja paslaugą tik atidarytai programai atpažinti šiai funkcijai ir nerenka bei nebendrina ekrano turinio. Ją galite išjungti kada panorėję.
 ''',

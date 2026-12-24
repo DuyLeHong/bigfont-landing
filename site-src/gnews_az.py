@@ -30,7 +30,7 @@ S: Yenilə düyməsinə toxunun :: Yenilə əvəzinə Aç görürsünüzsə, yen
 S: Ölçünüzü seçin :: Biggy-ni açın, siyahıdan ölçü seçin və ya Xüsusi ölçüdən istifadə edin və Tətbiq et düyməsinə toxunun.
 S: Yeni alətləri sınayın :: Alətlər tabını açın və Kağızları oxu, Ekranı oxu və Ailəyə zəng et alətlərini sınayın.
 H: Tez-tez verilən suallar
-Q: Biggy 5.50 pulsuzdur? :: Bəli. Biggy-ni yükləmək və istifadə etmək pulsuzdur, tətbiq reklamlarla dəstəklənir. Bu versiyada tam ekran reklam yalnız bir işi bitirdikdən sonra görünə bilər, heç vaxt işin ortasında yox.
+Q: Biggy 5.50 pulsuzdur? :: Bəli. Biggy-ni yükləmək və istifadə etmək pulsuzdur. Ödənişli funksiyalar yoxdur.
 Q: Biggy 5.50-də ən böyük yazı ölçüsü nə qədərdir? :: Adi ölçünün 500%-i, ən kiçiyi isə 50%-dir. 200%-dən yuxarı ölçülər çox böyükdür, ona görə əvvəlcə 150% və ya 200%-i sınayın.
 Q: Ekranı oxu parollarımı görür? :: Xeyr. Biggy yalnız dairəvi düyməyə toxunduqda oxuyur, parol xanalarını ötürür və ekrandakıları saxlamır və göndərmir.
 Q: Yeniləməni hansı telefonlar alır? :: Android 7.0 və ya daha yeni versiyalı Android telefonları və planşetləri, o cümlədən Samsung, Xiaomi, OPPO, vivo və Pixel, həmçinin qatlanan telefonlar.

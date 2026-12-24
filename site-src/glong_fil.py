@@ -64,7 +64,7 @@ L: Kung mukhang sira ang isang screen ng app, babaan ang laki para lang sa app n
 L: Para bumalik sa iisang laki, i-off ang feature para sa bawat app. Mananatili ang pangkalahatang laki mo.
 H: Mga madalas itanong
 Q: Kaya bang magtakda ng Android ng laki ng font para sa bawat app nang walang dagdag na app? :: Hindi. Para sa lahat ng app ang laki ng font ng system. Ilang app lang ang may sariling setting ng text.
-Q: Libre ba ang feature na laki para sa bawat app? :: Oo. Bahagi ito ng Biggy, na libreng i-download at nagpapakita ng mga ad.
+Q: Libre ba ang feature na laki para sa bawat app? :: Oo. Bahagi ito ng Biggy, na libreng i-download.
 Q: Gumagana ba ito sa Samsung, Xiaomi, OPPO, at iba pang brand? :: Oo. Gumagana ito sa mga Android phone at tablet ng mga pangunahing brand, kasama ang mga foldable, na may Android 7.0 o mas bago.
 Q: Ligtas bang i-enable ang accessibility service? :: Ginagamit lang ng Biggy ang service para matukoy ang bukas na app para sa feature na ito at hindi nito kinokolekta o ibinabahagi ang nilalaman ng screen. Maaari mo itong i-off kahit kailan.
 ''',

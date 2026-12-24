@@ -64,7 +64,7 @@ L: Se algunha pantalla dunha aplicación se ve rota, reduce o tamaño só para e
 L: Para volver a un só tamaño, desactiva a función por aplicación. O teu tamaño xeral consérvase.
 H: Preguntas frecuentes
 Q: Android pode definir o tamaño da letra por aplicación sen unha aplicación adicional? :: Non. O tamaño da letra do sistema aplícase a todas as aplicacións. Só algunhas teñen un axuste de texto propio.
-Q: A función de tamaño por aplicación é gratuíta? :: Si. Forma parte de Biggy, que se descarga gratis e mostra anuncios.
+Q: A función de tamaño por aplicación é gratuíta? :: Si. Forma parte de Biggy, que se descarga gratis.
 Q: Funciona en Samsung, Xiaomi, OPPO e outras marcas? :: Si. Funciona en teléfonos e tabletas Android das principais marcas, incluídos os pregables, con Android 7.0 ou posterior.
 Q: É seguro activar o servizo de accesibilidade? :: Biggy só usa o servizo para detectar a aplicación aberta para esta función e non recolle nin comparte o contido da pantalla. Podes desactivalo cando queiras.
 ''',

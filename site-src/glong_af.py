@@ -64,7 +64,7 @@ L: As een skerm van 'n app gebreek lyk, verlaag die grootte net vir daardie app 
 L: Om na een grootte terug te keer, skakel die funksie per app af. Jou algemene grootte bly behoue.
 H: Algemene vrae
 Q: Kan Android lettergrootte per app stel sonder 'n ekstra app? :: Nee. Die stelsel se lettergrootte geld vir alle apps. Net sommige apps het hul eie teksinstelling.
-Q: Is die funksie vir grootte per app gratis? :: Ja. Dit is deel van Biggy, wat gratis afgelaai kan word en advertensies wys.
+Q: Is die funksie vir grootte per app gratis? :: Ja. Dit is deel van Biggy, wat gratis afgelaai kan word.
 Q: Werk dit op Samsung, Xiaomi, OPPO en ander handelsmerke? :: Ja. Dit werk op Android-fone en -tablette van die groot handelsmerke, voufone ingesluit, met Android 7.0 of nuwer.
 Q: Is dit veilig om die toeganklikheidsdiens te aktiveer? :: Biggy gebruik die diens net om die oop app vir hierdie funksie te herken en versamel of deel nie skerminhoud nie. Jy kan dit afskakel wanneer jy wil.
 ''',

@@ -64,7 +64,7 @@ L: Nếu một màn hình của ứng dụng bị vỡ bố cục, hãy giảm c
 L: Muốn quay về một cỡ chữ duy nhất, hãy tắt tính năng theo ứng dụng. Cỡ chữ chung của bạn vẫn được giữ.
 H: Câu hỏi thường gặp
 Q: Android có đặt được cỡ chữ theo từng ứng dụng mà không cần ứng dụng bổ sung không? :: Không. Cỡ chữ hệ thống áp dụng cho mọi ứng dụng. Chỉ một số ứng dụng có cài đặt chữ riêng.
-Q: Tính năng cỡ chữ theo ứng dụng có miễn phí không? :: Có. Đây là một phần của Biggy, ứng dụng tải miễn phí và có quảng cáo.
+Q: Tính năng cỡ chữ theo ứng dụng có miễn phí không? :: Có. Đây là một phần của Biggy, ứng dụng tải miễn phí.
 Q: Có dùng được trên Samsung, Xiaomi, OPPO và các hãng khác không? :: Có. Ứng dụng chạy trên điện thoại và máy tính bảng Android của các hãng lớn, kể cả máy gập, với Android 7.0 trở lên.
 Q: Bật dịch vụ hỗ trợ tiếp cận có an toàn không? :: Biggy chỉ dùng dịch vụ này để nhận biết ứng dụng đang mở cho tính năng trên và không thu thập hay chia sẻ nội dung màn hình. Bạn có thể tắt bất cứ khi nào.
 ''',

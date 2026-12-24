@@ -29,7 +29,7 @@ C['en'] = dict(
  who=['Seniors who struggle with small print','People with low vision, myopia or presbyopia','Families who set up a phone for parents','Anyone who wants to reduce eye strain'],
  faq_h='Frequently asked questions',
  faq=[
-  ('Is Biggy free?','Yes. Biggy is free to download and use on Google Play. It is supported by ads.'),
+  ('Is Biggy free?','Yes. Biggy is free to download and use on Google Play.'),
   ('How big can the text get?','Up to 1000%, far larger than the maximum Android offers in its own settings. You can also enter a custom percentage.'),
   ('Do I need to root my phone?','No. Biggy only asks for permission to change system settings, which Android grants with one switch.'),
   ('Why does Biggy ask for the Accessibility Service?','Only for the optional per-app text size, so it can detect which app is open and switch the size. Biggy does not collect or share what you see or type.'),
@@ -67,7 +67,7 @@ C['zh-TW'] = dict(
  who=['看不清小字的長輩','弱視、近視或老花眼的人','幫爸媽設定手機的家人','想減少眼睛疲勞的每個人'],
  faq_h='常見問題',
  faq=[
-  ('Biggy 是免費的嗎？','是的。Biggy 可在 Google Play 免費下載使用，App 內含廣告。'),
+  ('Biggy 是免費的嗎？','是的。Biggy 可在 Google Play 免費下載使用。'),
   ('字體最大可以到多大？','最高 1000%，比 Android 設定內建的上限大得多，也可以自訂百分比。'),
   ('需要 Root 手機嗎？','不需要。Biggy 只需要「修改系統設定」權限，在 Android 中開啟一個開關即可。'),
   ('為什麼需要無障礙服務？','只用於選用的「各應用程式字體大小」功能，以偵測目前開啟的應用程式並切換字體。Biggy 不會收集或分享你看到或輸入的內容。'),
@@ -105,7 +105,7 @@ C['pt-BR'] = dict(
  who=['Idosos com dificuldade para ler letras pequenas','Pessoas com baixa visão, miopia ou vista cansada','Famílias que configuram o celular dos pais','Quem quer cansar menos a vista'],
  faq_h='Perguntas frequentes',
  faq=[
-  ('O Biggy é grátis?','Sim. O Biggy é grátis para baixar e usar no Google Play. O app tem anúncios.'),
+  ('O Biggy é grátis?','Sim. O Biggy é grátis para baixar e usar no Google Play.'),
   ('Até que tamanho a letra pode chegar?','Até 1000%, bem mais do que o máximo das configurações do Android. Você também pode digitar uma porcentagem.'),
   ('Preciso fazer root no celular?','Não. O Biggy só pede permissão para alterar as configurações do sistema, que o Android libera com um botão.'),
   ('Por que o Biggy pede o Serviço de acessibilidade?','Apenas para o recurso opcional de tamanho por app, para saber qual app está aberto e trocar o tamanho. O Biggy não coleta nem compartilha o que você vê ou digita.'),
@@ -143,7 +143,7 @@ C['th'] = dict(
  who=['ผู้สูงอายุที่อ่านตัวหนังสือเล็กไม่ถนัด','ผู้ที่มีสายตาเลือนราง สายตาสั้น หรือสายตายาว','ลูกหลานที่ตั้งค่ามือถือให้พ่อแม่','ทุกคนที่อยากลดอาการตาล้า'],
  faq_h='คำถามที่พบบ่อย',
  faq=[
-  ('Biggy ใช้ฟรีไหม?','ฟรี ดาวน์โหลดและใช้งาน Biggy ได้ฟรีบน Google Play แอปมีโฆษณา'),
+  ('Biggy ใช้ฟรีไหม?','ฟรี ดาวน์โหลดและใช้งาน Biggy ได้ฟรีบน Google Play'),
   ('ตัวหนังสือใหญ่ได้สุดแค่ไหน?','สูงสุด 1000% ใหญ่กว่าค่าสูงสุดในการตั้งค่าของ Android มาก และกำหนดเปอร์เซ็นต์เองได้'),
   ('ต้องรูทเครื่องไหม?','ไม่ต้อง Biggy ขอเพียงสิทธิ์แก้ไขการตั้งค่าระบบ ซึ่งเปิดได้ด้วยสวิตช์เดียว'),
   ('ทำไม Biggy ขอใช้บริการการช่วยเหลือพิเศษ?','ใช้เฉพาะฟีเจอร์เสริม "ขนาดแยกแต่ละแอป" เพื่อรู้ว่าเปิดแอปไหนอยู่และเปลี่ยนขนาดให้ Biggy ไม่เก็บหรือแชร์สิ่งที่คุณเห็นหรือพิมพ์'),
@@ -181,7 +181,7 @@ C['ar'] = dict(
  who=['كبار السن الذين يصعب عليهم قراءة الخط الصغير','ضعاف البصر ومن لديهم قصر أو طول نظر','العائلات التي تجهّز هواتف الوالدين','كل من يريد تخفيف إجهاد العين'],
  faq_h='الأسئلة الشائعة',
  faq=[
-  ('هل Biggy مجاني؟','نعم. يمكنك تنزيل Biggy واستخدامه مجانًا من Google Play، ويحتوي التطبيق على إعلانات.'),
+  ('هل Biggy مجاني؟','نعم. يمكنك تنزيل Biggy واستخدامه مجانًا من Google Play.'),
   ('إلى أي حد يمكن تكبير النص؟','حتى 1000%، أي أكبر بكثير من الحد الأقصى في إعدادات أندرويد، ويمكنك أيضًا إدخال نسبة مخصصة.'),
   ('هل أحتاج إلى عمل روت للهاتف؟','لا. يطلب Biggy فقط إذن تعديل إعدادات النظام، ويفعّله أندرويد بزر واحد.'),
   ('لماذا يطلب Biggy خدمة إمكانية الوصول؟','فقط لميزة الحجم لكل تطبيق الاختيارية، لمعرفة التطبيق المفتوح وتغيير الحجم. لا يجمع Biggy ولا يشارك ما تراه أو تكتبه.'),
@@ -219,7 +219,7 @@ C['es'] = dict(
  who=['Adultos mayores a quienes les cuesta leer letra pequeña','Personas con baja visión, miopía o presbicia','Familias que configuran el celular de sus padres','Cualquiera que quiera cansar menos la vista'],
  faq_h='Preguntas frecuentes',
  faq=[
-  ('¿Biggy es gratis?','Sí. Puedes descargarla y usarla gratis en Google Play. La app incluye anuncios.'),
+  ('¿Biggy es gratis?','Sí. Puedes descargarla y usarla gratis en Google Play.'),
   ('¿Hasta qué tamaño puede llegar la letra?','Hasta 1000%, mucho más que el máximo de los ajustes de Android. También puedes escribir un porcentaje personalizado.'),
   ('¿Necesito rootear el celular?','No. La app solo pide permiso para modificar los ajustes del sistema, que Android concede con un interruptor.'),
   ('¿Por qué pide el Servicio de accesibilidad?','Solo para la función opcional de tamaño por app, para saber qué app está abierta y cambiar el tamaño. La app no recopila ni comparte lo que ves o escribes.'),

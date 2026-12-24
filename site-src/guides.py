@@ -45,7 +45,7 @@ g('en', 'Guides',
 |Listen to the text|Tap the read-aloud button and the phone speaks the text it sees.
 |Handy for medicine labels, restaurant menus, bills, price tags and instructions in small print.
 |Does Android have a built-in magnifier?|Some phones include one, for example recent Pixel and Samsung models, but many do not, and it does not always read text aloud. Biggy works on any phone with Android 7.0 or later.
-|Is the magnifier free?|Yes. It is part of Biggy, which is free to download and is supported by ads.''')
+|Is the magnifier free?|Yes. It is part of Biggy, which is free to download.''')
 
 _here = os.path.dirname(os.path.abspath(__file__))
 for _f in sorted(glob.glob(os.path.join(_here, 'guides_t*.py'))):

@@ -64,7 +64,7 @@ L: Jos jokin sovelluksen näyttö näyttää rikkinäiseltä, pienennä kokoa va
 L: Jos haluat palata yhteen kokoon, poista sovelluskohtainen toiminto käytöstä. Yleinen kokosi säilyy.
 H: Usein kysytyt kysymykset
 Q: Voiko Android asettaa fonttikoon sovelluskohtaisesti ilman lisäsovellusta? :: Ei. Järjestelmän fonttikoko koskee kaikkia sovelluksia. Vain joillakin sovelluksilla on oma tekstiasetus.
-Q: Onko sovelluskohtainen koko ilmainen? :: Kyllä. Se on osa Biggyä, jonka voi ladata ilmaiseksi ja joka näyttää mainoksia.
+Q: Onko sovelluskohtainen koko ilmainen? :: Kyllä. Se on osa Biggyä, jonka voi ladata ilmaiseksi.
 Q: Toimiiko se Samsungissa, Xiaomissa, OPPOssa ja muissa merkeissä? :: Kyllä. Se toimii suurten merkkien Android-puhelimissa ja -tableteissa, myös taittuvissa, Android 7.0:ssa ja uudemmissa.
 Q: Onko saavutettavuuspalvelun käyttöönotto turvallista? :: Biggy käyttää palvelua vain avoimen sovelluksen tunnistamiseen tätä toimintoa varten eikä kerää tai jaa näytön sisältöä. Voit poistaa sen käytöstä milloin tahansa.
 ''',

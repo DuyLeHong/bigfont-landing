@@ -64,7 +64,7 @@ L: Ikiwa skrini moja ya programu inaonekana kuharibika, punguza ukubwa kwa progr
 L: Ili kurudi kwenye ukubwa mmoja, zima kipengele cha kila programu. Ukubwa wako wa jumla hubaki.
 H: Maswali yanayoulizwa mara kwa mara
 Q: Je, Android inaweza kuweka ukubwa wa fonti kwa kila programu bila programu ya ziada? :: Hapana. Ukubwa wa fonti ya mfumo hutumika kwa programu zote. Ni baadhi tu ya programu zilizo na mpangilio wake wa maandishi.
-Q: Je, kipengele cha ukubwa kwa kila programu ni cha bila malipo? :: Ndiyo. Ni sehemu ya Biggy, ambayo hupakuliwa bila malipo na huonyesha matangazo.
+Q: Je, kipengele cha ukubwa kwa kila programu ni cha bila malipo? :: Ndiyo. Ni sehemu ya Biggy, ambayo hupakuliwa bila malipo.
 Q: Je, inafanya kazi kwenye Samsung, Xiaomi, OPPO na chapa nyingine? :: Ndiyo. Inafanya kazi kwenye simu na kompyuta kibao za Android za chapa kuu, zikiwemo zinazokunjwa, zenye Android 7.0 au mpya zaidi.
 Q: Je, ni salama kuwasha huduma ya ufikivu? :: Biggy hutumia huduma hiyo tu kutambua programu iliyofunguliwa kwa ajili ya kipengele hiki, na haikusanyi wala kushiriki maudhui ya skrini. Unaweza kuizima wakati wowote.
 ''',

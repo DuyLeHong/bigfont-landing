@@ -64,7 +64,7 @@ L: Nëse ndonjë ekran i një aplikacioni duket i prishur, uleni madhësinë vet
 L: Për t'u kthyer në një madhësi të vetme, çaktivizoni veçorinë sipas aplikacionit. Madhësia juaj e përgjithshme ruhet.
 H: Pyetje të shpeshta
 Q: A mund të caktojë Android madhësi shkronjash sipas aplikacionit pa një aplikacion shtesë? :: Jo. Madhësia e shkronjave të sistemit vlen për të gjitha aplikacionet. Vetëm disa aplikacione kanë cilësimin e vet të tekstit.
-Q: A është falas veçoria e madhësisë sipas aplikacionit? :: Po. Është pjesë e Biggy, i cili shkarkohet falas dhe shfaq reklama.
+Q: A është falas veçoria e madhësisë sipas aplikacionit? :: Po. Është pjesë e Biggy, i cili shkarkohet falas.
 Q: A funksionon në Samsung, Xiaomi, OPPO dhe marka të tjera? :: Po. Funksionon në telefonat dhe tabletët Android të markave kryesore, përfshirë ata të palosshëm, me Android 7.0 ose më të ri.
 Q: A është e sigurt të aktivizohet shërbimi i qasshmërisë? :: Biggy e përdor shërbimin vetëm për të dalluar aplikacionin e hapur për këtë veçori dhe nuk mbledh e nuk ndan përmbajtjen e ekranit. Mund ta çaktivizoni kur të doni.
 ''',

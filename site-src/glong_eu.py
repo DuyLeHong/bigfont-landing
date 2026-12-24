@@ -64,7 +64,7 @@ L: Aplikazio baten pantailaren bat hautsita ikusten bada, jaitsi tamaina aplikaz
 L: Tamaina bakarrera itzultzeko, desaktibatu aplikazioko eginbidea. Zure tamaina orokorra gorde egiten da.
 H: Ohiko galderak
 Q: Androidek ezar dezake aplikazioko letra-tamaina aplikazio gehigarririk gabe? :: Ez. Sistemaren letra-tamaina aplikazio guztiei aplikatzen zaie. Aplikazio batzuek bakarrik dute testu-ezarpen propioa.
-Q: Aplikazioko tamainaren eginbidea doakoa da? :: Bai. Biggyn parte da, doan deskargatzen da eta iragarkiak erakusten ditu.
+Q: Aplikazioko tamainaren eginbidea doakoa da? :: Bai. Biggyn parte da, doan deskargatzen da.
 Q: Samsung, Xiaomi, OPPO eta beste marka batzuetan funtzionatzen du? :: Bai. Marka nagusietako Android telefono eta tabletetan funtzionatzen du, tolesgarriak barne, Android 7.0 edo berriagoarekin.
 Q: Segurua da erabilerraztasun-zerbitzua gaitzea? :: Biggyk eginbide honetarako irekita dagoen aplikazioa detektatzeko bakarrik erabiltzen du zerbitzua, eta ez du pantailako edukia biltzen ez partekatzen. Nahi duzunean desaktiba dezakezu.
 ''',

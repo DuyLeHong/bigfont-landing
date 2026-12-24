@@ -64,7 +64,7 @@ L: Si una pantalla de una aplicación se ve descuadrada, baja el tamaño solo pa
 L: Para volver a un único tamaño, desactiva la función por aplicación. Tu tamaño general se mantiene.
 H: Preguntas frecuentes
 Q: ¿Puede Android fijar el tamaño de fuente por aplicación sin una aplicación adicional? :: No. El tamaño de fuente del sistema se aplica a todas las aplicaciones. Solo algunas tienen un ajuste de texto propio.
-Q: ¿La función de tamaño por aplicación es gratuita? :: Sí. Forma parte de Biggy, que se descarga gratis y muestra anuncios.
+Q: ¿La función de tamaño por aplicación es gratuita? :: Sí. Forma parte de Biggy, que se descarga gratis.
 Q: ¿Funciona en Samsung, Xiaomi, OPPO y otras marcas? :: Sí. Funciona en teléfonos y tabletas Android de las principales marcas, incluidos los plegables, con Android 7.0 o posterior.
 Q: ¿Es seguro activar el servicio de accesibilidad? :: Biggy lo usa solo para detectar la aplicación abierta para esta función y no recopila ni comparte el contenido de la pantalla. Puedes desactivarlo cuando quieras.
 ''',

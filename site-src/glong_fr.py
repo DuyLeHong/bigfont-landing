@@ -64,7 +64,7 @@ L: Si un écran d'une application paraît cassé, réduisez la taille pour cette
 L: Pour revenir à une taille unique, désactivez la fonction par application. Votre taille générale est conservée.
 H: Questions fréquentes
 Q: Android peut-il régler la taille de police par application sans application supplémentaire ? :: Non. La taille de police du système s'applique à toutes les applications. Seules certaines ont leur propre réglage de texte.
-Q: La fonction de taille par application est-elle gratuite ? :: Oui. Elle fait partie de Biggy, qui est gratuite à télécharger et affiche des publicités.
+Q: La fonction de taille par application est-elle gratuite ? :: Oui. Elle fait partie de Biggy, qui est gratuite à télécharger.
 Q: Fonctionne-t-elle sur Samsung, Xiaomi, OPPO et d'autres marques ? :: Oui. Elle fonctionne sur les téléphones et tablettes Android des grandes marques, y compris les pliables, avec Android 7.0 ou version ultérieure.
 Q: Est-il sûr d'activer le service d'accessibilité ? :: Biggy n'utilise le service que pour détecter l'application ouverte pour cette fonction et ne collecte ni ne partage le contenu de l'écran. Vous pouvez le désactiver quand vous voulez.
 ''',

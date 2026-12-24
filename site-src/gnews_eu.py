@@ -30,7 +30,7 @@ S: Ukitu Eguneratu :: Eguneratu ordez Ireki ikusten baduzu, bertsio berria baduz
 S: Aukeratu zure tamaina :: Ireki Biggy, aukeratu tamaina bat zerrendan edo erabili Tamaina pertsonalizatua, eta ukitu Aplikatu.
 S: Probatu tresna berriak :: Ireki Tresnak fitxa eta probatu Irakurri paperak, Irakurri pantaila eta Deitu familiari.
 H: Ohiko galderak
-Q: Doakoa al da Biggy 5.50? :: Bai. Biggy doan deskargatu eta erabil daiteke, eta iragarkiek sostengatzen dute. Bertsio honetan pantaila osoko iragarki bat zeregin bat amaitu ondoren bakarrik ager daiteke, inoiz ez erdian.
+Q: Doakoa al da Biggy 5.50? :: Bai. Biggy doan deskargatu eta erabil daiteke. Ez dago ordainpeko funtziorik.
 Q: Zein da letra-tamainarik handiena Biggy 5.50 bertsioan? :: Tamaina arruntaren % 500, eta txikiena % 50 da. % 200etik gorako tamainak oso handiak dira, beraz probatu lehenik % 150 edo % 200.
 Q: Irakurri pantaila tresnak nire pasahitzak ikusten al ditu? :: Ez. Biggyk botoi biribila ukitzen duzunean bakarrik irakurtzen du, pasahitz-eremuak saltatzen ditu eta ez du pantailan dagoena gordetzen edo bidaltzen.
 Q: Zein telefonok jasotzen dute eguneratzea? :: Android 7.0 edo berriagoa duten Android telefono eta tabletek, Samsung, Xiaomi, OPPO, vivo eta Pixel barne, baita telefono tolesgarriek ere.

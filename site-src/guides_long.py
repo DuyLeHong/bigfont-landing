@@ -100,7 +100,7 @@ L: If one screen of an app looks broken, lower the size for that app only and ke
 L: To go back to a single size, turn the per-app feature off. Your general size stays in place.
 H: Frequently asked questions
 Q: Can Android set a font size per app without an extra app? :: No. The system font size applies to all apps. Only some apps have their own text setting.
-Q: Is the per-app text size free? :: Yes. It is part of Biggy, which is free to download and supported by ads.
+Q: Is the per-app text size free? :: Yes. It is part of Biggy, which is free to download.
 Q: Does it work on Samsung, Xiaomi, OPPO and other brands? :: Yes. It works on Android phones and tablets from the main brands, including foldables, with Android 7.0 or later.
 Q: Is it safe to enable the accessibility service? :: Biggy uses it only to detect the open app for this feature and does not collect or share screen content. You can turn it off whenever you like.
 ''',
@@ -152,7 +152,7 @@ LSLUGS += _B.BLOG_SLUGS; LICONS += _B.BLOG_ICONS
 import guides_news as _N
 NEWS_FIRST = len(LSLUGS)
 for _k, _v in _N.load(_parse, NEWS_FIRST).items():
-    if _k in GL and len(GL[_k]) == NEWS_FIRST and os.path.isdir(_N.shots_dir(0, 'zh-TW' if _k == 'zh-HK' else _k)): GL[_k] = GL[_k] + _v
+    if _k in GL and len(GL[_k]) == NEWS_FIRST and os.path.isdir(_N.shots_dir(0, _k)): GL[_k] = GL[_k] + _v
 LSLUGS += _N.NEWS_SLUGS; LICONS += _N.NEWS_ICONS
 # ---- "alternative to" articles (guides_alt.py): appended after the release article, for languages with a text and the release screenshots ----
 import guides_alt as _ALT
@@ -160,3 +160,9 @@ ALT_FIRST = len(LSLUGS)
 for _k, _v in _ALT.load(_parse, ALT_FIRST).items():
     if _k in GL and len(GL[_k]) == ALT_FIRST: GL[_k] = GL[_k] + _v
 LSLUGS += _ALT.ALT_SLUGS; LICONS += _ALT.ALT_ICONS
+# ---- everyday how-to articles (guides_tips.py): appended after the alternative articles ----
+import guides_tips as _T
+TIPS_FIRST = len(LSLUGS)
+for _k, _v in _T.load(_parse, TIPS_FIRST).items():
+    if _k in GL and len(GL[_k]) == TIPS_FIRST: GL[_k] = GL[_k] + _v
+LSLUGS += _T.TIPS_SLUGS; LICONS += _T.TIPS_ICONS

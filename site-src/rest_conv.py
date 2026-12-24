@@ -73,4 +73,6 @@ for k, v in R.items():
 # zh-HK: Traditional Chinese content from zh-TW with the HK store title
 hk = copy.deepcopy(C['zh-TW']); hk.update(path='zh-hk/', hl='zh-HK', html_lang='zh-HK', og='zh_HK', app='Biggy – 放大字體')
 hk['title'] = hk['title'].replace(C['zh-TW']['app'], hk['app'])
+# own home page pictures (Hong Kong wording, names and medicine) since 22/12/2026, not the Taiwan ones
+hk.update(shots='zh-HK', shot_alts=['所有應用程式字都變大：使用前與使用後', '字體大小隨你選，最高 500%', '用視力檢查找到最適合的字體', '每個應用程式不同字體大小', '用相機放大鏡看清小字', '最適合爸媽和長者'])
 NEW['zh-HK'] = hk; NEWA['zh-HK'] = copy.deepcopy(A['zh-TW'])

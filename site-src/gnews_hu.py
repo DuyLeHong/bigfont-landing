@@ -30,7 +30,7 @@ S: Koppintson a Frissítés gombra :: Ha a Frissítés helyett a Megnyitás gomb
 S: Válassza ki a méretét :: Nyissa meg a Biggyt, válasszon egy méretet a listából, vagy használja az Egyéni méret lehetőséget, majd koppintson az Alkalmaz gombra.
 S: Próbálja ki az új eszközöket :: Nyissa meg az Eszközök lapot, és próbálja ki a Papírok felolvasása, a Képernyő felolvasása és a Család hívása eszközt.
 H: Gyakori kérdések
-Q: Ingyenes a Biggy 5.50? :: Igen. A Biggy ingyenesen letölthető és használható, és hirdetésekből tartja fenn magát. Ebben a verzióban teljes képernyős hirdetés csak egy feladat befejezése után jelenhet meg, közben soha.
+Q: Ingyenes a Biggy 5.50? :: Igen. A Biggy ingyen letölthető és használható. Nincsenek fizetős funkciók.
 Q: Mekkora a legnagyobb betűméret a Biggy 5.50-ben? :: A normál méret 500%-a, a legkisebb pedig 50%. A 200% feletti méretek nagyon nagyok, ezért először próbálja ki a 150%-ot vagy a 200%-ot.
 Q: Látja a Képernyő felolvasása a jelszavaimat? :: Nem. A Biggy csak akkor olvas, amikor a kerek gombra koppint, kihagyja a jelszómezőket, és nem menti vagy küldi el a képernyő tartalmát.
 Q: Mely telefonok kapják meg a frissítést? :: Az Android 7.0 vagy újabb rendszert futtató androidos telefonok és táblagépek, köztük a Samsung, a Xiaomi, az OPPO, a vivo és a Pixel készülékei, valamint az összehajtható telefonok.

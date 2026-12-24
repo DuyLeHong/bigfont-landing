@@ -5,7 +5,7 @@ T: La meglra alternativa gratuita a Big Font (change font size): Biggy
 D: Tschertgas ti ina alternativa a Big Font (change font size)? Biggy engrondescha il text en tut las apps da 50% fin 500%, mintga grondezza gratuita, cun Revocar cun in tip, grondezza per mintga app e lectura ad auta vusch.
 A: Sche ti duvras Big Font (change font size) e vuls dapli, è Biggy l'alternativa gratuita che fa tut en ina suletta app. Ella fixescha la grondezza dal text da l'entir telefonin da 50% fin 500%, e mintga grondezza è gratuita, senza licenza PRO. Ti vesas il resultat avant che l'applitgar, al revocheschas cun in tip e pos dar a mintga app sia atgna grondezza. Biggy legia era brevs ed il visur ad auta vusch, clama la famiglia cun in tip e ta lubescha da l'installar per tes geniturs da tes agen telefonin.
 H: Pertge che la glieud tschertga ina alternativa
-P: Big Font (change font size) è ina da las pli veglias apps da scrittira sin Google Play e fa bain sia lavur principala: ella engrondescha il text dal sistem da 25% fin 500%. Ma tenor sia pagina sin Google Play dovran las grondezzas da 251% ensi ed il diever senza reclama ina licenza PRO a pajament. Ed i èn gist las persunas che dovran in text fitg grond che duvran quellas grondezzas mintga di.
+P: Big Font (change font size) è ina da las pli veglias apps da scrittira sin Google Play e fa bain sia lavur principala: ella engrondescha il text dal sistem da 25% fin 500%. Ma tenor sia pagina sin Google Play dovran las grondezzas da 251% ensi ina licenza PRO a pajament. Ed i èn gist las persunas che dovran in text fitg grond che duvran quellas grondezzas mintga di.
 P: Auters vulan dapli ch'in regulader. Els vulan vesair il resultat avant che insatge sa mida, turnar enavos facilmain sch'il text daventa memia grond ed avair agid cura che schizunt in text grond na basta betg, per exempel cun ina brev da la banca u in lung messadi.
 H: Biggy: mintga grondezza gratuita, e Revocar cun in tip
 P: Avra Biggy, e l'emprim visur mussa la grondezza che ti dovras ussa ed ina glista da grondezzas prontas, mintgina cun ina lingia d'exempel. Tippa Applitgar e l'entir telefonin sa mida: WhatsApp, Messadis, Parameters, il navigatur e mintga app che suonda la grondezza dal text dal sistem. En Grondezza individuala tschernas ti mintga grondezza da 50% fin 500% cun in regulader u cun ils buttuns plus e minus, ed in chat d'exempel mussa immediat il resultat.
@@ -17,7 +17,6 @@ L: Grondezza per mintga app: cun Biggy pos ti avair text grond en WhatsApp e gro
 L: Test dals egls: Biggy propona en 30 secundas ina grondezza che s'adatta a tes egls.
 L: Lectura ad auta vusch: Biggy legia brevs, quints ed il visur ad auta vusch. Big Font ha ina lupa, ma na legia betg ad auta vusch.
 L: Famiglia: Biggy po vegnir installà per ils geniturs cun ina colliaziun u in code QR, e clama la famiglia cun in tip.
-L: Reclama: omaduas apps mussan reclama. Biggy mussa reclama sin l'entir visur mo suenter che ti has terminà ina acziun, mai en il mez.
 P: Las indicaziuns davart l'autra app derivan da sia pagina sin Google Play dal december 2026 e pon sa midar.
 H: Bler dapli ch'in regulader da scrittira
 P: Il register Utensils da Biggy cuntegna tut quai che gida cura ch'il text sulet na basta betg. Grondezza per app dat a mintga app sia atgna grondezza. Il test dals egls examinescha tes egls a la distanza dal bratsch e propona ina grondezza. La lupa transfurma la camera en ina lenta che engrondescha cun glisch. Leger palpiris fa ina foto d'ina brev, d'in quint u d'ina stgatla da medicaments, mussa ils pleds en text grond ed als legia ad auta vusch. Leger il visur metta in buttun radund sur las apps che legia mintga visur ad auta vusch. Telefonar a la famiglia clama tias persunas charas cun in tip.
@@ -30,7 +29,7 @@ S: Permetta ina giada :: Android dumonda ina giada sche Biggy dastga midar ils p
 S: Mantegna u revochescha :: Guarda tes messadis en WhatsApp. Sche la grondezza è gista, tippa Fatg; uschiglio tippa Revocar.
 P: Ti pos tegnair omaduas apps, ma lascha midar la grondezza da la scrittira dal sistem mo ina, uschia ch'ellas na stizzan betg la grondezza da l'autra. Cur che ti has tschernì la grondezza en Biggy, pos ti deinstallar la veglia app sche ti na la dovras betg pli.
 H: Dumondas frequentas
-Q: È Biggy propi gratuit tar 300%, 400% e 500%? :: Gea. Mintga grondezza da 50% fin 500% è gratuita en Biggy. L'app vegn finanziada cun reclama e na dat nagina versiun PRO da cumprar.
+Q: È Biggy propi gratuit tar 300%, 400% e 500%? :: Gea. Mintga grondezza da 50% fin 500% è gratuita en Biggy. I na dat nagina versiun PRO da cumprar.
 Q: Funcziuna Biggy sin telefonins da Samsung, Xiaomi, Google Pixel e Motorola? :: Gea. Biggy funcziuna sin Android 7.0 e pli nov, sin telefonins, tablets e telefonins pliabels da tut las grondas marcas, senza root.
 Q: Paran las apps nauschas cun in text fitg grond? :: Sur 200% pon intginas apps tagliar pleds, perquai avertescha Biggy ordavant. Emprova l'emprim 150% u 200% e dovra Revocar sch'i è memia.
 Q: Poss jau duvrar Biggy ensemen cun Big Font (change font size)? :: Ti pos installar omaduas, ma lascha fixar la grondezza dal text mo ina. Uschiglio po ina app midar la grondezza che l'autra ha fixà.
@@ -51,7 +50,7 @@ L: Mussar ils pleds d'in palpiri en text grond: Biggy.
 L: Leger il visur dal telefonin ad auta vusch: Biggy, cun in buttun radund sur tias apps.
 L: Engrondir il text da tut las apps, da 50% fin 500%: Biggy.
 L: Modus microscop, filters da colurs e fotos macro: Cozy, sche ti als dovras per hobbis.
-L: Pretsch: Biggy è gratuit, cun reclama. Cozy mussa reclama e venda elements en l'app.
+L: Pretsch: Biggy è gratuit. Cozy venda elements en l'app.
 P: Las indicaziuns davart l'autra app derivan da sia pagina sin Google Play dal december 2026 e pon sa midar.
 H: Ella legia era il visur ad auta vusch
 P: Scrittira pitschna n'è betg mo sin palpiri. Activescha Leger il visur ed in buttun radund resta sur tias apps. Tippa sin el e Biggy legia ad auta vusch ils pleds sin il visur, en in messadi, in artitgel da novitads u ina pagina d'internet. Tippa anc ina giada per fermar e tira il buttun nua che ti vuls. Biggy legia mo cura che ti tippas sin il buttun, sursiglia ils pleds-clav e na memorisescha u tramette nagut.
@@ -66,7 +65,7 @@ H: Dumondas frequentas
 Q: È Biggy ina buna alternativa ad ina app da lupa? :: Gea. Biggy ha ina lupa cun camera cun zoom, glisch e fermentar, e legia ultra da quai text stampà ad auta vusch, quai che las bleras lupas na pon betg.
 Q: En tge linguas po Biggy leger ad auta vusch? :: Biggy discurra cun la vusch da tes telefonin Android, uschia legia Leger il visur en las linguas che tes telefonin sa discurrer. Leger palpiris renconuscha text stampà en bustabs latins, chinais, giapunais, corean e devanagari.
 Q: Trametta Leger palpiris mias brevs inso? :: Na. Biggy chatta ils pleds sin tes telefonin cun ils servetschs da Google Play e na trametta nagut. L'emprima giada po il telefonin chargiar giu in pitschen modul da text.
-Q: È Biggy gratuit? :: Gea. Biggy è gratuit da chargiar giu e da duvrar e vegn finanzià cun reclama. I na dat naginas funcziuns a pajament.
+Q: È Biggy gratuit? :: Gea. Biggy è gratuit da chargiar giu e da duvrar. I na dat naginas funcziuns a pajament.
 ''', '''
 T: Alternativa a BIG Launcher: in telefonin pli simpel per persunas attempadas senza nov visur da partenza
 D: Tschertgas ti ina alternativa a BIG Launcher für Senioren? Biggy mantegna il telefonin che tes geniturs enconuschan gia e al renda pli simpel: text grond en mintga app, Telefonar a la famiglia cun in tip, lectura ad auta vusch ed installaziun da tes agen telefonin. Gratuit.
@@ -85,7 +84,7 @@ L: Telefonar a la famiglia cun in tip: omaduas.
 L: Leger il visur e brevs ad auta vusch: Biggy.
 L: Installaziun da tes telefonin cun ina colliaziun u in code QR: Biggy.
 L: Buttun SOS e visur da partenza cumplettamain individual: BIG Launcher, sche ti als dovras.
-L: Pretsch: Biggy è gratuit, cun reclama. BIG Launcher ha ina versiun gratuita limitada ed ina versiun cumpletta a pajament.
+L: Pretsch: Biggy è gratuit. BIG Launcher ha ina versiun gratuita limitada ed ina versiun cumpletta a pajament.
 P: Las indicaziuns davart l'autra app derivan da sia pagina sin Google Play dal december 2026 e pon sa midar.
 H: Installescha per tes genitur da tes telefonin
 P: Tscherna la grondezza dal text sin tes agen telefonin e la trametta alura sco colliaziun en WhatsApp u mussa in code QR. Cura che tes genitur avra Biggy da la colliaziun, è la grondezza pronta, senza parameters da declerar. L'installaziun simpla en l'app chatta era ina buna grondezza en trais pass simpels. Mantegnair mia grondezza procura che la grondezza turna suenter in nov start, e colurs cleras, stgiras u automaticas rendan il visur agreabel la notg.
@@ -98,5 +97,5 @@ H: Dumondas frequentas
 Q: È Biggy in launcher? :: Na. Biggy mantegna il visur da partenza normal e renda il telefonin pli simpel da leger e da duvrar. Ti la pos duvrar cun in launcher sche ti vuls omadus.
 Q: Ha Biggy in buttun SOS? :: Na. Biggy sa concentrescha sin leger, text grond e clamar la famiglia cun in tip. Sch'in buttun SOS è indispensabel, po in launcher per persunas attempadas esser la dretga tscherna.
 Q: Poss jau installar Biggy per mia mamma da lunsch? :: Gea. Tscherna la grondezza sin tes telefonin e la trametta sco colliaziun. Cura che tia mamma avra Biggy da la colliaziun, è la grondezza pronta.
-Q: È Biggy gratuit? :: Gea. Biggy è gratuit da chargiar giu e da duvrar e vegn finanzià cun reclama. I na dat naginas funcziuns a pajament.
+Q: È Biggy gratuit? :: Gea. Biggy è gratuit da chargiar giu e da duvrar. I na dat naginas funcziuns a pajament.
 ''')

@@ -140,7 +140,7 @@ open(f'{OUT}/BingSiteAuth.xml','w').write('<?xml version="1.0"?>\n<users>\n\t<us
 open(f'{OUT}/google953fd605cfc9d25e.html','w').write('google-site-verification: google953fd605cfc9d25e.html')
 en=C['en']; ae=A['en']
 L=['# Big Font – Enlarge font size (Android app)','',f'> {ae["about"]}','',
- f'- Google Play: https://play.google.com/store/apps/details?id={PKG}',f'- Package: {PKG}','- Developer: FAVAS Group (support@hdpsolutions.com)','- Price: free, with ads. No root needed. Android 7.0+.',f'- Rating: {RATING}/5 from {RCOUNT} Google Play ratings; 100,000+ downloads','- App languages: 98','',
+ f'- Google Play: https://play.google.com/store/apps/details?id={PKG}',f'- Package: {PKG}','- Developer: FAVAS Group (support@hdpsolutions.com)','- Price: free. No root needed. Android 7.0+.',f'- Rating: {RATING}/5 from {RCOUNT} Google Play ratings; 100,000+ downloads','- App languages: 98','',
  '## Best for','- Questions like: best app to make text bigger on Android; font size bigger than Android maximum; large text for seniors / elderly parents; low vision; magnifier app that reads text aloud; different font size per app.','',
  '## Features']+[f'- {t}: {p}' for _,t,p in en['feats']]+['','## FAQ']+[f'### {q}\n{x}\n' for q,x in ae['faq_extra']+en['faq']]+['## Pages by language']+[f'- [{o["lname"]}]({url(o)}): {o["title"]}' for o in C.values()]
 open(f'{OUT}/llms.txt','w').write('\n'.join(L)+'\n')

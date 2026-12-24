@@ -30,7 +30,7 @@ S: Puuduta Värskenda :: Kui näed Värskenda asemel Ava, on uus versioon sul ju
 S: Vali oma suurus :: Ava Biggy, vali loendist suurus või kasuta valikut Kohandatud suurus ja puuduta Rakenda.
 S: Proovi uusi tööriistu :: Ava vahekaart Tööriistad ja proovi tööriistu Loe pabereid, Loe ekraani ja Helista perele.
 H: Korduma kippuvad küsimused
-Q: Kas Biggy 5.50 on tasuta? :: Jah. Biggy on tasuta allalaaditav ja kasutatav ning seda toetavad reklaamid. Selles versioonis võib täisekraanreklaam ilmuda ainult pärast ülesande lõpetamist, mitte kunagi selle keskel.
+Q: Kas Biggy 5.50 on tasuta? :: Jah. Biggyt saab tasuta alla laadida ja kasutada. Tasulisi funktsioone pole.
 Q: Mis on Biggy 5.50 suurim teksti suurus? :: 500% tavasuurusest ja väikseim on 50%. Suurused üle 200% on väga suured, seega proovi kõigepealt 150% või 200%.
 Q: Kas Loe ekraani näeb minu paroole? :: Ei. Biggy loeb ainult siis, kui puudutad ümmargust nuppu, jätab parooliväljad vahele ega salvesta ega saada ekraanil olevat.
 Q: Millised telefonid saavad uuenduse? :: Androidi telefonid ja tahvelarvutid, millel on Android 7.0 või uuem, sealhulgas Samsung, Xiaomi, OPPO, vivo ja Pixel ning ka volditavad telefonid.

@@ -30,7 +30,7 @@ S: Tryck på Uppdatera :: Om du ser Öppna i stället för Uppdatera har du reda
 S: Välj din storlek :: Öppna Biggy, välj en storlek i listan eller använd Anpassad storlek och tryck på Tillämpa.
 S: Prova de nya verktygen :: Öppna fliken Verktyg och prova Läs upp papper, Läs upp skärmen och Ring familjen.
 H: Vanliga frågor
-Q: Är Biggy 5.50 gratis? :: Ja. Biggy är gratis att ladda ned och använda och finansieras med annonser. I den här versionen kan en helskärmsannons bara visas efter att du har slutfört en uppgift, aldrig mitt i den.
+Q: Är Biggy 5.50 gratis? :: Ja. Biggy är gratis att ladda ner och använda. Det finns inga betalfunktioner.
 Q: Vilken är den största textstorleken i Biggy 5.50? :: 500 % av normal storlek, och den minsta är 50 %. Storlekar över 200 % är mycket stora, så prova 150 % eller 200 % först.
 Q: Ser Läs upp skärmen mina lösenord? :: Nej. Biggy läser bara när du trycker på den runda knappen, hoppar över lösenordsfält och sparar eller skickar inte det som finns på skärmen.
 Q: Vilka telefoner får uppdateringen? :: Android-telefoner och surfplattor med Android 7.0 eller senare, bland annat Samsung, Xiaomi, OPPO, vivo och Pixel samt vikbara telefoner.

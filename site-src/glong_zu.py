@@ -64,7 +64,7 @@ L: Uma isikrini sohlelo oluthile sibonakala siphazamisekile, nciphisa usayizi wa
 L: Ukuze ubuyele kusayizi owodwa, vala isici sangohlelo lokusebenza. Usayizi wakho ojwayelekile uhlala unjalo.
 H: Imibuzo evame ukubuzwa
 Q: Ingabe i-Android ingasetha usayizi wefonti ngohlelo lokusebenza ngaphandle kohlelo olwengeziwe? :: Cha. Usayizi wefonti yesistimu usebenza kuzo zonke izinhlelo. Yizinhlelo ezithile kuphela ezinesilungiselelo sazo sombhalo.
-Q: Ingabe isici esithi Usayizi ngohlelo lokusebenza simahhala? :: Yebo. Siyingxenye ye-Biggy, elandwa mahhala futhi ebonisa izikhangiso.
+Q: Ingabe isici esithi Usayizi ngohlelo lokusebenza simahhala? :: Yebo. Siyingxenye ye-Biggy, elandwa mahhala.
 Q: Ingabe isebenza ku-Samsung, Xiaomi, OPPO nakwezinye izinhlobo? :: Yebo. Isebenza emafonini nakumathebhulethi e-Android ezinhlobo ezinkulu ane-Android 7.0 noma entsha, kuhlanganise namadivayisi agoqekayo.
 Q: Ingabe kuphephile ukuvula isevisi yokufinyeleleka? :: I-Biggy isebenzisa le sevisi kuphela ukuze ibone uhlelo oluvuliwe ngenxa yalesi sici, futhi ayiqoqi noma yabelane ngokuqukethwe kwesikrini. Ungayivala noma nini lapho uthanda.
 ''',

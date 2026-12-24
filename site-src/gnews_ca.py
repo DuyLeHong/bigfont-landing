@@ -30,7 +30,7 @@ S: Toca Actualitza :: Si veus Obre en lloc d'Actualitza, ja tens la nova versió
 S: Tria la teva mida :: Obre Biggy, tria una mida de la llista o fes servir Mida personalitzada, i toca Aplica.
 S: Prova les eines noves :: Obre la pestanya Eines i prova Llegir papers, Llegir la pantalla i Trucar a la família.
 H: Preguntes freqüents
-Q: Biggy 5.50 és gratuït? :: Sí. Biggy es baixa i es fa servir gratis, i es finança amb anuncis. En aquesta versió un anunci a pantalla completa només pot aparèixer després d'acabar una tasca, mai al mig.
+Q: Biggy 5.50 és gratuït? :: Sí. Biggy és gratis per descarregar i fer servir. No té funcions de pagament.
 Q: Quina és la mida de lletra més gran a Biggy 5.50? :: El 500 % de la mida normal, i la més petita és el 50 %. Les mides per sobre del 200 % són molt grans, així que prova primer el 150 % o el 200 %.
 Q: Llegir la pantalla veu les meves contrasenyes? :: No. Biggy només llegeix quan toques el botó rodó, se salta els camps de contrasenya i no desa ni envia el que hi ha a la pantalla.
 Q: Quins telèfons reben l'actualització? :: Telèfons i tauletes Android amb Android 7.0 o posterior, inclosos Samsung, Xiaomi, OPPO, vivo i Pixel, i també els plegables.

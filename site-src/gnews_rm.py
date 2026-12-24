@@ -30,7 +30,7 @@ S: Tippa Actualisar :: Sche ti vesas Avrir empè dad Actualisar, has ti gia la n
 S: Tscherna tia grondezza :: Avra Biggy, tscherna ina grondezza en la glista u dovra Grondezza individuala e tippa Applitgar.
 S: Emprova ils novs utensils :: Avra il register Utensils ed emprova Leger palpiris, Leger il visur e Telefonar a la famiglia.
 H: Dumondas frequentas
-Q: È Biggy 5.50 gratuit? :: Gea. Biggy è gratuit da telechargiar e da duvrar e vegn finanzià cun reclama. En questa versiun po ina reclama sin l'entir visur cumparair mo suenter che ti has terminà ina lezia, mai amez.
+Q: È Biggy 5.50 gratuit? :: Gea. Biggy è gratuit da chargiar giu e da duvrar. I na dat naginas funcziuns a pajament.
 Q: Tge è la pli gronda grondezza dal text en Biggy 5.50? :: 500% da la grondezza normala, e la pli pitschna è 50%. Grondezzas sur 200% èn fitg grondas, emprova pia l'emprim 150% u 200%.
 Q: Vesa Leger il visur mes pleds-clav? :: Na. Biggy legia mo cura che ti tippas sin il buttun radund, sursiglia ils champs da pleds-clav e na memorisescha u tramette betg quai ch'è sin il visur.
 Q: Tge telefonins survegnan l'actualisaziun? :: Telefonins e tablets Android cun Android 7.0 u pli nov, inclus Samsung, Xiaomi, OPPO, vivo e Pixel sco era telefonins plegabels.

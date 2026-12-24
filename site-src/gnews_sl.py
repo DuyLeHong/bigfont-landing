@@ -30,7 +30,7 @@ S: Dotaknite se Posodobi :: Če namesto Posodobi vidite Odpri, novo različico �
 S: Izberite svojo velikost :: Odprite Biggy, izberite velikost na seznamu ali uporabite Velikost po meri in se dotaknite Uporabi.
 S: Preizkusite nova orodja :: Odprite zavihek Orodja in preizkusite Beri papirje, Beri zaslon in Pokliči družino.
 H: Pogosta vprašanja
-Q: Ali je Biggy 5.50 brezplačen? :: Da. Biggy lahko brezplačno prenesete in uporabljate, podpirajo pa ga oglasi. V tej različici se celozaslonski oglas lahko prikaže samo po končanem opravilu, nikoli sredi njega.
+Q: Ali je Biggy 5.50 brezplačen? :: Da. Biggy je brezplačen za prenos in uporabo. Plačljivih funkcij ni.
 Q: Katera je največja velikost besedila v Biggy 5.50? :: 500 % običajne velikosti, najmanjša pa je 50 %. Velikosti nad 200 % so zelo velike, zato najprej preizkusite 150 % ali 200 %.
 Q: Ali Beri zaslon vidi moja gesla? :: Ne. Biggy bere samo, ko se dotaknete okroglega gumba, preskoči polja za gesla in ne shrani ali pošlje tega, kar je na zaslonu.
 Q: Kateri telefoni dobijo posodobitev? :: Telefoni in tablice Android z Androidom 7.0 ali novejšim, med njimi Samsung, Xiaomi, OPPO, vivo in Pixel ter prepogljivi telefoni.

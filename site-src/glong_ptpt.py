@@ -64,7 +64,7 @@ L: Se um ecrã de uma aplicação parecer desformatado, reduza o tamanho só par
 L: Para voltar a um único tamanho, desative a funcionalidade por aplicação. O seu tamanho geral é mantido.
 H: Perguntas frequentes
 Q: O Android consegue definir o tamanho de letra por aplicação sem uma aplicação adicional? :: Não. O tamanho do tipo de letra do sistema aplica-se a todas as aplicações. Só algumas têm a sua própria definição de texto.
-Q: A funcionalidade de tamanho por aplicação é gratuita? :: Sim. Faz parte do Biggy, que é de transferência gratuita e apresenta anúncios.
+Q: A funcionalidade de tamanho por aplicação é gratuita? :: Sim. Faz parte do Biggy, que é de transferência gratuita.
 Q: Funciona em Samsung, Xiaomi, OPPO e outras marcas? :: Sim. Funciona em telemóveis e tablets Android das principais marcas, incluindo dobráveis, com Android 7.0 ou posterior.
 Q: É seguro ativar o serviço de acessibilidade? :: O Biggy usa o serviço apenas para detetar a aplicação aberta para esta funcionalidade e não recolhe nem partilha o conteúdo do ecrã. Pode desativá-lo quando quiser.
 ''',

@@ -64,7 +64,7 @@ L: Ako neki zaslon u aplikaciji izgleda razbijeno, smanjite veličinu samo za tu
 L: Za povratak na jednu veličinu isključite značajku po aplikaciji. Vaša opća veličina ostaje sačuvana.
 H: Česta pitanja
 Q: Može li Android postaviti veličinu fonta po aplikaciji bez dodatne aplikacije? :: Ne. Veličina fonta sustava vrijedi za sve aplikacije. Samo neke aplikacije imaju vlastitu postavku teksta.
-Q: Je li značajka veličine po aplikaciji besplatna? :: Da. Dio je Biggy, koji se besplatno preuzima i prikazuje oglase.
+Q: Je li značajka veličine po aplikaciji besplatna? :: Da. Dio je Biggy, koji se besplatno preuzima.
 Q: Radi li na Samsungu, Xiaomiju, OPPO-u i drugim markama? :: Da. Radi na Android telefonima i tabletima vodećih marki, uključujući preklopne, s Androidom 7.0 ili novijim.
 Q: Je li sigurno omogućiti uslugu pristupačnosti? :: Biggy koristi uslugu samo za prepoznavanje otvorene aplikacije za ovu značajku i ne prikuplja niti dijeli sadržaj zaslona. Možete je isključiti kad god želite.
 ''',

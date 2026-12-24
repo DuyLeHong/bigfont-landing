@@ -76,7 +76,7 @@ S: Tap Update :: If you see Open instead of Update, you already have the new ver
 S: Choose your size :: Open Biggy, pick a size on the list or use Custom size, and tap Apply.
 S: Try the new tools :: Open the Tools tab and try Read papers, Read screen and Call family.
 H: Frequently asked questions
-Q: Is Biggy 5.50 free? :: Yes. Biggy is free to download and use, and it is supported by ads. In this version a full-screen ad can appear only after you finish a task, never in the middle of it.
+Q: Is Biggy 5.50 free? :: Yes. Biggy is free to download and use. There are no paid features.
 Q: What is the largest text size in Biggy 5.50? :: 500% of the normal size, and the smallest is 50%. Sizes above 200% are very large, so try 150% or 200% first.
 Q: Does Read screen see my passwords? :: No. Biggy reads only when you tap the round button, skips password fields, and does not save or send what is on the screen.
 Q: Which phones get the update? :: Android phones and tablets with Android 7.0 or later, including Samsung, Xiaomi, OPPO, vivo and Pixel phones and foldables.

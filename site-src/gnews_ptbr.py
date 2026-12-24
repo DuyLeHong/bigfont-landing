@@ -30,7 +30,7 @@ S: Toque em Atualizar :: Se aparecer Abrir em vez de Atualizar, você já tem a 
 S: Escolha seu tamanho :: Abra o Biggy, escolha um tamanho na lista ou use Tamanho personalizado e toque em Aplicar.
 S: Experimente as ferramentas novas :: Abra a aba Ferramentas e experimente Ler papéis, Ler a tela e Ligar para a família.
 H: Perguntas frequentes
-Q: O Biggy 5.50 é gratuito? :: Sim. O Biggy é gratuito para baixar e usar, e é mantido por anúncios. Nesta versão, um anúncio em tela cheia só pode aparecer depois que você termina uma tarefa, nunca no meio dela.
+Q: O Biggy 5.50 é gratuito? :: Sim. O Biggy é grátis para baixar e usar. Não há recursos pagos.
 Q: Qual é o maior tamanho de letra no Biggy 5.50? :: 500% do tamanho normal, e o menor é 50%. Tamanhos acima de 200% são muito grandes, então experimente 150% ou 200% primeiro.
 Q: O Ler a tela vê minhas senhas? :: Não. O Biggy só lê quando você toca no botão redondo, pula os campos de senha e não salva nem envia o que está na tela.
 Q: Quais aparelhos recebem a atualização? :: Celulares e tablets Android com Android 7.0 ou superior, incluindo Samsung, Xiaomi, OPPO, vivo e Pixel, além dos dobráveis.

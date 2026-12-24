@@ -64,7 +64,7 @@ L: Jika satu skrin dalam aplikasi kelihatan rosak, turunkan saiz untuk aplikasi 
 L: Untuk kembali kepada satu saiz, matikan ciri ikut aplikasi. Saiz umum anda dikekalkan.
 H: Soalan lazim
 Q: Bolehkah Android menetapkan saiz fon ikut aplikasi tanpa aplikasi tambahan? :: Tidak. Saiz fon sistem digunakan untuk semua aplikasi. Hanya sesetengah aplikasi mempunyai tetapan teks sendiri.
-Q: Adakah ciri saiz ikut aplikasi percuma? :: Ya. Ia sebahagian daripada Biggy, yang percuma dimuat turun dan memaparkan iklan.
+Q: Adakah ciri saiz ikut aplikasi percuma? :: Ya. Ia sebahagian daripada Biggy, yang percuma dimuat turun.
 Q: Adakah ia berfungsi pada Samsung, Xiaomi, OPPO dan jenama lain? :: Ya. Ia berfungsi pada telefon dan tablet Android daripada jenama utama, termasuk telefon boleh lipat, dengan Android 7.0 atau lebih baharu.
 Q: Adakah selamat untuk mendayakan perkhidmatan kebolehaksesan? :: Biggy menggunakan perkhidmatan itu hanya untuk mengesan aplikasi yang dibuka bagi ciri ini dan tidak mengumpul atau berkongsi kandungan skrin. Anda boleh mematikannya pada bila-bila masa.
 ''',

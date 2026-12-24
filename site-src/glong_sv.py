@@ -64,7 +64,7 @@ L: Om en skärm i en app ser trasig ut, sänk storleken bara för den appen och 
 L: Vill du gå tillbaka till en enda storlek stänger du av funktionen per app. Din allmänna storlek finns kvar.
 H: Vanliga frågor
 Q: Kan Android ställa in teckenstorlek per app utan en extra app? :: Nej. Systemets teckenstorlek gäller alla appar. Bara vissa appar har en egen textinställning.
-Q: Är funktionen för storlek per app gratis? :: Ja. Den ingår i Biggy, som är gratis att ladda ner och visar annonser.
+Q: Är funktionen för storlek per app gratis? :: Ja. Den ingår i Biggy, som är gratis att ladda ner.
 Q: Fungerar den på Samsung, Xiaomi, OPPO och andra märken? :: Ja. Den fungerar på Android-telefoner och surfplattor från de stora märkena, även vikbara, med Android 7.0 eller senare.
 Q: Är det säkert att aktivera tillgänglighetstjänsten? :: Biggy använder tjänsten bara för att känna av vilken app som är öppen för den här funktionen och samlar inte in eller delar skärmens innehåll. Du kan stänga av den när du vill.
 ''',

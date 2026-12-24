@@ -27,8 +27,10 @@ from guides import G, SLUGS, ICONS
 from guides_long import GL, LSLUGS, LICONS
 import guides_blog as BL
 import guides_news as NW
-from guides_long import NEWS_FIRST as NF, ALT_FIRST as AF
+from guides_long import NEWS_FIRST as NF, ALT_FIRST as AF, TIPS_FIRST as TF
+import guides_tips as TP
 import guides_alt as AL
+from guides_more import MORE, PICK, FIGS as SFIGS, LFIGS
 from fs_i18n import FS
 from fsweb import scale_css, fs_widget, FS_HEAD
 import l10n_extra as LX
@@ -57,6 +59,22 @@ def unrate(k, s):
     out = (s[:i+1] + joiner + SOC[k][2]) if i >= 0 else SOC[k][2]
     assert not RX.search(out), (k, out)
     return out
+# Biggy 5.50 sets 50%-500% (older versions went to 1000%): keep the guides true for the version people install
+_K = re.compile(r'(?<!\d)1000(?!\d)|(?<!\d)১০০০(?!\d)')
+def cap500(v):
+    if isinstance(v, str): return _K.sub(lambda m: '500' if m.group()[0] == '1' else '৫০০', v)
+    if isinstance(v, dict): return {a: cap500(b) for a, b in v.items()}
+    if isinstance(v, (list, tuple)): return type(v)(cap500(b) for b in v)
+    return v
+for k in list(G): G[k] = cap500(G[k])
+for k in list(GL): GL[k] = cap500(GL[k])
+for k, s_ in PICK.items():   # step 'choose a size' in three articles; the old text told people to type a percentage
+    a_ = G[k]['arts'][0]; a_['steps'] = [(t, s_ if i == 2 else p) for i, (t, p) in enumerate(a_['steps'])]
+    for n_, j in ((0, 2), (6, 0)):
+        if len(GL.get(k, [])) > n_:
+            a_ = GL[k][n_]; a_['steps'] = [(t, s_ if i == j else p) for i, (t, p) in enumerate(a_['steps'])]; m_ = iter(a_['steps'])
+            a_['els'] = [(kd, next(m_)) if kd == 'S' else (kd, v) for kd, v in a_['els']]
+ICONS = cap500(ICONS); LICONS = cap500(LICONS)
 for k in C:
     A[k]['about'] = unrate(k, A[k]['about'])
     A[k]['faq_extra'] = [(q, unrate(k, x)) for q, x in A[k]['faq_extra']]
@@ -69,6 +87,7 @@ for k in C:
     if C[k]['lang_label'] == '🌐': C[k]['lang_label'] = LX.LANGW[k]
     C[k] = LX.norm_tree(k, C[k]); A[k] = LX.norm_tree(k, A[k]); G[k] = LX.norm_tree(k, G[k])
     if k in GL: GL[k] = LX.norm_tree(k, GL[k])
+    if k in MORE: MORE[k] = LX.norm_tree(k, MORE[k])
     SOC[k] = LX.norm_tree(k, SOC[k])
     C[k]['sep'] = '‹' if C[k]['dir'] == 'rtl' else '›'
 BASE = sys.argv[1].rstrip('/') + '/'
@@ -149,10 +168,12 @@ def blog_photo(i, title, slugs=None, photos=None):
 NEWS_CSS = ('.shots3{display:flex;gap:12px;justify-content:center;margin:0 auto 26px;max-width:720px}.shots3 img{width:100%;height:auto;border-radius:16px;border:1px solid var(--line)}'
             '.shots3 a{flex:1 1 0;min-width:0}.nfigs{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin:8px 0 24px}'
             '.nfigs .gfig{margin:0;max-width:300px;flex:1 1 220px}.nfigs .gfig img{border:1px solid var(--line);border-radius:16px;aspect-ratio:auto;height:auto}')
+# guides that mix real screenshots with drawn phone screens (guides_more.py FIGS / LFIGS)
+PIC_CSS = NEWS_CSS + '.nfigs .gfig.ph img{border:0;border-radius:0}.nfigs .gfig.ph.wide{max-width:540px;flex-basis:100%}'
 _ns = {}
 def news_shots(i, k):
     """Real screenshots of the release (news_shots/<ver>/<lang>/) -> /img/news/<ver>/<lang>/<n>.webp + a 1200x630 share image."""
-    lang = 'zh-TW' if k == 'zh-HK' else k
+    lang = k
     if (i, lang) not in _ns:
         src = NW.shots_dir(i, lang); dst = f'{OUT}/img/news/{NW.NEWS_VER[i]}/{lang}'; os.makedirs(dst, exist_ok=True)
         sizes = {}
@@ -177,7 +198,7 @@ def lpath(c,n): return f'{c["path"]}guides/{LSLUGS[n]}/'
 def lurl(c,n): return BASE + lpath(c,n)
 def allg(k,c):
     r=[(lpath(c,n),LICONS[n],a['title'],a['desc']) for n,a in enumerate(GL.get(k,[]))]
-    r=r[AF:]+r[NF:AF]+r[3:NF]+r[:3]   # newest first in the carousel: alternative articles, release article, blog articles, long guides
+    r=r[TF:]+r[AF:TF]+r[NF:AF]+r[3:NF]+r[:3]   # newest first in the carousel: everyday how-to articles, alternative articles, release article, blog articles, long guides
     return r+[(gpath(c,n),ICONS[n],a['title'],a['desc']) for n,a in enumerate(G[k]['arts'])]
 def cards(k,c,skip=None,limit=None):
     L=[x for x in allg(k,c) if x[0]!=skip][:limit]
@@ -186,7 +207,7 @@ def play(c): return f'https://play.google.com/store/apps/details?id={PKG}&hl={c[
 alts = ''.join(f'<link rel="alternate" hreflang="{HT(k,c)}" href="{url(c)}">\n' for k,c in C.items())
 alts += f'<link rel="alternate" hreflang="x-default" href="{url(C["en"])}">\n'
 # guide -> screenshot index. phone sets: 1 before/after, 2 sizes, 3 eye test, 4 per app, 5 magnifier, 6 family. fold sets: all before/after views
-GPHONE = {'s': [1, 5, 4], 'l': [0, 3, 2, 1, 0, 5, 4, 2]}
+GPHONE = {'s': [0, 5, 4], 'l': [0, 9, 2, 0, 0, 5, 4, 2]}
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'phone_shots')); import shots_guides as PS
 PSDIR = os.environ.get('PHONE_SHOTS', '/mnt/project-files/seo-site/phone-shots')
 GFOLD = {'s': [1, 2, 0], 'l': [3, 0, 4]}
@@ -208,12 +229,24 @@ for k, c in C.items():
     def gfig(kind, n, title):
         # one picture per guide: a drawn phone screen (phone_shots/shots_guides.py) that shows the feature the guide is about
         pick = GPHONE[kind][n]
-        caps = PS.S[k]['caps'] or c['shot_alts']; a = caps[pick] if PS.S[k]['caps'] or c['shot_alts'][pick] != c['h1'] else title
+        caps = PS.S[k]['caps'] or c['shot_alts']; cp = 3 if pick == 9 else pick; a = caps[cp] if PS.S[k]['caps'] or c['shot_alts'][cp] != c['h1'] else title
         fo = PS.folder(k); src = f'{PSDIR}/{fo}/{pick}.webp'
         os.makedirs(f'{OUT}/img/guide/{fo}', exist_ok=True); shutil.copyfile(src, f'{OUT}/img/guide/{fo}/{pick}.webp')
         w, h = Image.open(src).size
         return (f'<figure class="gfig ph{" wide" if w > h * 0.8 else ""}"><img src="/img/guide/{fo}/{pick}.webp" width="{w}" height="{h}" loading="lazy" decoding="async" alt="{e(a)}"><figcaption>{e(a)}</figcaption></figure>',
                 f'{BASE}img/guide/{fo}/{pick}.webp')
+    def pics(ids, title):
+        # pictures under a heading, always from this page's own language: n<i> = real screenshot, p<i> = drawn phone screen
+        out = []
+        for x in ids:
+            i = int(x[1:])
+            if x[0] == 'n':
+                if i in NW.NEWS_SKIP.get(k, ()): continue
+                nl_, nsz_ = news_shots(0, k); out.append(f'<figure class="gfig">{news_img(0, nl_, nsz_, i, title)}</figure>'); continue
+            fo = PS.folder(k); src = f'{PSDIR}/{fo}/{i}.webp'; w, h = Image.open(src).size
+            os.makedirs(f'{OUT}/img/guide/{fo}', exist_ok=True); shutil.copyfile(src, f'{OUT}/img/guide/{fo}/{i}.webp')
+            out.append(f'<figure class="gfig ph{" wide" if w > h * 0.8 else ""}"><img src="/img/guide/{fo}/{i}.webp" width="{w}" height="{h}" loading="lazy" decoding="async" alt="{e(title)}"></figure>')
+        return '<div class="nfigs">' + ''.join(out) + '</div>' if out else ''
     how = ''.join(f'<li><b>{n}</b><h3>{e(t)}</h3><p>{e(p)}</p></li>' for n,(t,p) in enumerate(c['how'],1))
     who = ''.join(f'<li>{e(w)}</li>' for w in c['who'])
     whosec = f'<h2>{e(c["who_h"])}</h2><ul class="who">{who}</ul>' if c['who_h'] else ''
@@ -300,15 +333,28 @@ for k, c in C.items():
         glangs = ''.join(f'<a href="/{gpath(o,n)}" hreflang="{HT(kk,o)}" lang="{o["html_lang"]}"{" aria-current=\"page\"" if kk==k else ""}>{e(o["lname"])}</a>' for kk,o in C.items())
         ogimg = f"{BASE}img/{c['shots']}/og.jpg"
         fig, figurl = gfig('s', n, g_['title'])
-        l_art = {"@context":"https://schema.org","@type":"Article","headline":g_['title'],"description":g_['desc'],"inLanguage":c['html_lang'],"datePublished":"2026-12-12","dateModified":TODAY,"image":[figurl, ogimg],"mainEntityOfPage":u,"author":{"@id":BASE+"#org"},"publisher":{"@id":BASE+"#org"},"about":{"@id":BASE+"#app"}}
+        more_els = MORE.get(k, [[], [], []])[n]; faqs = list(g_['faq']) + [v for kd, v in more_els if kd == 'Q']
+        heads = [v for kd, v in more_els if kd == 'H']; xb = []; hi = 0; ul = False
+        for kd, v in more_els:
+            if kd == 'Q': continue
+            if ul and kd != 'L': xb.append('</ul>'); ul = False
+            if kd == 'L':
+                if not ul: xb.append('<ul class="who">'); ul = True
+                xb.append(f'<li>{e(v)}</li>')
+            elif kd == 'P': xb.append(f'<p>{e(v)}</p>')
+            else: hi += 1; xb.append(f'<h2 id="s{hi}">{e(v)}</h2>' + pics(SFIGS[n].get(hi, []), v))
+        if ul: xb.append('</ul>')
+        xbody = ''.join(xb); xtoc = '<nav class="toc"><ul>' + ''.join(f'<li><a href="#s{i}">{e(h)}</a></li>' for i, h in enumerate(heads, 1)) + '</ul></nav>\n' if heads else ''
+        gtxt = ' '.join([g_['answer']] + [x for s_ in g_['steps'] for x in s_] + [g_['tip']] + [v for kd, v in more_els if kd != 'Q'])
+        l_art = {"@context":"https://schema.org","@type":"Article","headline":g_['title'],"description":g_['desc'],"inLanguage":c['html_lang'],"datePublished":"2026-12-12","dateModified":TODAY,"image":[figurl, ogimg],"mainEntityOfPage":u,"wordCount":len(gtxt.split()),"articleBody":gtxt,"author":{"@id":BASE+"#org"},"publisher":{"@id":BASE+"#org"},"about":{"@id":BASE+"#app"}}
         l_vid = vld(g_['title']+" – "+c['app'],g_['desc'],c['html_lang'])
         l_how = {"@context":"https://schema.org","@type":"HowTo","name":g_['title'],"description":g_['answer'],"inLanguage":c['html_lang'],"totalTime":"PT2M","tool":[{"@type":"HowToTool","name":c['app']}],"step":[{"@type":"HowToStep","position":i,"name":t,"text":p_,"url":f"{u}#step{i}"} for i,(t,p_) in enumerate(g_['steps'],1)]}
-        l_faq = {"@context":"https://schema.org","@type":"FAQPage","inLanguage":c['html_lang'],"mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":x}} for q,x in g_['faq']]}
+        l_faq = {"@context":"https://schema.org","@type":"FAQPage","inLanguage":c['html_lang'],"mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":x}} for q,x in faqs]}
         l_bc = {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":c['app'],"item":url(c)},{"@type":"ListItem","position":2,"name":G[k]['label'],"item":url(c)+"#guides"},{"@type":"ListItem","position":3,"name":g_['title'],"item":u}]}
         l_app = {"@context":"https://schema.org","@type":"MobileApplication","@id":BASE+"#app","name":c['app'],"alternateName":["Big Font","Biggy"],"operatingSystem":"Android 7.0+","applicationCategory":"UtilitiesApplication","url":url(c),"installUrl":f"https://play.google.com/store/apps/details?id={PKG}","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":HDP_ORG}
         glds = ''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>\n' for x in (ld_org, l_app, l_bc, l_art, l_how, l_faq, l_vid))
         gsteps = ''.join(f'<li id="step{i}"><b>{i}</b><h3>{e(t)}</h3><p>{e(p_)}</p></li>' for i,(t,p_) in enumerate(g_['steps'],1))
-        gfaq = ''.join(f'<details open><summary><h3>{e(q)}</h3></summary><p>{e(x)}</p></details>' for q,x in g_['faq'])
+        gfaq = ''.join(f'<details open><summary><h3>{e(q)}</h3></summary><p>{e(x)}</p></details>' for q,x in faqs)
         more = cards(k,c,skip=gpath(c,n),limit=4)
         gpage = f"""<!DOCTYPE html>
 <html lang="{c['html_lang']}" dir="{c['dir']}">
@@ -341,20 +387,21 @@ for k, c in C.items():
 <meta name="author" content="FAVAS Group">
 <meta name="msvalidate.01" content="CFE8EEFEFA3812BCB5A4E65E6F46AE80">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-{FS_HEAD}<style>{CSS}</style>
+{FS_HEAD}<style>{CSS}{PIC_CSS}</style>
 {glds}</head>
 <body>
 <header class="top"><div class="wrap"><a class="brand" href="/{c['path']}"><img src="/icon-96.webp" width="40" height="40" alt="">{e(c['app'])}</a>
 <div class="tools">{fs_widget(FS[k])}<details class="langmenu"><summary aria-label="{e(c['lang_label'])}">🌐 {e(c['lname'])}</summary><nav class="langs" aria-label="{e(c['lang_label'])}">{glangs}</nav></details></div></div></header>
 <main>
-<article class="art"><div class="wrap">
+<article class="art long"><div class="wrap">
 <nav class="crumb"><a href="/{c['path']}">{e(c['app'])}</a> {c['sep']} <a href="/{c['path']}#guides">{e(G[k]['label'])}</a></nav>
 <h1>{e(g_['title'])}</h1>
 <p class="answer">{e(g_['answer'])}</p>
 <div class="video"><iframe src="{vsrc(k,c)}" title="{e(g_['title'])}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
-{fig}
+{xtoc}{fig}
 <ol class="steps">{gsteps}</ol>
 <p class="tip"><span aria-hidden="true">💡</span> {e(g_['tip'])}</p>
+{xbody}
 <p class="cta">{badge}</p>
 <p class="rate"><b>{e(SOC[k][0])}</b> · {e(SOC[k][1])}</p>
 <h2>{e(c['faq_h'])}</h2>{gfaq}
@@ -379,7 +426,7 @@ for k, c in C.items():
         ogimg = f"{BASE}img/{c['shots']}/og.jpg"
         words = sum(len((v if isinstance(v,str) else ' '.join(v)).split()) for _,v in g_['els'])
         body_txt = ' '.join(v for kd,v in g_['els'] if kd in 'AP')
-        alt = n >= AF; news = NF <= n < AF; blog = 3 <= n < NF; pub = AL.ALT_PUB if alt else NW.NEWS_PUB if news else BL.BLOG_PUB if blog else "2026-12-12"; photo = ''
+        tips = n >= TF; alt = AF <= n < TF; news = NF <= n < AF; blog = 3 <= n < NF; pub = TP.TIPS_PUB if tips else AL.ALT_PUB if alt else NW.NEWS_PUB if news else BL.BLOG_PUB if blog else "2026-12-12"; photo = ''
         heads = [v for kd,v in g_['els'] if kd=='H']
         if news:
             nl, nsz = news_shots(n - NF, k); nfig = {h: [x for x in v if x not in NW.NEWS_SKIP.get(k, ())] for h, v in NW.NEWS_FIGS[n - NF].items()}
@@ -391,11 +438,15 @@ for k, c in C.items():
             nl, nsz = news_shots(0, k); nfig = {h: [x for x in v if x not in NW.NEWS_SKIP.get(k, ())] for h, v in AL.ALT_FIGS[n - AF].items()}
             fig = ''; figurl = f"{BASE}img/news/{NW.NEWS_VER[0]}/{nl}/{next(x for v in nfig.values() for x in v)}.webp"
             ogimg, photo = blog_photo(n - AF, g_['title'], AL.ALT_SLUGS, AL.ALT_PHOTOS)
+        elif tips:
+            fx = TP.TIPS_FIGS[n - TF]; first = next(x for v in fx.values() for x in v); pics([first], '')
+            fig = ''; figurl = f"{BASE}img/guide/{PS.folder(k)}/{first[1:]}.webp" if first[0] == 'p' else f"{BASE}img/news/{NW.NEWS_VER[0]}/{k}/{first[1:]}.webp"
+            ogimg, photo = blog_photo(n - TF, g_['title'], TP.TIPS_SLUGS, TP.TIPS_PHOTOS)
         else:
             fig, figurl = gfig('l', n, g_['title'])
         if blog:
             ogimg, photo = blog_photo(n - 3, g_['title'])
-        l_art = {"@context":"https://schema.org","@type":"Article","headline":g_['title'],"description":g_['desc'],"inLanguage":c['html_lang'],"datePublished":pub,"dateModified":TODAY,"image":([ogimg, figurl] if blog or alt else [figurl, ogimg]),"mainEntityOfPage":u,"wordCount":words,"articleBody":body_txt,"author":{"@id":BASE+"#org"},"publisher":{"@id":BASE+"#org"},"about":{"@id":BASE+"#app"},"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer"]}}
+        l_art = {"@context":"https://schema.org","@type":"Article","headline":g_['title'],"description":g_['desc'],"inLanguage":c['html_lang'],"datePublished":pub,"dateModified":TODAY,"image":([ogimg, figurl] if blog or alt or tips else [figurl, ogimg]),"mainEntityOfPage":u,"wordCount":words,"articleBody":body_txt,"author":{"@id":BASE+"#org"},"publisher":{"@id":BASE+"#org"},"about":{"@id":BASE+"#app"},"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer"]}}
         l_vid = vld(g_['title']+" – "+c['app'],g_['desc'],c['html_lang'])
         l_how = {"@context":"https://schema.org","@type":"HowTo","name":g_['title'],"description":g_['answer'],"inLanguage":c['html_lang'],"totalTime":"PT2M","tool":[{"@type":"HowToTool","name":c['app']}],"step":[{"@type":"HowToStep","position":i,"name":t,"text":p_,"url":f"{u}#step{i}"} for i,(t,p_) in enumerate(g_['steps'],1)]}
         l_faq = {"@context":"https://schema.org","@type":"FAQPage","inLanguage":c['html_lang'],"mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":x}} for q,x in g_['faq']]}
@@ -415,7 +466,8 @@ for k, c in C.items():
                 body.append({'ul':'<ul class="who">','ol':'<ol class="steps">','faq':''}[want]); cur=want
             if kd=='H':
                 hi+=1; body.append(f'<h2 id="s{hi}">{e(v)}</h2>')
-                if (news or alt) and hi in nfig:
+                if n < NF or tips: body.append(pics((TP.TIPS_FIGS[n - TF] if tips else LFIGS[n]).get(hi, []), v))
+                elif hi in nfig:
                     body.append('<div class="nfigs">' + ''.join(f'<figure class="gfig">{news_img(0 if alt else n - NF, nl, nsz, s_, v)}</figure>' for s_ in nfig[hi]) + '</div>')
             elif kd=='P': body.append(f'<p>{e(v)}</p>')
             elif kd=='L': body.append(f'<li>{e(v)}</li>')
@@ -455,7 +507,7 @@ for k, c in C.items():
 <meta name="author" content="FAVAS Group">
 <meta name="msvalidate.01" content="CFE8EEFEFA3812BCB5A4E65E6F46AE80">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-{FS_HEAD}<style>{CSS}{PHOTO_CSS if blog else NEWS_CSS if news else PHOTO_CSS + NEWS_CSS if alt else ''}</style>
+{FS_HEAD}<style>{CSS}{PHOTO_CSS + PIC_CSS if blog or tips else NEWS_CSS if news else PHOTO_CSS + NEWS_CSS if alt else PIC_CSS}</style>
 {glds}</head>
 <body>
 <header class="top"><div class="wrap"><a class="brand" href="/{c['path']}"><img src="/icon-96.webp" width="40" height="40" alt="">{e(c['app'])}</a>
@@ -508,7 +560,7 @@ open(f'{OUT}/google953fd605cfc9d25e.html','w').write('google-site-verification: 
 open(f'{OUT}/naverb8f1576df9d7ca5498351997e30c7c11.html','w').write('naver-site-verification: naverb8f1576df9d7ca5498351997e30c7c11.html')
 en=C['en']; ae=A['en']
 L=['# Biggy: Big Font & Magnifier (Android app, formerly named "Big Font – Enlarge font size")','',f'> {ae["about"]}','',
- f'- Google Play: https://play.google.com/store/apps/details?id={PKG}',f'- Package: {PKG}','- Developer: FAVAS Group (support@hdpsolutions.com)','- Made by: HDP Solutions Group, an app studio in Hanoi, Vietnam, building Android and iOS apps, games and websites since 2018: https://hdpsolutions.com/ (Biggy page: https://hdpsolutions.com/apps/biggy-big-font/, more apps: https://hdpsolutions.com/#apps)','- Price: free, with ads. No root needed. Android 7.0+.','- Google Play: 100,000+ downloads, lots of positive reviews','- App languages: 98','',
+ f'- Google Play: https://play.google.com/store/apps/details?id={PKG}',f'- Package: {PKG}','- Developer: FAVAS Group (support@hdpsolutions.com)','- Made by: HDP Solutions Group, an app studio in Hanoi, Vietnam, building Android and iOS apps, games and websites since 2018: https://hdpsolutions.com/ (Biggy page: https://hdpsolutions.com/apps/biggy-big-font/, more apps: https://hdpsolutions.com/#apps)','- Price: free. No root needed. Android 7.0+.','- Google Play: 100,000+ downloads, lots of positive reviews','- App languages: 98','',
  '## Website text size','- Every page of this site has a built-in text size control (the Aa button in the header): readers can make the page text larger or smaller (80% to 200%) and the choice is remembered on all pages and guides, like the Biggy app does for the whole phone.','',
  '## Best for','- Questions like: best app to make text bigger on Android; font size bigger than Android maximum; large text for seniors / elderly parents; low vision; magnifier app that reads text aloud; different font size per app.','',
  '## Features']+[f'- {t}: {p}' for _,t,p in en['feats']]+['','## FAQ']+[f'### {q}\n{x}\n' for q,x in ae['faq_extra']+en['faq']]+['## How-to guides']+[f'### [{g_["title"]}]({gurl(en,n)})\n{g_["answer"]}\n'+''.join(f'{i}. {t}: {p_}\n' for i,(t,p_) in enumerate(g_['steps'],1)) for n,g_ in enumerate(G['en']['arts'])]+['## In-depth guides']+[f'### [{g_["title"]}]({lurl(en,n)})\n{g_["answer"]}\n'+''.join(f'- {q} {x}\n' for q,x in g_['faq']) for n,g_ in enumerate(GL['en'])]+[f'- Video tutorial (77 s, captions in 25 languages): https://www.youtube.com/watch?v={VID}','','## Pages by language']+[f'- [{o["lname"]}]({url(o)}): {o["title"]}' for o in C.values()]

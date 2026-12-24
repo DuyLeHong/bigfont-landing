@@ -30,7 +30,7 @@ S: Atinge Actualizează :: Dacă vezi Deschide în loc de Actualizează, ai deja
 S: Alege-ți dimensiunea :: Deschide Biggy, alege o dimensiune din listă sau folosește Dimensiune personalizată, apoi atinge Aplicați.
 S: Încearcă instrumentele noi :: Deschide fila Instrumente și încearcă Citește hârtii, Citește ecranul și Sună familia.
 H: Întrebări frecvente
-Q: Este Biggy 5.50 gratuit? :: Da. Biggy se descarcă și se folosește gratuit și este susținut de reclame. În această versiune, o reclamă pe tot ecranul poate apărea doar după ce termini o sarcină, niciodată în mijlocul ei.
+Q: Este Biggy 5.50 gratuit? :: Da. Biggy se descarcă și se folosește gratuit. Nu are funcții plătite.
 Q: Care este cea mai mare dimensiune a textului în Biggy 5.50? :: 500% din dimensiunea normală, iar cea mai mică este 50%. Dimensiunile peste 200% sunt foarte mari, așa că încearcă mai întâi 150% sau 200%.
 Q: Vede Citește ecranul parolele mele? :: Nu. Biggy citește doar când atingi butonul rotund, sare peste câmpurile de parolă și nu salvează și nu trimite ce este pe ecran.
 Q: Ce telefoane primesc actualizarea? :: Telefoanele și tabletele Android cu Android 7.0 sau mai nou, inclusiv Samsung, Xiaomi, OPPO, vivo și Pixel, precum și telefoanele pliabile.

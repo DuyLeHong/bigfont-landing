@@ -30,7 +30,7 @@ S: Ýttu á Uppfæra :: Ef þú sérð Opna í stað Uppfæra ertu þegar með n
 S: Veldu stærðina þína :: Opnaðu Biggy, veldu stærð á listanum eða notaðu Sérsniðin stærð og ýttu á Virkja.
 S: Prófaðu nýju verkfærin :: Opnaðu flipann Verkfæri og prófaðu Lesa blöð, Lesa skjáinn og Hringja í fjölskyldu.
 H: Algengar spurningar
-Q: Er Biggy 5.50 ókeypis? :: Já. Biggy er ókeypis að sækja og nota og er fjármagnað með auglýsingum. Í þessari útgáfu getur auglýsing á öllum skjánum aðeins birst eftir að þú lýkur verki, aldrei í því miðju.
+Q: Er Biggy 5.50 ókeypis? :: Já. Biggy er ókeypis að sækja og nota. Engir greiddir eiginleikar eru til.
 Q: Hver er stærsta textastærðin í Biggy 5.50? :: 500% af venjulegri stærð og sú minnsta er 50%. Stærðir yfir 200% eru mjög stórar, svo prófaðu 150% eða 200% fyrst.
 Q: Sér Lesa skjáinn lykilorðin mín? :: Nei. Biggy les aðeins þegar þú ýtir á kringlótta hnappinn, sleppir lykilorðareitum og vistar hvorki né sendir það sem er á skjánum.
 Q: Hvaða símar fá uppfærsluna? :: Android símar og spjaldtölvur með Android 7.0 eða nýrra, þar á meðal Samsung, Xiaomi, OPPO, vivo og Pixel, og einnig samanbrjótanlegir símar.
