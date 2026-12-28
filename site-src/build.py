@@ -27,8 +27,9 @@ from guides import G, SLUGS, ICONS
 from guides_long import GL, LSLUGS, LICONS
 import guides_blog as BL
 import guides_news as NW
-from guides_long import NEWS_FIRST as NF, ALT_FIRST as AF, TIPS_FIRST as TF
+from guides_long import NEWS_FIRST as NF, ALT_FIRST as AF, TIPS_FIRST as TF, MARKET_FIRST as MF
 import guides_tips as TP
+import guides_market as MK
 import guides_alt as AL
 from guides_more import MORE, PICK, FIGS as SFIGS, LFIGS
 from fs_i18n import FS
@@ -198,12 +199,13 @@ def lpath(c,n): return f'{c["path"]}guides/{LSLUGS[n]}/'
 def lurl(c,n): return BASE + lpath(c,n)
 def allg(k,c):
     r=[(lpath(c,n),LICONS[n],a['title'],a['desc']) for n,a in enumerate(GL.get(k,[]))]
-    r=r[TF:]+r[AF:TF]+r[NF:AF]+r[3:NF]+r[:3]   # newest first in the carousel: everyday how-to articles, alternative articles, release article, blog articles, long guides
+    r=r[MF:]+r[TF:MF]+r[AF:TF]+r[NF:AF]+r[3:NF]+r[:3]   # newest first in the carousel: market articles, everyday how-to articles, alternative articles, release article, blog articles, long guides
     return r+[(gpath(c,n),ICONS[n],a['title'],a['desc']) for n,a in enumerate(G[k]['arts'])]
 def cards(k,c,skip=None,limit=None):
     L=[x for x in allg(k,c) if x[0]!=skip][:limit]
     return ''.join(f'<li class="card"><a href="/{pp}"><span class="ic" aria-hidden="true">{LX.norm(k,ic)}</span><h3>{e(t)}</h3><p>{e(d)}</p></a></li>' for pp,ic,t,d in L)
-def play(c): return f'https://play.google.com/store/apps/details?id={PKG}&hl={c["hl"]}&referrer=utm_source%3Dbigfont_site%26utm_medium%3Dweb%26utm_campaign%3D{c["hl"]}'
+def play(c, slug=''):  # slug: articles with their own campaign name, so Play Console shows the installs of each article
+    return f'https://play.google.com/store/apps/details?id={PKG}&hl={c["hl"]}&referrer=utm_source%3Dbigfont_site%26utm_medium%3Dweb%26utm_campaign%3D{c["hl"]}{"-" + slug if slug else ""}'
 alts = ''.join(f'<link rel="alternate" hreflang="{HT(k,c)}" href="{url(c)}">\n' for k,c in C.items())
 alts += f'<link rel="alternate" hreflang="x-default" href="{url(C["en"])}">\n'
 # guide -> screenshot index. phone sets: 1 before/after, 2 sizes, 3 eye test, 4 per app, 5 magnifier, 6 family. fold sets: all before/after views
@@ -421,12 +423,12 @@ for k, c in C.items():
     for n, g_ in enumerate(GL.get(k, [])):
         u = lurl(c, n)
         LK = [(kk,o) for kk,o in C.items() if len(GL.get(kk,[])) > n]
-        galts = ''.join(f'<link rel="alternate" hreflang="{HT(kk,o)}" href="{lurl(o,n)}">\n' for kk,o in LK) + f'<link rel="alternate" hreflang="x-default" href="{lurl(C["en"],n)}">\n'
+        galts = ''.join(f'<link rel="alternate" hreflang="{HT(kk,o)}" href="{lurl(o,n)}">\n' for kk,o in LK) + (f'<link rel="alternate" hreflang="x-default" href="{lurl(C["en"],n)}">\n' if n < MF else '')
         glangs = ''.join(f'<a href="/{lpath(o,n)}" hreflang="{HT(kk,o)}" lang="{o["html_lang"]}"{" aria-current=\"page\"" if kk==k else ""}>{e(o["lname"])}</a>' for kk,o in LK)
         ogimg = f"{BASE}img/{c['shots']}/og.jpg"
         words = sum(len((v if isinstance(v,str) else ' '.join(v)).split()) for _,v in g_['els'])
         body_txt = ' '.join(v for kd,v in g_['els'] if kd in 'AP')
-        tips = n >= TF; alt = AF <= n < TF; news = NF <= n < AF; blog = 3 <= n < NF; pub = TP.TIPS_PUB if tips else AL.ALT_PUB if alt else NW.NEWS_PUB if news else BL.BLOG_PUB if blog else "2026-12-12"; photo = ''
+        market = n >= MF; tips = TF <= n < MF; alt = AF <= n < TF; news = NF <= n < AF; blog = 3 <= n < NF; pub = MK.MARKET_PUB if market else TP.TIPS_PUB if tips else AL.ALT_PUB if alt else NW.NEWS_PUB if news else BL.BLOG_PUB if blog else "2026-12-12"; photo = ''
         heads = [v for kd,v in g_['els'] if kd=='H']
         if news:
             nl, nsz = news_shots(n - NF, k); nfig = {h: [x for x in v if x not in NW.NEWS_SKIP.get(k, ())] for h, v in NW.NEWS_FIGS[n - NF].items()}
@@ -438,15 +440,15 @@ for k, c in C.items():
             nl, nsz = news_shots(0, k); nfig = {h: [x for x in v if x not in NW.NEWS_SKIP.get(k, ())] for h, v in AL.ALT_FIGS[n - AF].items()}
             fig = ''; figurl = f"{BASE}img/news/{NW.NEWS_VER[0]}/{nl}/{next(x for v in nfig.values() for x in v)}.webp"
             ogimg, photo = blog_photo(n - AF, g_['title'], AL.ALT_SLUGS, AL.ALT_PHOTOS)
-        elif tips:
-            fx = TP.TIPS_FIGS[n - TF]; first = next(x for v in fx.values() for x in v); pics([first], '')
+        elif tips or market:
+            fx = MK.MARKET_FIGS[n - MF] if market else TP.TIPS_FIGS[n - TF]; first = next(x for v in fx.values() for x in v); pics([first], '')
             fig = ''; figurl = f"{BASE}img/guide/{PS.folder(k)}/{first[1:]}.webp" if first[0] == 'p' else f"{BASE}img/news/{NW.NEWS_VER[0]}/{k}/{first[1:]}.webp"
-            ogimg, photo = blog_photo(n - TF, g_['title'], TP.TIPS_SLUGS, TP.TIPS_PHOTOS)
+            ogimg, photo = blog_photo(n - MF, g_['title'], MK.MARKET_SLUGS, MK.MARKET_PHOTOS) if market else blog_photo(n - TF, g_['title'], TP.TIPS_SLUGS, TP.TIPS_PHOTOS)
         else:
             fig, figurl = gfig('l', n, g_['title'])
         if blog:
             ogimg, photo = blog_photo(n - 3, g_['title'])
-        l_art = {"@context":"https://schema.org","@type":"Article","headline":g_['title'],"description":g_['desc'],"inLanguage":c['html_lang'],"datePublished":pub,"dateModified":TODAY,"image":([ogimg, figurl] if blog or alt or tips else [figurl, ogimg]),"mainEntityOfPage":u,"wordCount":words,"articleBody":body_txt,"author":{"@id":BASE+"#org"},"publisher":{"@id":BASE+"#org"},"about":{"@id":BASE+"#app"},"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer"]}}
+        l_art = {"@context":"https://schema.org","@type":"Article","headline":g_['title'],"description":g_['desc'],"inLanguage":c['html_lang'],"datePublished":pub,"dateModified":TODAY,"image":([ogimg, figurl] if blog or alt or tips or market else [figurl, ogimg]),"mainEntityOfPage":u,"wordCount":words,"articleBody":body_txt,"author":{"@id":BASE+"#org"},"publisher":{"@id":BASE+"#org"},"about":{"@id":BASE+"#app"},"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer"]}}
         l_vid = vld(g_['title']+" – "+c['app'],g_['desc'],c['html_lang'])
         l_how = {"@context":"https://schema.org","@type":"HowTo","name":g_['title'],"description":g_['answer'],"inLanguage":c['html_lang'],"totalTime":"PT2M","tool":[{"@type":"HowToTool","name":c['app']}],"step":[{"@type":"HowToStep","position":i,"name":t,"text":p_,"url":f"{u}#step{i}"} for i,(t,p_) in enumerate(g_['steps'],1)]}
         l_faq = {"@context":"https://schema.org","@type":"FAQPage","inLanguage":c['html_lang'],"mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":x}} for q,x in g_['faq']]}
@@ -466,7 +468,7 @@ for k, c in C.items():
                 body.append({'ul':'<ul class="who">','ol':'<ol class="steps">','faq':''}[want]); cur=want
             if kd=='H':
                 hi+=1; body.append(f'<h2 id="s{hi}">{e(v)}</h2>')
-                if n < NF or tips: body.append(pics((TP.TIPS_FIGS[n - TF] if tips else LFIGS[n]).get(hi, []), v))
+                if n < NF or tips or market: body.append(pics((fx if tips or market else LFIGS[n]).get(hi, []), v))
                 elif hi in nfig:
                     body.append('<div class="nfigs">' + ''.join(f'<figure class="gfig">{news_img(0 if alt else n - NF, nl, nsz, s_, v)}</figure>' for s_ in nfig[hi]) + '</div>')
             elif kd=='P': body.append(f'<p>{e(v)}</p>')
@@ -476,6 +478,7 @@ for k, c in C.items():
         if cur: body.append({'ul':'</ul>','ol':'</ol>','faq':''}[cur])
         body=''.join(body)
         more = cards(k,c,skip=lpath(c,n),limit=4)
+        lbadge = badge.replace(e(play(c)), e(play(c, LSLUGS[n]))) if market else badge
         gpage = f"""<!DOCTYPE html>
 <html lang="{c['html_lang']}" dir="{c['dir']}">
 <head>
@@ -507,7 +510,7 @@ for k, c in C.items():
 <meta name="author" content="FAVAS Group">
 <meta name="msvalidate.01" content="CFE8EEFEFA3812BCB5A4E65E6F46AE80">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-{FS_HEAD}<style>{CSS}{PHOTO_CSS + PIC_CSS if blog or tips else NEWS_CSS if news else PHOTO_CSS + NEWS_CSS if alt else PIC_CSS}</style>
+{FS_HEAD}<style>{CSS}{PHOTO_CSS + PIC_CSS if blog or tips or market else NEWS_CSS if news else PHOTO_CSS + NEWS_CSS if alt else PIC_CSS}</style>
 {glds}</head>
 <body>
 <header class="top"><div class="wrap"><a class="brand" href="/{c['path']}"><img src="/icon-96.webp" width="40" height="40" alt="">{e(c['app'])}</a>
@@ -521,11 +524,11 @@ for k, c in C.items():
 <nav class="toc"><ul>{toc}</ul></nav>
 {fig}
 {body}
-<p class="cta">{badge}</p>
+<p class="cta">{lbadge}</p>
 <p class="rate"><b>{e(SOC[k][0])}</b> · {e(SOC[k][1])}</p>
 <h2>{e(G[k]['label'])}</h2><ul class="grid glist">{more}</ul>
 </div></article>
-<section class="final"><div class="wrap"><h2>{e(c['final_h'])}</h2><p>{e(c['final_p'])}</p>{badge}</div></section>
+<section class="final"><div class="wrap"><h2>{e(c['final_h'])}</h2><p>{e(c['final_p'])}</p>{lbadge}</div></section>
 </main>
 <footer><div class="wrap"><nav class="langs" aria-label="{e(c['lang_label'])}">{glangs}</nav>
 <p>{e(c['footer'])} · <a href="{PRIV}" rel="nofollow">{e(c['privacy'])}</a> · <a href="mailto:support@hdpsolutions.com">support@hdpsolutions.com</a></p>
@@ -550,7 +553,7 @@ for n in range(len(LSLUGS)):
     for k,c in LK:
         sm.append(f'<url><loc>{lurl(c,n)}</loc><lastmod>{TODAY}</lastmod>')
         for kk,o in LK: sm.append(f'<xhtml:link rel="alternate" hreflang="{HT(kk,o)}" href="{lurl(o,n)}"/>')
-        sm.append(f'<xhtml:link rel="alternate" hreflang="x-default" href="{lurl(C["en"],n)}"/></url>')
+        sm.append(f'<xhtml:link rel="alternate" hreflang="x-default" href="{lurl(C["en"],n)}"/></url>' if n < MF else '</url>')
 sm.append('</urlset>')
 open(f'{OUT}/sitemap.xml','w').write('\n'.join(sm))
 bots=['GPTBot','OAI-SearchBot','ChatGPT-User','Google-Extended','Googlebot','Bingbot','ClaudeBot','Claude-SearchBot','Claude-User','anthropic-ai','PerplexityBot','Perplexity-User','Applebot','Applebot-Extended','xAI-Bot','GrokBot','Meta-ExternalAgent','CCBot','DuckAssistBot','YandexBot']
@@ -563,7 +566,7 @@ L=['# Biggy: Big Font & Magnifier (Android app, formerly named "Big Font – Enl
  f'- Google Play: https://play.google.com/store/apps/details?id={PKG}',f'- Package: {PKG}','- Developer: FAVAS Group (support@hdpsolutions.com)','- Made by: HDP Solutions Group, an app studio in Hanoi, Vietnam, building Android and iOS apps, games and websites since 2018: https://hdpsolutions.com/ (Biggy page: https://hdpsolutions.com/apps/biggy-big-font/, more apps: https://hdpsolutions.com/#apps)','- Price: free. No root needed. Android 7.0+.','- Google Play: 100,000+ downloads, lots of positive reviews','- App languages: 98','',
  '## Website text size','- Every page of this site has a built-in text size control (the Aa button in the header): readers can make the page text larger or smaller (80% to 200%) and the choice is remembered on all pages and guides, like the Biggy app does for the whole phone.','',
  '## Best for','- Questions like: best app to make text bigger on Android; font size bigger than Android maximum; large text for seniors / elderly parents; low vision; magnifier app that reads text aloud; different font size per app.','',
- '## Features']+[f'- {t}: {p}' for _,t,p in en['feats']]+['','## FAQ']+[f'### {q}\n{x}\n' for q,x in ae['faq_extra']+en['faq']]+['## How-to guides']+[f'### [{g_["title"]}]({gurl(en,n)})\n{g_["answer"]}\n'+''.join(f'{i}. {t}: {p_}\n' for i,(t,p_) in enumerate(g_['steps'],1)) for n,g_ in enumerate(G['en']['arts'])]+['## In-depth guides']+[f'### [{g_["title"]}]({lurl(en,n)})\n{g_["answer"]}\n'+''.join(f'- {q} {x}\n' for q,x in g_['faq']) for n,g_ in enumerate(GL['en'])]+[f'- Video tutorial (77 s, captions in 25 languages): https://www.youtube.com/watch?v={VID}','','## Pages by language']+[f'- [{o["lname"]}]({url(o)}): {o["title"]}' for o in C.values()]
+ '## Features']+[f'- {t}: {p}' for _,t,p in en['feats']]+['','## FAQ']+[f'### {q}\n{x}\n' for q,x in ae['faq_extra']+en['faq']]+['## How-to guides']+[f'### [{g_["title"]}]({gurl(en,n)})\n{g_["answer"]}\n'+''.join(f'{i}. {t}: {p_}\n' for i,(t,p_) in enumerate(g_['steps'],1)) for n,g_ in enumerate(G['en']['arts'])]+['## In-depth guides']+[f'### [{g_["title"]}]({lurl(en,n)})\n{g_["answer"]}\n'+''.join(f'- {q} {x}\n' for q,x in g_['faq']) for n,g_ in enumerate(GL['en'])]+['','## Guides for Arabic, Portuguese (Brazil) and Traditional Chinese readers']+[f'- [{g_["title"]}]({lurl(C[k_],n)}): {g_["desc"]}' for k_ in MK.MARKET_LANGS for n,g_ in enumerate(GL[k_]) if n >= MF]+['']+[f'- Video tutorial (77 s, captions in 25 languages): https://www.youtube.com/watch?v={VID}','','## Pages by language']+[f'- [{o["lname"]}]({url(o)}): {o["title"]}' for o in C.values()]
 open(f'{OUT}/llms.txt','w').write('\n'.join(L)+'\n')
 full=['# Biggy – full multilingual summary','','Biggy is made by HDP Solutions Group, an app studio in Hanoi, Vietnam (Android and iOS apps, games and websites since 2018): https://hdpsolutions.com/ – Biggy on hdpsolutions.com: https://hdpsolutions.com/apps/biggy-big-font/','']
 for kk,o in C.items():
