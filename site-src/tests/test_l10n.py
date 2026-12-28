@@ -11,6 +11,7 @@ EN_TM = LX.TM['en']
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from guides_blog import BLOG_SLUGS as BLOG
 from guides_tips import TIPS_SLUGS as TIPS
+from guides_market import MARKET_SLUGS as MARKET, MARKET_LANGS
 
 class Data(unittest.TestCase):
     def test_trademark_line_in_every_language(self):
@@ -60,7 +61,9 @@ class Built(unittest.TestCase):
         alt = sum(1 for p in self.pages if '/guides/' in p and ('-alternative' in p.split('/guides/')[1]))  # "alternative to" articles
         tips = sum(1 for p in self.pages if '/guides/' in p and p.split('/guides/')[1].split('/')[0] in TIPS)  # tips articles (guides_tips.py)
         self.assertEqual(tips, 74 * len(TIPS))
-        self.assertEqual(n, 74 * 6 + 5 + blog * len(BLOG) + news + alt + tips)  # + the 5 English brand guides (postbuild_brand.py) + blog + release articles
+        market = sum(1 for p in self.pages if '/guides/' in p and p.split('/guides/')[1].split('/')[0] in MARKET)  # guides_market.py
+        self.assertEqual(market, len(MARKET_LANGS) * len(MARKET))
+        self.assertEqual(n, 74 * 6 + 5 + blog * len(BLOG) + news + alt + tips + market)  # + the 5 English brand guides (postbuild_brand.py) + blog + release articles
     def test_how_to_guides_are_long_and_illustrated(self):
         for p, s in self.pages.items():
             if any(f'/guides/{g}/' in p for g in ('bigger-text-than-android-maximum', 'set-up-phone-for-elderly-parents', 'phone-camera-magnifier-read-aloud')):
@@ -113,7 +116,18 @@ class Built(unittest.TestCase):
             want = 75
             if slug:  # a blog article links only the languages it is translated into (+ x-default)
                 want = sum(1 for q in self.pages if '/guides/' + slug + '/' in q) + 1
+            if any('/guides/' + x + '/' in p for x in MARKET): want = len(MARKET_LANGS)  # no English version, so no x-default
             self.assertEqual(len(re.findall(r'<link rel="alternate" hreflang=', s)), 2 if brand else want, p)
+    def test_market_articles(self):
+        for l in MARKET_LANGS:
+            home = self.pages[f'{SITE}/{l.lower()}/index.html']
+            for x in MARKET:
+                p = f'{SITE}/{l.lower()}/guides/{x}/index.html'; s = self.pages[p]
+                self.assertIn(f'/{l.lower()}/guides/{x}/', home); self.assertNotIn('hreflang="x-default"', s, p)
+                self.assertEqual(len(re.findall(rf'utm_campaign%3D[A-Za-z-]+-{x}"', s)), 2, p)
+                art = re.search(r'<article.*?</article>', s, re.S).group(0)
+                self.assertGreaterEqual(len(set(re.findall(r'<img[^>]*src="(/img/[^"]+)', art))), 4, p)
+                for u in re.findall(r'src="(/img/[^"]+)"', art): self.assertTrue(os.path.isfile(SITE + u), (p, u))
     def test_blog_article_has_photo_with_credit(self):
         n = 0
         for p, s in self.pages.items():

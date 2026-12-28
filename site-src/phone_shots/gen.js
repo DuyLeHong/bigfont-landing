@@ -95,7 +95,7 @@ function appScreen(s, t) {
 }
 function zoomScreen(s, t) {
   const z = s.zoom || 1.25;
-  return header(s, t) + `<div class="body"><div class="zpv"><div style="transform:scale(${z});transform-origin:top left;width:${100 / z}%">
+  return header(s, t) + `<div class="body"><div class="zpv"><div style="transform:scale(${z});transform-origin:top ${s.rtl ? 'right' : 'left'};width:${100 / z}%">
   ${s.sample.map((m, i) => `<div class="zb ${i % 2 ? 'me' : ''}">${e(m)}</div>`).join('')}</div></div>
   <div class="grp">${slider({ ...s.slider, plusminus: true }, t)}</div></div>`;
 }

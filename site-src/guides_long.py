@@ -166,3 +166,10 @@ TIPS_FIRST = len(LSLUGS)
 for _k, _v in _T.load(_parse, TIPS_FIRST).items():
     if _k in GL and len(GL[_k]) == TIPS_FIRST: GL[_k] = GL[_k] + _v
 LSLUGS += _T.TIPS_SLUGS; LICONS += _T.TIPS_ICONS
+# ---- market articles (guides_market.py): appended after the how-to articles, only for ar, pt-BR, zh-TW and zh-HK ----
+import guides_market as _M
+MARKET_FIRST = len(LSLUGS)
+for _k, _v in _M.load(_parse, MARKET_FIRST).items():
+    assert len(GL[_k]) == MARKET_FIRST, _k
+    GL[_k] = GL[_k] + _v
+LSLUGS += _M.MARKET_SLUGS; LICONS += _M.MARKET_ICONS
