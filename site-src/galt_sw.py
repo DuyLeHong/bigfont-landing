@@ -9,7 +9,7 @@ P: Big Font (change font size) ni mojawapo ya programu kongwe za fonti kwenye Go
 P: Wengine wanataka zaidi ya kitelezi. Wanataka kuona matokeo kabla kitu hakijabadilika, kurudi nyuma kwa urahisi maandishi yakiwa makubwa mno, na msaada pale hata maandishi makubwa hayatoshi, kama barua kutoka benki au ujumbe mrefu.
 H: Biggy: kila ukubwa bure, na Tendua kwa mguso mmoja
 P: Fungua Biggy, na skrini ya kwanza huonyesha ukubwa unaotumia sasa na orodha ya ukubwa ulio tayari, kila mmoja ukiwa na mstari wa mfano. Gusa Tumia na simu nzima hubadilika: WhatsApp, Facebook, Ujumbe, Mipangilio, kivinjari na kila programu inayofuata ukubwa wa maandishi wa mfumo. Katika Ukubwa wa kawaida unachagua ukubwa wowote kuanzia 50% hadi 500% kwa kitelezi au vitufe vya jumlisha na toa, na gumzo la mfano huonyesha matokeo papo hapo.
-P: Baada ya kutumia ukubwa, Biggy huonyesha ukubwa mpya na kitufe cha Tendua. Maandishi yakiwa makubwa mno, mguso mmoja hurudisha ukubwa wa awali. Ukubwa wote ni sehemu ya programu ya bure: hakuna toleo la PRO na hakuna cha kufungua.
+P: Baada ya kutumia ukubwa, Biggy huonyesha ukubwa mpya na kitufe cha Tendua. Maandishi yakiwa makubwa mno, mguso mmoja hurudisha ukubwa wa awali. Ukubwa wote ni sehemu ya programu ya bure.
 H: Biggy na Big Font (change font size) bega kwa bega
 L: Ukubwa wa maandishi: Biggy kuanzia 50% hadi 500%, yote bure. Big Font: kuanzia 25% hadi 500%, PRO kuanzia 251%.
 L: Tendua: Biggy huonyesha kitufe cha Tendua baada ya kila badiliko.
@@ -29,7 +29,7 @@ S: Ruhusu mara moja :: Android huuliza mara moja kama Biggy inaweza kubadilisha 
 S: Baki nao au utendue :: Angalia ujumbe wako wa WhatsApp. Ukubwa ukiwa sawa, gusa Nimemaliza; vinginevyo, gusa Tendua.
 P: Unaweza kubaki na programu zote mbili, lakini ruhusu moja tu kubadilisha ukubwa wa fonti wa mfumo, ili zisifute ukubwa wa nyingine. Ukishachagua ukubwa katika Biggy, unaweza kuondoa programu ya zamani ikiwa huihitaji tena.
 H: Maswali yanayoulizwa mara kwa mara
-Q: Je, Biggy ni bure kweli kwa 300%, 400% na 500%? :: Ndiyo. Kila ukubwa kuanzia 50% hadi 500% ni bure katika Biggy. Hakuna toleo la PRO la kununua.
+Q: Je, Biggy ni bure kweli kwa 300%, 400% na 500%? :: Ndiyo. Kila ukubwa kuanzia 50% hadi 500% ni bure katika Biggy.
 Q: Je, Biggy inafanya kazi kwenye simu za Samsung, Tecno, Infinix na itel? :: Ndiyo. Biggy hufanya kazi kwenye Android 7.0 na mpya zaidi, kwenye simu, kompyuta kibao na simu zinazokunjika za chapa zote kubwa, bila root.
 Q: Je, programu zitaonekana vibaya kwa maandishi makubwa sana? :: Zaidi ya 200% baadhi ya programu zinaweza kukata maneno, ndiyo sababu Biggy hukuonya kwanza. Jaribu 150% au 200% kwanza na utumie Tendua ikiwa ni mno.
 Q: Je, ninaweza kutumia Biggy pamoja na Big Font (change font size)? :: Unaweza kusakinisha zote mbili, lakini ruhusu moja tu kuweka ukubwa wa maandishi. Vinginevyo programu moja inaweza kubadilisha ukubwa ulioweka na nyingine.
@@ -50,7 +50,7 @@ L: Kuonyesha maneno ya karatasi kwa maandishi makubwa: Biggy.
 L: Kusoma skrini ya simu kwa sauti: Biggy, kwa kitufe cha duara juu ya programu zako.
 L: Kukuza maandishi ya programu zote, kuanzia 50% hadi 500%: Biggy.
 L: Hali ya hadubini, vichujio vya rangi na picha za karibu: Cozy, ikiwa unavihitaji kwa kazi za burudani.
-L: Bei: Biggy ni bure. Cozy huuza vitu ndani ya programu.
+L: Bei: Biggy ni bure.
 P: Taarifa kuhusu programu nyingine zinatoka kwenye ukurasa wake wa Google Play mnamo Desemba 2026 na zinaweza kubadilika.
 H: Pia husoma skrini kwa sauti
 P: Maandishi madogo hayapo kwenye karatasi pekee. Washa Soma skrini na kitufe cha duara hubaki juu ya programu zako. Kiguse na Biggy husoma maneno ya skrini kwa sauti, katika ujumbe, habari au ukurasa wa wavuti. Gusa tena kusimamisha, na buruta kitufe popote unapotaka. Biggy husoma tu unapogusa kitufe, huruka nenosiri, na haihifadhi wala haitumi chochote.
@@ -65,7 +65,7 @@ H: Maswali yanayoulizwa mara kwa mara
 Q: Je, Biggy ni mbadala mzuri wa programu ya kikuzaji? :: Ndiyo. Biggy ina kikuzaji cha kamera chenye kukuza, taa na kusimamisha picha, na pia husoma maandishi yaliyochapishwa kwa sauti, jambo ambalo vikuzaji vingi haviwezi kufanya.
 Q: Biggy inaweza kusoma kwa sauti katika lugha gani? :: Biggy huzungumza kwa sauti ya simu yako ya Android, kwa hivyo Soma skrini husoma katika lugha ambazo simu yako inaweza kuzungumza, ikiwemo Kiswahili ikiwa simu ina sauti ya Kiswahili. Soma karatasi hutambua maandishi yaliyochapishwa kwa herufi za Kilatini, Kichina, Kijapani, Kikorea na Devanagari.
 Q: Je, Soma karatasi hutuma barua zangu mahali popote? :: Hapana. Biggy hupata maneno kwenye simu yako kwa huduma za Google Play na haitumi chochote. Mara ya kwanza, simu inaweza kupakua moduli ndogo ya maandishi.
-Q: Je, Biggy ni bure? :: Ndiyo. Biggy ni bure kupakua na kutumia. Hakuna vipengele vya kulipia.
+Q: Je, Biggy ni bure? :: Ndiyo. Biggy ni bure kupakua na kutumia.
 ''', '''
 T: Mbadala wa BIG Launcher: simu rahisi kwa wazee bila skrini mpya ya mwanzo
 D: Unatafuta mbadala wa BIG Launcher for Seniors? Biggy hubaki na simu ambayo wazazi wako tayari wanaijua na kuifanya rahisi: maandishi makubwa katika kila programu, Pigia familia kwa mguso mmoja, kusoma kwa sauti na kuweka kutoka kwenye simu yako. Bure.
@@ -97,5 +97,5 @@ H: Maswali yanayoulizwa mara kwa mara
 Q: Je, Biggy ni launcher? :: Hapana. Biggy hubaki na skrini ya kawaida ya mwanzo na kufanya simu iwe rahisi kusoma na kutumia. Unaweza kuitumia pamoja na launcher ikiwa unataka zote mbili.
 Q: Je, Biggy ina kitufe cha SOS? :: Hapana. Biggy inalenga kusoma, maandishi makubwa na kupigia familia kwa mguso mmoja. Ikiwa kitufe cha SOS ni lazima, launcher ya wazee inaweza kuwa chaguo sahihi.
 Q: Je, ninaweza kumwekea mama yangu Biggy nikiwa mbali? :: Ndiyo. Chagua ukubwa kwenye simu yako na utume kama kiungo. Mama yako akifungua Biggy kutoka kwenye kiungo, ukubwa utakuwa tayari.
-Q: Je, Biggy ni bure? :: Ndiyo. Biggy ni bure kupakua na kutumia. Hakuna vipengele vya kulipia.
+Q: Je, Biggy ni bure? :: Ndiyo. Biggy ni bure kupakua na kutumia.
 ''')

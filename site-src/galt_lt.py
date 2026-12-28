@@ -9,7 +9,7 @@ P: Big Font (change font size) yra viena seniausių šrifto programų Google Pla
 P: Kiti nori daugiau nei slankiklio. Jie nori pamatyti rezultatą prieš ką nors keičiant, lengvai grįžti, jei tekstas per didelis, ir gauti pagalbą, kai didesnio teksto neužtenka, pavyzdžiui, skaitant sąskaitą už elektrą ar vaisto lapelį.
 H: Biggy: kiekvienas dydis nemokamas, o vienas bakstelėjimas anuliuoja
 P: Atidarykite Biggy, ir pirmas ekranas parodo dabartinį dydį bei paruoštų dydžių sąrašą, kiekvieną su pavyzdine eilute. Bakstelėkite Taikyti, ir pasikeičia visas telefonas: Messenger, WhatsApp, žinutės, nustatymai, naršyklė ir kiekviena programa, kuri seka sistemos teksto dydį. Skiltyje Pasirinktinis dydis bet kurį dydį nuo 50 % iki 500 % pasirenkate slankikliu arba pliuso ir minuso mygtukais, o pavyzdinis pokalbis iškart parodo rezultatą.
-P: Pritaikius dydį, Biggy parodo naują dydį ir mygtuką Anuliuoti. Jei per didelis, vienas bakstelėjimas grąžina ankstesnį. Visi dydžiai yra nemokamos programos dalis: nėra PRO versijos ir nieko nereikia atrakinti.
+P: Pritaikius dydį, Biggy parodo naują dydį ir mygtuką Anuliuoti. Jei per didelis, vienas bakstelėjimas grąžina ankstesnį. Visi dydžiai yra nemokamos programos dalis.
 H: Biggy ir Big Font (change font size) greta
 L: Teksto dydis: Biggy nuo 50 % iki 500 %, viskas nemokamai. Big Font: nuo 25 % iki 500 %, nuo 251 % reikia PRO.
 L: Anuliuoti: Biggy po kiekvieno pakeitimo rodo mygtuką Anuliuoti.
@@ -29,7 +29,7 @@ S: Vieną kartą leiskite nustatymą :: Android vieną kartą paklaus, ar Biggy 
 S: Palikite arba anuliuokite :: Pažiūrėkite į žinutes Messenger. Jei dydis tinka, bakstelėkite Atlikta; jei ne, bakstelėkite Anuliuoti.
 P: Galite palikti abi programas, bet sistemos šrifto dydį turėtų keisti tik viena, kad jos neperrašytų viena kitos. Pasirinkę dydį Biggy, senąją programą galite pašalinti, jei jos nebereikia.
 H: Dažni klausimai
-Q: Ar Biggy tikrai nemokama esant 300 %, 400 % ir 500 %? :: Taip. Kiekvienas dydis nuo 50 % iki 500 % Biggy yra nemokamas. Nėra PRO versijos pirkti.
+Q: Ar Biggy tikrai nemokama esant 300 %, 400 % ir 500 %? :: Taip. Kiekvienas dydis nuo 50 % iki 500 % Biggy yra nemokamas.
 Q: Ar Biggy veikia Samsung, Xiaomi, Motorola ir Honor telefonuose? :: Taip. Biggy veikia Android 7.0 ir naujesnėse versijose, visų didžiųjų gamintojų telefonuose, planšetėse ir sulankstomuose telefonuose, ir jai nereikia root.
 Q: Ar programos atrodys sugadintos esant labai dideliam tekstui? :: Virš 200 % kai kurios programos gali nukirpti žodžius, todėl Biggy iš anksto įspėja. Pirmiausia išbandykite 150 % ar 200 % ir naudokite Anuliuoti, jei per didelis.
 Q: Ar galiu naudoti Biggy ir Big Font (change font size) kartu? :: Galite įdiegti abi, bet teksto dydį tegul nustato tik viena. Kitaip kiekviena gali pakeisti dydį, kurį nustatė kita.
@@ -50,7 +50,7 @@ L: Žodžių iš popieriaus rodymas didelėmis raidėmis: Biggy.
 L: Telefono ekrano skaitymas balsu: Biggy, su apvaliu mygtuku virš programų.
 L: Visų programų teksto didinimas nuo 50 % iki 500 %: Biggy.
 L: Mikroskopo režimas, spalvų filtrai ir makro nuotraukos: Cozy, jei jų reikia pomėgiui.
-L: Kaina: Biggy nemokama. Cozy parduoda pirkinius programoje.
+L: Kaina: Biggy nemokama.
 P: Duomenys apie kitą programą paimti iš jos Google Play puslapio 2026 m. gruodį ir gali pasikeisti.
 H: Ji balsu skaito ir ekraną
 P: Smulkus šriftas būna ne tik ant popieriaus. Įjunkite Skaityti ekraną, ir apvalus mygtukas liks virš jūsų programų. Bakstelėkite jį, ir Biggy balsu perskaitys ekrane esančius žodžius: žinutėje, naujienų straipsnyje ar tinklalapyje. Bakstelėkite dar kartą, kad sustabdytumėte, ir nuvilkite mygtuką, kur norite. Biggy skaito tik bakstelėjus mygtuką, praleidžia slaptažodžius ir nieko neišsaugo bei nesiunčia.
@@ -65,7 +65,7 @@ H: Dažni klausimai
 Q: Ar Biggy yra gera didinamojo stiklo programos alternatyva? :: Taip. Biggy turi kameros didinamąjį stiklą su priartinimu, lempute ir vaizdo sustabdymu, o dar balsu skaito spausdintą tekstą, ko dauguma didinamojo stiklo programų nemoka.
 Q: Kokiomis kalbomis Biggy skaito balsu? :: Biggy kalba jūsų Android telefono balsu, todėl Skaityti ekraną skaito tomis kalbomis, kurias moka telefonas. Skaityti popierius atpažįsta lotyniškomis raidėmis spausdintą tekstą, įskaitant lietuvių kalbą, taip pat kinų, japonų, korėjiečių ir devanagari.
 Q: Ar Skaityti popierius kur nors siunčia mano laiškus? :: Ne. Biggy žodžius randa telefone naudodama Google Play paslaugas ir nieko nesiunčia. Pirmą kartą telefonas gali atsisiųsti nedidelį teksto modulį.
-Q: Ar Biggy nemokama? :: Taip. Biggy galima nemokamai atsisiųsti ir naudoti. Mokamų funkcijų nėra.
+Q: Ar Biggy nemokama? :: Taip. Biggy galima nemokamai atsisiųsti ir naudoti.
 ''', '''
 T: BIG Launcher alternatyva: paprastas telefonas senjorams be naujo pagrindinio ekrano
 D: Ieškote BIG Launcher senjorams alternatyvos? Biggy palieka telefoną, kurį tėvai jau pažįsta, ir padaro jį paprastą: didelis tekstas visose programose, skambutis šeimai vienu bakstelėjimu, skaitymas balsu ir nustatymas iš jūsų telefono. Nemokamai.
@@ -97,5 +97,5 @@ H: Dažni klausimai
 Q: Ar Biggy yra paleidimo programa? :: Ne. Biggy palieka įprastą pagrindinį ekraną ir palengvina telefono skaitymą bei naudojimą. Jei norite abiejų, galite ją naudoti kartu su paleidimo programa.
 Q: Ar Biggy turi SOS mygtuką? :: Ne. Biggy sutelkta į skaitymą, didelį tekstą ir skambučius šeimai vienu bakstelėjimu. Jei SOS mygtukas būtinas, senjorų paleidimo programa gali būti tinkamas pasirinkimas.
 Q: Ar galiu nustatyti Biggy mamai per atstumą? :: Taip. Pasirinkite dydį savo telefone ir išsiųskite jį nuoroda. Kai mama atidarys Biggy iš nuorodos, dydis bus paruoštas.
-Q: Ar Biggy nemokama? :: Taip. Biggy galima nemokamai atsisiųsti ir naudoti. Mokamų funkcijų nėra.
+Q: Ar Biggy nemokama? :: Taip. Biggy galima nemokamai atsisiųsti ir naudoti.
 ''')

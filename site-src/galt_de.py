@@ -9,7 +9,7 @@ P: Big Font (change font size) ist eine der ältesten Schrift-Apps bei Google Pl
 P: Andere möchten mehr als einen Schieberegler. Sie wollen das Ergebnis sehen, bevor sich etwas ändert, leicht zurückgehen, wenn die Schrift zu groß ist, und Hilfe haben, wenn große Schrift allein nicht reicht, etwa bei der Stromrechnung oder dem Beipackzettel eines Medikaments.
 H: Biggy: jede Größe kostenlos, und ein Tipp macht es rückgängig
 P: Öffnen Sie Biggy: Der erste Bildschirm zeigt Ihre aktuelle Größe und eine Liste fertiger Größen, jede mit einer Beispielzeile. Tippen Sie auf Anwenden, und das ganze Handy ändert sich: WhatsApp, Nachrichten, Einstellungen, der Browser und jede App, die der Systemschriftgröße folgt. Unter Benutzerdefinierte Größe wählen Sie mit dem Schieberegler oder den Plus- und Minustasten jede Größe zwischen 50 % und 500 %, und ein Beispiel-Chat zeigt das Ergebnis sofort.
-P: Nach dem Anwenden zeigt Biggy die neue Größe und eine Rückgängig-Taste. Ist es zu groß, holt ein Tipp die vorherige Größe zurück. Alle Größen gehören zur kostenlosen App: Es gibt keine PRO-Version und nichts freizuschalten.
+P: Nach dem Anwenden zeigt Biggy die neue Größe und eine Rückgängig-Taste. Ist es zu groß, holt ein Tipp die vorherige Größe zurück. Alle Größen gehören zur kostenlosen App.
 H: Biggy und Big Font (change font size) im Vergleich
 L: Schriftgröße: Biggy 50 % bis 500 %, alles kostenlos. Big Font: 25 % bis 500 %, ab 251 % ist PRO nötig.
 L: Rückgängig: Biggy zeigt nach jeder Änderung eine Rückgängig-Taste.
@@ -29,7 +29,7 @@ S: Einmal erlauben :: Android fragt einmal, ob Biggy Systemeinstellungen ändern
 S: Behalten oder rückgängig machen :: Schauen Sie sich Ihre WhatsApp-Nachrichten an. Passt die Größe, tippen Sie auf Fertig, sonst auf Rückgängig.
 P: Sie können beide Apps behalten, aber nur eine sollte die Systemschriftgröße ändern, damit sie sich nicht gegenseitig überschreiben. Haben Sie Ihre Größe in Biggy gewählt, können Sie die alte App deinstallieren, wenn Sie sie nicht mehr brauchen.
 H: Häufige Fragen
-Q: Ist Biggy bei 300 %, 400 % und 500 % wirklich kostenlos? :: Ja. Alle Größen von 50 % bis 500 % sind in Biggy kostenlos. Es gibt keine PRO-Version zu kaufen.
+Q: Ist Biggy bei 300 %, 400 % und 500 % wirklich kostenlos? :: Ja. Alle Größen von 50 % bis 500 % sind in Biggy kostenlos.
 Q: Funktioniert Biggy auf Samsung-, Xiaomi-, Motorola- und Pixel-Handys? :: Ja. Biggy läuft ab Android 7.0 auf Handys, Tablets und Foldables aller großen Marken und braucht kein Root.
 Q: Werden Apps bei sehr großer Schrift unübersichtlich? :: Über 200 % können manche Apps Wörter abschneiden, deshalb warnt Biggy vorher. Probieren Sie zuerst 150 % oder 200 % und nutzen Sie Rückgängig, wenn es zu groß ist.
 Q: Kann ich Biggy und Big Font (change font size) zusammen nutzen? :: Sie können beide installieren, aber lassen Sie nur eine die Schriftgröße einstellen. Sonst ändert jede App die Größe, die die andere gerade eingestellt hat.
@@ -50,7 +50,7 @@ L: Die Wörter eines Papiers in großer Schrift zeigen: Biggy.
 L: Den Handybildschirm vorlesen: Biggy, mit einer runden Taste über Ihren Apps.
 L: Die Schrift aller Apps vergrößern, von 50 % bis 500 %: Biggy.
 L: Mikroskopmodus, Farbfilter und Makrofotos: Cozy, wenn Sie das für ein Hobby brauchen.
-L: Preis: Biggy ist kostenlos. Cozy verkauft In-App-Artikel.
+L: Preis: Biggy ist kostenlos.
 P: Die Angaben zur anderen App stammen von ihrer Google-Play-Seite im Dezember 2026 und können sich ändern.
 H: Sie liest auch den Bildschirm vor
 P: Kleingedrucktes gibt es nicht nur auf Papier. Schalten Sie Bildschirm vorlesen ein, und eine runde Taste bleibt über Ihren Apps. Tippen Sie darauf, und Biggy liest die Wörter auf dem Bildschirm vor, ob WhatsApp-Nachricht, Zeitungsartikel oder Webseite. Erneut tippen zum Stoppen, und die Taste lässt sich beliebig verschieben. Biggy liest nur, wenn Sie auf die Taste tippen, überspringt Passwörter und speichert oder sendet nichts.
@@ -65,7 +65,7 @@ H: Häufige Fragen
 Q: Ist Biggy eine gute Alternative zu einer Lupen-App? :: Ja. Biggy hat eine Kamera-Lupe mit Zoom, Licht und Bild einfrieren und liest zusätzlich gedruckten Text vor, was die meisten Lupen-Apps nicht können.
 Q: In welchen Sprachen liest Biggy vor? :: Biggy spricht mit der Stimme Ihres Android-Handys, Bildschirm vorlesen liest also in den Sprachen, die Ihr Handy spricht, auch auf Deutsch. Papiere vorlesen erkennt gedruckten Text in lateinischer Schrift, wie Deutsch, sowie Chinesisch, Japanisch, Koreanisch und Devanagari.
 Q: Schickt Papiere vorlesen meine Briefe irgendwohin? :: Nein. Biggy erkennt die Wörter auf Ihrem Handy mit den Google-Play-Diensten und sendet nichts. Beim ersten Mal lädt das Handy eventuell ein kleines Textmodul herunter.
-Q: Ist Biggy kostenlos? :: Ja. Biggy ist kostenlos herunterzuladen und zu nutzen. Es gibt keine kostenpflichtigen Funktionen.
+Q: Ist Biggy kostenlos? :: Ja. Biggy ist kostenlos herunterzuladen und zu nutzen.
 ''', '''
 T: Eine Alternative zu BIG Launcher: ein einfaches Seniorenhandy ohne neuen Startbildschirm
 D: Sie suchen eine Alternative zu BIG Launcher für Senioren? Biggy behält das Handy, das Ihre Eltern schon kennen, und macht es einfach: große Schrift in allen Apps, Familie mit einem Tipp anrufen, Vorlesen und Einrichten vom eigenen Handy. Kostenlos.
@@ -97,5 +97,5 @@ H: Häufige Fragen
 Q: Ist Biggy ein Launcher? :: Nein. Biggy behält den normalen Startbildschirm und macht das Handy leichter zu lesen und zu bedienen. Sie können es zusammen mit einem Launcher nutzen, wenn Sie beides wollen.
 Q: Hat Biggy eine SOS-Taste? :: Nein. Biggy konzentriert sich aufs Lesen, auf große Schrift und auf Anrufe bei der Familie mit einem Tipp. Ist eine SOS-Taste unverzichtbar, ist ein Senioren-Launcher vielleicht die bessere Wahl.
 Q: Kann ich Biggy für meine Mutter aus der Ferne einrichten? :: Ja. Wählen Sie die Größe auf Ihrem Handy und schicken Sie sie als Link. Öffnet sie Biggy über den Link, ist die Größe schon fertig.
-Q: Ist Biggy kostenlos? :: Ja. Biggy ist kostenlos herunterzuladen und zu nutzen. Es gibt keine kostenpflichtigen Funktionen.
+Q: Ist Biggy kostenlos? :: Ja. Biggy ist kostenlos herunterzuladen und zu nutzen.
 ''')

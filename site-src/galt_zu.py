@@ -9,7 +9,7 @@ P: I-Big Font (change font size) ingenye yama-app amadala kakhulu wefonti ku-Goo
 P: Abanye bafuna okungaphezu kwesilayida. Bafuna ukubona umphumela ngaphambi kokuba kushintshe okuthile, ukubuyela emuva kalula uma umbhalo uba mkhulu kakhulu, nosizo lapho ngisho umbhalo omkhulu unganele, njengencwadi evela ebhange noma umlayezo omude.
 H: I-Biggy: wonke amasayizi mahhala, futhi Hlehlisa ngokuthepha kanye
 P: Vula i-Biggy, isikrini sokuqala sikhombisa usayizi owusebenzisayo manje nohlu lwamasayizi alungile, ngalinye linomugqa wesibonelo. Thepha inkinobho yokusebenzisa usayizi bese ifoni yonke iyashintsha: i-WhatsApp, i-Facebook, Imilayezo, Izilungiselelo, isiphequluli nayo yonke i-app elandela usayizi wombhalo wesistimu. Ku-Usayizi wangokwezifiso ukhetha noma yimuphi usayizi kusuka ku-50% kuya ku-500% ngesilayida noma ngezinkinobho zika-plus no-minus, bese ingxoxo yesibonelo ikhombisa umphumela ngaso leso sikhathi.
-P: Ngemva kokusebenzisa usayizi, i-Biggy ikhombisa usayizi omusha nenkinobho ethi Hlehlisa. Uma umbhalo umkhulu kakhulu, ukuthepha kanye kubuyisa usayizi wangaphambili. Wonke amasayizi ayingxenye ye-app yamahhala: ayikho inguqulo ye-PRO futhi akukho okufanele kuvulwe.
+P: Ngemva kokusebenzisa usayizi, i-Biggy ikhombisa usayizi omusha nenkinobho ethi Hlehlisa. Uma umbhalo umkhulu kakhulu, ukuthepha kanye kubuyisa usayizi wangaphambili. Wonke amasayizi ayingxenye ye-app yamahhala.
 H: I-Biggy ne-Big Font (change font size) eceleni kwenye
 L: Usayizi wombhalo: i-Biggy kusuka ku-50% kuya ku-500%, konke mahhala. I-Big Font: kusuka ku-25% kuya ku-500%, i-PRO kusukela ku-251%.
 L: Hlehlisa: i-Biggy ikhombisa inkinobho ethi Hlehlisa ngemva koshintsho ngalunye.
@@ -29,7 +29,7 @@ S: Vumela kanye :: I-Android ibuza kanye ukuthi i-Biggy ingashintsha yini izilun
 S: Gcina noma uhlehlise :: Bheka imilayezo yakho ye-WhatsApp. Uma usayizi ulungile, thepha Kwenziwe; uma kungenjalo, thepha Hlehlisa.
 P: Ungagcina womabili ama-app, kodwa vumela eyodwa kuphela ukuthi ishintshe usayizi wefonti wesistimu, ukuze angasusi usayizi womunye. Uma usukhethe usayizi ku-Biggy, ungakhipha i-app endala uma ungasayidingi.
 H: Imibuzo evame ukubuzwa
-Q: Ingabe i-Biggy imahhala ngempela ku-300%, 400% no-500%? :: Yebo. Wonke usayizi kusuka ku-50% kuya ku-500% umahhala ku-Biggy. Ayikho inguqulo ye-PRO yokuthenga.
+Q: Ingabe i-Biggy imahhala ngempela ku-300%, 400% no-500%? :: Yebo. Wonke usayizi kusuka ku-50% kuya ku-500% umahhala ku-Biggy.
 Q: Ingabe i-Biggy iyasebenza kumafoni e-Samsung, Hisense, Huawei ne-Xiaomi? :: Yebo. I-Biggy isebenza ku-Android 7.0 nangaphezulu, kumafoni, amathebulethi namafoni agoqekayo azo zonke izinhlobo ezinkulu, ngaphandle kwe-root.
 Q: Ingabe ama-app azobukeka kabi ngombhalo omkhulu kakhulu? :: Ngaphezu kuka-200% amanye ama-app angasika amagama, yingakho i-Biggy ikuxwayisa kuqala. Zama u-150% noma u-200% kuqala bese usebenzisa Hlehlisa uma kukuningi.
 Q: Ngingayisebenzisa i-Biggy kanye ne-Big Font (change font size)? :: Ungafaka zombili, kodwa vumela eyodwa kuphela ukuthi isethe usayizi wombhalo. Uma kungenjalo enye i-app ingashintsha usayizi osethwe enye.
@@ -50,7 +50,7 @@ L: Ukukhombisa amagama ephepha ngombhalo omkhulu: i-Biggy.
 L: Ukufunda isikrini sefoni ngokuzwakalayo: i-Biggy, ngenkinobho eyindilinga phezu kwama-app akho.
 L: Ukwandisa umbhalo wawo wonke ama-app, kusuka ku-50% kuya ku-500%: i-Biggy.
 L: Imodi ye-microscope, izihlungi zemibala nezithombe ze-macro: i-Cozy, uma uzidinga emisebenzini yokuzijabulisa.
-L: Intengo: i-Biggy imahhala. I-Cozy ithengisa izinto ngaphakathi kwe-app.
+L: Intengo: i-Biggy imahhala.
 P: Ulwazi mayelana nenye i-app luvela ekhasini layo le-Google Play ngoDisemba 2026 futhi lungashintsha.
 H: Iphinde ifunde isikrini ngokuzwakalayo
 P: Umbhalo omncane awukho ephepheni kuphela. Vula Funda isikrini bese inkinobho eyindilinga ihlala phezu kwama-app akho. Yithephe bese i-Biggy ifunda amagama esikrinini ngokuzwakalayo, emlayezweni, ezindabeni noma ekhasini lewebhu. Thepha futhi ukuze uyimise, bese uhudula inkinobho lapho uthanda khona. I-Biggy ifunda kuphela lapho uthepha inkinobho, yeqa amaphasiwedi, futhi ayigcini noma ithumele lutho.
@@ -65,7 +65,7 @@ H: Imibuzo evame ukubuzwa
 Q: Ingabe i-Biggy iyindlela enhle esikhundleni se-app yesikhulisi? :: Yebo. I-Biggy inesikhulisi sekhamera esinokusondeza, ukukhanya nokumisa isithombe, futhi iphinde ifunde umbhalo ophrintiwe ngokuzwakalayo, okuyinto izikhulisi eziningi ezingakwazi ukuyenza.
 Q: I-Biggy ingafunda ngokuzwakalayo ngaziphi izilimi? :: I-Biggy ikhuluma ngezwi lefoni yakho ye-Android, ngakho Funda isikrini ifunda ngezilimi ifoni yakho ekwazi ukuzikhuluma. Funda amaphepha ibona umbhalo ophrintiwe ngezinhlamvu zesiLatini, okuhlanganisa nesiZulu, nesiShayina, isiJapane, isiKorea ne-Devanagari.
 Q: Ingabe Funda amaphepha ithumela izincwadi zami kwenye indawo? :: Cha. I-Biggy ithola amagama efonini yakho ngezinsizakalo ze-Google Play futhi ayithumeli lutho. Okokuqala, ifoni ingalanda imojula encane yombhalo.
-Q: Ingabe i-Biggy imahhala? :: Yebo. I-Biggy imahhala ukuyilanda nokuyisebenzisa. Azikho izici ezikhokhelwayo.
+Q: Ingabe i-Biggy imahhala? :: Yebo. I-Biggy imahhala ukuyilanda nokuyisebenzisa.
 ''', '''
 T: Enye indlela esikhundleni se-BIG Launcher: ifoni elula yabadala ngaphandle kwesikrini sasekhaya esisha
 D: Ufuna enye indlela esikhundleni se-BIG Launcher for Seniors? I-Biggy igcina ifoni abazali bakho abasevele bayazi futhi iyenze ibe lula: umbhalo omkhulu kuyo yonke i-app, Shayela umndeni ngokuthepha kanye, ukufunda ngokuzwakalayo nokusetha kusuka efonini yakho. Mahhala.
@@ -97,5 +97,5 @@ H: Imibuzo evame ukubuzwa
 Q: Ingabe i-Biggy iyi-launcher? :: Cha. I-Biggy igcina isikrini sasekhaya esijwayelekile futhi yenza ifoni ibe lula ukuyifunda nokuyisebenzisa. Ungayisebenzisa ne-launcher uma ufuna zombili.
 Q: Ingabe i-Biggy inenkinobho ye-SOS? :: Cha. I-Biggy igxile ekufundeni, embhalweni omkhulu nasekushayeleni umndeni ngokuthepha kanye. Uma inkinobho ye-SOS ibalulekile, i-launcher yabadala ingaba ukukhetha okufanele.
 Q: Ngingayisetha i-Biggy kumama wami ngikude? :: Yebo. Khetha usayizi efonini yakho bese uwuthumela njengesixhumanisi. Lapho umama wakho evula i-Biggy esixhumanisini, usayizi uzobe usulungile.
-Q: Ingabe i-Biggy imahhala? :: Yebo. I-Biggy imahhala ukuyilanda nokuyisebenzisa. Azikho izici ezikhokhelwayo.
+Q: Ingabe i-Biggy imahhala? :: Yebo. I-Biggy imahhala ukuyilanda nokuyisebenzisa.
 ''')
