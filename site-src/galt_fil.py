@@ -9,7 +9,7 @@ P: Ang Big Font (change font size) ay isa sa pinakamatatandang font app sa Googl
 P: Gusto naman ng iba ng higit pa sa slider. Gusto nilang makita ang resulta bago may magbago, madaling makabalik kung masyadong malaki ang text, at may tulong kapag hindi sapat ang malaking text, gaya ng pagbasa ng bill sa kuryente o ng papel na kasama ng gamot.
 H: Biggy: libre ang bawat laki, at isang tap lang para i-undo
 P: Buksan ang Biggy at ipapakita ng unang screen ang laki na gamit mo ngayon at listahan ng mga handang laki, bawat isa may halimbawang linya. I-tap ang Ilapat at magbabago ang buong telepono: Messenger, WhatsApp, mga text, settings, browser at bawat app na sumusunod sa system text size. Sa Pasadyang sukat, pumili ng kahit anong laki mula 50% hanggang 500% gamit ang slider o mga button na plus at minus, at agad ipapakita ng halimbawang chat ang resulta.
-P: Pagkatapos mong ilapat ang laki, ipapakita ng Biggy ang bagong laki at isang button na I-undo. Kung masyadong malaki, ibabalik ng isang tap ang dating laki. Bahagi ng libreng app ang lahat ng laki: walang PRO version at walang kailangang i-unlock.
+P: Pagkatapos mong ilapat ang laki, ipapakita ng Biggy ang bagong laki at isang button na I-undo. Kung masyadong malaki, ibabalik ng isang tap ang dating laki. Bahagi ng libreng app ang lahat ng laki.
 H: Biggy at Big Font (change font size), magkatabi
 L: Laki ng text: Biggy 50% hanggang 500%, libre lahat. Big Font: 25% hanggang 500%, kailangan ng PRO mula 251%.
 L: I-undo: may button na I-undo ang Biggy pagkatapos ng bawat pagbabago.
@@ -29,7 +29,7 @@ S: Payagan ang setting nang isang beses :: Isang beses lang magtatanong ang Andr
 S: Panatilihin o i-undo :: Tingnan ang mga mensahe mo sa Messenger. Kung tama ang laki, i-tap ang Tapos; kung hindi, i-tap ang I-undo.
 P: Puwede mong panatilihin ang dalawang app, pero isa lang dapat ang magbago ng system font size para hindi sila nag-aagawan. Kapag napili mo na ang laki sa Biggy, puwede mong i-uninstall ang lumang app kung hindi mo na kailangan.
 H: Mga madalas itanong
-Q: Libre ba talaga ang Biggy sa 300%, 400% at 500%? :: Oo. Libre sa Biggy ang bawat laki mula 50% hanggang 500%. Walang PRO version na bibilhin.
+Q: Libre ba talaga ang Biggy sa 300%, 400% at 500%? :: Oo. Libre sa Biggy ang bawat laki mula 50% hanggang 500%.
 Q: Gumagana ba ang Biggy sa Samsung, realme, OPPO at vivo? :: Oo. Gumagana ang Biggy sa Android 7.0 pataas, sa mga telepono, tablet at foldable ng lahat ng malalaking brand, at hindi kailangan ng root.
 Q: Magmumukha bang sira ang mga app sa napakalaking text? :: Lampas 200%, maaaring maputol ng ilang app ang mga salita, kaya nagbababala muna ang Biggy. Subukan muna ang 150% o 200%, at gamitin ang I-undo kung masyadong malaki.
 Q: Puwede ko bang gamitin nang sabay ang Biggy at Big Font (change font size)? :: Puwede mong i-install ang dalawa, pero isa lang ang hayaang magtakda ng text size. Kung hindi, puwedeng baguhin ng bawat app ang laking itinakda ng isa.
@@ -50,7 +50,7 @@ L: Pagpakita ng mga salita sa papel sa malaking text: Biggy.
 L: Pagbasa nang malakas ng screen ng telepono: Biggy, gamit ang bilog na button sa ibabaw ng mga app.
 L: Pagpapalaki ng text ng lahat ng app, mula 50% hanggang 500%: Biggy.
 L: Microscope mode, color filter at macro photo: Cozy, kung kailangan mo para sa hobby.
-L: Presyo: libre ang Biggy. Nagbebenta ang Cozy ng in-app items.
+L: Presyo: libre ang Biggy.
 P: Ang impormasyon tungkol sa kabilang app ay mula sa Google Play page nito noong Disyembre 2026 at maaaring magbago.
 H: Binabasa rin nito nang malakas ang screen
 P: Hindi lang sa papel ang maliliit na letra. I-on ang Basahin ang screen at mananatili ang isang bilog na button sa ibabaw ng mga app mo. I-tap ito at babasahin ng Biggy nang malakas ang mga salita sa screen, sa mensahe, balita o web page. I-tap ulit para huminto, at i-drag ang button kahit saan mo gusto. Nagbabasa lang ang Biggy kapag tinap mo ang button, nilalaktawan ang mga password, at walang sine-save o ipinapadala.
@@ -65,7 +65,7 @@ H: Mga madalas itanong
 Q: Magandang alternatibo ba ang Biggy sa magnifier app? :: Oo. May camera magnifier ang Biggy na may zoom, ilaw at freeze, at binabasa rin nito nang malakas ang naka-print na text, na hindi kaya ng karamihan ng magnifier app.
 Q: Sa anong mga wika nagbabasa nang malakas ang Biggy? :: Nagsasalita ang Biggy gamit ang boses ng Android phone mo, kaya nagbabasa ang Basahin ang screen sa mga wikang kaya ng telepono mo. Kinikilala ng Basahin ang papel ang naka-print na text sa letrang Latin, gaya ng Filipino at English, pati na Chinese, Japanese, Korean at Devanagari.
 Q: Ipinapadala ba ng Basahin ang papel ang mga sulat ko kung saan? :: Hindi. Hinahanap ng Biggy ang mga salita sa telepono mo gamit ang Google Play services at walang ipinapadala. Sa unang beses, maaaring mag-download ang telepono ng maliit na text module.
-Q: Libre ba ang Biggy? :: Oo. Libreng i-download at gamitin ang Biggy. Walang bayad na feature.
+Q: Libre ba ang Biggy? :: Oo. Libreng i-download at gamitin ang Biggy.
 ''', '''
 T: Alternatibo sa BIG Launcher: madaling telepono para sa senior nang walang bagong home screen
 D: Naghahanap ng alternatibo sa BIG Launcher para sa Senior? Pinananatili ng Biggy ang teleponong kilala na ng mga magulang mo at ginagawa itong madali: malaking text sa lahat ng app, tawag sa pamilya sa isang tap, pagbasa nang malakas at setup mula sa sarili mong telepono. Libre.
@@ -97,5 +97,5 @@ H: Mga madalas itanong
 Q: Launcher ba ang Biggy? :: Hindi. Pinananatili ng Biggy ang normal na home screen at ginagawang mas madaling basahin at gamitin ang telepono. Puwede mo itong gamitin kasabay ng launcher kung gusto mo pareho.
 Q: May SOS button ba ang Biggy? :: Wala. Nakatuon ang Biggy sa pagbasa, malaking text at tawag sa pamilya sa isang tap. Kung kailangang-kailangan ang SOS button, maaaring senior launcher ang tamang pili.
 Q: Puwede ko bang i-set up ang Biggy para kay Nanay mula sa malayo? :: Oo. Piliin ang laki sa telepono mo at ipadala bilang link. Kapag binuksan niya ang Biggy mula sa link, handa na ang laki.
-Q: Libre ba ang Biggy? :: Oo. Libreng i-download at gamitin ang Biggy. Walang bayad na feature.
+Q: Libre ba ang Biggy? :: Oo. Libreng i-download at gamitin ang Biggy.
 ''')

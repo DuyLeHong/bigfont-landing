@@ -9,7 +9,7 @@ P: Big Font (change font size) to jedna z najstarszych aplikacji do czcionek w G
 P: Inni chcą czegoś więcej niż suwak. Chcą zobaczyć efekt, zanim coś się zmieni, łatwo wrócić, gdy tekst jest za duży, i mieć pomoc, gdy większy tekst nie wystarcza, na przykład przy rachunku za prąd albo ulotce leku.
 H: Biggy: każdy rozmiar za darmo, a jedno dotknięcie cofa zmianę
 P: Otwórz Biggy, a pierwszy ekran pokaże obecny rozmiar i listę gotowych rozmiarów, każdy z przykładowym zdaniem. Dotknij Zastosuj i zmieni się cały telefon: WhatsApp, wiadomości, ustawienia, przeglądarka i każda aplikacja, która korzysta z systemowego rozmiaru tekstu. W Niestandardowy rozmiar wybierzesz dowolną wartość od 50% do 500% suwakiem albo przyciskami plus i minus, a przykładowy czat od razu pokaże efekt.
-P: Po zastosowaniu rozmiaru Biggy pokazuje nowy rozmiar i przycisk Cofnij. Jeśli jest za duży, jedno dotknięcie przywraca poprzedni. Wszystkie rozmiary są częścią darmowej aplikacji: nie ma wersji PRO i nic nie trzeba odblokowywać.
+P: Po zastosowaniu rozmiaru Biggy pokazuje nowy rozmiar i przycisk Cofnij. Jeśli jest za duży, jedno dotknięcie przywraca poprzedni. Wszystkie rozmiary są częścią darmowej aplikacji.
 H: Biggy i Big Font (change font size) obok siebie
 L: Rozmiar tekstu: Biggy od 50% do 500%, wszystko za darmo. Big Font: od 25% do 500%, od 251% potrzebne PRO.
 L: Cofnij: Biggy pokazuje przycisk Cofnij po każdej zmianie.
@@ -29,7 +29,7 @@ S: Zezwól raz na ustawienie :: Android raz zapyta, czy Biggy może zmieniać us
 S: Zostaw lub cofnij :: Spójrz na swoje wiadomości w WhatsApp. Jeśli rozmiar pasuje, dotknij Gotowe; jeśli nie, dotknij Cofnij.
 P: Możesz zostawić obie aplikacje, ale tylko jedna powinna zmieniać systemowy rozmiar czcionki, żeby nie nadpisywały sobie nawzajem ustawień. Gdy wybierzesz rozmiar w Biggy, możesz odinstalować starą aplikację, jeśli nie jest już potrzebna.
 H: Najczęstsze pytania
-Q: Czy Biggy naprawdę jest darmowy przy 300%, 400% i 500%? :: Tak. Każdy rozmiar od 50% do 500% jest w Biggy darmowy. Nie ma wersji PRO do kupienia.
+Q: Czy Biggy naprawdę jest darmowy przy 300%, 400% i 500%? :: Tak. Każdy rozmiar od 50% do 500% jest w Biggy darmowy.
 Q: Czy Biggy działa na telefonach Samsung, Xiaomi, Motorola i OPPO? :: Tak. Biggy działa na Androidzie 7.0 i nowszym, na telefonach, tabletach i składanych smartfonach wszystkich dużych marek, i nie wymaga roota.
 Q: Czy przy bardzo dużym tekście aplikacje będą źle wyglądać? :: Powyżej 200% niektóre aplikacje mogą ucinać słowa, dlatego Biggy najpierw ostrzega. Spróbuj najpierw 150% lub 200% i użyj Cofnij, jeśli rozmiar jest za duży.
 Q: Czy mogę używać Biggy i Big Font (change font size) razem? :: Możesz zainstalować obie, ale niech tylko jedna ustawia rozmiar tekstu. Inaczej każda może zmieniać rozmiar ustawiony przez drugą.
@@ -50,7 +50,7 @@ L: Pokazanie słów z kartki dużą czcionką: Biggy.
 L: Czytanie ekranu telefonu na głos: Biggy, z okrągłym przyciskiem nad aplikacjami.
 L: Powiększenie tekstu wszystkich aplikacji od 50% do 500%: Biggy.
 L: Tryb mikroskopu, filtry kolorów i zdjęcia makro: Cozy, jeśli potrzebujesz ich do hobby.
-L: Cena: Biggy jest darmowy. Cozy sprzedaje dodatki w aplikacji.
+L: Cena: Biggy jest darmowy.
 P: Informacje o drugiej aplikacji pochodzą z jej strony w Google Play z grudnia 2026 i mogą się zmienić.
 H: Czyta na głos także ekran
 P: Drobny druk jest nie tylko na papierze. Włącz Czytaj ekran, a nad aplikacjami zostanie okrągły przycisk. Dotknij go, a Biggy przeczyta na głos słowa na ekranie: w wiadomości, artykule czy na stronie internetowej. Dotknij ponownie, aby zatrzymać, i przeciągnij przycisk, gdzie chcesz. Biggy czyta tylko po dotknięciu przycisku, pomija hasła i niczego nie zapisuje ani nie wysyła.
@@ -65,7 +65,7 @@ H: Najczęstsze pytania
 Q: Czy Biggy to dobra alternatywa dla aplikacji lupy? :: Tak. Biggy ma lupę w aparacie z powiększeniem, latarką i zatrzymaniem obrazu, a do tego czyta drukowany tekst na głos, czego większość aplikacji lup nie potrafi.
 Q: W jakich językach Biggy czyta na głos? :: Biggy mówi głosem Twojego telefonu z Androidem, więc Czytaj ekran czyta w językach, które zna telefon. Czytaj dokumenty rozpoznaje drukowany tekst w alfabecie łacińskim, w tym polski, a także chiński, japoński, koreański i dewanagari.
 Q: Czy Czytaj dokumenty gdzieś wysyła moje listy? :: Nie. Biggy znajduje słowa w telefonie za pomocą usług Google Play i niczego nie wysyła. Za pierwszym razem telefon może pobrać mały moduł tekstu.
-Q: Czy Biggy jest darmowy? :: Tak. Biggy można pobrać i używać za darmo. Nie ma płatnych funkcji.
+Q: Czy Biggy jest darmowy? :: Tak. Biggy można pobrać i używać za darmo.
 ''', '''
 T: Alternatywa dla BIG Launcher: łatwy telefon dla seniora bez nowego ekranu głównego
 D: Szukasz alternatywy dla BIG Launcher dla seniorów? Biggy zostawia telefon, który rodzice już znają, i czyni go łatwym: duży tekst we wszystkich aplikacjach, telefon do rodziny jednym dotknięciem, czytanie na głos i konfiguracja z Twojego telefonu. Za darmo.
@@ -97,5 +97,5 @@ H: Najczęstsze pytania
 Q: Czy Biggy to launcher? :: Nie. Biggy zostawia zwykły ekran główny i sprawia, że telefon łatwiej czytać i obsługiwać. Możesz go używać razem z launcherem, jeśli chcesz obu.
 Q: Czy Biggy ma przycisk SOS? :: Nie. Biggy skupia się na czytaniu, dużym tekście i połączeniach z rodziną jednym dotknięciem. Jeśli przycisk SOS jest niezbędny, właściwym wyborem może być launcher dla seniorów.
 Q: Czy mogę skonfigurować Biggy dla mamy na odległość? :: Tak. Wybierz rozmiar na swoim telefonie i wyślij go jako link. Gdy mama otworzy Biggy z linku, rozmiar jest gotowy.
-Q: Czy Biggy jest darmowy? :: Tak. Biggy można pobrać i używać za darmo. Nie ma płatnych funkcji.
+Q: Czy Biggy jest darmowy? :: Tak. Biggy można pobrać i używać za darmo.
 ''')

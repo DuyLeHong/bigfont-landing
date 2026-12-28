@@ -9,7 +9,7 @@ P: Big Font (change font size) on üks vanimaid fondirakendusi Google Plays ja t
 P: Teised tahavad rohkemat kui liugurit. Nad tahavad näha tulemust enne, kui midagi muutub, lihtsalt tagasi minna, kui tekst on liiga suur, ja saada abi, kui suuremast tekstist ei piisa, näiteks elektriarvet või ravimi infolehte lugedes.
 H: Biggy: iga suurus on tasuta ja üks puudutus võtab tagasi
 P: Ava Biggy ja esimene ekraan näitab sinu praegust suurust ning valmis suuruste loendit, igaühel näidisrida. Puuduta Rakenda ja muutub kogu telefon: WhatsApp, Messenger, sõnumid, seaded, brauser ja iga rakendus, mis järgib süsteemi teksti suurust. Valikus Kohandatud suurus vali liuguri või pluss- ja miinusnuppudega mis tahes suurus 50%-st 500%-ni ning näidisvestlus näitab tulemust kohe.
-P: Pärast rakendamist näitab Biggy uut suurust ja nuppu Võta tagasi. Kui see on liiga suur, toob üks puudutus eelmise tagasi. Kõik suurused kuuluvad tasuta rakendusse: PRO-versiooni pole ega midagi avada.
+P: Pärast rakendamist näitab Biggy uut suurust ja nuppu Võta tagasi. Kui see on liiga suur, toob üks puudutus eelmise tagasi. Kõik suurused kuuluvad tasuta rakendusse.
 H: Biggy ja Big Font (change font size) kõrvuti
 L: Teksti suurus: Biggy 50%-st 500%-ni, kõik tasuta. Big Font: 25%-st 500%-ni, alates 251%-st on vaja PRO-d.
 L: Tagasivõtmine: Biggy näitab pärast iga muudatust nuppu Võta tagasi.
@@ -29,7 +29,7 @@ S: Luba seade üks kord :: Android küsib üks kord, kas Biggy tohib süsteemi s
 S: Jäta või võta tagasi :: Vaata oma WhatsAppi sõnumeid. Kui suurus sobib, puuduta Valmis; kui mitte, puuduta Võta tagasi.
 P: Võid mõlemad rakendused alles jätta, kuid süsteemi fondi suurust peaks muutma ainult üks, et need üksteist üle ei kirjutaks. Kui oled Biggys suuruse valinud, võid vana rakenduse eemaldada, kui seda enam vaja pole.
 H: Korduma kippuvad küsimused
-Q: Kas Biggy on tõesti tasuta ka 300%, 400% ja 500% juures? :: Jah. Iga suurus 50%-st 500%-ni on Biggys tasuta. Ostetavat PRO-versiooni pole.
+Q: Kas Biggy on tõesti tasuta ka 300%, 400% ja 500% juures? :: Jah. Iga suurus 50%-st 500%-ni on Biggys tasuta.
 Q: Kas Biggy töötab Samsungi, Xiaomi, Motorola ja Honori telefonides? :: Jah. Biggy töötab Android 7.0 ja uuemates versioonides, kõigi suurte tootjate telefonides, tahvelarvutites ja volditavates telefonides, ning ei vaja rooti.
 Q: Kas rakendused näevad väga suure tekstiga katki välja? :: Üle 200% võivad mõned rakendused sõnu ära lõigata, seepärast hoiatab Biggy ette. Proovi kõigepealt 150% või 200% ja kasuta Võta tagasi, kui on liiga suur.
 Q: Kas saan kasutada Biggyt ja Big Font (change font size) koos? :: Saad paigaldada mõlemad, kuid lase teksti suurust seada ainult ühel. Muidu võib kumbki muuta suurust, mille teine seadis.
@@ -50,7 +50,7 @@ L: Paberi sõnade näitamine suurte tähtedega: Biggy.
 L: Telefoni ekraani ettelugemine: Biggy, ümmarguse nupuga rakenduste kohal.
 L: Kõigi rakenduste teksti suurendamine 50%-st 500%-ni: Biggy.
 L: Mikroskoobirežiim, värvifiltrid ja makrofotod: Cozy, kui vajad neid hobi jaoks.
-L: Hind: Biggy on tasuta. Cozy müüb rakendusesiseseid oste.
+L: Hind: Biggy on tasuta.
 P: Teave teise rakenduse kohta pärineb selle Google Play lehelt 2026. aasta detsembrist ja võib muutuda.
 H: See loeb ette ka ekraani
 P: Peenikest kirja pole ainult paberil. Lülita sisse Loe ekraani ja ümmargune nupp jääb sinu rakenduste kohale. Puuduta seda ja Biggy loeb ette ekraanil olevad sõnad, olgu see sõnum, uudisartikkel või veebileht. Puuduta uuesti peatamiseks ja lohista nupp, kuhu soovid. Biggy loeb ainult siis, kui nuppu puudutad, jätab paroolid vahele ega salvesta ega saada midagi.
@@ -65,7 +65,7 @@ H: Korduma kippuvad küsimused
 Q: Kas Biggy on hea alternatiiv luubirakendusele? :: Jah. Biggyl on kaameraluup suumi, tule ja pildi peatamisega ning lisaks loeb see trükitud teksti ette, mida enamik luubirakendusi ei oska.
 Q: Millistes keeltes Biggy ette loeb? :: Biggy räägib sinu Android-telefoni häälega, nii et Loe ekraani loeb keeltes, mida telefon oskab. Loe pabereid tunneb ära ladina tähtedega trükitud teksti, ka eesti keele, ning hiina, jaapani, korea ja devanagari kirja.
 Q: Kas Loe pabereid saadab mu kirju kuhugi? :: Ei. Biggy leiab sõnad telefonis Google Play teenuste abil ega saada midagi. Esimesel korral võib telefon alla laadida väikese tekstimooduli.
-Q: Kas Biggy on tasuta? :: Jah. Biggyt saab tasuta alla laadida ja kasutada. Tasulisi funktsioone pole.
+Q: Kas Biggy on tasuta? :: Jah. Biggyt saab tasuta alla laadida ja kasutada.
 ''', '''
 T: BIG Launcheri alternatiiv: lihtne telefon eakatele ilma uue avaekraanita
 D: Otsid alternatiivi rakendusele BIG Launcher seenioridele? Biggy jätab alles telefoni, mida vanemad juba tunnevad, ja teeb selle lihtsaks: suur tekst kõigis rakendustes, kõne perele ühe puudutusega, ettelugemine ja seadistamine sinu telefonist. Tasuta.
@@ -97,5 +97,5 @@ H: Korduma kippuvad küsimused
 Q: Kas Biggy on käivitaja? :: Ei. Biggy jätab alles tavalise avaekraani ja teeb telefoni lugemise ja kasutamise lihtsamaks. Kui tahad mõlemat, saad seda kasutada koos käivitajaga.
 Q: Kas Biggyl on SOS-nupp? :: Ei. Biggy keskendub lugemisele, suurele tekstile ja ühe puudutusega kõnedele perele. Kui SOS-nupp on hädavajalik, võib õige valik olla eakate käivitaja.
 Q: Kas saan Biggy emale eemalt seadistada? :: Jah. Vali suurus oma telefonis ja saada see lingina. Kui ema avab Biggy lingist, on suurus valmis.
-Q: Kas Biggy on tasuta? :: Jah. Biggyt saab tasuta alla laadida ja kasutada. Tasulisi funktsioone pole.
+Q: Kas Biggy on tasuta? :: Jah. Biggyt saab tasuta alla laadida ja kasutada.
 ''')

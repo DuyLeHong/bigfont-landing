@@ -9,7 +9,7 @@ P: Big Font (change font size) jedna je od najstarijih aplikacija za font na Goo
 P: Drugi žele više od klizača. Žele vidjeti rezultat prije nego što se išta promijeni, lako se vratiti ako je tekst prevelik i imati pomoć kad veći tekst nije dovoljan, primjerice pri čitanju računa za struju ili upute o lijeku.
 H: Biggy: svaka veličina besplatna, a jedan dodir poništava
 P: Otvorite Biggy i prvi zaslon pokazuje veličinu koju sada koristite i popis gotovih veličina, svaku s primjerom retka. Dodirnite Primijeni i mijenja se cijeli telefon: Viber, WhatsApp, poruke, postavke, preglednik i svaka aplikacija koja prati veličinu teksta sustava. U Prilagođena veličina birate bilo koju veličinu od 50 % do 500 % klizačem ili tipkama plus i minus, a primjer razgovora odmah pokazuje rezultat.
-P: Nakon primjene Biggy pokazuje novu veličinu i gumb Poništi. Ako je prevelika, jedan dodir vraća prethodnu. Sve veličine dio su besplatne aplikacije: nema PRO verzije ni ničega za otključavanje.
+P: Nakon primjene Biggy pokazuje novu veličinu i gumb Poništi. Ako je prevelika, jedan dodir vraća prethodnu. Sve veličine dio su besplatne aplikacije.
 H: Biggy i Big Font (change font size) jedan uz drugi
 L: Veličina teksta: Biggy od 50 % do 500 %, sve besplatno. Big Font: od 25 % do 500 %, od 251 % treba PRO.
 L: Poništi: Biggy nakon svake promjene pokazuje gumb Poništi.
@@ -29,7 +29,7 @@ S: Jednom dopustite postavku :: Android jednom pita smije li Biggy mijenjati pos
 S: Zadržite ili poništite :: Pogledajte poruke u Viberu. Ako veličina odgovara, dodirnite Gotovo; ako ne, dodirnite Poništi.
 P: Možete zadržati obje aplikacije, ali samo jedna treba mijenjati veličinu fonta sustava, da se međusobno ne prepisuju. Kad u Biggyju odaberete veličinu, staru aplikaciju možete deinstalirati ako vam više ne treba.
 H: Česta pitanja
-Q: Je li Biggy stvarno besplatan na 300 %, 400 % i 500 %? :: Da. Svaka veličina od 50 % do 500 % besplatna je u Biggyju. Nema PRO verzije za kupnju.
+Q: Je li Biggy stvarno besplatan na 300 %, 400 % i 500 %? :: Da. Svaka veličina od 50 % do 500 % besplatna je u Biggyju.
 Q: Radi li Biggy na telefonima Samsung, Xiaomi, Motorola i Honor? :: Da. Biggy radi na Androidu 7.0 i novijem, na telefonima, tabletima i preklopnim telefonima svih velikih marki, i ne treba root.
 Q: Hoće li aplikacije izgledati pokvareno s jako velikim tekstom? :: Iznad 200 % neke aplikacije mogu odrezati riječi, zato vas Biggy unaprijed upozorava. Najprije probajte 150 % ili 200 % i upotrijebite Poništi ako je prevelika.
 Q: Mogu li koristiti Biggy i Big Font (change font size) zajedno? :: Možete instalirati obje, ali neka veličinu teksta postavlja samo jedna. Inače svaka može mijenjati veličinu koju je postavila druga.
@@ -50,7 +50,7 @@ L: Prikaz riječi s papira velikim slovima: Biggy.
 L: Čitanje zaslona telefona naglas: Biggy, s okruglim gumbom iznad aplikacija.
 L: Povećanje teksta u svim aplikacijama od 50 % do 500 %: Biggy.
 L: Način mikroskopa, filtri boja i makro fotografije: Cozy, ako vam trebaju za hobi.
-L: Cijena: Biggy je besplatan. Cozy prodaje stavke u aplikaciji.
+L: Cijena: Biggy je besplatan.
 P: Podaci o drugoj aplikaciji potječu s njezine stranice na Google Playu iz prosinca 2026. i mogu se promijeniti.
 H: Naglas čita i zaslon
 P: Sitna slova nisu samo na papiru. Uključite Čitaj zaslon i okrugli gumb ostaje iznad vaših aplikacija. Dodirnite ga i Biggy naglas čita riječi na zaslonu, u poruci, novinskom članku ili na web-stranici. Dodirnite ponovno za zaustavljanje i povucite gumb kamo želite. Biggy čita samo kad dodirnete gumb, preskače lozinke i ništa ne sprema ni ne šalje.
@@ -65,7 +65,7 @@ H: Česta pitanja
 Q: Je li Biggy dobra alternativa aplikaciji povećala? :: Da. Biggy ima povećalo s kamerom sa zumom, svjetlom i zamrzavanjem slike, a usto naglas čita tiskani tekst, što većina aplikacija povećala ne može.
 Q: Na kojim jezicima Biggy čita naglas? :: Biggy govori glasom vašeg Android telefona, pa Čitaj zaslon čita na jezicima koje telefon zna. Čitaj papire prepoznaje tiskani tekst latinicom, uključujući hrvatski, te kineski, japanski, korejski i devanagari.
 Q: Šalje li Čitaj papire moja pisma negdje? :: Ne. Biggy pronalazi riječi na telefonu uz usluge Google Playa i ništa ne šalje. Prvi put telefon može preuzeti mali modul za tekst.
-Q: Je li Biggy besplatan? :: Da. Biggy se besplatno preuzima i koristi. Nema plaćenih značajki.
+Q: Je li Biggy besplatan? :: Da. Biggy se besplatno preuzima i koristi.
 ''', '''
 T: Alternativa za BIG Launcher: jednostavan telefon za starije bez novog početnog zaslona
 D: Tražite alternativu za BIG Launcher za starije? Biggy zadržava telefon koji roditelji već poznaju i čini ga jednostavnim: velik tekst u svim aplikacijama, poziv obitelji jednim dodirom, čitanje naglas i postavljanje s vašeg telefona. Besplatno.
@@ -97,5 +97,5 @@ H: Česta pitanja
 Q: Je li Biggy launcher? :: Nije. Biggy zadržava običan početni zaslon i olakšava čitanje i korištenje telefona. Ako želite oboje, možete ga koristiti zajedno s launcherom.
 Q: Ima li Biggy gumb SOS? :: Nema. Biggy se usredotočuje na čitanje, velik tekst i pozive obitelji jednim dodirom. Ako je gumb SOS nužan, launcher za starije može biti pravi izbor.
 Q: Mogu li Biggy postaviti mami na daljinu? :: Da. Odaberite veličinu na svom telefonu i pošaljite je kao poveznicu. Kad mama otvori Biggy s poveznice, veličina je spremna.
-Q: Je li Biggy besplatan? :: Da. Biggy se besplatno preuzima i koristi. Nema plaćenih značajki.
+Q: Je li Biggy besplatan? :: Da. Biggy se besplatno preuzima i koristi.
 ''')

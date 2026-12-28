@@ -9,7 +9,7 @@ P: Big Font (change font size) on yksi Google Playn vanhimmista fonttisovelluksi
 P: Toiset haluavat enemmän kuin liukusäätimen. He haluavat nähdä tuloksen ennen muutosta, palata helposti, jos teksti on liian suuri, ja saada apua silloin, kun suurempi teksti ei riitä, kuten sähkölaskua tai lääkkeen pakkausselostetta lukiessa.
 H: Biggy: jokainen koko on ilmainen, ja yksi napautus kumoaa
 P: Avaa Biggy, niin ensimmäinen näyttö kertoo nykyisen kokosi ja luettelon valmiista koista, jokaisessa esimerkkirivi. Napauta Käytä, niin koko puhelin muuttuu: WhatsApp, viestit, asetukset, selain ja jokainen sovellus, joka noudattaa järjestelmän tekstikokoa. Mukautettu koko -kohdassa valitset minkä tahansa koon 50 %:n ja 500 %:n väliltä liukusäätimellä tai plus- ja miinuspainikkeilla, ja esimerkkikeskustelu näyttää tuloksen heti.
-P: Kun olet ottanut koon käyttöön, Biggy näyttää uuden koon ja Kumoa-painikkeen. Jos koko on liian suuri, yksi napautus palauttaa aiemman. Kaikki koot kuuluvat ilmaiseen sovellukseen: PRO-versiota ei ole, eikä mitään tarvitse avata.
+P: Kun olet ottanut koon käyttöön, Biggy näyttää uuden koon ja Kumoa-painikkeen. Jos koko on liian suuri, yksi napautus palauttaa aiemman. Kaikki koot kuuluvat ilmaiseen sovellukseen.
 H: Biggy ja Big Font (change font size) rinnakkain
 L: Tekstikoko: Biggy 50–500 %, kaikki ilmaiseksi. Big Font: 25–500 %, 251 %:sta alkaen tarvitaan PRO.
 L: Kumoa: Biggy näyttää Kumoa-painikkeen jokaisen muutoksen jälkeen.
@@ -29,7 +29,7 @@ S: Salli asetus kerran :: Android kysyy kerran, saako Biggy muuttaa järjestelm�
 S: Pidä tai kumoa :: Katso WhatsApp-viestejäsi. Jos koko on sopiva, napauta Valmis; jos ei, napauta Kumoa.
 P: Voit pitää molemmat sovellukset, mutta vain yhden kannattaa muuttaa järjestelmän fonttikokoa, jotta ne eivät kumoa toistensa asetuksia. Kun olet valinnut koon Biggyssä, voit poistaa vanhan sovelluksen, jos et enää tarvitse sitä.
 H: Usein kysytyt kysymykset
-Q: Onko Biggy todella ilmainen koossa 300 %, 400 % ja 500 %? :: Kyllä. Jokainen koko 50 %:sta 500 %:iin on Biggyssä ilmainen. Ostettavaa PRO-versiota ei ole.
+Q: Onko Biggy todella ilmainen koossa 300 %, 400 % ja 500 %? :: Kyllä. Jokainen koko 50 %:sta 500 %:iin on Biggyssä ilmainen.
 Q: Toimiiko Biggy Samsungin, Motorolan, OnePlusin ja Google Pixelin puhelimissa? :: Kyllä. Biggy toimii Android 7.0:ssa ja uudemmissa puhelimissa, tableteissa ja taittuvissa puhelimissa kaikilta suurilta merkeiltä, eikä se vaadi roottausta.
 Q: Näyttävätkö sovellukset rikkinäisiltä hyvin suurella tekstillä? :: Yli 200 %:ssa jotkin sovellukset voivat katkaista sanoja, joten Biggy varoittaa ensin. Kokeile ensin 150 % tai 200 % ja käytä Kumoa-painiketta, jos koko on liian suuri.
 Q: Voinko käyttää Biggyä ja Big Font (change font size) -sovellusta yhdessä? :: Voit asentaa molemmat, mutta anna vain toisen asettaa tekstikoko. Muuten kumpikin voi muuttaa toisen asettamaa kokoa.
@@ -50,7 +50,7 @@ L: Paperin sanojen näyttäminen suurella tekstillä: Biggy.
 L: Puhelimen näytön lukeminen ääneen: Biggy, pyöreällä painikkeella sovellusten päällä.
 L: Kaikkien sovellusten tekstin suurentaminen 50 %:sta 500 %:iin: Biggy.
 L: Mikroskooppitila, värisuodattimet ja makrokuvat: Cozy, jos tarvitset niitä harrastukseen.
-L: Hinta: Biggy on ilmainen. Cozy myy sovelluksen sisäisiä ostoksia.
+L: Hinta: Biggy on ilmainen.
 P: Toisen sovelluksen tiedot ovat sen Google Play -sivulta joulukuulta 2026 ja voivat muuttua.
 H: Se lukee ääneen myös näytön
 P: Pientä tekstiä on muuallakin kuin paperilla. Ota Lue näyttö käyttöön, niin pyöreä painike pysyy sovellusten päällä. Napauta sitä, niin Biggy lukee ääneen näytön sanat, olipa kyse viestistä, uutisesta tai verkkosivusta. Napauta uudelleen pysäyttääksesi, ja vedä painike mihin haluat. Biggy lukee vain, kun napautat painiketta, ohittaa salasanat eikä tallenna tai lähetä mitään.
@@ -65,7 +65,7 @@ H: Usein kysytyt kysymykset
 Q: Onko Biggy hyvä vaihtoehto suurennuslasisovellukselle? :: Kyllä. Biggyssä on kamerasuurennuslasi zoomilla, valolla ja kuvan pysäytyksellä, ja lisäksi se lukee painetun tekstin ääneen, mihin useimmat suurennuslasisovellukset eivät pysty.
 Q: Millä kielillä Biggy lukee ääneen? :: Biggy puhuu Android-puhelimesi äänellä, joten Lue näyttö lukee niillä kielillä, joita puhelimesi osaa puhua. Lue paperit tunnistaa latinalaisin kirjaimin painetun tekstin, kuten suomen, sekä kiinan, japanin, korean ja devanagarin.
 Q: Lähettääkö Lue paperit kirjeitäni jonnekin? :: Ei. Biggy löytää sanat puhelimessa Google Play -palveluiden avulla eikä lähetä mitään. Ensimmäisellä kerralla puhelin voi ladata pienen tekstimoduulin.
-Q: Onko Biggy ilmainen? :: Kyllä. Biggyn voi ladata ja sitä voi käyttää ilmaiseksi. Maksullisia ominaisuuksia ei ole.
+Q: Onko Biggy ilmainen? :: Kyllä. Biggyn voi ladata ja sitä voi käyttää ilmaiseksi.
 ''', '''
 T: Vaihtoehto BIG Launcherille: helppo puhelin senioreille ilman uutta aloitusnäyttöä
 D: Etsitkö vaihtoehtoa BIG Launcher senioreille -sovellukselle? Biggy säilyttää puhelimen, jonka vanhempasi jo tuntevat, ja tekee siitä helpon: suuri teksti kaikissa sovelluksissa, soitto perheelle yhdellä napautuksella, ääneenluku ja määritys omasta puhelimesta. Ilmainen.
@@ -97,5 +97,5 @@ H: Usein kysytyt kysymykset
 Q: Onko Biggy käynnistin? :: Ei. Biggy säilyttää tavallisen aloitusnäytön ja tekee puhelimesta helpomman lukea ja käyttää. Voit käyttää sitä käynnistimen kanssa, jos haluat molemmat.
 Q: Onko Biggyssä SOS-painiketta? :: Ei. Biggy keskittyy lukemiseen, suureen tekstiin ja perheelle soittamiseen yhdellä napautuksella. Jos SOS-painike on välttämätön, seniorikäynnistin voi olla oikea valinta.
 Q: Voinko määrittää Biggyn äidilleni etäältä? :: Kyllä. Valitse koko puhelimessasi ja lähetä se linkkinä. Kun hän avaa Biggyn linkistä, koko on valmiina.
-Q: Onko Biggy ilmainen? :: Kyllä. Biggyn voi ladata ja sitä voi käyttää ilmaiseksi. Maksullisia ominaisuuksia ei ole.
+Q: Onko Biggy ilmainen? :: Kyllä. Biggyn voi ladata ja sitä voi käyttää ilmaiseksi.
 ''')

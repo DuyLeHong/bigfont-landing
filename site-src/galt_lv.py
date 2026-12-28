@@ -9,7 +9,7 @@ P: Big Font (change font size) ir viena no vecākajām fontu lietotnēm Google P
 P: Citi vēlas vairāk nekā slīdni. Viņi grib redzēt rezultātu, pirms kaut kas mainās, viegli atgriezties, ja teksts ir par lielu, un saņemt palīdzību, kad lielāks teksts nepietiek, piemēram, lasot elektrības rēķinu vai zāļu instrukciju.
 H: Biggy: katrs izmērs bez maksas, un viens pieskāriens atsauc
 P: Atveriet Biggy, un pirmais ekrāns parāda pašreizējo izmēru un gatavu izmēru sarakstu, katru ar parauga rindu. Pieskarieties Lietot, un mainās viss tālrunis: WhatsApp, Messenger, ziņas, iestatījumi, pārlūks un katra lietotne, kas seko sistēmas teksta izmēram. Sadaļā Pielāgots izmērs izvēlaties jebkuru izmēru no 50 % līdz 500 % ar slīdni vai pogām plus un mīnus, un parauga saruna uzreiz parāda rezultātu.
-P: Pēc izmēra lietošanas Biggy parāda jauno izmēru un pogu Atsaukt. Ja tas ir par lielu, viens pieskāriens atgriež iepriekšējo. Visi izmēri ir bezmaksas lietotnes daļa: nav PRO versijas un nekā, ko atbloķēt.
+P: Pēc izmēra lietošanas Biggy parāda jauno izmēru un pogu Atsaukt. Ja tas ir par lielu, viens pieskāriens atgriež iepriekšējo. Visi izmēri ir bezmaksas lietotnes daļa.
 H: Biggy un Big Font (change font size) blakus
 L: Teksta izmērs: Biggy no 50 % līdz 500 %, viss bez maksas. Big Font: no 25 % līdz 500 %, no 251 % vajag PRO.
 L: Atsaukt: Biggy pēc katras izmaiņas parāda pogu Atsaukt.
@@ -29,7 +29,7 @@ S: Vienreiz atļaujiet iestatījumu :: Android vienreiz pajautās, vai Biggy dr�
 S: Paturiet vai atsauciet :: Apskatiet ziņas WhatsApp. Ja izmērs der, pieskarieties Gatavs; ja ne, pieskarieties Atsaukt.
 P: Varat paturēt abas lietotnes, bet sistēmas fonta izmēru vajadzētu mainīt tikai vienai, lai tās nepārrakstītu viena otru. Kad Biggy esat izvēlējies izmēru, veco lietotni varat noņemt, ja tā vairs nav vajadzīga.
 H: Bieži uzdotie jautājumi
-Q: Vai Biggy tiešām ir bez maksas pie 300 %, 400 % un 500 %? :: Jā. Katrs izmērs no 50 % līdz 500 % Biggy ir bez maksas. Nav PRO versijas, ko pirkt.
+Q: Vai Biggy tiešām ir bez maksas pie 300 %, 400 % un 500 %? :: Jā. Katrs izmērs no 50 % līdz 500 % Biggy ir bez maksas.
 Q: Vai Biggy darbojas Samsung, Xiaomi, Motorola un Honor tālruņos? :: Jā. Biggy darbojas Android 7.0 un jaunākās versijās, visu lielo zīmolu tālruņos, planšetdatoros un salokāmajos tālruņos, un tai nevajag root.
 Q: Vai lietotnes ar ļoti lielu tekstu izskatīsies salauztas? :: Virs 200 % dažas lietotnes var nogriezt vārdus, tāpēc Biggy iepriekš brīdina. Vispirms izmēģiniet 150 % vai 200 % un izmantojiet Atsaukt, ja izmērs par lielu.
 Q: Vai varu lietot Biggy un Big Font (change font size) kopā? :: Varat instalēt abas, bet teksta izmēru lai iestata tikai viena. Citādi katra var mainīt izmēru, ko iestatīja otra.
@@ -50,7 +50,7 @@ L: Vārdu no papīra rādīšana lieliem burtiem: Biggy.
 L: Tālruņa ekrāna lasīšana balsī: Biggy, ar apaļu pogu virs lietotnēm.
 L: Visu lietotņu teksta palielināšana no 50 % līdz 500 %: Biggy.
 L: Mikroskopa režīms, krāsu filtri un makro foto: Cozy, ja tie vajadzīgi hobijam.
-L: Cena: Biggy ir bez maksas. Cozy pārdod pirkumus lietotnē.
+L: Cena: Biggy ir bez maksas.
 P: Dati par otru lietotni ņemti no tās Google Play lapas 2026. gada decembrī un var mainīties.
 H: Tā balsī nolasa arī ekrānu
 P: Sīks druks ir ne tikai uz papīra. Ieslēdziet Lasīt ekrānu, un apaļa poga paliks virs jūsu lietotnēm. Pieskarieties tai, un Biggy balsī nolasīs vārdus ekrānā: ziņā, rakstā vai tīmekļa lapā. Pieskarieties vēlreiz, lai apturētu, un aizvelciet pogu, kur vēlaties. Biggy lasa tikai tad, kad pieskaraties pogai, izlaiž paroles un neko nesaglabā un nesūta.
@@ -65,7 +65,7 @@ H: Bieži uzdotie jautājumi
 Q: Vai Biggy ir laba lupas lietotnes alternatīva? :: Jā. Biggy ir kameras lupa ar tālummaiņu, gaismu un attēla apturēšanu, un tā turklāt balsī nolasa drukātu tekstu, ko vairums lupas lietotņu neprot.
 Q: Kādās valodās Biggy lasa balsī? :: Biggy runā ar jūsu Android tālruņa balsi, tāpēc Lasīt ekrānu lasa valodās, ko prot tālrunis. Lasīt papīrus atpazīst ar latīņu burtiem drukātu tekstu, arī latviešu valodu, kā arī ķīniešu, japāņu, korejiešu un devanāgarī.
 Q: Vai Lasīt papīrus kaut kur sūta manas vēstules? :: Nē. Biggy vārdus atrod tālrunī ar Google Play pakalpojumiem un neko nesūta. Pirmajā reizē tālrunis var lejupielādēt nelielu teksta moduli.
-Q: Vai Biggy ir bez maksas? :: Jā. Biggy var bez maksas lejupielādēt un lietot. Maksas funkciju nav.
+Q: Vai Biggy ir bez maksas? :: Jā. Biggy var bez maksas lejupielādēt un lietot.
 ''', '''
 T: BIG Launcher alternatīva: vienkāršs tālrunis senioriem bez jauna sākuma ekrāna
 D: Meklējat alternatīvu BIG Launcher senioriem? Biggy patur tālruni, ko vecāki jau pazīst, un padara to vienkāršu: liels teksts visās lietotnēs, zvans ģimenei ar vienu pieskārienu, lasīšana balsī un iestatīšana no jūsu tālruņa. Bez maksas.
@@ -97,5 +97,5 @@ H: Bieži uzdotie jautājumi
 Q: Vai Biggy ir palaidējs? :: Nē. Biggy patur parasto sākuma ekrānu un atvieglo tālruņa lasīšanu un lietošanu. Ja vēlaties abus, varat to lietot kopā ar palaidēju.
 Q: Vai Biggy ir SOS poga? :: Nē. Biggy pievēršas lasīšanai, lielam tekstam un zvaniem ģimenei ar vienu pieskārienu. Ja SOS poga ir obligāta, pareizā izvēle var būt senioru palaidējs.
 Q: Vai varu iestatīt Biggy mammai no attāluma? :: Jā. Izvēlieties izmēru savā tālrunī un nosūtiet to kā saiti. Kad mamma atvērs Biggy no saites, izmērs būs gatavs.
-Q: Vai Biggy ir bez maksas? :: Jā. Biggy var bez maksas lejupielādēt un lietot. Maksas funkciju nav.
+Q: Vai Biggy ir bez maksas? :: Jā. Biggy var bez maksas lejupielādēt un lietot.
 ''')

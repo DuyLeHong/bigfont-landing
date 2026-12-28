@@ -9,7 +9,7 @@ P: Big Font (yazı boyutunu), Google Play'deki en eski yazı tipi uygulamaların
 P: Bazıları da bir kaydırıcıdan fazlasını ister. Değiştirmeden önce sonucu görmek, yazı fazla büyürse kolayca geri dönmek ve yalnızca büyük yazının yetmediği anlarda, örneğin elektrik faturasını ya da ilaç prospektüsünü okurken yardım almak isterler.
 H: Biggy: her boyut ücretsiz, tek dokunuşla geri al
 P: Biggy'yi açın; ilk ekran şu anki boyutunuzu ve her biri bir örnek satırla gösterilen hazır boyutların listesini gösterir. Uygula'ya dokunun, tüm telefon değişir: WhatsApp, mesajlar, ayarlar, tarayıcı ve sistem yazı boyutunu izleyen her uygulama. Özel boyut ekranında kaydırıcıyla ya da artı ve eksi düğmeleriyle %50 ile %500 arasında istediğiniz boyutu seçersiniz ve örnek sohbet sonucu hemen gösterir.
-P: Bir boyutu uyguladıktan sonra Biggy yeni boyutu söyler ve Geri al düğmesini gösterir. Fazla büyükse tek dokunuş önceki boyutunuzu geri getirir. Tüm boyutlar ücretsiz uygulamanın içindedir: PRO sürüm yok, kilidi açılacak bir şey yok.
+P: Bir boyutu uyguladıktan sonra Biggy yeni boyutu söyler ve Geri al düğmesini gösterir. Fazla büyükse tek dokunuş önceki boyutunuzu geri getirir. Tüm boyutlar ücretsiz uygulamanın içindedir.
 H: Biggy ve Big Font (yazı boyutunu) karşılaştırması
 L: Yazı boyutu: Biggy %50 ile %500 arası, tamamı ücretsiz. Big Font: %25 ile %500 arası, %251'den itibaren PRO gerekir.
 L: Geri al: Biggy her değişiklikten sonra Geri al düğmesi gösterir.
@@ -29,7 +29,7 @@ S: Bir kez izin verin :: Android, Biggy'nin sistem ayarlarını değiştirip de�
 S: Tutun ya da geri alın :: WhatsApp mesajlarınıza bakın. Boyut uygunsa Bitti'ye, değilse Geri al'a dokunun.
 P: İki uygulamayı da tutabilirsiniz, ama sistem yazı boyutunu yalnızca biri değiştirsin; yoksa birbirlerinin boyutunu değiştirirler. Biggy'de boyutunuzu seçtikten sonra eski uygulamaya ihtiyacınız kalmadıysa onu kaldırabilirsiniz.
 H: Sık sorulan sorular
-Q: Biggy %300, %400 ve %500'de gerçekten ücretsiz mi? :: Evet. %50'den %500'e kadar tüm boyutlar Biggy'de ücretsizdir. Satın alınacak PRO sürüm yoktur.
+Q: Biggy %300, %400 ve %500'de gerçekten ücretsiz mi? :: Evet. %50'den %500'e kadar tüm boyutlar Biggy'de ücretsizdir.
 Q: Biggy Samsung, Xiaomi, OPPO ve realme telefonlarda çalışır mı? :: Evet. Biggy, Android 7.0 ve üzerinde, tüm büyük markaların telefon, tablet ve katlanabilir cihazlarında çalışır ve root gerektirmez.
 Q: Çok büyük yazıda uygulamalar bozulur mu? :: %200'ün üzerinde bazı uygulamalar kelimeleri kesebilir, bu yüzden Biggy önce uyarır. Önce %150 ya da %200'ü deneyin, fazla büyükse Geri al'ı kullanın.
 Q: Biggy ve Big Font (yazı boyutunu) birlikte kullanılabilir mi? :: İkisini de yükleyebilirsiniz, ama yazı boyutunu yalnızca biri ayarlasın. Yoksa her uygulama diğerinin az önce ayarladığı boyutu değiştirebilir.
@@ -50,7 +50,7 @@ L: Kâğıttaki kelimeleri büyük yazıyla gösterme: Biggy.
 L: Telefon ekranını sesli okuma: Biggy, uygulamaların üstündeki yuvarlak bir düğmeyle.
 L: Tüm uygulamalarda yazıyı %50'den %500'e büyütme: Biggy.
 L: Mikroskop modu, renk filtreleri ve makro fotoğraf: hobiniz için gerekiyorsa Cozy.
-L: Fiyat: Biggy ücretsizdir. Cozy'de uygulama içi ürünler satılır.
+L: Fiyat: Biggy ücretsizdir.
 P: Diğer uygulamayla ilgili bilgiler, Aralık 2026'da Google Play sayfasından alınmıştır ve değişebilir.
 H: Ekranı da sesli okur
 P: Küçük yazı yalnızca kâğıtta değildir. Ekranı oku'yu açın, yuvarlak bir düğme uygulamalarınızın üstünde kalır. Dokunun, Biggy ekrandaki kelimeleri sesli okur; bir WhatsApp mesajı, bir haber ya da bir web sayfası olsun. Durdurmak için tekrar dokunun, düğmeyi istediğiniz yere sürükleyin. Biggy yalnızca düğmeye dokunduğunuzda okur, şifreleri atlar ve hiçbir şeyi kaydetmez ya da göndermez.
@@ -65,7 +65,7 @@ H: Sık sorulan sorular
 Q: Biggy büyüteç uygulamasına iyi bir alternatif mi? :: Evet. Biggy'de yakınlaştırma, ışık ve görüntü dondurma özellikli bir kamera büyüteci vardır ve çoğu büyüteç uygulamasının yapamadığı şekilde basılı yazıyı sesli okur.
 Q: Biggy hangi dillerde sesli okur? :: Biggy Android telefonunuzun sesini kullanır; bu yüzden Ekranı oku, telefonunuzun konuşabildiği dillerde, Türkçe de dahil, okur. Kâğıtları oku, Türkçe gibi Latin harfli basılı yazıları ve Çince, Japonca, Korece ile Devanagari yazılarını tanır.
 Q: Kâğıtları oku mektuplarımı bir yere gönderir mi? :: Hayır. Biggy kelimeleri Google Play hizmetleriyle telefonunuzun içinde tanır ve hiçbir şey göndermez. İlk seferde telefon küçük bir metin modülü indirebilir.
-Q: Biggy ücretsiz mi? :: Evet. Biggy'yi indirmek ve kullanmak ücretsizdir. Ücretli özellik yoktur.
+Q: Biggy ücretsiz mi? :: Evet. Biggy'yi indirmek ve kullanmak ücretsizdir.
 ''', '''
 T: BIG Launcher'a alternatif: ana ekranı değiştirmeden yaşlılar için kolay telefon
 D: Yaşlılar İçin BIG Launcher'a alternatif mi arıyorsunuz? Biggy anne babanızın alıştığı telefonu korur ve kolaylaştırır: tüm uygulamalarda büyük yazı, tek dokunuşla aile araması, sesli okuma ve kendi telefonunuzdan kurulum. Ücretsiz.
@@ -97,5 +97,5 @@ H: Sık sorulan sorular
 Q: Biggy bir başlatıcı mı? :: Hayır. Biggy normal ana ekranı korur ve telefonu okumayı ve kullanmayı kolaylaştırır. İkisini birden isterseniz bir başlatıcıyla birlikte de kullanabilirsiniz.
 Q: Biggy'de SOS düğmesi var mı? :: Hayır. Biggy okumaya, büyük yazıya ve tek dokunuşla aile aramasına odaklanır. SOS düğmesi şartsa yaşlılar için bir başlatıcı daha uygun olabilir.
 Q: Annem için Biggy'yi uzaktan ayarlayabilir miyim? :: Evet. Boyutu kendi telefonunuzda seçin ve bağlantı olarak gönderin. Anneniz Biggy'yi bağlantıdan açtığında boyut hazır olur.
-Q: Biggy ücretsiz mi? :: Evet. Biggy'yi indirmek ve kullanmak ücretsizdir. Ücretli özellik yoktur.
+Q: Biggy ücretsiz mi? :: Evet. Biggy'yi indirmek ve kullanmak ücretsizdir.
 ''')

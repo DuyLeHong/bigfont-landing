@@ -9,7 +9,7 @@ P: Big Font (change font size) là một trong những ứng dụng cỡ chữ l
 P: Nhiều người khác muốn hơn một thanh trượt. Họ muốn thấy kết quả trước khi đổi, dễ dàng quay lại nếu chữ quá to, và có thêm trợ giúp cho những lúc chữ to thôi chưa đủ, như khi đọc hóa đơn tiền điện hay tờ hướng dẫn trong hộp thuốc.
 H: Biggy: cỡ nào cũng miễn phí, một lần chạm là hoàn tác
 P: Mở Biggy, màn hình đầu tiên cho biết cỡ chữ bạn đang dùng và danh sách các cỡ có sẵn, mỗi cỡ kèm một dòng chữ mẫu. Bấm Áp dụng là cả điện thoại đổi theo: Zalo, Messenger, tin nhắn, cài đặt, trình duyệt và mọi ứng dụng dùng cỡ chữ hệ thống. Tùy chỉnh kích thước cho chọn bất kỳ cỡ nào từ 50% đến 500% bằng thanh trượt hoặc nút cộng, trừ, và đoạn tin nhắn mẫu cho thấy kết quả ngay.
-P: Sau khi áp dụng, Biggy báo cỡ chữ mới và hiện nút Hoàn tác. Nếu chữ quá to, một lần chạm là trở về cỡ trước đó. Mọi cỡ chữ đều nằm trong ứng dụng miễn phí: không có bản PRO, không có gì phải mở khóa.
+P: Sau khi áp dụng, Biggy báo cỡ chữ mới và hiện nút Hoàn tác. Nếu chữ quá to, một lần chạm là trở về cỡ trước đó. Mọi cỡ chữ đều nằm trong ứng dụng miễn phí.
 H: So sánh Biggy và Big Font (change font size)
 L: Cỡ chữ: Biggy từ 50% đến 500%, tất cả miễn phí. Big Font: 25% đến 500%, từ 251% cần bản PRO.
 L: Hoàn tác: Biggy hiện nút Hoàn tác sau mỗi lần đổi cỡ.
@@ -29,7 +29,7 @@ S: Cho phép một lần :: Android hỏi một lần xem Biggy có được đ�
 S: Giữ hoặc hoàn tác :: Xem thử tin nhắn Zalo. Nếu vừa ý, bấm Xong; nếu chưa, bấm Hoàn tác.
 P: Bạn có thể giữ cả hai ứng dụng, nhưng chỉ nên để một ứng dụng chỉnh cỡ chữ hệ thống để hai bên không đè cỡ của nhau. Khi đã chọn cỡ chữ trong Biggy, bạn có thể gỡ ứng dụng cũ nếu không cần nữa.
 H: Câu hỏi thường gặp
-Q: Biggy có thật sự miễn phí ở 300%, 400% và 500% không? :: Có. Mọi cỡ từ 50% đến 500% đều miễn phí trong Biggy. Không có bản PRO nào phải mua.
+Q: Biggy có thật sự miễn phí ở 300%, 400% và 500% không? :: Có. Mọi cỡ từ 50% đến 500% đều miễn phí trong Biggy.
 Q: Biggy có chạy trên Samsung, OPPO, Xiaomi và vivo không? :: Có. Biggy chạy trên Android 7.0 trở lên, trên điện thoại, máy tính bảng và điện thoại gập của mọi hãng lớn, và không cần root.
 Q: Chữ quá to có làm ứng dụng bị vỡ giao diện không? :: Trên 200%, một số ứng dụng có thể bị cắt chữ, nên Biggy báo trước cho bạn. Hãy thử 150% hoặc 200% trước, và dùng Hoàn tác nếu cỡ quá to.
 Q: Có dùng chung Biggy và Big Font (change font size) được không? :: Bạn có thể cài cả hai, nhưng chỉ để một ứng dụng chỉnh cỡ chữ. Nếu không, mỗi ứng dụng có thể đổi lại cỡ mà ứng dụng kia vừa đặt.
@@ -50,7 +50,7 @@ L: Hiện chữ của tờ giấy thành chữ to: Biggy.
 L: Đọc to màn hình điện thoại: Biggy, bằng một nút tròn nằm trên các ứng dụng.
 L: Phóng to chữ mọi ứng dụng từ 50% đến 500%: Biggy.
 L: Chế độ kính hiển vi, bộ lọc màu và chụp macro: Cozy, nếu bạn cần cho sở thích riêng.
-L: Giá: Biggy miễn phí. Cozy bán vật phẩm trong ứng dụng.
+L: Giá: Biggy miễn phí.
 P: Thông tin về ứng dụng kia lấy từ trang Google Play của ứng dụng vào tháng 12/2026 và có thể thay đổi.
 H: Biggy còn đọc to cả màn hình
 P: Chữ nhỏ đâu chỉ có trên giấy. Bật Đọc màn hình, một nút tròn sẽ nằm trên các ứng dụng. Chạm vào nút, Biggy đọc to chữ trên màn hình, dù là tin nhắn Zalo, bài báo hay trang web. Chạm lần nữa để dừng, và kéo nút tới chỗ bạn thích. Biggy chỉ đọc khi bạn chạm nút, bỏ qua mật khẩu, và không lưu hay gửi đi bất cứ thứ gì.
@@ -65,7 +65,7 @@ H: Câu hỏi thường gặp
 Q: Biggy có thay được ứng dụng kính lúp không? :: Có. Biggy có kính lúp camera với phóng to, đèn và đóng băng hình, lại còn đọc to chữ in trên giấy, điều mà phần lớn ứng dụng kính lúp không làm được.
 Q: Biggy đọc to được những ngôn ngữ nào? :: Biggy dùng giọng đọc của điện thoại Android, nên Đọc màn hình đọc được các ngôn ngữ mà điện thoại bạn hỗ trợ, có tiếng Việt. Đọc giấy tờ nhận chữ in bảng chữ Latin, gồm cả tiếng Việt có dấu, cùng chữ Trung, Nhật, Hàn và Devanagari.
 Q: Đọc giấy tờ có gửi thư của tôi đi đâu không? :: Không. Biggy nhận chữ ngay trên điện thoại bằng dịch vụ Google Play và không gửi gì đi. Lần đầu, máy có thể tải về một gói nhận dạng chữ nhỏ.
-Q: Biggy có miễn phí không? :: Có. Biggy miễn phí tải và sử dụng. Không có tính năng nào phải trả tiền.
+Q: Biggy có miễn phí không? :: Có. Biggy miễn phí tải và sử dụng.
 ''', '''
 T: Lựa chọn thay thế BIG Launcher: điện thoại dễ dùng cho người già mà không đổi màn hình chính
 D: Đang tìm ứng dụng thay thế BIG Launcher cho người già? Biggy giữ nguyên chiếc điện thoại bố mẹ đã quen và làm nó dễ dùng: chữ to mọi ứng dụng, gọi người thân một chạm, đọc thành tiếng, cài từ máy của bạn. Miễn phí.
@@ -97,5 +97,5 @@ H: Câu hỏi thường gặp
 Q: Biggy có phải là launcher không? :: Không. Biggy giữ màn hình chính bình thường và làm điện thoại dễ đọc, dễ dùng hơn. Bạn có thể dùng cùng một launcher nếu muốn cả hai.
 Q: Biggy có nút SOS không? :: Không. Biggy tập trung vào đọc, chữ to và gọi người thân một chạm. Nếu nút SOS là bắt buộc, một launcher cho người già có thể phù hợp hơn.
 Q: Tôi có cài Biggy cho mẹ từ xa được không? :: Được. Chọn cỡ chữ trên máy bạn và gửi đường link. Khi mẹ mở Biggy từ đường link, cỡ chữ đã sẵn sàng.
-Q: Biggy có miễn phí không? :: Có. Biggy miễn phí tải và sử dụng. Không có tính năng nào phải trả tiền.
+Q: Biggy có miễn phí không? :: Có. Biggy miễn phí tải và sử dụng.
 ''')

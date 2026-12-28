@@ -9,7 +9,7 @@ P: Big Font (ubah ukuran font) adalah salah satu aplikasi huruf tertua di Google
 P: Orang lain menginginkan lebih dari sekadar penggeser. Mereka ingin melihat hasilnya sebelum mengubah, kembali dengan mudah kalau huruf terlalu besar, dan punya bantuan saat huruf besar saja belum cukup, misalnya untuk membaca tagihan listrik atau keterangan di kotak obat.
 H: Biggy: semua ukuran gratis, satu ketukan untuk membatalkan
 P: Buka Biggy, dan layar pertama menunjukkan ukuran yang Anda pakai sekarang serta daftar ukuran siap pakai, masing-masing dengan satu baris contoh. Ketuk Terapkan dan seluruh HP ikut berubah: WhatsApp, pesan, pengaturan, browser, dan semua aplikasi yang mengikuti ukuran teks sistem. Di Ukuran kustom Anda memilih ukuran berapa saja dari 50% sampai 500% dengan penggeser atau tombol plus dan minus, dan contoh obrolan langsung menunjukkan hasilnya.
-P: Setelah ukuran diterapkan, Biggy menunjukkan ukuran baru dan tombol Urungkan. Kalau terlalu besar, satu ketukan mengembalikan ukuran sebelumnya. Semua ukuran ada di aplikasi gratis: tidak ada versi PRO dan tidak ada yang perlu dibuka kuncinya.
+P: Setelah ukuran diterapkan, Biggy menunjukkan ukuran baru dan tombol Urungkan. Kalau terlalu besar, satu ketukan mengembalikan ukuran sebelumnya. Semua ukuran ada di aplikasi gratis.
 H: Biggy dan Big Font (ubah ukuran font) berdampingan
 L: Ukuran teks: Biggy 50% sampai 500%, semuanya gratis. Big Font: 25% sampai 500%, mulai 251% perlu PRO.
 L: Urungkan: Biggy menampilkan tombol Urungkan setelah setiap perubahan.
@@ -29,7 +29,7 @@ S: Izinkan sekali :: Android bertanya sekali apakah Biggy boleh mengubah pengatu
 S: Simpan atau urungkan :: Lihat pesan WhatsApp Anda. Kalau ukurannya pas, ketuk Selesai; kalau tidak, ketuk Urungkan.
 P: Anda boleh menyimpan kedua aplikasi, tetapi hanya satu yang sebaiknya mengubah ukuran font sistem, supaya ukurannya tidak saling menimpa. Setelah memilih ukuran di Biggy, Anda bisa menghapus aplikasi lama kalau tidak diperlukan lagi.
 H: Pertanyaan yang sering diajukan
-Q: Apakah Biggy benar-benar gratis di 300%, 400%, dan 500%? :: Ya. Semua ukuran dari 50% sampai 500% gratis di Biggy. Tidak ada versi PRO yang harus dibeli.
+Q: Apakah Biggy benar-benar gratis di 300%, 400%, dan 500%? :: Ya. Semua ukuran dari 50% sampai 500% gratis di Biggy.
 Q: Apakah Biggy bisa dipakai di HP Samsung, OPPO, Xiaomi, dan vivo? :: Bisa. Biggy berjalan di Android 7.0 ke atas, di HP, tablet, dan HP lipat dari semua merek besar, dan tidak perlu root.
 Q: Apakah tampilan aplikasi berantakan kalau hurufnya sangat besar? :: Di atas 200% beberapa aplikasi bisa memotong kata, jadi Biggy memberi peringatan dulu. Coba 150% atau 200% dulu, dan pakai Urungkan kalau terlalu besar.
 Q: Bisakah Biggy dan Big Font (ubah ukuran font) dipakai bersamaan? :: Anda bisa memasang keduanya, tetapi biarkan hanya satu yang mengatur ukuran teks. Kalau tidak, tiap aplikasi bisa mengubah ukuran yang baru diatur aplikasi lainnya.
@@ -50,7 +50,7 @@ L: Menampilkan kata-kata di kertas dengan huruf besar: Biggy.
 L: Membacakan layar HP: Biggy, dengan tombol bulat di atas aplikasi.
 L: Memperbesar huruf di semua aplikasi, dari 50% sampai 500%: Biggy.
 L: Mode mikroskop, filter warna, dan foto makro: Cozy, kalau Anda memerlukannya untuk hobi.
-L: Harga: Biggy gratis. Cozy menjual item dalam aplikasi.
+L: Harga: Biggy gratis.
 P: Informasi tentang aplikasi lain diambil dari halaman Google Play-nya pada Desember 2026 dan bisa berubah.
 H: Biggy juga membacakan layar
 P: Huruf kecil bukan hanya di kertas. Aktifkan Baca layar dan tombol bulat akan tetap ada di atas aplikasi Anda. Ketuk tombolnya dan Biggy membacakan kata-kata di layar, baik pesan WhatsApp, berita, atau halaman web. Ketuk lagi untuk berhenti, dan seret tombol ke mana saja. Biggy hanya membaca saat Anda mengetuk tombol, melewati kata sandi, dan tidak menyimpan atau mengirim apa pun.
@@ -65,7 +65,7 @@ H: Pertanyaan yang sering diajukan
 Q: Apakah Biggy alternatif yang baik untuk aplikasi kaca pembesar? :: Ya. Biggy punya kaca pembesar kamera dengan zoom, lampu, dan bekukan gambar, dan juga membacakan teks cetak, hal yang tidak bisa dilakukan kebanyakan aplikasi kaca pembesar.
 Q: Bahasa apa saja yang bisa dibacakan Biggy? :: Biggy memakai suara HP Android Anda, jadi Baca layar membaca dalam bahasa yang didukung HP Anda, termasuk bahasa Indonesia. Baca kertas mengenali teks cetak berhuruf Latin, seperti bahasa Indonesia, juga Tionghoa, Jepang, Korea, dan Dewanagari.
 Q: Apakah Baca kertas mengirim surat saya ke mana-mana? :: Tidak. Biggy mengenali kata-kata di HP Anda sendiri dengan layanan Google Play dan tidak mengirim apa pun. Pertama kali, HP mungkin mengunduh modul teks kecil.
-Q: Apakah Biggy gratis? :: Ya. Biggy gratis diunduh dan dipakai. Tidak ada fitur berbayar.
+Q: Apakah Biggy gratis? :: Ya. Biggy gratis diunduh dan dipakai.
 ''', '''
 T: Alternatif BIG Launcher: HP mudah untuk lansia tanpa mengganti layar utama
 D: Mencari alternatif BIG Launcher untuk Lansia? Biggy mempertahankan HP yang sudah dikenal orang tua Anda dan membuatnya mudah: huruf besar di semua aplikasi, telepon keluarga sekali ketuk, membacakan layar, dan diatur dari HP Anda. Gratis.
@@ -97,5 +97,5 @@ H: Pertanyaan yang sering diajukan
 Q: Apakah Biggy sebuah launcher? :: Bukan. Biggy mempertahankan layar utama biasa dan membuat HP lebih mudah dibaca dan dipakai. Anda bisa memakainya bersama launcher kalau ingin keduanya.
 Q: Apakah Biggy punya tombol SOS? :: Tidak. Biggy fokus pada membaca, huruf besar, dan telepon keluarga sekali ketuk. Kalau tombol SOS wajib ada, launcher untuk lansia mungkin pilihan yang lebih tepat.
 Q: Bisakah saya mengatur Biggy untuk ibu saya dari jauh? :: Bisa. Pilih ukuran di HP Anda dan kirim sebagai link. Saat ibu membuka Biggy dari link itu, ukurannya sudah siap.
-Q: Apakah Biggy gratis? :: Ya. Biggy gratis diunduh dan dipakai. Tidak ada fitur berbayar.
+Q: Apakah Biggy gratis? :: Ya. Biggy gratis diunduh dan dipakai.
 ''')

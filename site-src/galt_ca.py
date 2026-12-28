@@ -9,7 +9,7 @@ P: Big Font (change font size) és una de les aplicacions de lletra més antigue
 P: D'altres volen més que un control lliscant. Volen veure el resultat abans de canviar res, tornar enrere fàcilment si la lletra queda massa gran i tenir ajuda quan la lletra gran no n'hi ha prou, com quan llegeixen una factura de la llum o el prospecte d'un medicament.
 H: Biggy: totes les mides són gratis, i un toc ho desfà
 P: Obre Biggy i la primera pantalla mostra la mida que fas servir ara i una llista de mides preparades, cadascuna amb una línia d'exemple. Toca Aplica i canvia tot el telèfon: WhatsApp, missatges, configuració, el navegador i totes les aplicacions que segueixen la mida de text del sistema. A Mida personalitzada tries qualsevol valor del 50 % al 500 % amb un control lliscant o amb els botons més i menys, i un xat d'exemple mostra el resultat a l'instant.
-P: Després d'aplicar una mida, Biggy mostra la nova mida i un botó Desfés. Si és massa gran, un toc recupera la d'abans. Totes les mides formen part de l'aplicació gratuïta: no hi ha versió PRO ni res per desbloquejar.
+P: Després d'aplicar una mida, Biggy mostra la nova mida i un botó Desfés. Si és massa gran, un toc recupera la d'abans. Totes les mides formen part de l'aplicació gratuïta.
 H: Biggy i Big Font (change font size) cara a cara
 L: Mida de la lletra: Biggy del 50 % al 500 %, tot gratis. Big Font: del 25 % al 500 %, a partir del 251 % cal PRO.
 L: Desfés: Biggy mostra un botó Desfés després de cada canvi.
@@ -29,7 +29,7 @@ S: Permet l'ajust una vegada :: Android pregunta una sola vegada si Biggy pot ca
 S: Mantén o desfés :: Mira els teus missatges de WhatsApp. Si la mida et va bé, toca Fet; si no, toca Desfés.
 P: Pots mantenir totes dues aplicacions, però només una hauria de canviar la mida de lletra del sistema, perquè no es trepitgin l'una a l'altra. Quan hagis triat la teva mida a Biggy, pots desinstal·lar l'aplicació antiga si ja no la necessites.
 H: Preguntes freqüents
-Q: Biggy és realment gratis al 300 %, 400 % i 500 %? :: Sí. Totes les mides del 50 % al 500 % són gratis a Biggy. No hi ha cap versió PRO per comprar.
+Q: Biggy és realment gratis al 300 %, 400 % i 500 %? :: Sí. Totes les mides del 50 % al 500 % són gratis a Biggy.
 Q: Biggy funciona en telèfons Samsung, Xiaomi, OPPO i Motorola? :: Sí. Biggy funciona amb Android 7.0 o posterior, en telèfons, tauletes i plegables de totes les grans marques, i no necessita root.
 Q: Les aplicacions es veuran malament amb lletra molt gran? :: Per sobre del 200 % algunes aplicacions poden tallar paraules, per això Biggy t'avisa abans. Prova primer el 150 % o el 200 % i fes servir Desfés si queda massa gran.
 Q: Puc fer servir Biggy i Big Font (change font size) alhora? :: Pots instal·lar-les totes dues, però deixa que només una ajusti la mida de la lletra. Si no, cada aplicació pot canviar la mida que ha posat l'altra.
@@ -50,7 +50,7 @@ L: Mostrar les paraules d'un paper en lletra gran: Biggy.
 L: Llegir la pantalla del telèfon en veu alta: Biggy, amb un botó rodó damunt les aplicacions.
 L: Fer més gran la lletra de totes les aplicacions, del 50 % al 500 %: Biggy.
 L: Mode microscopi, filtres de color i fotos macro: Cozy, si els necessites per a una afició.
-L: Preu: Biggy és gratis. Cozy ven compres dins l'aplicació.
+L: Preu: Biggy és gratis.
 P: Les dades de l'altra aplicació provenen de la seva pàgina de Google Play del desembre de 2026 i poden canviar.
 H: També llegeix la pantalla en veu alta
 P: La lletra petita no només és al paper. Activa Llegir la pantalla i un botó rodó es queda damunt les teves aplicacions. Toca'l i Biggy llegeix en veu alta les paraules de la pantalla, en un missatge, una notícia o una pàgina web. Torna a tocar per aturar-lo i arrossega el botó on vulguis. Biggy només llegeix quan toques el botó, se salta les contrasenyes i no desa ni envia res.
@@ -65,7 +65,7 @@ H: Preguntes freqüents
 Q: Biggy és una bona alternativa a una aplicació de lupa? :: Sí. Biggy té una lupa amb la càmera amb zoom, llum i congelar la imatge, i a més llegeix text imprès en veu alta, cosa que la majoria d'aplicacions de lupa no fan.
 Q: En quines llengües llegeix Biggy en veu alta? :: Biggy parla amb la veu del teu telèfon Android, de manera que Llegir la pantalla llegeix en les llengües que el telèfon sap parlar. Llegir papers reconeix text imprès amb lletres llatines, com el català, i també xinès, japonès, coreà i devanagari.
 Q: Llegir papers envia les meves cartes a algun lloc? :: No. Biggy troba les paraules al teu telèfon amb els serveis de Google Play i no envia res. La primera vegada, el telèfon pot descarregar un petit mòdul de text.
-Q: Biggy és gratis? :: Sí. Biggy és gratis per descarregar i fer servir. No té funcions de pagament.
+Q: Biggy és gratis? :: Sí. Biggy és gratis per descarregar i fer servir.
 ''', '''
 T: Una alternativa a BIG Launcher: un telèfon fàcil per a la gent gran sense una pantalla d'inici nova
 D: Busques una alternativa a BIG Launcher per a gent gran? Biggy manté el telèfon que els teus pares ja coneixen i el fa fàcil: lletra gran a totes les aplicacions, trucades a la família amb un toc, lectura en veu alta i configuració des del teu telèfon. Gratis.
@@ -97,5 +97,5 @@ H: Preguntes freqüents
 Q: Biggy és un launcher? :: No. Biggy manté la pantalla d'inici normal i fa que el telèfon sigui més fàcil de llegir i de fer servir. El pots fer servir amb un launcher si vols totes dues coses.
 Q: Biggy té botó SOS? :: No. Biggy se centra en la lectura, la lletra gran i les trucades a la família amb un toc. Si un botó SOS és imprescindible, un launcher per a gent gran pot ser la bona elecció.
 Q: Puc configurar Biggy per a la meva mare a distància? :: Sí. Tria la mida al teu telèfon i envia-la com a enllaç. Quan ella obri Biggy des de l'enllaç, la mida ja estarà a punt.
-Q: Biggy és gratis? :: Sí. Biggy és gratis per descarregar i fer servir. No té funcions de pagament.
+Q: Biggy és gratis? :: Sí. Biggy és gratis per descarregar i fer servir.
 ''')

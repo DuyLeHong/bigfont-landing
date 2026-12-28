@@ -9,7 +9,7 @@ P: Big Font (change font size) Google Play-dəki ən köhnə şrift tətbiqləri
 P: Başqaları sürgüdən daha çoxunu istəyir. Nəyisə dəyişməzdən əvvəl nəticəni görmək, yazı həddindən artıq böyük olanda asanlıqla geri qayıtmaq və hətta böyük yazı da kifayət etməyəndə, məsələn, bankdan gələn məktubda və ya uzun mesajda kömək almaq istəyirlər.
 H: Biggy: bütün ölçülər pulsuz, bir toxunuşla Geri qaytar
 P: Biggy-ni açın, ilk ekran hazırda istifadə etdiyiniz ölçünü və hazır ölçülərin siyahısını göstərir, hər birinin yanında nümunə sətri var. Tətbiq et düyməsinə toxunun və bütün telefon dəyişir: WhatsApp, Telegram, Instagram, Mesajlar, Ayarlar, brauzer və sistemin yazı ölçüsünə uyğun işləyən hər tətbiq. Xüsusi ölçü bölməsində sürgü və ya artı-mənfi düymələri ilə 50%-dən 500%-ə qədər istənilən ölçünü seçirsiniz, nümunə söhbət isə nəticəni dərhal göstərir.
-P: Ölçünü tətbiq etdikdən sonra Biggy yeni ölçünü və Geri qaytar düyməsini göstərir. Yazı çox böyükdürsə, bir toxunuş əvvəlki ölçünü qaytarır. Bütün ölçülər pulsuz tətbiqin bir hissəsidir: PRO versiya yoxdur və kilidini açmalı heç nə yoxdur.
+P: Ölçünü tətbiq etdikdən sonra Biggy yeni ölçünü və Geri qaytar düyməsini göstərir. Yazı çox böyükdürsə, bir toxunuş əvvəlki ölçünü qaytarır. Bütün ölçülər pulsuz tətbiqin bir hissəsidir.
 H: Biggy və Big Font (change font size) yan-yana
 L: Yazı ölçüsü: Biggy 50%-dən 500%-ə qədər, hamısı pulsuz. Big Font: 25%-dən 500%-ə qədər, 251%-dən PRO.
 L: Geri qaytar: Biggy hər dəyişiklikdən sonra Geri qaytar düyməsini göstərir.
@@ -29,7 +29,7 @@ S: Bir dəfə icazə verin :: Android bir dəfə soruşur ki, Biggy sistem ayarl
 S: Saxlayın və ya geri qaytarın :: WhatsApp mesajlarınıza baxın. Ölçü uyğundursa, Hazır düyməsinə, deyilsə, Geri qaytar düyməsinə toxunun.
 P: Hər iki tətbiqi saxlaya bilərsiniz, amma sistemin şrift ölçüsünü yalnız birinə dəyişməyə icazə verin ki, bir-birinin ölçüsünü silməsinlər. Biggy-də ölçünü seçdikdən sonra köhnə tətbiqə ehtiyacınız yoxdursa, onu silə bilərsiniz.
 H: Tez-tez verilən suallar
-Q: Biggy 300%, 400% və 500%-də həqiqətən pulsuzdurmu? :: Bəli. Biggy-də 50%-dən 500%-ə qədər hər ölçü pulsuzdur. Almaq üçün PRO versiya yoxdur.
+Q: Biggy 300%, 400% və 500%-də həqiqətən pulsuzdurmu? :: Bəli. Biggy-də 50%-dən 500%-ə qədər hər ölçü pulsuzdur.
 Q: Biggy Samsung, Xiaomi, Honor və realme telefonlarında işləyirmi? :: Bəli. Biggy Android 7.0 və daha yeni versiyalarda, bütün böyük markaların telefon, planşet və qatlanan telefonlarında root olmadan işləyir.
 Q: Çox böyük yazıda tətbiqlər pis görünəcəkmi? :: 200%-dən yuxarıda bəzi tətbiqlər sözləri kəsə bilər, buna görə Biggy əvvəlcədən xəbərdarlıq edir. Əvvəlcə 150% və ya 200% sınayın, çox olarsa Geri qaytar istifadə edin.
 Q: Biggy-ni Big Font (change font size) ilə birlikdə istifadə etmək olarmı? :: Hər ikisini quraşdıra bilərsiniz, amma yazı ölçüsünü yalnız birinə qurmağa icazə verin. Əks halda bir tətbiq digərinin qurduğu ölçünü dəyişə bilər.
@@ -50,7 +50,7 @@ L: Kağızdakı sözləri böyük yazı ilə göstərmək: Biggy.
 L: Telefon ekranını səsli oxumaq: Biggy, tətbiqlərin üstündəki dairəvi düymə ilə.
 L: Bütün tətbiqlərin yazısını böyütmək, 50%-dən 500%-ə qədər: Biggy.
 L: Mikroskop rejimi, rəng filtrləri və makro fotolar: Cozy, hobbi üçün lazımdırsa.
-L: Qiymət: Biggy pulsuzdur. Cozy tətbiqdaxili alışlar satır.
+L: Qiymət: Biggy pulsuzdur.
 P: Digər tətbiq haqqında məlumatlar 2026-cı ilin dekabrında onun Google Play səhifəsindən götürülüb və dəyişə bilər.
 H: Ekranı da səsli oxuyur
 P: Xırda yazı təkcə kağızda olmur. Ekranı oxu funksiyasını aktiv edin və dairəvi düymə tətbiqlərinizin üstündə qalır. Ona toxunun və Biggy ekrandakı sözləri səsli oxuyur: mesajda, xəbərdə və ya veb səhifədə. Dayandırmaq üçün yenidən toxunun və düyməni istədiyiniz yerə sürükləyin. Biggy yalnız düyməyə toxunduqda oxuyur, parolları ötürür və heç nə saxlamır, heç yerə göndərmir.
@@ -65,7 +65,7 @@ H: Tez-tez verilən suallar
 Q: Biggy böyüdücü tətbiqinə yaxşı alternativdirmi? :: Bəli. Biggy-də yaxınlaşdırma, işıq və dondurma olan kamera böyüdücüsü var, həmçinin çap olunmuş yazını səsli oxuyur, bunu isə böyüdücülərin çoxu edə bilmir.
 Q: Biggy hansı dillərdə səsli oxuya bilir? :: Biggy Android telefonunuzun səsi ilə danışır, ona görə Ekranı oxu telefonunuzun danışa bildiyi dillərdə oxuyur. Kağızları oxu latın hərfləri, Çin, Yapon, Koreya və devanaqari ilə çap olunmuş yazını tanıyır, o cümlədən latın əlifbası ilə yazılmış Azərbaycan dilini.
 Q: Kağızları oxu məktublarımı haraya isə göndərirmi? :: Xeyr. Biggy sözləri telefonunuzda Google Play xidmətləri ilə tapır və heç nə göndərmir. İlk dəfə telefon kiçik mətn modulunu yükləyə bilər.
-Q: Biggy pulsuzdurmu? :: Bəli. Biggy-ni yükləmək və istifadə etmək pulsuzdur. Ödənişli funksiyalar yoxdur.
+Q: Biggy pulsuzdurmu? :: Bəli. Biggy-ni yükləmək və istifadə etmək pulsuzdur.
 ''', '''
 T: BIG Launcher-ə alternativ: yeni ana ekran olmadan yaşlılar üçün daha asan telefon
 D: Yaşlılar üçün BIG Launcher tətbiqinə alternativ axtarırsınız? Biggy valideynlərinizin artıq tanıdığı telefonu saxlayır və onu asanlaşdırır: hər tətbiqdə böyük yazı, bir toxunuşla Ailəyə zəng et, səsli oxuma və öz telefonunuzdan quraşdırma. Pulsuz.
@@ -97,5 +97,5 @@ H: Tez-tez verilən suallar
 Q: Biggy launcher-dirmi? :: Xeyr. Biggy adi ana ekranı saxlayır və telefonu oxumağı və istifadə etməyi asanlaşdırır. Hər ikisini istəyirsinizsə, onu launcher ilə birlikdə istifadə edə bilərsiniz.
 Q: Biggy-də SOS düyməsi varmı? :: Xeyr. Biggy oxumağa, böyük yazıya və bir toxunuşla ailəyə zəngə fokuslanır. SOS düyməsi vacibdirsə, yaşlılar üçün launcher doğru seçim ola bilər.
 Q: Biggy-ni uzaqdan anam üçün qura bilərəmmi? :: Bəli. Telefonunuzda ölçünü seçin və keçid kimi göndərin. Ananız Biggy-ni keçiddən açanda ölçü hazır olacaq.
-Q: Biggy pulsuzdurmu? :: Bəli. Biggy-ni yükləmək və istifadə etmək pulsuzdur. Ödənişli funksiyalar yoxdur.
+Q: Biggy pulsuzdurmu? :: Bəli. Biggy-ni yükləmək və istifadə etmək pulsuzdur.
 ''')

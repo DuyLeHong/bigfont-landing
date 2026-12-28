@@ -9,7 +9,7 @@ P: Big Font (change font size) er eitt elsta leturforritið á Google Play og si
 P: Aðrir vilja meira en sleða. Þeir vilja sjá útkomuna áður en eitthvað breytist, komast auðveldlega til baka þegar textinn verður of stór og fá hjálp þegar jafnvel stór texti dugar ekki, til dæmis með bréfi frá bankanum eða löngum skilaboðum.
 H: Biggy: allar stærðir ókeypis og Afturkalla í einni snertingu
 P: Opnaðu Biggy og fyrsti skjárinn sýnir stærðina sem þú notar núna og lista yfir tilbúnar stærðir, hverja með sýnishornslínu. Ýttu á Virkja og allur síminn breytist: Messenger, WhatsApp, Skilaboð, Stillingar, vafrinn og hvert forrit sem fylgir textastærð kerfisins. Í Sérsniðin stærð velur þú hvaða stærð sem er frá 50% upp í 500% með sleða eða plús- og mínushnöppum og sýnishornsspjall sýnir útkomuna strax.
-P: Eftir að þú virkjar stærð sýnir Biggy nýju stærðina og hnappinn Afturkalla. Ef textinn er of stór færir ein snerting fyrri stærðina til baka. Allar stærðir eru hluti af ókeypis forritinu: engin PRO-útgáfa og ekkert til að opna.
+P: Eftir að þú virkjar stærð sýnir Biggy nýju stærðina og hnappinn Afturkalla. Ef textinn er of stór færir ein snerting fyrri stærðina til baka. Allar stærðir eru hluti af ókeypis forritinu.
 H: Biggy og Big Font (change font size) hlið við hlið
 L: Textastærð: Biggy frá 50% upp í 500%, allt ókeypis. Big Font: frá 25% upp í 500%, PRO frá 251%.
 L: Afturkalla: Biggy sýnir hnappinn Afturkalla eftir hverja breytingu.
@@ -29,7 +29,7 @@ S: Leyfðu einu sinni :: Android spyr einu sinni hvort Biggy megi breyta kerfiss
 S: Haltu eða afturkallaðu :: Skoðaðu skilaboðin þín í Messenger. Ef stærðin er góð ýtir þú á Lokið; annars á Afturkalla.
 P: Þú getur haldið báðum forritunum en leyfðu aðeins öðru þeirra að breyta leturstærð kerfisins, svo þau eyði ekki stærð hvort annars. Þegar þú hefur valið stærðina í Biggy getur þú fjarlægt gamla forritið ef þú þarft það ekki lengur.
 H: Algengar spurningar
-Q: Er Biggy virkilega ókeypis í 300%, 400% og 500%? :: Já. Allar stærðir frá 50% upp í 500% eru ókeypis í Biggy. Engin PRO-útgáfa er til sölu.
+Q: Er Biggy virkilega ókeypis í 300%, 400% og 500%? :: Já. Allar stærðir frá 50% upp í 500% eru ókeypis í Biggy.
 Q: Virkar Biggy á Samsung-, Xiaomi-, Google Pixel- og Motorola-símum? :: Já. Biggy virkar á Android 7.0 og nýrri, á símum, spjaldtölvum og samanbrjótanlegum símum frá öllum helstu framleiðendum, án rótaraðgangs.
 Q: Munu forrit líta illa út með mjög stórum texta? :: Yfir 200% geta sum forrit skorið orð, þess vegna varar Biggy þig við fyrirfram. Prófaðu fyrst 150% eða 200% og notaðu Afturkalla ef það er of mikið.
 Q: Get ég notað Biggy samhliða Big Font (change font size)? :: Þú getur sett bæði upp en leyfðu aðeins öðru að stilla textastærðina. Annars getur annað forritið breytt stærðinni sem hitt stillti.
@@ -50,7 +50,7 @@ L: Sýnir orð af blaði í stórum texta: Biggy.
 L: Les skjá símans upphátt: Biggy, með kringlóttum hnappi ofan á forritunum.
 L: Stækkar texta allra forrita, frá 50% upp í 500%: Biggy.
 L: Smásjárhamur, litasíur og nærmyndir: Cozy, ef þú þarft þær fyrir áhugamál.
-L: Verð: Biggy er ókeypis. Cozy selur hluti innan forritsins.
+L: Verð: Biggy er ókeypis.
 P: Upplýsingar um hitt forritið eru af síðu þess á Google Play í desember 2026 og geta breyst.
 H: Það les líka skjáinn upphátt
 P: Smátt letur er ekki bara á pappír. Kveiktu á Lesa skjáinn og kringlóttur hnappur situr ofan á forritunum þínum. Ýttu á hann og Biggy les orðin á skjánum upphátt, í skilaboðum, frétt eða vefsíðu. Ýttu aftur til að stöðva og dragðu hnappinn hvert sem þú vilt. Biggy les aðeins þegar þú ýtir á hnappinn, sleppir lykilorðum og vistar hvorki né sendir neitt.
@@ -65,7 +65,7 @@ H: Algengar spurningar
 Q: Er Biggy góður valkostur við stækkunarglersforrit? :: Já. Biggy er með myndavélarstækkunargler með aðdrætti, ljósi og frystingu og les auk þess prentaðan texta upphátt, sem flest stækkunarglersforrit geta ekki.
 Q: Á hvaða tungumálum getur Biggy lesið upphátt? :: Biggy talar með rödd Android-símans þíns, svo Lesa skjáinn les á þeim tungumálum sem síminn getur talað. Lesa blöð þekkir prentaðan texta með latneskum stöfum, þar á meðal íslensku, og kínversku, japönsku, kóresku og devanagari.
 Q: Sendir Lesa blöð bréfin mín eitthvert? :: Nei. Biggy finnur orðin í símanum þínum með Google Play-þjónustu og sendir ekkert. Í fyrsta skipti gæti síminn sótt litla textaeiningu.
-Q: Er Biggy ókeypis? :: Já. Biggy er ókeypis að sækja og nota. Engir greiddir eiginleikar eru til.
+Q: Er Biggy ókeypis? :: Já. Biggy er ókeypis að sækja og nota.
 ''', '''
 T: Valkostur við BIG Launcher: auðveldari sími fyrir eldri borgara án nýs heimaskjás
 D: Ertu að leita að valkosti við BIG Launcher for Seniors? Biggy heldur símanum sem foreldrar þínir þekkja nú þegar og gerir hann auðveldari: stór texti í öllum forritum, Hringja í fjölskyldu með einni snertingu, upplestur og uppsetning úr þínum eigin síma. Ókeypis.
@@ -97,5 +97,5 @@ H: Algengar spurningar
 Q: Er Biggy ræsiforrit? :: Nei. Biggy heldur venjulega heimaskjánum og gerir símann auðveldari að lesa og nota. Þú getur notað það með ræsiforriti ef þú vilt hvort tveggja.
 Q: Er Biggy með SOS-hnapp? :: Nei. Biggy einbeitir sér að lestri, stórum texta og því að hringja í fjölskylduna með einni snertingu. Ef SOS-hnappur er nauðsynlegur gæti ræsiforrit fyrir eldri borgara verið rétta valið.
 Q: Get ég sett Biggy upp fyrir mömmu mína úr fjarlægð? :: Já. Veldu stærðina í símanum þínum og sendu hana sem tengil. Þegar mamma þín opnar Biggy úr tenglinum er stærðin tilbúin.
-Q: Er Biggy ókeypis? :: Já. Biggy er ókeypis að sækja og nota. Engir greiddir eiginleikar eru til.
+Q: Er Biggy ókeypis? :: Já. Biggy er ókeypis að sækja og nota.
 ''')

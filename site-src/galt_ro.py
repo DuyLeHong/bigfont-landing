@@ -9,7 +9,7 @@ P: Big Font (change font size) este una dintre cele mai vechi aplicații de font
 P: Alții vor mai mult decât un glisor. Vor să vadă rezultatul înainte de orice schimbare, să revină ușor dacă textul e prea mare și să aibă ajutor când textul mare nu e de ajuns, de exemplu la o factură de curent sau la prospectul unui medicament.
 H: Biggy: toate dimensiunile sunt gratuite, iar o atingere anulează
 P: Deschide Biggy, iar primul ecran arată dimensiunea pe care o folosești acum și o listă de dimensiuni gata făcute, fiecare cu un rând de exemplu. Atinge Aplicați și se schimbă tot telefonul: WhatsApp, mesajele, setările, browserul și fiecare aplicație care urmează dimensiunea textului din sistem. La Dimensiune personalizată alegi orice valoare între 50% și 500% cu un glisor sau cu butoanele plus și minus, iar o conversație de exemplu arată imediat rezultatul.
-P: După ce aplici o dimensiune, Biggy arată noua dimensiune și un buton Anulează. Dacă e prea mare, o atingere aduce înapoi dimensiunea de dinainte. Toate dimensiunile fac parte din aplicația gratuită: nu există versiune PRO și nimic de deblocat.
+P: După ce aplici o dimensiune, Biggy arată noua dimensiune și un buton Anulează. Dacă e prea mare, o atingere aduce înapoi dimensiunea de dinainte. Toate dimensiunile fac parte din aplicația gratuită.
 H: Biggy și Big Font (change font size), față în față
 L: Dimensiunea textului: Biggy de la 50% la 500%, totul gratuit. Big Font: de la 25% la 500%, de la 251% e nevoie de PRO.
 L: Anulează: Biggy arată un buton Anulează după fiecare schimbare.
@@ -29,7 +29,7 @@ S: Permite setarea o dată :: Android întreabă o singură dată dacă Biggy po
 S: Păstrează sau anulează :: Uită-te la mesajele din WhatsApp. Dacă dimensiunea e bună, atinge Gata; dacă nu, atinge Anulează.
 P: Poți păstra ambele aplicații, dar doar una ar trebui să schimbe dimensiunea fontului din sistem, ca să nu se suprascrie una pe alta. După ce îți alegi dimensiunea în Biggy, poți dezinstala aplicația veche dacă nu mai ai nevoie de ea.
 H: Întrebări frecvente
-Q: Este Biggy chiar gratuit la 300%, 400% și 500%? :: Da. Fiecare dimensiune de la 50% la 500% este gratuită în Biggy. Nu există versiune PRO de cumpărat.
+Q: Este Biggy chiar gratuit la 300%, 400% și 500%? :: Da. Fiecare dimensiune de la 50% la 500% este gratuită în Biggy.
 Q: Funcționează Biggy pe telefoane Samsung, Xiaomi, Motorola și Honor? :: Da. Biggy funcționează pe Android 7.0 și mai nou, pe telefoane, tablete și telefoane pliabile de la toate mărcile mari, și nu are nevoie de root.
 Q: Vor arăta aplicațiile stricat la dimensiuni foarte mari? :: Peste 200% unele aplicații pot tăia cuvinte, de aceea Biggy te avertizează înainte. Încearcă întâi 150% sau 200% și folosește Anulează dacă e prea mare.
 Q: Pot folosi Biggy și Big Font (change font size) împreună? :: Le poți instala pe amândouă, dar lasă doar una să seteze dimensiunea textului. Altfel fiecare poate schimba dimensiunea setată de cealaltă.
@@ -50,7 +50,7 @@ L: Afișarea cuvintelor de pe hârtie cu litere mari: Biggy.
 L: Citirea cu voce tare a ecranului telefonului: Biggy, cu un buton rotund peste aplicații.
 L: Mărirea textului în toate aplicațiile, de la 50% la 500%: Biggy.
 L: Mod microscop, filtre de culoare și fotografii macro: Cozy, dacă ai nevoie de ele pentru un hobby.
-L: Preț: Biggy e gratuit. Cozy vinde produse în aplicație.
+L: Preț: Biggy e gratuit.
 P: Informațiile despre cealaltă aplicație provin de pe pagina ei din Google Play, din decembrie 2026, și se pot schimba.
 H: Citește cu voce tare și ecranul
 P: Scrisul mărunt nu e doar pe hârtie. Activează Citește ecranul și un buton rotund rămâne peste aplicațiile tale. Atinge-l și Biggy citește cu voce tare cuvintele de pe ecran, dintr-un mesaj, un articol de știri sau o pagină web. Atinge din nou ca să oprești și trage butonul unde vrei. Biggy citește doar când atingi butonul, sare peste parole și nu salvează și nu trimite nimic.
@@ -65,7 +65,7 @@ H: Întrebări frecvente
 Q: Este Biggy o alternativă bună la o aplicație lupă? :: Da. Biggy are o lupă cu camera, cu zoom, lanternă și înghețarea imaginii, și în plus citește cu voce tare textul tipărit, lucru pe care majoritatea aplicațiilor lupă nu îl pot face.
 Q: În ce limbi citește Biggy cu voce tare? :: Biggy vorbește cu vocea telefonului tău Android, așa că Citește ecranul citește în limbile pe care le știe telefonul. Citește hârtii recunoaște textul tipărit cu litere latine, inclusiv în română, precum și chineză, japoneză, coreeană și devanagari.
 Q: Trimite Citește hârtii scrisorile mele undeva? :: Nu. Biggy găsește cuvintele în telefon cu serviciile Google Play și nu trimite nimic. Prima dată, telefonul poate descărca un mic modul de text.
-Q: Este Biggy gratuit? :: Da. Biggy se descarcă și se folosește gratuit. Nu are funcții plătite.
+Q: Este Biggy gratuit? :: Da. Biggy se descarcă și se folosește gratuit.
 ''', '''
 T: O alternativă la BIG Launcher: un telefon ușor pentru seniori fără un ecran de pornire nou
 D: Cauți o alternativă la BIG Launcher pentru seniori? Biggy păstrează telefonul pe care părinții tăi îl cunosc deja și îl face ușor: text mare în toate aplicațiile, apel la familie dintr-o atingere, citire cu voce tare și configurare de pe telefonul tău. Gratuit.
@@ -97,5 +97,5 @@ H: Întrebări frecvente
 Q: Este Biggy un launcher? :: Nu. Biggy păstrează ecranul de pornire obișnuit și face telefonul mai ușor de citit și de folosit. Îl poți folosi împreună cu un launcher dacă le vrei pe amândouă.
 Q: Are Biggy buton SOS? :: Nu. Biggy se concentrează pe citire, text mare și apeluri la familie dintr-o atingere. Dacă un buton SOS e esențial, un launcher pentru seniori poate fi alegerea potrivită.
 Q: Pot configura Biggy pentru mama de la distanță? :: Da. Alege dimensiunea pe telefonul tău și trimite-o ca link. Când ea deschide Biggy din link, dimensiunea e gata.
-Q: Este Biggy gratuit? :: Da. Biggy se descarcă și se folosește gratuit. Nu are funcții plătite.
+Q: Este Biggy gratuit? :: Da. Biggy se descarcă și se folosește gratuit.
 ''')

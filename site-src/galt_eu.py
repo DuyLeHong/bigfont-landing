@@ -9,7 +9,7 @@ P: Big Font (change font size) Google Playko letra-aplikazio zaharrenetako bat d
 P: Beste batzuek graduatzaile bat baino gehiago nahi dute. Emaitza ikusi nahi dute ezer aldatu aurretik, erraz atzera egin testua handiegia geratzen denean, eta laguntza testu handia ere nahikoa ez denean, bankuko gutun batekin edo mezu luze batekin adibidez.
 H: Biggy: tamaina guztiak doan, eta Desegin ukitu batez
 P: Ireki Biggy, eta lehen pantailak orain erabiltzen duzun tamaina eta prest dauden tamainen zerrenda erakusten ditu, bakoitza adibide-lerro batekin. Ukitu Aplikatu eta telefono osoa aldatzen da: WhatsApp, Telegram, Mezuak, Ezarpenak, nabigatzailea eta sistemaren letra-tamaina jarraitzen duen aplikazio oro. Tamaina pertsonalizatua atalean % 50etik % 500erako edozein tamaina aukeratzen duzu graduatzaile batekin edo plus eta minus botoiekin, eta adibide-txat batek emaitza berehala erakusten du.
-P: Tamaina bat aplikatu ondoren, Biggyk tamaina berria eta Desegin botoi bat erakusten ditu. Testua handiegia bada, ukitu batek aurreko tamaina itzultzen du. Tamaina guztiak doako aplikazioaren parte dira: ez dago PRO bertsiorik eta ez dago ezer desblokeatzeko.
+P: Tamaina bat aplikatu ondoren, Biggyk tamaina berria eta Desegin botoi bat erakusten ditu. Testua handiegia bada, ukitu batek aurreko tamaina itzultzen du. Tamaina guztiak doako aplikazioaren parte dira.
 H: Biggy eta Big Font (change font size) elkarren ondoan
 L: Testu-tamaina: Biggy % 50etik % 500era, dena doan. Big Font: % 25etik % 500era, PRO % 251tik aurrera.
 L: Desegin: Biggyk Desegin botoi bat erakusten du aldaketa bakoitzaren ondoren.
@@ -29,7 +29,7 @@ S: Baimendu behin :: Androidek behin galdetzen du Biggyk sistemaren ezarpenak al
 S: Mantendu edo desegin :: Begiratu zure WhatsApp mezuei. Tamaina egokia bada, ukitu Eginda; bestela, ukitu Desegin.
 P: Bi aplikazioak mantendu ditzakezu, baina utzi bakar bati sistemaren letra-tamaina aldatzen, elkarren tamaina ez ezabatzeko. Biggyn tamaina aukeratu ondoren, aplikazio zaharra desinstalatu dezakezu jada behar ez baduzu.
 H: Ohiko galderak
-Q: Biggy benetan doakoa al da % 300, % 400 eta % 500ean? :: Bai. Biggyn % 50etik % 500erako tamaina guztiak doakoak dira. Ez dago PRO bertsiorik erosteko.
+Q: Biggy benetan doakoa al da % 300, % 400 eta % 500ean? :: Bai. Biggyn % 50etik % 500erako tamaina guztiak doakoak dira.
 Q: Biggyk funtzionatzen al du Samsung, Xiaomi, Motorola eta Google Pixel telefonoetan? :: Bai. Biggyk Android 7.0 edo berriagoan funtzionatzen du, marka nagusi guztien telefono, tableta eta telefono tolesgarrietan, root gabe.
 Q: Aplikazioak gaizki ikusiko al dira testu oso handiarekin? :: % 200etik gora aplikazio batzuek hitzak moztu ditzakete, horregatik Biggyk aldez aurretik ohartarazten dizu. Probatu lehenik % 150 edo % 200 eta erabili Desegin gehiegi bada.
 Q: Erabil al dezaket Biggy Big Font (change font size) aplikazioarekin batera? :: Biak instala ditzakezu, baina utzi bakar bati testu-tamaina ezartzen. Bestela, aplikazio batek besteak ezarritako tamaina alda dezake.
@@ -50,7 +50,7 @@ L: Paper bateko hitzak letra handitan erakustea: Biggy.
 L: Telefonoaren pantaila ozen irakurtzea: Biggy, aplikazioen gaineko botoi biribil batekin.
 L: Aplikazio guztietako testua handitzea, % 50etik % 500era: Biggy.
 L: Mikroskopio modua, kolore-iragazkiak eta makro argazkiak: Cozy, zaletasunetarako behar badituzu.
-L: Prezioa: Biggy doakoa da. Cozyk aplikazio barruko erosketak saltzen ditu.
+L: Prezioa: Biggy doakoa da.
 P: Beste aplikazioari buruzko datuak bere Google Play orritik hartu dira 2026ko abenduan, eta alda daitezke.
 H: Pantaila ere ozen irakurtzen du
 P: Letra txikia ez dago paperean bakarrik. Aktibatu Irakurri pantaila eta botoi biribil bat geratzen da zure aplikazioen gainean. Ukitu eta Biggyk pantailako hitzak ozen irakurtzen ditu, mezu batean, albiste batean edo web orri batean. Ukitu berriro gelditzeko, eta arrastatu botoia nahi duzun lekura. Biggyk botoia ukitzen duzunean bakarrik irakurtzen du, pasahitzak saltatzen ditu eta ez du ezer gordetzen ez bidaltzen.
@@ -65,7 +65,7 @@ H: Ohiko galderak
 Q: Biggy lupa-aplikazio baten alternatiba ona al da? :: Bai. Biggyk zoom, argi eta izozte dituen kamera-lupa du, eta testu inprimatua ozen irakurtzen du gainera, lupa gehienek egin ezin dutena.
 Q: Zein hizkuntzatan irakur dezake Biggyk ozen? :: Biggyk zure Android telefonoaren ahotsarekin hitz egiten du, beraz Irakurri pantailak zure telefonoak hitz egiten dituen hizkuntzetan irakurtzen du, euskaraz ere euskarazko ahotsa baduzu. Irakurri paperak letra latinoetan, txineraz, japonieraz, koreeraz eta devanagarian inprimatutako testua ezagutzen du.
 Q: Irakurri paperak nire gutunak inora bidaltzen al ditu? :: Ez. Biggyk hitzak zure telefonoan aurkitzen ditu Google Play zerbitzuekin eta ez du ezer bidaltzen. Lehen aldian, telefonoak testu-modulu txiki bat deskarga dezake.
-Q: Biggy doakoa al da? :: Bai. Biggy doan deskargatu eta erabil daiteke. Ez dago ordainpeko funtziorik.
+Q: Biggy doakoa al da? :: Bai. Biggy doan deskargatu eta erabil daiteke.
 ''', '''
 T: BIG Launcher aplikazioaren alternatiba: adinekoentzako telefono errazagoa hasierako pantaila berririk gabe
 D: BIG Launcher for Seniors aplikazioaren alternatiba bilatzen? Biggyk zure gurasoek ezagutzen duten telefonoa mantentzen du eta errazagoa egiten du: testu handia aplikazio guztietan, Deitu familiari ukitu batez, ozen irakurtzea eta zure telefonotik prestatzea. Doan.
@@ -97,5 +97,5 @@ H: Ohiko galderak
 Q: Biggy launcher bat al da? :: Ez. Biggyk hasierako pantaila arrunta mantentzen du eta telefonoa irakurtzeko eta erabiltzeko errazagoa egiten du. Launcher batekin batera erabil dezakezu biak nahi badituzu.
 Q: Biggyk SOS botoirik al du? :: Ez. Biggy irakurketan, testu handian eta familiari ukitu batez deitzean zentratzen da. SOS botoia ezinbestekoa bada, adinekoentzako launcher bat izan daiteke aukera egokia.
 Q: Biggy urrunetik presta dezaket nire amarentzat? :: Bai. Aukeratu tamaina zure telefonoan eta bidali esteka gisa. Zure amak Biggy estekatik irekitzen duenean, tamaina prest egongo da.
-Q: Biggy doakoa al da? :: Bai. Biggy doan deskargatu eta erabil daiteke. Ez dago ordainpeko funtziorik.
+Q: Biggy doakoa al da? :: Bai. Biggy doan deskargatu eta erabil daiteke.
 ''')

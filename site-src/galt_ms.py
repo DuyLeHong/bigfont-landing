@@ -9,7 +9,7 @@ P: Big Font (ubah ukuran font) ialah antara aplikasi fon tertua di Google Play, 
 P: Ada juga yang mahukan lebih daripada peluncur. Mereka mahu melihat hasilnya sebelum menukar apa-apa, mudah kembali jika teks terlalu besar, dan mendapat bantuan apabila teks besar tidak mencukupi, seperti membaca bil elektrik atau risalah ubat.
 H: Biggy: semua saiz percuma, dan satu ketikan membuat asal
 P: Buka Biggy dan skrin pertama menunjukkan saiz yang anda gunakan sekarang serta senarai saiz sedia, masing-masing dengan ayat contoh. Ketik butang pada saiz yang anda suka dan seluruh telefon berubah: WhatsApp, mesej, tetapan, pelayar dan setiap aplikasi yang mengikut saiz teks sistem. Saiz tersuai membolehkan anda memilih apa-apa saiz dari 50% hingga 500% dengan peluncur atau butang tambah dan tolak, dan sembang contoh menunjukkan hasilnya serta-merta.
-P: Selepas saiz digunakan, Biggy menunjukkan saiz baharu dan butang Buat asal. Jika terlalu besar, satu ketikan mengembalikan saiz sebelumnya. Semua saiz adalah sebahagian daripada aplikasi percuma: tiada versi PRO dan tiada apa-apa untuk dibuka kunci.
+P: Selepas saiz digunakan, Biggy menunjukkan saiz baharu dan butang Buat asal. Jika terlalu besar, satu ketikan mengembalikan saiz sebelumnya. Semua saiz adalah sebahagian daripada aplikasi percuma.
 H: Biggy dan Big Font (ubah ukuran font) bersebelahan
 L: Saiz teks: Biggy 50% hingga 500%, semuanya percuma. Big Font: 25% hingga 500%, saiz dari 251% perlukan PRO.
 L: Buat asal: Biggy menunjukkan butang Buat asal selepas setiap perubahan.
@@ -29,7 +29,7 @@ S: Benarkan tetapan sekali :: Android bertanya sekali sama ada Biggy boleh menuk
 S: Kekalkan atau buat asal :: Lihat mesej WhatsApp anda. Jika saiznya sesuai, ketik Selesai; jika tidak, ketik Buat asal.
 P: Anda boleh menyimpan kedua-dua aplikasi, tetapi hanya satu yang patut menukar saiz fon sistem supaya saiz tidak bertindih. Selepas memilih saiz dalam Biggy, anda boleh membuang aplikasi lama jika tidak diperlukan lagi.
 H: Soalan lazim
-Q: Adakah Biggy benar-benar percuma pada 300%, 400% dan 500%? :: Ya. Setiap saiz dari 50% hingga 500% adalah percuma dalam Biggy. Tiada versi PRO untuk dibeli.
+Q: Adakah Biggy benar-benar percuma pada 300%, 400% dan 500%? :: Ya. Setiap saiz dari 50% hingga 500% adalah percuma dalam Biggy.
 Q: Adakah Biggy berfungsi pada telefon Samsung, Xiaomi, OPPO dan vivo? :: Ya. Biggy berfungsi pada Android 7.0 dan ke atas, pada telefon, tablet dan telefon lipat semua jenama utama, dan tidak memerlukan root.
 Q: Adakah aplikasi akan kelihatan rosak pada saiz yang sangat besar? :: Sesetengah aplikasi mungkin memotong perkataan melebihi 200%, jadi Biggy memberi amaran dahulu. Cuba 150% atau 200% dahulu, dan gunakan Buat asal jika terlalu besar.
 Q: Bolehkah saya menggunakan Biggy dan Big Font (ubah ukuran font) bersama? :: Anda boleh memasang kedua-duanya, tetapi biarkan hanya satu yang menetapkan saiz teks. Jika tidak, setiap aplikasi mungkin menukar saiz yang ditetapkan oleh yang lain.
@@ -50,7 +50,7 @@ L: Menunjukkan perkataan pada kertas dalam teks besar: Biggy.
 L: Membacakan skrin telefon dengan kuat: Biggy, dengan butang bulat di atas aplikasi anda.
 L: Membesarkan teks semua aplikasi, dari 50% hingga 500%: Biggy.
 L: Mod mikroskop, penapis warna dan foto makro: Cozy, jika anda perlukannya untuk hobi.
-L: Harga: Biggy percuma. Cozy menjual item dalam aplikasi.
+L: Harga: Biggy percuma.
 P: Maklumat tentang aplikasi lain diambil daripada halaman Google Playnya pada Disember 2026 dan mungkin berubah.
 H: Ia juga membacakan skrin
 P: Cetakan kecil bukan hanya di atas kertas. Hidupkan Baca skrin dan butang bulat kekal di atas aplikasi anda. Ketik dan Biggy membacakan perkataan pada skrin, dalam mesej, artikel berita atau halaman web. Ketik sekali lagi untuk berhenti, dan seret butang ke mana-mana anda suka. Biggy hanya membaca apabila anda mengetik butang, melangkau kata laluan, dan tidak menyimpan atau menghantar apa-apa.
@@ -65,7 +65,7 @@ H: Soalan lazim
 Q: Adakah Biggy alternatif yang baik kepada aplikasi kanta pembesar? :: Ya. Biggy ada kanta kamera dengan zum, lampu dan bekukan gambar, dan ia juga membaca teks bercetak dengan kuat, yang tidak dapat dilakukan oleh kebanyakan aplikasi kanta.
 Q: Dalam bahasa apa Biggy boleh membaca dengan kuat? :: Biggy bercakap dengan suara telefon Android anda, jadi Baca skrin membaca dalam bahasa yang boleh dituturkan oleh telefon anda. Baca kertas mengenal teks bercetak dalam huruf Latin, termasuk bahasa Melayu dan Inggeris, serta Cina, Jepun, Korea dan Devanagari.
 Q: Adakah Baca kertas menghantar surat saya ke mana-mana? :: Tidak. Biggy mencari perkataan dalam telefon anda dengan perkhidmatan Google Play dan tidak menghantar apa-apa. Kali pertama, telefon mungkin memuat turun modul teks yang kecil.
-Q: Adakah Biggy percuma? :: Ya. Biggy percuma untuk dimuat turun dan digunakan. Tiada ciri berbayar.
+Q: Adakah Biggy percuma? :: Ya. Biggy percuma untuk dimuat turun dan digunakan.
 ''', '''
 T: Alternatif kepada BIG Launcher: telefon mudah untuk warga emas tanpa skrin utama baharu
 D: Mencari alternatif kepada BIG Launcher untuk Warga Emas? Biggy mengekalkan telefon yang sudah dikenali ibu bapa anda dan menjadikannya mudah: teks besar dalam semua aplikasi, panggilan keluarga satu ketikan, bacaan kuat dan persediaan dari telefon anda sendiri. Percuma.
@@ -97,5 +97,5 @@ H: Soalan lazim
 Q: Adakah Biggy sebuah pelancar? :: Tidak. Biggy mengekalkan skrin utama biasa dan menjadikan telefon lebih mudah dibaca dan digunakan. Anda boleh menggunakannya bersama pelancar jika mahukan kedua-duanya.
 Q: Adakah Biggy ada butang SOS? :: Tidak. Biggy memberi tumpuan kepada bacaan, teks besar dan panggilan keluarga satu ketikan. Jika butang SOS penting, pelancar warga emas mungkin pilihan yang betul.
 Q: Bolehkah saya menyediakan Biggy untuk ibu saya dari jauh? :: Ya. Pilih saiz pada telefon anda dan hantar sebagai pautan. Apabila dia membuka Biggy dari pautan, saiz sudah sedia.
-Q: Adakah Biggy percuma? :: Ya. Biggy percuma untuk dimuat turun dan digunakan. Tiada ciri berbayar.
+Q: Adakah Biggy percuma? :: Ya. Biggy percuma untuk dimuat turun dan digunakan.
 ''')
