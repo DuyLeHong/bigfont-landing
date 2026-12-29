@@ -3,7 +3,7 @@ gb('lt',
 '''
 T: Kodėl po 40-ies tekstą telefone skaityti sunkiau ir ką daryti
 D: Jums daugiau nei 40 ir smulkus tekstas telefone staiga tapo neryškus? Tai presbiopija, įprastas akies pokytis. Sužinokite, kodėl ji atsiranda, kaip ją atpažinti ir kaip nustatyti „Android“ telefoną, kad vėl skaitytumėte patogiai.
-A: Maždaug nuo 40 metų akies lęšiukas pamažu praranda lankstumą, todėl sunkiau sufokusuoti artimus daiktus, pavyzdžiui, telefono ekraną. Tai vadinama presbiopija arba senatvine toliaregyste ir paliečia beveik visus. Ją koreguoja skaitymo akiniai, o didesnis ir storesnis tekstas telefone pašalina didžiąją kasdienio įtempimo dalį. Jei didžiausias „Android“ šrifto dydis vis dar per mažas, nemokama programėlė „Biggy“ padidina jį iki 1000 %.
+A: Maždaug nuo 40 metų akies lęšiukas pamažu praranda lankstumą, todėl sunkiau sufokusuoti artimus daiktus, pavyzdžiui, telefono ekraną. Tai vadinama presbiopija arba senatvine toliaregyste ir paliečia beveik visus. Ją koreguoja skaitymo akiniai, o didesnis ir storesnis tekstas telefone pašalina didžiąją kasdienio įtempimo dalį. Jei didžiausias „Android“ šrifto dydis vis dar per mažas, nemokama programėlė „BigFont“ padidina jį iki 1000 %.
 H: Kas pasikeičia akyse po 40-ies
 P: Kad sufokusuotų artimą daiktą, mažas raumuo akies viduje labiau išgaubia lęšiuką. Jaunoje akyje lęšiukas minkštas ir tai įvyksta akimirksniu. Su amžiumi lęšiukas kietėja, nebegali pakankamai išsilenkti, o artimiausias taškas, kurį matote ryškiai, tolsta. Akių gydytojai tai vadina presbiopija. Tai ne liga ir jos nesukelia telefono naudojimas.
 P: Dauguma žmonių pirmą kartą tai pastebi tarp 40 ir 45 metų. Ji lėtai stiprėja maždaug iki 65 metų ir tada nusistovi. Žmonės, kurie visą gyvenimą matė puikiai, dažnai nustemba labiausiai, nes anksčiau jiems niekada nereikėjo akinių.
@@ -25,8 +25,8 @@ L: Padidinkite Rodinio dydį, jei sunku pataikyti į mygtukus ir klavišus.
 L: Pasirūpinkite, kad aplink būtų pakankamai šviesos, ir venkite ryškaus ekrano tamsiame kambaryje.
 L: Laikykite telefoną šiek tiek toliau ir dažnai mirksėkite.
 H: Kai neužtenka net didžiausio šrifto dydžio
-P: „Android“ šrifto dydžio šliaužiklis sustoja ties 200 % „Android 14“ ir naujesnėse versijose ir maždaug ties 130 % senesnėse. Daugeliui vyresnių nei 50 metų žmonių to vis dar per mažai, ypač be akinių. „Biggy“ yra nemokama „Android“ programėlė, kuri nustato šrifto dydį visose programėlėse į bet kurią reikšmę nuo 100 % iki 1000 %, be „root“ teisių.
-S: Įdiekite „Biggy“ :: Atsisiųskite ją nemokamai iš „Google Play“ ir atidarykite.
+P: „Android“ šrifto dydžio šliaužiklis sustoja ties 200 % „Android 14“ ir naujesnėse versijose ir maždaug ties 130 % senesnėse. Daugeliui vyresnių nei 50 metų žmonių to vis dar per mažai, ypač be akinių. „BigFont“ yra nemokama „Android“ programėlė, kuri nustato šrifto dydį visose programėlėse į bet kurią reikšmę nuo 100 % iki 1000 %, be „root“ teisių.
+S: Įdiekite „BigFont“ :: Atsisiųskite ją nemokamai iš „Google Play“ ir atidarykite.
 S: Atlikite 30 sekundžių regėjimo patikrą :: Perskaitykite pavyzdines eilutes ištiestos rankos atstumu ir programėlė pasiūlys jūsų akims tinkamą dydį.
 S: Peržiūrėkite rezultatą :: Matote, kaip atrodys žinutės ir meniu, dar prieš ką nors pakeičiant.
 S: Palieskite Taikyti :: Vieną kartą leiskite programėlei keisti sistemos nustatymus. Naujas dydis iškart pritaikomas visose programėlėse.
@@ -35,12 +35,12 @@ H: Dažniausiai užduodami klausimai
 Q: Kokio amžiaus prasideda presbiopija? :: Paprastai tarp 40 ir 45 metų. Ji lėtai progresuoja maždaug iki 65 metų.
 Q: Ar telefono naudojimas sukelia presbiopiją? :: Ne. Presbiopija yra natūralus lęšiuko kietėjimas su amžiumi. Ilgas žiūrėjimas į ekraną gali nuvarginti akis, bet jos nesukelia.
 Q: Ar didesnis tekstas susilpnins mano akis? :: Ne. Didesnis tekstas tik sumažina skaitymo pastangas. Jūsų akių jis nekeičia.
-Q: Koks šrifto dydis tinka vyresniems nei 50 metų? :: Tai priklauso nuo jūsų regėjimo ir ekrano. Daugeliui patogu 130–200 %. Atlikite regėjimo patikrą programėlėje „Biggy“ ir pridėkite dar vieną žingsnį, jei skaityti vis dar sunku.
+Q: Koks šrifto dydis tinka vyresniems nei 50 metų? :: Tai priklauso nuo jūsų regėjimo ir ekrano. Daugeliui patogu 130–200 %. Atlikite regėjimo patikrą programėlėje „BigFont“ ir pridėkite dar vieną žingsnį, jei skaityti vis dar sunku.
 ''',
 '''
 T: Telefonas vargina akis? Taisyklė 20-20-20 ir 8 nustatymai, kurie padeda
 D: Sausos, perštinčios ar pavargusios akys po ilgo laiko su telefonu yra skaitmeninio akių nuovargio požymiai. Sužinokite apie taisyklę 20-20-20, akis saugančius įpročius ir „Android“ nustatymus, su kuriais skaitymas mažiau vargina.
-A: Skaitmeninis akių nuovargis yra nuovargis, sausumas ir neryškus matymas dėl ilgo žiūrėjimo į ekraną. Paprasčiausia pagalba yra taisyklė 20-20-20: kas 20 minučių 20 sekundžių žiūrėkite į daiktą, esantį už 20 pėdų, tai yra maždaug už 6 metrų. Dažnesnis mirksėjimas, toliau laikomas telefonas ir didesnis tekstas apkrovą sumažina dar labiau. Jei didžiausias šriftas jūsų „Android“ telefone vis dar per mažas, nemokama programėlė „Biggy“ padidina jį iki 1000 %.
+A: Skaitmeninis akių nuovargis yra nuovargis, sausumas ir neryškus matymas dėl ilgo žiūrėjimo į ekraną. Paprasčiausia pagalba yra taisyklė 20-20-20: kas 20 minučių 20 sekundžių žiūrėkite į daiktą, esantį už 20 pėdų, tai yra maždaug už 6 metrų. Dažnesnis mirksėjimas, toliau laikomas telefonas ir didesnis tekstas apkrovą sumažina dar labiau. Jei didžiausias šriftas jūsų „Android“ telefone vis dar per mažas, nemokama programėlė „BigFont“ padidina jį iki 1000 %.
 H: Kas yra skaitmeninis akių nuovargis
 P: Skaitant telefone akys ilgai išlaiko fokusą arti, o mirksite daug rečiau nei įprastai, dažnai perpus rečiau. Akies paviršius išsausėja, o fokusuojantys raumenys pavargsta. Gydytojai tai vadina skaitmeniniu akių nuovargiu arba kompiuterinio regėjimo sindromu.
 P: Tai nemalonu, bet daugumai žmonių laikina ir pailsėjus praeina. Jei negalavimai tęsiasi ir akims pailsėjus, apsilankykite pas akių gydytoją, nes tikroji priežastis gali būti sausos akys, pasenęs akinių receptas ar kita problema.
@@ -68,9 +68,9 @@ L: Prisitaikantis ryškumas: suderina ekraną su aplinkos šviesa.
 L: Tamsi tema: mažiau akinimo vakare.
 L: Nakties šviesa arba Akių komfortas: šiltesnės spalvos po saulėlydžio.
 L: Itin blankus ekranas: sumažina ryškumą žemiau įprasto minimumo skaitymui lovoje.
-H: Padidinkite tekstą tiek, kiek reikia, su „Biggy“
-P: Jei ir su didžiausiu šrifto dydžiu lenkiatės prie ekrano, tekstas jums per mažas. „Biggy“ nustato „Android“ šrifto dydį nuo 100 % iki 1000 % visose programėlėse, nemokamai ir be „root“ teisių, todėl galite skaityti laikydami telefoną patogiu atstumu.
-S: Įdiekite „Biggy“ :: Gaukite ją nemokamai iš „Google Play“.
+H: Padidinkite tekstą tiek, kiek reikia, su „BigFont“
+P: Jei ir su didžiausiu šrifto dydžiu lenkiatės prie ekrano, tekstas jums per mažas. „BigFont“ nustato „Android“ šrifto dydį nuo 100 % iki 1000 % visose programėlėse, nemokamai ir be „root“ teisių, todėl galite skaityti laikydami telefoną patogiu atstumu.
+S: Įdiekite „BigFont“ :: Gaukite ją nemokamai iš „Google Play“.
 S: Raskite savo dydį :: Atlikite 30 sekundžių regėjimo patikrą arba pasirinkite dydį iš sąrašo.
 S: Pritaikykite jį :: Vieną kartą leiskite keisti sistemos nustatymus ir palieskite Taikyti.
 S: Sureguliuokite atskiras programėles :: Skaitymo programėlėms suteikite didesnį dydį, o žemėlapius ar banko programėles palikite mažesnius.
@@ -83,7 +83,7 @@ Q: Ar didesnis šriftas padeda nuo akių nuovargio? :: Taip. Didesnis tekstas le
 '''
 T: Kaip skaityti telefono ekraną ryškioje saulėje
 D: Lauke nematote telefono ekrano? Štai nustatymai ir paprasti patarimai, kad „Android“ ekranas būtų įskaitomas tiesioginėje saulės šviesoje: ryškumas, kontrastas, šviesi tema, didesnis ir storesnis tekstas ir dar daugiau.
-A: Kad skaitytumėte telefoną ryškioje saulėje, nustatykite didžiausią ryškumą arba palikite įjungtą prisitaikantį ryškumą, perjunkite šviesią temą, įjunkite paryškintą ir didelio kontrasto tekstą ir padidinkite šriftą. Tada nusukite ekraną nuo saulės, susiraskite pavėsį ir nuvalykite stiklą. Didelės, storos raidės lieka įskaitomos net tada, kai ekranas atrodo išblukęs, o nemokama programėlė „Biggy“ padidina „Android“ tekstą iki 1000 %.
+A: Kad skaitytumėte telefoną ryškioje saulėje, nustatykite didžiausią ryškumą arba palikite įjungtą prisitaikantį ryškumą, perjunkite šviesią temą, įjunkite paryškintą ir didelio kontrasto tekstą ir padidinkite šriftą. Tada nusukite ekraną nuo saulės, susiraskite pavėsį ir nuvalykite stiklą. Didelės, storos raidės lieka įskaitomos net tada, kai ekranas atrodo išblukęs, o nemokama programėlė „BigFont“ padidina „Android“ tekstą iki 1000 %.
 H: Kodėl ekranas saulėje išblunka
 P: Telefono ekranas pats skleidžia šviesą ir lauke turi varžytis su saule. Tiesioginė saulės šviesa daug kartų stipresnė už bet kurio telefono ekraną, o stiklas dar ir atspindi dangų kaip veidrodis. Abu dalykai mažina kontrastą tarp raidžių ir fono, todėl plonas ir smulkus tekstas dingsta pirmas.
 H: Greiti sprendimai, kurie veikia visur
@@ -102,11 +102,11 @@ L: Šrifto dydis: didelės raidės atspindžius atlaiko daug geriau nei mažos.
 L: Ekrano skirtasis laikas: ilgesnis laikas neleidžia ekranui pritemti, kol skaitote.
 H: Kodėl lauke svarbiausias didelis paryškintas tekstas
 P: Atspindžiai atima kontrastą, o akiai reikia daugiau kontrasto smulkioms detalėms įžiūrėti. Todėl saulėje dar galite perskaityti antraštę, bet nebe smulkų tekstą po ja. Teksto padidinimas ir paryškinimas yra vienintelis pakeitimas, kuris veikia kiekviename telefone, taip pat ir senesniuose modeliuose su silpnesniu ekranu.
-P: „Android“ nuo 14 versijos sustoja ties 200 % šrifto dydžiu, o senesnėse versijose maždaug ties 130 %. „Biggy“ pasiekia 1000 % visose programėlėse, todėl galite turėti paruoštą didelį dydį laukui ir namuose grįžti prie įprasto.
-S: Įdiekite „Biggy“ :: Atsisiųskite ją nemokamai iš „Google Play“.
+P: „Android“ nuo 14 versijos sustoja ties 200 % šrifto dydžiu, o senesnėse versijose maždaug ties 130 %. „BigFont“ pasiekia 1000 % visose programėlėse, todėl galite turėti paruoštą didelį dydį laukui ir namuose grįžti prie įprasto.
+S: Įdiekite „BigFont“ :: Atsisiųskite ją nemokamai iš „Google Play“.
 S: Pasirinkite dydį laukui :: Pirmiausia išbandykite 150–200 % ir peržiūrėkite rezultatą.
 S: Palieskite Taikyti :: Vieną kartą leiskite programėlei keisti sistemos nustatymus. Tekstas padidėja visose programėlėse.
-S: Pridėkite išklotinę arba valdiklį :: Turėkite po ranka Sparčiųjų nustatymų išklotinę arba „Biggy“ valdiklį, kad išeidami į lauką pakeistumėte dydį vienu palietimu.
+S: Pridėkite išklotinę arba valdiklį :: Turėkite po ranka Sparčiųjų nustatymų išklotinę arba „BigFont“ valdiklį, kad išeidami į lauką pakeistumėte dydį vienu palietimu.
 H: Saugokitės karščio ir tausokite akumuliatorių
 P: Didžiausias ryškumas greitai eikvoja akumuliatorių, o telefonas saulėje greitai įkaista. Perkaitęs jis pats pritemdo ekraną, kad apsaugotų ekraną ir akumuliatorių. Laikykite telefoną pavėsyje, viduje vėl sumažinkite ryškumą ir nepalikite jo ant automobilio prietaisų skydelio.
 H: Dažniausiai užduodami klausimai
@@ -118,7 +118,7 @@ Q: Ar didesnis šriftas padeda lauke? :: Taip. Didelės, storos raidės lieka į
 '''
 T: Silpnaregystė ir „Android“: 10 pritaikymo neįgaliesiems nustatymų, su kuriais telefonu vėl galima naudotis
 D: Praktinis „Android“ vadovas žmonėms, turintiems silpną regėjimą, kataraktą, geltonosios dėmės degeneraciją ar glaukomą, ir jų šeimoms: didesnis tekstas, didinimas, kontrastas, spalvų parinktys, skaitymas balsu ir valdymas balsu.
-A: „Android“ turi galingų įrankių silpnaregiams: didesnį ir paryškintą tekstą, didelį kontrastą, didinimą, spalvų koregavimą, funkciją „Pasirinkite, kad kalbėtų“, ekrano skaitytuvą „TalkBack“ ir valdymą balsu per „Google“ padėjėją. Pradėkite nuo teksto dydžio ir kontrasto, tada pridėkite didinimą ir skaitymą balsu. Kai įtaisytas didžiausias šriftas per mažas, nemokama programėlė „Biggy“ pakelia jį iki 1000 % ir prideda didintuvą su kamera, kuris spausdintą tekstą perskaito balsu.
+A: „Android“ turi galingų įrankių silpnaregiams: didesnį ir paryškintą tekstą, didelį kontrastą, didinimą, spalvų koregavimą, funkciją „Pasirinkite, kad kalbėtų“, ekrano skaitytuvą „TalkBack“ ir valdymą balsu per „Google“ padėjėją. Pradėkite nuo teksto dydžio ir kontrasto, tada pridėkite didinimą ir skaitymą balsu. Kai įtaisytas didžiausias šriftas per mažas, nemokama programėlė „BigFont“ pakelia jį iki 1000 % ir prideda didintuvą su kamera, kuris spausdintą tekstą perskaito balsu.
 H: Ką reiškia silpnaregystė
 P: Silpnaregystė yra susilpnėjęs regėjimas, kurio akiniai, kontaktiniai lęšiai ar operacija negali visiškai pakoreguoti. Dažnos priežastys yra amžinė geltonosios dėmės degeneracija, katarakta, glaukoma ir diabetinė akių liga. Vieni praranda ryškumą, kiti regėjimo lauko centrą ar kraštus, o daugeliui trukdo akinimas ir silpnas kontrastas. Todėl nėra vieno visiems tinkančio nustatymo ir verta išbandyti kiekvieną iš toliau pateiktų parinkčių.
 H: 1. Šrifto dydis
@@ -141,9 +141,9 @@ H: 9. Valdymas balsu
 P: „Google“ padėjėjas gali balsu skambinti, siųsti žinutes, nustatyti žadintuvus ir atidaryti programėles. Rašymas balsu, tai yra mikrofono klavišas klaviatūroje, pakeičia didžiąją dalį rašymo.
 H: 10. Paprastesnis pagrindinis ekranas
 P: Pašalinkite nenaudojamas programėles, palikite vieną puslapį su didelėmis piktogramomis ir svarbiausius kontaktus padėkite pagrindiniame ekrane. Mažiau netvarkos reiškia mažiau ieškojimo.
-H: Peržengkite ribas su „Biggy“
-P: Daugeliui silpnaregių didžiausias „Android“ šriftas vis dar per mažas. „Biggy“ nustato jį į bet kurią reikšmę nuo 100 % iki 1000 % visose programėlėse, nemokamai ir be „root“ teisių. Jos didintuvas kamera padidina laiškus, etiketes ir sąskaitas iki 8 kartų, turi žibintuvėlį, vaizdo sustabdymo mygtuką ir didelį kontrastą, taip pat gali spausdintą tekstą perskaityti balsu.
-S: Įdiekite „Biggy“ :: Atsisiųskite ją nemokamai iš „Google Play“. Ją jums gali nustatyti ir šeimos narys.
+H: Peržengkite ribas su „BigFont“
+P: Daugeliui silpnaregių didžiausias „Android“ šriftas vis dar per mažas. „BigFont“ nustato jį į bet kurią reikšmę nuo 100 % iki 1000 % visose programėlėse, nemokamai ir be „root“ teisių. Jos didintuvas kamera padidina laiškus, etiketes ir sąskaitas iki 8 kartų, turi žibintuvėlį, vaizdo sustabdymo mygtuką ir didelį kontrastą, taip pat gali spausdintą tekstą perskaityti balsu.
+S: Įdiekite „BigFont“ :: Atsisiųskite ją nemokamai iš „Google Play“. Ją jums gali nustatyti ir šeimos narys.
 S: Pasirinkite dydį :: Atlikite 30 sekundžių regėjimo patikrą arba įveskite procentus ir peržiūrėkite rezultatą.
 S: Palieskite Taikyti :: Vieną kartą leiskite keisti sistemos nustatymus. Visos programėlės naudos naują dydį.
 S: Atidarykite didintuvą :: Nukreipkite kamerą į spausdintą tekstą, priartinkite, sustabdykite vaizdą arba leiskite programėlei perskaityti jį balsu.
@@ -154,14 +154,14 @@ L: Pridėkite pritaikymo neįgaliesiems spartųjį klavišą, kad didinimas visa
 L: Paklauskite akių gydytojo apie paslaugas silpnaregiams. Jie pataria ir dėl pagalbinių priemonių bei apšvietimo.
 H: Dažniausiai užduodami klausimai
 Q: Koks telefono nustatymas geriausias silpnaregiams? :: Pradėkite nuo didžiausio šrifto dydžio, paryškinto teksto ir didelio kontrasto. Tada pridėkite Didinimą ir „Pasirinkite, kad kalbėtų“.
-Q: Ar telefonas gali man skaityti tekstą balsu? :: Taip. „Pasirinkite, kad kalbėtų“ skaito tai, ką paliečiate, „TalkBack“ skaito viską, o „Biggy“ didintuvas skaito spausdintą tekstą per kamerą.
-Q: Ar yra didesnis šrifto dydis už „Android“ maksimumą? :: Taip. „Biggy“ pakelia sistemos šrifto dydį iki 1000 % visose programėlėse.
+Q: Ar telefonas gali man skaityti tekstą balsu? :: Taip. „Pasirinkite, kad kalbėtų“ skaito tai, ką paliečiate, „TalkBack“ skaito viską, o „BigFont“ didintuvas skaito spausdintą tekstą per kamerą.
+Q: Ar yra didesnis šrifto dydis už „Android“ maksimumą? :: Taip. „BigFont“ pakelia sistemos šrifto dydį iki 1000 % visose programėlėse.
 Q: Ar tai veikia „Samsung“ ir „Xiaomi“ telefonuose? :: Taip. Šias parinktis turi visi „Android“ gamintojai. Meniu pavadinimai šiek tiek skiriasi, todėl pavadinimo ieškokite Nustatymuose.
 ''',
 '''
 T: Koks šrifto dydis geriausias skaityti telefone?
 D: Kokio dydžio turėtų būti tekstas jūsų telefone? Paprastas testas, rekomenduojami dydžiai pagal amžių ir regėjimą ir kaip „Android“ nustatyti tinkamą šrifto dydį, net virš įtaisyto maksimumo.
-A: Geriausias šrifto dydis yra mažiausias, kurį lengvai skaitote laikydami telefoną patogiu 35–40 centimetrų atstumu, neprisimerkdami ir neartindami telefono. Daugumai jaunesnių nei 40 metų suaugusiųjų tai numatytasis dydis arba vienu žingsniu didesnis. Daugeliui vyresnių nei 45 metų patogu 130–200 %, o silpnaregiams gali prireikti 300 % ar daugiau. „Android“ sustoja ties 200 %, o nemokama programėlė „Biggy“ pasiekia 1000 %.
+A: Geriausias šrifto dydis yra mažiausias, kurį lengvai skaitote laikydami telefoną patogiu 35–40 centimetrų atstumu, neprisimerkdami ir neartindami telefono. Daugumai jaunesnių nei 40 metų suaugusiųjų tai numatytasis dydis arba vienu žingsniu didesnis. Daugeliui vyresnių nei 45 metų patogu 130–200 %, o silpnaregiams gali prireikti 300 % ar daugiau. „Android“ sustoja ties 200 %, o nemokama programėlė „BigFont“ pasiekia 1000 %.
 H: Vieno geriausio dydžio nėra
 P: Patogus tekstas priklauso nuo trijų dalykų: jūsų regėjimo, atstumo iki ekrano ir paties ekrano. Dydis, kuris puikiai tinka dideliame arti laikomame telefone, yra per mažas mažame telefone ištiestos rankos atstumu. Svarbiausias yra amžius, nes po 40-ies akiai sunkiau fokusuoti arti ir jai reikia daugiau kontrasto ir šviesos.
 H: Paprastas testas, kurį galite atlikti dabar
@@ -187,14 +187,14 @@ L: Atstumas: per arti laikomas telefonas vargina akis net ir su dideliu tekstu.
 H: Kaip pakeisti šrifto dydį „Android“
 P: Atidarykite Nustatymus, eikite į Ekranas ir pasirinkite Šrifto dydis, „Samsung“ telefonuose Šrifto dydis ir stilius. Stumkite šliaužiklį ir stebėkite pavyzdinį tekstą. Įtaisytas diapazonas sustoja ties 200 % „Android 14“ ir naujesnėse versijose ir maždaug ties 130 % senesnėse.
 H: Kai reikia daugiau nei maksimumas
-P: „Biggy“ yra nemokama „Android“ programėlė, kuri nustato sistemos šrifto dydį nuo 100 % iki 1000 % visose programėlėse, be „root“ teisių. Ji pasiūlo dydį pagal 30 sekundžių regėjimo patikrą ir prieš pritaikydama parodo peržiūrą.
-S: Įdiekite „Biggy“ :: Atsisiųskite ją nemokamai iš „Google Play“.
+P: „BigFont“ yra nemokama „Android“ programėlė, kuri nustato sistemos šrifto dydį nuo 100 % iki 1000 % visose programėlėse, be „root“ teisių. Ji pasiūlo dydį pagal 30 sekundžių regėjimo patikrą ir prieš pritaikydama parodo peržiūrą.
+S: Įdiekite „BigFont“ :: Atsisiųskite ją nemokamai iš „Google Play“.
 S: Atlikite regėjimo patikrą :: Laikykite telefoną įprastu skaitymo atstumu ir pasirinkite mažiausią eilutę, kurią lengvai perskaitote.
 S: Peržiūrėkite ir pritaikykite :: Patikrinkite peržiūrą, palieskite Taikyti ir vieną kartą leiskite keisti sistemos nustatymus.
 S: Nustatykite dydžius atskiroms programėlėms :: Pokalbiams ir skaitymo programėlėms naudokite didesnį dydį, o žemėlapiams ir bankininkystei mažesnį.
 H: Dažniausiai užduodami klausimai
 Q: Koks numatytasis šrifto dydis „Android“? :: Numatytasis yra 100 %. Šliaužiklis Nustatymuose pasiekia 200 % „Android 14“ ir naujesnėse versijose ir maždaug 130 % senesnėse.
-Q: Koks šrifto dydis geriausias senjorams? :: Daug senjorų patogiai skaito tarp 130 % ir 200 %, o kai kuriems reikia daugiau. Atlikite vienos minutės testą arba regėjimo patikrą programėlėje „Biggy“ ir raskite savąjį.
+Q: Koks šrifto dydis geriausias senjorams? :: Daug senjorų patogiai skaito tarp 130 % ir 200 %, o kai kuriems reikia daugiau. Atlikite vienos minutės testą arba regėjimo patikrą programėlėje „BigFont“ ir raskite savąjį.
 Q: Ar didesnis šriftas kenkia akims? :: Ne. Didesnis tekstas sumažina pastangas. Akių jis nesilpnina.
-Q: Ar galiu turėti skirtingus dydžius skirtingose programėlėse? :: „Android“ turi vieną dydį visam telefonui. Su „Biggy“ teksto dydžio pagal programėlę funkcija kiekviena programėlė gali turėti savo.
+Q: Ar galiu turėti skirtingus dydžius skirtingose programėlėse? :: „Android“ turi vieną dydį visam telefonui. Su „BigFont“ teksto dydžio pagal programėlę funkcija kiekviena programėlė gali turėti savo.
 ''')

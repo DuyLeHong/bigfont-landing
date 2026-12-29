@@ -18,7 +18,9 @@ PUB = '2026-12-15'
 TPL = 'guides/font-size-vs-display-size-android/'
 # phone screenshots drawn by phone_shots/gen.js (see phone_shots/README.md); copied to /img/guide/en/
 SHOTS = os.environ.get('PHONE_SHOTS', '/mnt/project-files/seo-site/phone-shots')
-HERO_ALT = 'The same chat before and after: normal text, then 300% text with Biggy'
+# /img/* is cached for one year: these pictures changed (app name, 29/12/2026), so they have a new address
+def purl(n): return n + 'b' if n in ('samsung-4', 'xiaomi-3', 'oppo-3', 'vivo-3', 'pixel-3') else n
+HERO_ALT = 'The same chat before and after: normal text, then 300% text with BigFont'
 e = html.escape
 
 def carousel(OUT):
@@ -42,9 +44,9 @@ def cut(s, a, b, start=0):
 def shot(OUT, name, cap, cls='gfig ph'):
     from PIL import Image
     src = f'{SHOTS}/en/{name}.webp'
-    os.makedirs(f'{OUT}/img/guide/en', exist_ok=True); shutil.copyfile(src, f'{OUT}/img/guide/en/{name}.webp')
+    os.makedirs(f'{OUT}/img/guide/en', exist_ok=True); shutil.copyfile(src, f'{OUT}/img/guide/en/{purl(name)}.webp')
     w, h = Image.open(src).size
-    return (f'<figure class="{cls}{" wide" if w > h * 0.8 else ""}"><img src="/img/guide/en/{name}.webp" width="{w}" height="{h}" '
+    return (f'<figure class="{cls}{" wide" if w > h * 0.8 else ""}"><img src="/img/guide/en/{purl(name)}.webp" width="{w}" height="{h}" '
             f'loading="lazy" decoding="async" alt="{e(cap)}"><figcaption>{e(cap)}</figcaption></figure>')
 
 def run(BASE, OUT):
@@ -88,8 +90,8 @@ def run(BASE, OUT):
         stepimg = {}; si2 = 0  # a picture right after a step belongs to that step (HowTo image)
         for kd, v in g['els']:
             if kd == 'S': si2 += 1
-            elif kd == 'I' and si2 and si2 not in stepimg: stepimg[si2] = f'{BASE}img/guide/en/{v[0]}.webp'
-        imgs = [BASE + 'img/guide/en/hero.webp'] + [f'{BASE}img/guide/en/{n_}.webp' for n_, _ in g['imgs']]
+            elif kd == 'I' and si2 and si2 not in stepimg: stepimg[si2] = f'{BASE}img/guide/en/{purl(v[0])}.webp'
+        imgs = [BASE + 'img/guide/en/hero.webp'] + [f'{BASE}img/guide/en/{purl(n_)}.webp' for n_, _ in g['imgs']]
         ld = [
             {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
                 {"@type": "ListItem", "position": 1, "name": html.unescape(app), "item": BASE},
@@ -112,7 +114,7 @@ def run(BASE, OUT):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{e(g['title'])} | Biggy</title>
+<title>{e(g['title'])} | BigFont</title>
 <meta name="description" content="{e(g['desc'])}">
 <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1">
 <link rel="canonical" href="{u}">
@@ -121,7 +123,7 @@ def run(BASE, OUT):
 <meta name="google-play-app" content="app-id=com.hdpsolutions.bigfont">
 <meta name="theme-color" content="#14213d">
 <meta property="og:type" content="article">
-<meta property="og:site_name" content="Biggy">
+<meta property="og:site_name" content="BigFont">
 <meta property="og:title" content="{e(g['title'])}">
 <meta property="og:description" content="{e(g['desc'])}">
 <meta property="og:url" content="{u}">

@@ -3,7 +3,7 @@ gb('hr',
 '''
 T: Zašto se tekst na mobitelu teže čita nakon 40. i što možete učiniti
 D: Imate više od 40 i sitan tekst na mobitelu odjednom je mutan? To je prezbiopija, normalna promjena oka. Saznajte zašto nastaje, kako je prepoznati i kako podesiti Android mobitel da opet čitate udobno.
-A: Oko 40. godine leća u oku postupno gubi elastičnost pa je teže izoštriti bliske stvari poput zaslona mobitela. To se zove prezbiopija ili staračka dalekovidnost i pogađa gotovo svakoga. Naočale za čitanje je ispravljaju, a veći i deblji tekst na mobitelu uklanja većinu svakodnevnog naprezanja. Ako je najveća veličina fonta u Androidu i dalje mala, besplatna aplikacija Biggy povećava je do 1000%.
+A: Oko 40. godine leća u oku postupno gubi elastičnost pa je teže izoštriti bliske stvari poput zaslona mobitela. To se zove prezbiopija ili staračka dalekovidnost i pogađa gotovo svakoga. Naočale za čitanje je ispravljaju, a veći i deblji tekst na mobitelu uklanja većinu svakodnevnog naprezanja. Ako je najveća veličina fonta u Androidu i dalje mala, besplatna aplikacija BigFont povećava je do 1000%.
 H: Što se mijenja u očima nakon 40.
 P: Da bi oko izoštrilo nešto blizu, mali mišić u oku čini leću zaobljenijom. U mladom oku leća je meka i to se događa trenutačno. S godinama leća postaje kruća, više se ne može dovoljno saviti i najbliža točka koju vidite oštro udaljava se. Oftalmolozi to zovu prezbiopija. Nije bolest i ne uzrokuje je korištenje mobitela.
 P: Većina ljudi prvi put to primijeti između 40. i 45. godine. Polako se pojačava do otprilike 65. godine i zatim se ustali. Ljudi koji su cijeli život savršeno vidjeli često su najviše iznenađeni jer nikad prije nisu trebali naočale.
@@ -25,8 +25,8 @@ L: Povećajte Veličinu prikaza ako teško pogađate gumbe i tipke.
 L: Imajte dovoljno svjetla oko sebe i izbjegavajte svijetao zaslon u mračnoj sobi.
 L: Držite mobitel malo dalje i često trepćite.
 H: Kad ni najveća veličina fonta nije dovoljna
-P: Klizač veličine fonta u Androidu staje na 200% u Androidu 14 i novijem te na oko 130% u starijim verzijama. Za mnoge starije od 50 to je i dalje premalo, osobito bez naočala. Biggy je besplatna aplikacija za Android koja postavlja veličinu fonta u svim aplikacijama na bilo koju vrijednost od 100% do 1000%, bez roota.
-S: Instalirajte Biggy :: Preuzmite je besplatno s Google Playa i otvorite.
+P: Klizač veličine fonta u Androidu staje na 200% u Androidu 14 i novijem te na oko 130% u starijim verzijama. Za mnoge starije od 50 to je i dalje premalo, osobito bez naočala. BigFont je besplatna aplikacija za Android koja postavlja veličinu fonta u svim aplikacijama na bilo koju vrijednost od 100% do 1000%, bez roota.
+S: Instalirajte BigFont :: Preuzmite je besplatno s Google Playa i otvorite.
 S: Napravite test vida od 30 sekundi :: Pročitajte ogledne retke na udaljenosti ispružene ruke i aplikacija predlaže veličinu koja odgovara vašim očima.
 S: Pogledajte pregled :: Vidite kako će izgledati poruke i izbornici prije nego što se išta promijeni.
 S: Dodirnite Primijeni :: Jednom dopustite aplikaciji da mijenja postavke sustava. Nova veličina odmah se primjenjuje u svim aplikacijama.
@@ -35,12 +35,12 @@ H: Česta pitanja
 Q: U kojoj dobi počinje prezbiopija? :: Obično između 40. i 45. godine. Polako napreduje do otprilike 65. godine.
 Q: Uzrokuje li korištenje mobitela prezbiopiju? :: Ne. Prezbiopija je prirodno ukrućivanje leće s godinama. Dugo gledanje u zaslon može umoriti oči, ali je ne uzrokuje.
 Q: Hoće li veći tekst oslabiti moje oči? :: Ne. Veći tekst samo smanjuje napor pri čitanju. Ne mijenja vaše oči.
-Q: Koja je veličina fonta dobra za starije od 50? :: Ovisi o vašem vidu i zaslonu. Mnogima odgovara 130% do 200%. Napravite test vida u Biggyju i dodajte još jedan korak ako čitanje i dalje traži napor.
+Q: Koja je veličina fonta dobra za starije od 50? :: Ovisi o vašem vidu i zaslonu. Mnogima odgovara 130% do 200%. Napravite test vida u BigFontu i dodajte još jedan korak ako čitanje i dalje traži napor.
 ''',
 '''
 T: Mobitel vam umara oči? Pravilo 20-20-20 i 8 postavki koje pomažu
 D: Suhe, peckave ili umorne oči nakon dugog vremena na mobitelu znakovi su digitalnog naprezanja očiju. Upoznajte pravilo 20-20-20, navike koje čuvaju oči i postavke Androida uz koje je čitanje lakše.
-A: Digitalno naprezanje očiju je umor, suhoća i zamućen vid od dugog gledanja u zaslon. Najjednostavnija pomoć je pravilo 20-20-20: svakih 20 minuta gledajte 20 sekundi u nešto udaljeno 20 stopa, odnosno oko 6 metara. Češće treptanje, držanje mobitela dalje od očiju i veći tekst dodatno smanjuju opterećenje. Ako je najveći font na vašem Android mobitelu i dalje malen, besplatna aplikacija Biggy povećava ga do 1000%.
+A: Digitalno naprezanje očiju je umor, suhoća i zamućen vid od dugog gledanja u zaslon. Najjednostavnija pomoć je pravilo 20-20-20: svakih 20 minuta gledajte 20 sekundi u nešto udaljeno 20 stopa, odnosno oko 6 metara. Češće treptanje, držanje mobitela dalje od očiju i veći tekst dodatno smanjuju opterećenje. Ako je najveći font na vašem Android mobitelu i dalje malen, besplatna aplikacija BigFont povećava ga do 1000%.
 H: Što je digitalno naprezanje očiju
 P: Dok čitate na mobitelu, oči dugo drže fokus na blizinu, a trepćete mnogo rjeđe nego inače, često upola manje. Površina oka se suši, a mišići koji izoštravaju se umaraju. Liječnici to zovu digitalno naprezanje očiju ili sindrom računalnog vida.
 P: Neugodno je, ali kod većine ljudi prolazno i nestaje nakon odmora. Ako tegobe traju i nakon što se oči odmore, posjetite oftalmologa jer pravi uzrok može biti suho oko, zastarjela dioptrija ili neki drugi problem.
@@ -68,9 +68,9 @@ L: Prilagodljiva svjetlina: usklađuje zaslon sa svjetlom oko vas.
 L: Tamna tema: manje blještanja navečer.
 L: Noćno svjetlo ili Zaštita očiju: toplije boje nakon zalaska sunca.
 L: Dodatno zatamnjenje: spušta svjetlinu ispod uobičajenog minimuma za čitanje u krevetu.
-H: Povećajte tekst koliko vam treba uz Biggy
-P: Ako se i uz najveću veličinu fonta naginjete prema zaslonu, tekst je za vas premalen. Biggy postavlja veličinu fonta u Androidu od 100% do 1000% u svim aplikacijama, besplatno i bez roota, pa možete čitati s mobitelom na udobnoj udaljenosti.
-S: Instalirajte Biggy :: Nabavite je besplatno na Google Playu.
+H: Povećajte tekst koliko vam treba uz BigFont
+P: Ako se i uz najveću veličinu fonta naginjete prema zaslonu, tekst je za vas premalen. BigFont postavlja veličinu fonta u Androidu od 100% do 1000% u svim aplikacijama, besplatno i bez roota, pa možete čitati s mobitelom na udobnoj udaljenosti.
+S: Instalirajte BigFont :: Nabavite je besplatno na Google Playu.
 S: Pronađite svoju veličinu :: Napravite test vida od 30 sekundi ili odaberite veličinu s popisa.
 S: Primijenite je :: Jednom dopustite izmjenu postavki sustava i dodirnite Primijeni.
 S: Podesite pojedine aplikacije :: Aplikacijama za čitanje dajte veću veličinu, a karte ili bankarske aplikacije ostavite manjima.
@@ -83,7 +83,7 @@ Q: Pomaže li veći font protiv umora očiju? :: Da. Veći tekst omogućuje da m
 '''
 T: Kako čitati zaslon mobitela na jakom suncu
 D: Ne vidite zaslon mobitela vani? Ovo su postavke i jednostavni trikovi uz koje je zaslon Androida čitljiv na izravnom suncu: svjetlina, kontrast, svijetla tema, veći i deblji tekst i još toga.
-A: Da biste čitali mobitel na jakom suncu, pojačajte svjetlinu do kraja ili ostavite prilagodljivu svjetlinu uključenom, prijeđite na svijetlu temu, uključite podebljani tekst i tekst visokog kontrasta te povećajte font. Zatim okrenite zaslon od sunca, pronađite hlad i obrišite staklo. Velika, debela slova ostaju čitljiva i kad zaslon izgleda isprano, a besplatna aplikacija Biggy povećava tekst u Androidu do 1000%.
+A: Da biste čitali mobitel na jakom suncu, pojačajte svjetlinu do kraja ili ostavite prilagodljivu svjetlinu uključenom, prijeđite na svijetlu temu, uključite podebljani tekst i tekst visokog kontrasta te povećajte font. Zatim okrenite zaslon od sunca, pronađite hlad i obrišite staklo. Velika, debela slova ostaju čitljiva i kad zaslon izgleda isprano, a besplatna aplikacija BigFont povećava tekst u Androidu do 1000%.
 H: Zašto zaslon na suncu blijedi
 P: Zaslon mobitela stvara vlastito svjetlo i vani se mora natjecati sa suncem. Izravna sunčeva svjetlost višestruko je jača od bilo kojeg zaslona mobitela, a staklo uz to odražava nebo poput zrcala. Oboje smanjuje kontrast između slova i pozadine pa tanak i sitan tekst nestaje prvi.
 H: Brza rješenja koja rade svugdje
@@ -102,11 +102,11 @@ L: Veličina fonta: velika slova podnose odsjaj mnogo bolje od malih.
 L: Automatsko isključivanje zaslona: dulje vrijeme sprječava da se zaslon zatamni dok čitate.
 H: Zašto je vani velik podebljan tekst najvažniji
 P: Odsjaj oduzima kontrast, a oku treba više kontrasta da razabere sitne detalje. Zato na suncu još možete pročitati naslov, ali ne i sitan tekst ispod njega. Povećanje i podebljanje teksta jedina je promjena koja radi na svakom mobitelu, uključujući starije modele sa slabijim zaslonom.
-P: Android staje na 200% veličine fonta od verzije 14 i na oko 130% u starijim verzijama. Biggy ide do 1000% u svim aplikacijama, pa možete imati spremnu veliku veličinu za vani i vratiti se na uobičajenu kod kuće.
-S: Instalirajte Biggy :: Preuzmite je besplatno s Google Playa.
+P: Android staje na 200% veličine fonta od verzije 14 i na oko 130% u starijim verzijama. BigFont ide do 1000% u svim aplikacijama, pa možete imati spremnu veliku veličinu za vani i vratiti se na uobičajenu kod kuće.
+S: Instalirajte BigFont :: Preuzmite je besplatno s Google Playa.
 S: Odaberite veličinu za vani :: Prvo isprobajte 150% do 200% i pogledajte pregled.
 S: Dodirnite Primijeni :: Jednom dopustite aplikaciji da mijenja postavke sustava. Tekst se povećava u svim aplikacijama.
-S: Dodajte pločicu ili widget :: Držite pri ruci pločicu Brzih postavki ili Biggy widget da jednim dodirom promijenite veličinu kad izlazite.
+S: Dodajte pločicu ili widget :: Držite pri ruci pločicu Brzih postavki ili BigFont widget da jednim dodirom promijenite veličinu kad izlazite.
 H: Pripazite na toplinu i bateriju
 P: Puna svjetlina brzo troši bateriju, a mobitel na suncu brzo se zagrijava. Kad se pregrije, sam zatamni zaslon kako bi zaštitio zaslon i bateriju. Držite mobitel u hladu, smanjite svjetlinu kad uđete unutra i ne ostavljajte ga na armaturnoj ploči automobila.
 H: Česta pitanja
@@ -118,7 +118,7 @@ Q: Pomaže li veći font vani? :: Da. Velika, debela slova ostaju čitljiva pri 
 '''
 T: Slabovidnost i Android: 10 postavki pristupačnosti uz koje je mobitel opet upotrebljiv
 D: Praktičan vodič za Android za osobe sa slabovidnošću, mrenom, makularnom degeneracijom ili glaukomom i za njihove obitelji: veći tekst, povećanje, kontrast, opcije boja, čitanje naglas i upravljanje glasom.
-A: Android ima snažne alate za slabovidne: veći i podebljan tekst, visoki kontrast, povećanje, korekciju boja, Odaberi za govor, čitač zaslona TalkBack i upravljanje glasom putem Google asistenta. Počnite s veličinom teksta i kontrastom, zatim dodajte povećanje i čitanje naglas. Kad je ugrađeni maksimum fonta premalen, besplatna aplikacija Biggy podiže ga do 1000% i dodaje povećalo s kamerom koje čita tiskani tekst naglas.
+A: Android ima snažne alate za slabovidne: veći i podebljan tekst, visoki kontrast, povećanje, korekciju boja, Odaberi za govor, čitač zaslona TalkBack i upravljanje glasom putem Google asistenta. Počnite s veličinom teksta i kontrastom, zatim dodajte povećanje i čitanje naglas. Kad je ugrađeni maksimum fonta premalen, besplatna aplikacija BigFont podiže ga do 1000% i dodaje povećalo s kamerom koje čita tiskani tekst naglas.
 H: Što znači slabovidnost
 P: Slabovidnost je smanjen vid koji naočale, kontaktne leće ili operacija ne mogu potpuno ispraviti. Česti uzroci su senilna makularna degeneracija, mrena, glaukom i dijabetička bolest oka. Neki ljudi gube oštrinu, neki središte ili rubove vidnog polja, a mnogima smetaju blještanje i slab kontrast. Zato ne postoji jedna postavka za sve i vrijedi isprobati svaku od opcija u nastavku.
 H: 1. Veličina fonta
@@ -141,9 +141,9 @@ H: 9. Upravljanje glasom
 P: Google asistent može glasom zvati, slati poruke, postavljati alarme i otvarati aplikacije. Glasovni unos, odnosno tipka mikrofona na tipkovnici, zamjenjuje većinu tipkanja.
 H: 10. Jednostavniji početni zaslon
 P: Uklonite aplikacije koje ne koristite, ostavite jednu stranicu s velikim ikonama i stavite najvažnije kontakte na početni zaslon. Manje nereda znači manje traženja.
-H: Preko ograničenja uz Biggy
-P: Mnogim slabovidnim osobama najveći font Androida i dalje je premalen. Biggy ga postavlja na bilo koju vrijednost od 100% do 1000% u svim aplikacijama, besplatno i bez roota. Njezino povećalo pomoću kamere uvećava pisma, etikete i račune do 8 puta, ima svjetiljku, gumb za zamrzavanje i visoki kontrast te može čitati tiskani tekst naglas.
-S: Instalirajte Biggy :: Preuzmite je besplatno s Google Playa. Može vam je podesiti i član obitelji.
+H: Preko ograničenja uz BigFont
+P: Mnogim slabovidnim osobama najveći font Androida i dalje je premalen. BigFont ga postavlja na bilo koju vrijednost od 100% do 1000% u svim aplikacijama, besplatno i bez roota. Njezino povećalo pomoću kamere uvećava pisma, etikete i račune do 8 puta, ima svjetiljku, gumb za zamrzavanje i visoki kontrast te može čitati tiskani tekst naglas.
+S: Instalirajte BigFont :: Preuzmite je besplatno s Google Playa. Može vam je podesiti i član obitelji.
 S: Odaberite veličinu :: Napravite test vida od 30 sekundi ili upišite postotak i pogledajte pregled.
 S: Dodirnite Primijeni :: Jednom dopustite izmjenu postavki sustava. Sve će aplikacije koristiti novu veličinu.
 S: Otvorite povećalo :: Usmjerite kameru prema tiskanom tekstu, približite, zamrznite sliku ili pustite da je aplikacija pročita naglas.
@@ -154,14 +154,14 @@ L: Dodajte prečac pristupačnosti kako bi povećanje uvijek bilo na jedan dodir
 L: Pitajte oftalmologa za usluge za slabovidne. Savjetuju i o pomagalima i rasvjeti.
 H: Česta pitanja
 Q: Koja je postavka mobitela najbolja za slabovidne? :: Počnite s najvećom veličinom fonta, podebljanim tekstom i visokim kontrastom. Zatim dodajte Povećanje i Odaberi za govor.
-Q: Može li mi mobitel čitati tekst naglas? :: Da. Odaberi za govor čita ono što dodirnete, TalkBack čita sve, a povećalo u Biggyju čita tiskani tekst kroz kameru.
-Q: Postoji li veća veličina fonta od maksimuma Androida? :: Da. Biggy podiže veličinu fonta sustava do 1000% u svim aplikacijama.
+Q: Može li mi mobitel čitati tekst naglas? :: Da. Odaberi za govor čita ono što dodirnete, TalkBack čita sve, a povećalo u BigFontu čita tiskani tekst kroz kameru.
+Q: Postoji li veća veličina fonta od maksimuma Androida? :: Da. BigFont podiže veličinu fonta sustava do 1000% u svim aplikacijama.
 Q: Radi li to na Samsung i Xiaomi mobitelima? :: Da. Sve Android marke imaju ove opcije. Nazivi izbornika malo se razlikuju, pa naziv potražite u Postavkama.
 ''',
 '''
 T: Koja je veličina fonta najbolja za čitanje na mobitelu?
 D: Koliko velik treba biti tekst na vašem mobitelu? Jednostavan test, preporučene veličine prema dobi i vidu te kako postaviti pravu veličinu fonta u Androidu, čak i iznad ugrađenog maksimuma.
-A: Najbolja veličina fonta je najmanja koju lako čitate s mobitelom na udobnoj udaljenosti od 35 do 40 centimetara, bez škiljenja i bez približavanja mobitela. Za većinu odraslih mlađih od 40 to je zadana veličina ili jedan korak više. Mnogima starijima od 45 odgovara 130% do 200%, a slabovidnim osobama može trebati 300% ili više. Android staje na 200%, a besplatna aplikacija Biggy ide do 1000%.
+A: Najbolja veličina fonta je najmanja koju lako čitate s mobitelom na udobnoj udaljenosti od 35 do 40 centimetara, bez škiljenja i bez približavanja mobitela. Za većinu odraslih mlađih od 40 to je zadana veličina ili jedan korak više. Mnogima starijima od 45 odgovara 130% do 200%, a slabovidnim osobama može trebati 300% ili više. Android staje na 200%, a besplatna aplikacija BigFont ide do 1000%.
 H: Ne postoji jedna najbolja veličina
 P: Udoban tekst ovisi o tri stvari: vašem vidu, udaljenosti od zaslona i samom zaslonu. Veličina koja je savršena na velikom mobitelu držanom blizu premala je na malom mobitelu na udaljenosti ispružene ruke. Najviše znači dob jer nakon 40. oko teže izoštrava na blizinu i treba više kontrasta i više svjetla.
 H: Jednostavan test koji možete napraviti odmah
@@ -187,14 +187,14 @@ L: Udaljenost: mobitel držan preblizu umara oči i uz velik tekst.
 H: Kako promijeniti veličinu fonta u Androidu
 P: Otvorite Postavke, idite na Zaslon i odaberite Veličina fonta, na Samsung mobitelima Veličina i stil fonta. Pomičite klizač i gledajte ogledni tekst. Ugrađeni raspon staje na 200% u Androidu 14 i novijem te na oko 130% u starijim verzijama.
 H: Kad vam treba više od maksimuma
-P: Biggy je besplatna aplikacija za Android koja postavlja veličinu fonta sustava od 100% do 1000% u svim aplikacijama, bez roota. Predlaže veličinu testom vida od 30 sekundi i prikazuje pregled prije primjene.
-S: Instalirajte Biggy :: Preuzmite je besplatno s Google Playa.
+P: BigFont je besplatna aplikacija za Android koja postavlja veličinu fonta sustava od 100% do 1000% u svim aplikacijama, bez roota. Predlaže veličinu testom vida od 30 sekundi i prikazuje pregled prije primjene.
+S: Instalirajte BigFont :: Preuzmite je besplatno s Google Playa.
 S: Napravite test vida :: Držite mobitel na svojoj uobičajenoj udaljenosti za čitanje i odaberite najmanji redak koji lako čitate.
 S: Pogledajte pregled i primijenite :: Provjerite pregled, dodirnite Primijeni i jednom dopustite izmjenu postavki sustava.
 S: Postavite veličine po aplikacijama :: Za chat i aplikacije za čitanje koristite veću veličinu, a za karte i bankarstvo manju.
 H: Česta pitanja
 Q: Koja je zadana veličina fonta u Androidu? :: Zadana je 100%. Klizač u Postavkama ide do 200% u Androidu 14 i novijem te do oko 130% u starijim verzijama.
-Q: Koja je veličina fonta najbolja za starije osobe? :: Mnoge starije osobe udobno čitaju između 130% i 200%, a nekima treba više. Napravite jednominutni test ili test vida u Biggyju da pronađete svoju.
+Q: Koja je veličina fonta najbolja za starije osobe? :: Mnoge starije osobe udobno čitaju između 130% i 200%, a nekima treba više. Napravite jednominutni test ili test vida u BigFontu da pronađete svoju.
 Q: Šteti li veći font očima? :: Ne. Veći tekst smanjuje napor. Ne slabi oči.
-Q: Mogu li imati različite veličine u različitim aplikacijama? :: Android ima jednu veličinu za cijeli mobitel. Uz Biggyjevu značajku veličine teksta po aplikaciji svaka aplikacija može imati vlastitu.
+Q: Mogu li imati različite veličine u različitim aplikacijama? :: Android ima jednu veličinu za cijeli mobitel. Uz BigFontovu značajku veličine teksta po aplikaciji svaka aplikacija može imati vlastitu.
 ''')

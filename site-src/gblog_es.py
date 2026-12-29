@@ -3,7 +3,7 @@ gb('es',
 '''
 T: Por qué cuesta más leer el móvil a partir de los 40 y qué puedes hacer
 D: ¿De repente ves borrosa la letra pequeña del móvil al pasar de los cuarenta? Es presbicia, un cambio normal del ojo. Te explicamos por qué ocurre, cómo reconocerla y cómo configurar un teléfono Android para volver a leer con comodidad.
-A: A partir de los 40 años aproximadamente, el cristalino del ojo pierde flexibilidad poco a poco y enfocar cosas cercanas, como la pantalla del móvil, se vuelve más difícil. Se llama presbicia o vista cansada y le ocurre a casi todo el mundo. Las gafas de lectura la corrigen, y una letra más grande y más gruesa en el móvil elimina casi todo el esfuerzo diario. Si el tamaño de letra máximo de Android se queda corto, la app gratuita Biggy lo sube hasta el 1000%.
+A: A partir de los 40 años aproximadamente, el cristalino del ojo pierde flexibilidad poco a poco y enfocar cosas cercanas, como la pantalla del móvil, se vuelve más difícil. Se llama presbicia o vista cansada y le ocurre a casi todo el mundo. Las gafas de lectura la corrigen, y una letra más grande y más gruesa en el móvil elimina casi todo el esfuerzo diario. Si el tamaño de letra máximo de Android se queda corto, la app gratuita BigFont lo sube hasta el 1000%.
 H: Qué cambia en tus ojos después de los 40
 P: Para enfocar algo cercano, un pequeño músculo del ojo curva el cristalino y lo hace más redondo. En un ojo joven el cristalino es blando y esto ocurre al instante. Con la edad se vuelve más rígido, ya no se curva lo suficiente y el punto más cercano que ves con nitidez se aleja. Los oftalmólogos lo llaman presbicia. No es una enfermedad y no la causa el uso del móvil.
 P: La mayoría de la gente la nota por primera vez entre los 40 y los 45 años. Avanza despacio hasta los 65 más o menos y luego se estabiliza. Quienes han tenido una vista perfecta toda la vida suelen ser los más sorprendidos, porque nunca habían necesitado gafas.
@@ -25,8 +25,8 @@ L: Aumenta el tamaño de visualización si te cuesta acertar con los botones y l
 L: Ten suficiente luz a tu alrededor y evita una pantalla brillante en una habitación oscura.
 L: Sostén el móvil un poco más lejos y parpadea a menudo.
 H: Cuando el tamaño máximo no basta
-P: El control de tamaño de letra de Android se detiene en el 200% en Android 14 y posteriores y en torno al 130% en versiones anteriores. Para muchas personas mayores de 50 años sigue siendo pequeño, sobre todo sin gafas. Biggy es una app gratuita para Android que fija el tamaño de letra en cualquier valor del 100% al 1000% en todas las apps, sin root.
-S: Instala Biggy :: Descárgala gratis en Google Play y ábrela.
+P: El control de tamaño de letra de Android se detiene en el 200% en Android 14 y posteriores y en torno al 130% en versiones anteriores. Para muchas personas mayores de 50 años sigue siendo pequeño, sobre todo sin gafas. BigFont es una app gratuita para Android que fija el tamaño de letra en cualquier valor del 100% al 1000% en todas las apps, sin root.
+S: Instala BigFont :: Descárgala gratis en Google Play y ábrela.
 S: Haz la prueba de vista de 30 segundos :: Lee las líneas de muestra con el brazo extendido y la app te sugiere un tamaño adecuado para tus ojos.
 S: Mira la vista previa :: Comprueba cómo se verán los mensajes y los menús antes de cambiar nada.
 S: Toca Aplicar :: Permite una sola vez que la app modifique los ajustes del sistema. El nuevo tamaño aparece al momento en todas las apps.
@@ -35,12 +35,12 @@ H: Preguntas frecuentes
 Q: ¿A qué edad empieza la presbicia? :: Normalmente entre los 40 y los 45 años. Avanza despacio hasta los 65 aproximadamente.
 Q: ¿Usar el móvil causa presbicia? :: No. Es un endurecimiento natural del cristalino con la edad. Pasar mucho tiempo ante la pantalla puede cansar la vista, pero no causa presbicia.
 Q: ¿Una letra más grande debilita mis ojos? :: No. Una letra más grande solo reduce el esfuerzo de leer. No cambia tus ojos.
-Q: ¿Qué tamaño de letra es bueno para mayores de 50 años? :: Depende de tu vista y de la pantalla. Mucha gente está cómoda entre el 130% y el 200%. Haz la prueba de vista de Biggy y sube un paso más si leer aún te cuesta.
+Q: ¿Qué tamaño de letra es bueno para mayores de 50 años? :: Depende de tu vista y de la pantalla. Mucha gente está cómoda entre el 130% y el 200%. Haz la prueba de vista de BigFont y sube un paso más si leer aún te cuesta.
 ''',
 '''
 T: ¿Ojos cansados por el móvil? La regla 20-20-20 y 8 ajustes que ayudan
 D: Ojos secos, irritados o cansados tras mucho tiempo con el móvil son señales de fatiga visual digital. Conoce la regla 20-20-20, los hábitos que protegen tus ojos y los ajustes de Android que hacen la lectura menos cansada.
-A: La fatiga visual digital es el cansancio, la sequedad y la visión borrosa que aparecen al mirar una pantalla durante mucho tiempo. El remedio más sencillo es la regla 20-20-20: cada 20 minutos, mira algo situado a 20 pies (unos 6 metros) durante 20 segundos. Parpadear más, alejar el móvil y agrandar el texto reducen aún más la fatiga. Si la letra más grande de tu Android sigue siendo pequeña, la app gratuita Biggy la sube hasta el 1000%.
+A: La fatiga visual digital es el cansancio, la sequedad y la visión borrosa que aparecen al mirar una pantalla durante mucho tiempo. El remedio más sencillo es la regla 20-20-20: cada 20 minutos, mira algo situado a 20 pies (unos 6 metros) durante 20 segundos. Parpadear más, alejar el móvil y agrandar el texto reducen aún más la fatiga. Si la letra más grande de tu Android sigue siendo pequeña, la app gratuita BigFont la sube hasta el 1000%.
 H: Qué es la fatiga visual digital
 P: Cuando lees en el móvil, tus ojos mantienen un enfoque cercano durante mucho tiempo y parpadeas mucho menos de lo normal, a menudo la mitad. La superficie del ojo se seca y los músculos de enfoque se cansan. Los médicos lo llaman fatiga visual digital o síndrome visual informático.
 P: Es molesta, pero en la mayoría de las personas es pasajera y desaparece con el descanso. Si los síntomas siguen después de descansar la vista, acude al oculista, porque la causa real puede ser ojo seco, una graduación antigua u otro problema.
@@ -68,9 +68,9 @@ L: Brillo adaptativo: ajusta la pantalla a la luz que te rodea.
 L: Tema oscuro: menos deslumbramiento por la noche.
 L: Luz nocturna o protección de la vista: colores más cálidos tras la puesta de sol.
 L: Atenuación extra: baja el brillo por debajo del mínimo normal para leer en la cama.
-H: Pon el texto tan grande como necesites con Biggy
-P: Si con el tamaño máximo todavía te inclinas hacia la pantalla, el texto es demasiado pequeño para ti. Biggy ajusta el tamaño de letra de Android del 100% al 1000% en todas las apps, gratis y sin root, para que leas con el móvil a una distancia relajada.
-S: Instala Biggy :: Consíguela gratis en Google Play.
+H: Pon el texto tan grande como necesites con BigFont
+P: Si con el tamaño máximo todavía te inclinas hacia la pantalla, el texto es demasiado pequeño para ti. BigFont ajusta el tamaño de letra de Android del 100% al 1000% en todas las apps, gratis y sin root, para que leas con el móvil a una distancia relajada.
+S: Instala BigFont :: Consíguela gratis en Google Play.
 S: Encuentra tu tamaño :: Haz la prueba de vista de 30 segundos o elige un tamaño de la lista.
 S: Aplica :: Permite una vez el cambio de los ajustes del sistema y toca Aplicar.
 S: Ajusta cada app :: Da un tamaño mayor a las apps de lectura y deja más pequeños los mapas o el banco.
@@ -83,7 +83,7 @@ Q: ¿Una letra más grande ayuda contra la fatiga visual? :: Sí. Un texto más 
 '''
 T: Cómo leer la pantalla del móvil a pleno sol
 D: ¿No ves el móvil en la calle? Estos son los ajustes y trucos sencillos que hacen legible una pantalla Android bajo el sol directo: brillo, contraste, tema claro, texto más grande y en negrita, y más.
-A: Para leer el móvil a pleno sol, sube el brillo al máximo o deja activado el brillo adaptativo, cambia al tema claro, activa el texto en negrita y de alto contraste y agranda la letra. Después aparta la pantalla del sol, busca sombra y limpia el cristal. Las letras grandes y gruesas siguen leyéndose aunque la pantalla se vea descolorida, y la app gratuita Biggy amplía el texto de Android hasta el 1000%.
+A: Para leer el móvil a pleno sol, sube el brillo al máximo o deja activado el brillo adaptativo, cambia al tema claro, activa el texto en negrita y de alto contraste y agranda la letra. Después aparta la pantalla del sol, busca sombra y limpia el cristal. Las letras grandes y gruesas siguen leyéndose aunque la pantalla se vea descolorida, y la app gratuita BigFont amplía el texto de Android hasta el 1000%.
 H: Por qué la pantalla se apaga al sol
 P: La pantalla del móvil emite su propia luz y en el exterior tiene que competir con el sol. La luz solar directa es muchas veces más intensa que cualquier pantalla, y el cristal además refleja el cielo como un espejo. Ambos efectos reducen el contraste entre las letras y el fondo, así que el texto fino y pequeño es lo primero que desaparece.
 H: Soluciones rápidas que sirven en cualquier parte
@@ -102,11 +102,11 @@ L: Tamaño de letra: las letras grandes resisten el deslumbramiento mucho mejor 
 L: Tiempo de espera de la pantalla: un tiempo más largo evita que la pantalla se atenúe mientras lees.
 H: Por qué el texto grande y en negrita es lo más importante al aire libre
 P: El deslumbramiento quita contraste, y el ojo necesita más contraste para reconocer detalles pequeños. Por eso al sol puedes leer un titular pero no la letra pequeña de debajo. Agrandar y engrosar el texto es el único cambio que funciona en cualquier móvil, incluidos los modelos antiguos con una pantalla más débil.
-P: Android se detiene en el 200% de tamaño de letra en la versión 14 y posteriores y en torno al 130% en las anteriores. Biggy llega al 1000% en todas las apps, así que puedes preparar un tamaño grande para exteriores y volver a tu tamaño normal en casa.
-S: Instala Biggy :: Descárgala gratis en Google Play.
+P: Android se detiene en el 200% de tamaño de letra en la versión 14 y posteriores y en torno al 130% en las anteriores. BigFont llega al 1000% en todas las apps, así que puedes preparar un tamaño grande para exteriores y volver a tu tamaño normal en casa.
+S: Instala BigFont :: Descárgala gratis en Google Play.
 S: Elige un tamaño para exteriores :: Prueba primero entre el 150% y el 200% y mira la vista previa.
 S: Toca Aplicar :: Permite una sola vez que la app modifique los ajustes del sistema. El texto crece en todas las apps.
-S: Añade el mosaico o el widget :: Coloca a mano el mosaico de Ajustes rápidos o el widget de Biggy para cambiar de tamaño con un toque cuando salgas.
+S: Añade el mosaico o el widget :: Coloca a mano el mosaico de Ajustes rápidos o el widget de BigFont para cambiar de tamaño con un toque cuando salgas.
 H: Cuidado con el calor y la batería
 P: El brillo máximo gasta mucha más batería, y un móvil al sol se calienta rápido. Cuando se calienta demasiado baja el brillo por sí solo para proteger la pantalla y la batería. Mantén el móvil a la sombra, baja el brillo al entrar en casa y no lo dejes sobre el salpicadero del coche.
 H: Preguntas frecuentes
@@ -118,7 +118,7 @@ Q: ¿Una letra más grande ayuda al aire libre? :: Sí. Las letras grandes y en 
 '''
 T: Baja visión y Android: 10 ajustes de accesibilidad que hacen el móvil utilizable de nuevo
 D: Guía práctica de Android para personas con baja visión, cataratas, degeneración macular o glaucoma, y para sus familias: texto grande, ampliación, contraste, opciones de color, lectura en voz alta y control por voz.
-A: Android tiene buenas herramientas para la baja visión: texto grande y en negrita, alto contraste, ampliación, corrección de color, Seleccionar para pronunciar, el lector de pantalla TalkBack y control por voz con el Asistente de Google. Empieza por el tamaño del texto y el contraste, y luego añade la ampliación y la lectura en voz alta. Cuando la letra máxima integrada es demasiado pequeña, la app gratuita Biggy la sube hasta el 1000% y añade una lupa con cámara que lee en voz alta el texto impreso.
+A: Android tiene buenas herramientas para la baja visión: texto grande y en negrita, alto contraste, ampliación, corrección de color, Seleccionar para pronunciar, el lector de pantalla TalkBack y control por voz con el Asistente de Google. Empieza por el tamaño del texto y el contraste, y luego añade la ampliación y la lectura en voz alta. Cuando la letra máxima integrada es demasiado pequeña, la app gratuita BigFont la sube hasta el 1000% y añade una lupa con cámara que lee en voz alta el texto impreso.
 H: Qué significa baja visión
 P: La baja visión es una pérdida de vista que las gafas, las lentillas o la cirugía no pueden corregir del todo. Las causas más frecuentes son la degeneración macular asociada a la edad, las cataratas, el glaucoma y la enfermedad ocular diabética. Algunas personas pierden nitidez, otras pierden el centro o los bordes del campo visual, y a muchas les molestan el deslumbramiento y el poco contraste. Por eso ningún ajuste sirve para todos y vale la pena probar cada opción de las siguientes.
 H: 1. Tamaño de letra
@@ -141,9 +141,9 @@ H: 9. Control por voz
 P: El Asistente de Google puede llamar, enviar mensajes, poner alarmas y abrir apps con la voz. El dictado por voz, la tecla del micrófono del teclado, sustituye casi toda la escritura.
 H: 10. Una pantalla de inicio más sencilla
 P: Quita las apps que no usas, deja una sola página con iconos grandes y pon los contactos más importantes en la pantalla de inicio. Menos desorden significa buscar menos.
-H: Supera los límites con Biggy
-P: Para muchas personas con baja visión, la letra más grande de Android sigue siendo demasiado pequeña. Biggy la fija en cualquier valor del 100% al 1000% en todas las apps, gratis y sin root. Su lupa usa la cámara para ampliar cartas, etiquetas y facturas hasta 8x, con linterna, botón de congelar imagen y alto contraste, y puede leer en voz alta el texto impreso.
-S: Instala Biggy :: Descárgala gratis en Google Play. Un familiar también puede configurarla por ti.
+H: Supera los límites con BigFont
+P: Para muchas personas con baja visión, la letra más grande de Android sigue siendo demasiado pequeña. BigFont la fija en cualquier valor del 100% al 1000% en todas las apps, gratis y sin root. Su lupa usa la cámara para ampliar cartas, etiquetas y facturas hasta 8x, con linterna, botón de congelar imagen y alto contraste, y puede leer en voz alta el texto impreso.
+S: Instala BigFont :: Descárgala gratis en Google Play. Un familiar también puede configurarla por ti.
 S: Elige un tamaño :: Haz la prueba de vista de 30 segundos o escribe un porcentaje, y mira la vista previa.
 S: Toca Aplicar :: Permite una vez el cambio de los ajustes del sistema. Todas las apps usan el nuevo tamaño.
 S: Abre la lupa :: Apunta la cámara al texto impreso, amplía, congela la imagen o deja que la app lo lea en voz alta.
@@ -154,14 +154,14 @@ L: Añade el acceso directo de accesibilidad para tener la ampliación siempre a
 L: Pregunta al oculista por los servicios de baja visión. También asesoran sobre dispositivos e iluminación.
 H: Preguntas frecuentes
 Q: ¿Cuál es el mejor ajuste del móvil para la baja visión? :: Empieza por el tamaño de letra máximo, el texto en negrita y el alto contraste. Después añade la ampliación y Seleccionar para pronunciar.
-Q: ¿Puede el móvil leerme el texto en voz alta? :: Sí. Seleccionar para pronunciar lee lo que tocas, TalkBack lo lee todo y la lupa de Biggy lee el texto impreso a través de la cámara.
-Q: ¿Existe un tamaño de letra mayor que el máximo de Android? :: Sí. Biggy sube el tamaño de letra del sistema hasta el 1000% en todas las apps.
+Q: ¿Puede el móvil leerme el texto en voz alta? :: Sí. Seleccionar para pronunciar lee lo que tocas, TalkBack lo lee todo y la lupa de BigFont lee el texto impreso a través de la cámara.
+Q: ¿Existe un tamaño de letra mayor que el máximo de Android? :: Sí. BigFont sube el tamaño de letra del sistema hasta el 1000% en todas las apps.
 Q: ¿Funciona en móviles Samsung y Xiaomi? :: Sí. Todas las marcas de Android tienen estas opciones. Los nombres de los menús varían un poco, así que busca el nombre en Ajustes.
 ''',
 '''
 T: ¿Cuál es el mejor tamaño de letra para leer en el móvil?
 D: ¿Qué tamaño debe tener el texto de tu móvil? Una prueba sencilla, tamaños recomendados según la edad y la vista, y cómo poner el tamaño de letra adecuado en Android, incluso por encima del máximo integrado.
-A: El mejor tamaño de letra es el más pequeño que lees con facilidad con el móvil a una distancia relajada de 35 a 40 centímetros, sin entornar los ojos y sin acercarlo. Para la mayoría de los adultos menores de 40 años es el predeterminado o un paso más. Muchas personas mayores de 45 están cómodas entre el 130% y el 200%, y quienes tienen baja visión pueden necesitar el 300% o más. Android se detiene en el 200%, y la app gratuita Biggy llega al 1000%.
+A: El mejor tamaño de letra es el más pequeño que lees con facilidad con el móvil a una distancia relajada de 35 a 40 centímetros, sin entornar los ojos y sin acercarlo. Para la mayoría de los adultos menores de 40 años es el predeterminado o un paso más. Muchas personas mayores de 45 están cómodas entre el 130% y el 200%, y quienes tienen baja visión pueden necesitar el 300% o más. Android se detiene en el 200%, y la app gratuita BigFont llega al 1000%.
 H: No existe un único tamaño ideal
 P: Que un texto resulte cómodo depende de tres cosas: tu vista, la distancia a la pantalla y la propia pantalla. Un tamaño perfecto en un móvil grande sostenido cerca es demasiado pequeño en un móvil compacto con el brazo extendido. La edad es lo que más influye, porque después de los 40 el ojo enfoca peor de cerca y necesita más contraste y más luz.
 H: Una prueba sencilla que puedes hacer ahora
@@ -187,14 +187,14 @@ L: Distancia: un móvil demasiado cerca cansa la vista aunque el texto sea grand
 H: Cómo cambiar el tamaño de letra en Android
 P: Abre Ajustes, entra en Pantalla y elige Tamaño de letra, o Tamaño y estilo de fuente en los móviles Samsung. Mueve el control y observa el texto de muestra. El rango integrado termina en el 200% en Android 14 y posteriores y en torno al 130% en versiones anteriores.
 H: Cuando necesitas más que el máximo
-P: Biggy es una app gratuita para Android que ajusta el tamaño de letra del sistema del 100% al 1000% en todas las apps, sin root. Sugiere un tamaño con una prueba de vista de 30 segundos y muestra una vista previa antes de aplicar.
-S: Instala Biggy :: Descárgala gratis en Google Play.
+P: BigFont es una app gratuita para Android que ajusta el tamaño de letra del sistema del 100% al 1000% en todas las apps, sin root. Sugiere un tamaño con una prueba de vista de 30 segundos y muestra una vista previa antes de aplicar.
+S: Instala BigFont :: Descárgala gratis en Google Play.
 S: Haz la prueba de vista :: Sostén el móvil a tu distancia de lectura habitual y elige la línea más pequeña que leas con facilidad.
 S: Vista previa y aplicar :: Mira la vista previa, toca Aplicar y permite una vez el cambio de los ajustes del sistema.
 S: Define tamaños por app :: Usa un tamaño mayor para las apps de chat y lectura y uno menor para los mapas y el banco.
 H: Preguntas frecuentes
 Q: ¿Cuál es el tamaño de letra predeterminado en Android? :: El predeterminado es el 100%. El control de Ajustes llega al 200% en Android 14 y posteriores y a cerca del 130% en versiones anteriores.
-Q: ¿Qué tamaño de letra es mejor para personas mayores? :: Muchas personas mayores leen cómodas entre el 130% y el 200%, y algunas necesitan más. Usa la prueba de un minuto o la prueba de vista de Biggy para encontrar tu tamaño.
+Q: ¿Qué tamaño de letra es mejor para personas mayores? :: Muchas personas mayores leen cómodas entre el 130% y el 200%, y algunas necesitan más. Usa la prueba de un minuto o la prueba de vista de BigFont para encontrar tu tamaño.
 Q: ¿Una letra grande es mala para los ojos? :: No. Un texto más grande reduce el esfuerzo. No debilita la vista.
-Q: ¿Puedo usar tamaños distintos en apps distintas? :: Android tiene un solo tamaño para todo el móvil. Con el tamaño de texto por app de Biggy, cada app puede tener el suyo.
+Q: ¿Puedo usar tamaños distintos en apps distintas? :: Android tiene un solo tamaño para todo el móvil. Con el tamaño de texto por app de BigFont, cada app puede tener el suyo.
 ''')

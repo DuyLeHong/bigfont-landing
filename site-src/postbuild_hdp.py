@@ -9,7 +9,7 @@ import sys, os, re, glob, html
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from hdp_i18n import T, prefix
 
-APP = 'Biggy'
+APP = 'BigFont'
 SLUG = 'biggy-big-font'
 LOGO = 'https://hdpsolutions.com/assets/logo.png'
 LOW = {k.lower(): k for k in T}

@@ -1,4 +1,4 @@
-/* Biggy web: text size control. Scales every font size on the page through the --fs CSS variable. */
+/* BigFont web: text size control. Scales every font size on the page through the --fs CSS variable. */
 (function (root) {
   var KEY = 'bf-fs', MIN = 0.8, MAX = 2, STEP = 0.1, DEF = 1;
   function clamp(v) {

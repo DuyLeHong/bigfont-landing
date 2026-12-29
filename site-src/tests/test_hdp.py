@@ -24,7 +24,7 @@ for f in glob.glob(f'{SITE}/**/*.html', recursive=True):
     assert hrefs == [base, base, base + 'apps/biggy-big-font/', base + '#apps'], (rel, hrefs)
     assert 'nofollow' not in blk, rel
     assert T[k][0].replace("'", '&#x27;') in blk, rel
-    assert 'Biggy' in blk and 'HDP Solutions Group' in blk, rel
+    assert 'BigFont' in blk and 'HDP Solutions Group' in blk, rel
     for m in re.finditer(r'<script type="application/ld\+json">(.*?)</script>', s, re.S):
         d = json.loads(m.group(1))
         for n in (d if isinstance(d, list) else d.get('@graph', [d])):

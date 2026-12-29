@@ -3,7 +3,7 @@ gb('cs',
 '''
 T: Proč se po čtyřicítce text na telefonu čte hůř a co s tím dělat
 D: Je vám přes čtyřicet a malé písmo na telefonu je najednou rozmazané? Je to presbyopie, běžná změna oka. Zjistěte, proč vzniká, jak ji poznat a jak nastavit telefon s Androidem, abyste zase četli pohodlně.
-A: Zhruba od 40 let ztrácí čočka v oku postupně pružnost, takže je těžší zaostřit na blízké předměty, jako je displej telefonu. Říká se tomu presbyopie neboli vetchozrakost a týká se téměř každého. Napraví ji brýle na čtení a větší a tučnější text na telefonu odstraní většinu každodenní námahy. Pokud je největší velikost písma v Androidu stále malá, bezplatná aplikace Biggy ji zvětší až na 1000 %.
+A: Zhruba od 40 let ztrácí čočka v oku postupně pružnost, takže je těžší zaostřit na blízké předměty, jako je displej telefonu. Říká se tomu presbyopie neboli vetchozrakost a týká se téměř každého. Napraví ji brýle na čtení a větší a tučnější text na telefonu odstraní většinu každodenní námahy. Pokud je největší velikost písma v Androidu stále malá, bezplatná aplikace BigFont ji zvětší až na 1000 %.
 H: Co se v očích mění po čtyřicítce
 P: Aby oko zaostřilo na něco blízkého, malý sval uvnitř oka čočku více vyklene. V mladém oku je čočka měkká a děje se to okamžitě. S věkem čočka tuhne, už se nedokáže dostatečně prohnout a nejbližší bod, který vidíte ostře, se vzdaluje. Oční lékaři tomu říkají presbyopie. Není to nemoc a nezpůsobuje ji používání telefonu.
 P: Většina lidí si toho poprvé všimne mezi 40. a 45. rokem. Pomalu se to zhoršuje zhruba do 65 let a pak se ustálí. Lidé, kteří celý život viděli výborně, bývají nejvíc překvapeni, protože brýle nikdy dřív nepotřebovali.
@@ -25,8 +25,8 @@ L: Zvětšete Velikost zobrazení, pokud se špatně trefujete do tlačítek a k
 L: Mějte kolem sebe dost světla a vyhněte se jasnému displeji v tmavé místnosti.
 L: Držte telefon o něco dál a často mrkejte.
 H: Když nestačí ani největší velikost písma
-P: Posuvník velikosti písma v Androidu končí na 200 % v Androidu 14 a novějším a přibližně na 130 % ve starších verzích. Pro mnoho lidí nad 50 let je to stále málo, zvlášť bez brýlí. Biggy je bezplatná aplikace pro Android, která nastaví velikost písma ve všech aplikacích na libovolnou hodnotu od 100 % do 1000 %, bez rootu.
-S: Nainstalujte Biggy :: Stáhněte si ji zdarma z Google Play a otevřete.
+P: Posuvník velikosti písma v Androidu končí na 200 % v Androidu 14 a novějším a přibližně na 130 % ve starších verzích. Pro mnoho lidí nad 50 let je to stále málo, zvlášť bez brýlí. BigFont je bezplatná aplikace pro Android, která nastaví velikost písma ve všech aplikacích na libovolnou hodnotu od 100 % do 1000 %, bez rootu.
+S: Nainstalujte BigFont :: Stáhněte si ji zdarma z Google Play a otevřete.
 S: Udělejte si 30sekundový test zraku :: Přečtěte ukázkové řádky na délku paže a aplikace navrhne velikost, která vyhovuje vašim očím.
 S: Podívejte se na náhled :: Uvidíte, jak budou vypadat zprávy a nabídky, ještě než se cokoli změní.
 S: Klepněte na Použít :: Jednou aplikaci povolte měnit nastavení systému. Nová velikost se hned projeví ve všech aplikacích.
@@ -35,12 +35,12 @@ H: Časté otázky
 Q: V kolika letech začíná presbyopie? :: Obvykle mezi 40. a 45. rokem. Pomalu postupuje zhruba do 65 let.
 Q: Způsobuje používání telefonu presbyopii? :: Ne. Presbyopie je přirozené tuhnutí čočky s věkem. Dlouhé dívání na displej může oči unavit, ale presbyopii nezpůsobuje.
 Q: Oslabí větší písmo moje oči? :: Ne. Větší písmo jen snižuje námahu při čtení. Vaše oči nemění.
-Q: Jaká velikost písma je vhodná pro lidi nad 50 let? :: Záleží na vašem zraku a displeji. Mnoha lidem vyhovuje 130 % až 200 %. Udělejte si test zraku v Biggy a přidejte ještě jeden stupeň, pokud čtení stále vyžaduje námahu.
+Q: Jaká velikost písma je vhodná pro lidi nad 50 let? :: Záleží na vašem zraku a displeji. Mnoha lidem vyhovuje 130 % až 200 %. Udělejte si test zraku v BigFont a přidejte ještě jeden stupeň, pokud čtení stále vyžaduje námahu.
 ''',
 '''
 T: Unavuje vám telefon oči? Pravidlo 20-20-20 a 8 nastavení, která pomáhají
 D: Suché, pálící nebo unavené oči po dlouhé době s telefonem jsou příznaky digitální únavy očí. Poznejte pravidlo 20-20-20, návyky, které oči chrání, a nastavení Androidu, díky nimž čtení tolik neunavuje.
-A: Digitální únava očí je únava, suchost a rozmazané vidění způsobené dlouhým díváním na displej. Nejjednodušší pomocí je pravidlo 20-20-20: každých 20 minut se na 20 sekund podívejte na něco vzdáleného 20 stop, tedy asi 6 metrů. Častější mrkání, držení telefonu dál od očí a větší text zátěž dál snižují. Pokud je největší písmo ve vašem telefonu s Androidem stále malé, bezplatná aplikace Biggy ho zvětší až na 1000 %.
+A: Digitální únava očí je únava, suchost a rozmazané vidění způsobené dlouhým díváním na displej. Nejjednodušší pomocí je pravidlo 20-20-20: každých 20 minut se na 20 sekund podívejte na něco vzdáleného 20 stop, tedy asi 6 metrů. Častější mrkání, držení telefonu dál od očí a větší text zátěž dál snižují. Pokud je největší písmo ve vašem telefonu s Androidem stále malé, bezplatná aplikace BigFont ho zvětší až na 1000 %.
 H: Co je digitální únava očí
 P: Když čtete na telefonu, oči dlouho drží zaostření nablízko a mrkáte mnohem méně než obvykle, často zhruba o polovinu. Povrch oka vysychá a svaly, které zaostřují, se unaví. Lékaři tomu říkají digitální únava očí nebo syndrom počítačového vidění.
 P: Je to nepříjemné, ale u většiny lidí přechodné a po odpočinku to odezní. Pokud potíže trvají i poté, co si oči odpočinou, navštivte očního lékaře, protože skutečnou příčinou může být suché oko, neaktuální brýle nebo jiný problém.
@@ -68,9 +68,9 @@ L: Adaptivní jas: přizpůsobí displej okolnímu světlu.
 L: Tmavý motiv: méně oslnění večer.
 L: Noční režim nebo Pohodlí očí: teplejší barvy po západu slunce.
 L: Velmi tmavé: sníží jas pod běžné minimum pro čtení v posteli.
-H: Zvětšete si text podle potřeby s Biggy
-P: Pokud se i při největší velikosti písma nakláníte k displeji, je pro vás text příliš malý. Biggy nastaví velikost písma Androidu od 100 % do 1000 % ve všech aplikacích, zdarma a bez rootu, takže můžete číst s telefonem v pohodlné vzdálenosti.
-S: Nainstalujte Biggy :: Získejte ji zdarma na Google Play.
+H: Zvětšete si text podle potřeby s BigFont
+P: Pokud se i při největší velikosti písma nakláníte k displeji, je pro vás text příliš malý. BigFont nastaví velikost písma Androidu od 100 % do 1000 % ve všech aplikacích, zdarma a bez rootu, takže můžete číst s telefonem v pohodlné vzdálenosti.
+S: Nainstalujte BigFont :: Získejte ji zdarma na Google Play.
 S: Najděte svou velikost :: Udělejte si 30sekundový test zraku nebo vyberte velikost ze seznamu.
 S: Použijte ji :: Jednou povolte úpravu nastavení systému a klepněte na Použít.
 S: Dolaďte jednotlivé aplikace :: Aplikacím na čtení dejte větší velikost a mapy nebo bankovní aplikace nechte menší.
@@ -83,7 +83,7 @@ Q: Pomáhá větší písmo proti únavě očí? :: Ano. Větší text vám umo�
 '''
 T: Jak číst displej telefonu na prudkém slunci
 D: Nevidíte venku na displej telefonu? Tady jsou nastavení a jednoduché triky, díky kterým je displej Androidu čitelný i na přímém slunci: jas, kontrast, světlý motiv, větší a tučnější text a další.
-A: Abyste přečetli telefon na prudkém slunci, nastavte jas na maximum nebo nechte zapnutý adaptivní jas, přepněte na světlý motiv, zapněte tučný text a text s vysokým kontrastem a zvětšete písmo. Pak otočte displej od slunce, najděte stín a otřete sklo. Velká, silná písmena zůstanou čitelná, i když displej vypadá vybledle, a bezplatná aplikace Biggy zvětší text v Androidu až na 1000 %.
+A: Abyste přečetli telefon na prudkém slunci, nastavte jas na maximum nebo nechte zapnutý adaptivní jas, přepněte na světlý motiv, zapněte tučný text a text s vysokým kontrastem a zvětšete písmo. Pak otočte displej od slunce, najděte stín a otřete sklo. Velká, silná písmena zůstanou čitelná, i když displej vypadá vybledle, a bezplatná aplikace BigFont zvětší text v Androidu až na 1000 %.
 H: Proč displej na slunci bledne
 P: Displej telefonu vytváří vlastní světlo a venku musí soupeřit se sluncem. Přímé sluneční světlo je mnohonásobně silnější než jakýkoli displej telefonu a sklo navíc odráží oblohu jako zrcadlo. Obojí snižuje kontrast mezi písmeny a pozadím, takže tenký a malý text mizí jako první.
 H: Rychlá řešení, která fungují všude
@@ -102,11 +102,11 @@ L: Velikost písma: velká písmena odolávají odleskům mnohem lépe než mal�
 L: Interval vypnutí obrazovky: delší doba zabrání ztmavení displeje během čtení.
 H: Proč je venku nejdůležitější velký tučný text
 P: Odlesky ubírají kontrast a oko potřebuje víc kontrastu, aby rozeznalo drobné detaily. Proto na slunci ještě přečtete nadpis, ale už ne drobné písmo pod ním. Zvětšení a zesílení textu je jediná změna, která funguje na každém telefonu, i na starších modelech se slabším displejem.
-P: Android končí na velikosti písma 200 % od verze 14 a přibližně na 130 % ve starších verzích. Biggy dosáhne 1000 % ve všech aplikacích, takže můžete mít připravenou velkou velikost na ven a doma se vrátit k té obvyklé.
-S: Nainstalujte Biggy :: Stáhněte si ji zdarma z Google Play.
+P: Android končí na velikosti písma 200 % od verze 14 a přibližně na 130 % ve starších verzích. BigFont dosáhne 1000 % ve všech aplikacích, takže můžete mít připravenou velkou velikost na ven a doma se vrátit k té obvyklé.
+S: Nainstalujte BigFont :: Stáhněte si ji zdarma z Google Play.
 S: Vyberte velikost na ven :: Nejdřív zkuste 150 % až 200 % a podívejte se na náhled.
 S: Klepněte na Použít :: Jednou aplikaci povolte měnit nastavení systému. Text se zvětší ve všech aplikacích.
-S: Přidejte dlaždici nebo widget :: Mějte po ruce dlaždici Rychlého nastavení nebo widget Biggy, abyste při odchodu ven změnili velikost jedním klepnutím.
+S: Přidejte dlaždici nebo widget :: Mějte po ruce dlaždici Rychlého nastavení nebo widget BigFont, abyste při odchodu ven změnili velikost jedním klepnutím.
 H: Pozor na teplo a baterii
 P: Plný jas rychle vybíjí baterii a telefon na slunci se rychle zahřívá. Když se přehřeje, sám ztlumí displej, aby chránil obrazovku a baterii. Držte telefon ve stínu, uvnitř jas zase snižte a nenechávejte ho na palubní desce auta.
 H: Časté otázky
@@ -118,7 +118,7 @@ Q: Pomáhá venku větší písmo? :: Ano. Velká, silná písmena zůstanou či
 '''
 T: Slabozrakost a Android: 10 nastavení přístupnosti, díky nimž je telefon znovu použitelný
 D: Praktický průvodce Androidem pro lidi se slabozrakostí, šedým zákalem, makulární degenerací nebo zeleným zákalem a pro jejich rodiny: větší text, zvětšení, kontrast, možnosti barev, čtení nahlas a ovládání hlasem.
-A: Android má účinné nástroje pro slabozraké: větší a tučný text, vysoký kontrast, zvětšení, korekci barev, funkci Poslechnout vybraný text, čtečku obrazovky TalkBack a ovládání hlasem přes Asistenta Google. Začněte velikostí textu a kontrastem, pak přidejte zvětšení a čtení nahlas. Když je vestavěné maximum písma příliš malé, bezplatná aplikace Biggy ho zvýší až na 1000 % a přidá lupu s fotoaparátem, která čte tištěný text nahlas.
+A: Android má účinné nástroje pro slabozraké: větší a tučný text, vysoký kontrast, zvětšení, korekci barev, funkci Poslechnout vybraný text, čtečku obrazovky TalkBack a ovládání hlasem přes Asistenta Google. Začněte velikostí textu a kontrastem, pak přidejte zvětšení a čtení nahlas. Když je vestavěné maximum písma příliš malé, bezplatná aplikace BigFont ho zvýší až na 1000 % a přidá lupu s fotoaparátem, která čte tištěný text nahlas.
 H: Co znamená slabozrakost
 P: Slabozrakost je snížené vidění, které brýle, kontaktní čočky ani operace nedokážou plně napravit. Častými příčinami jsou věkem podmíněná makulární degenerace, šedý zákal, zelený zákal a diabetické onemocnění očí. Někdo ztrácí ostrost, jiný střed nebo okraje zorného pole a mnoha lidem vadí oslnění a slabý kontrast. Proto neexistuje jedno nastavení pro všechny a vyplatí se vyzkoušet každou z možností níže.
 H: 1. Velikost písma
@@ -141,9 +141,9 @@ H: 9. Ovládání hlasem
 P: Asistent Google umí hlasem volat, posílat zprávy, nastavovat budíky a otevírat aplikace. Hlasové zadávání, tedy klávesa mikrofonu na klávesnici, nahradí většinu psaní.
 H: 10. Jednoduchá plocha
 P: Odstraňte aplikace, které nepoužíváte, nechte si jednu stránku s velkými ikonami a nejdůležitější kontakty dejte na plochu. Méně nepořádku znamená méně hledání.
-H: Překročte limity s Biggy
-P: Pro mnoho slabozrakých je největší písmo Androidu stále příliš malé. Biggy ho nastaví na libovolnou hodnotu od 100 % do 1000 % ve všech aplikacích, zdarma a bez rootu. Její lupa pomocí fotoaparátu zvětší dopisy, etikety a účty až 8x, má svítilnu, tlačítko zmrazení a vysoký kontrast a umí číst tištěný text nahlas.
-S: Nainstalujte Biggy :: Stáhněte si ji zdarma z Google Play. Nastavit vám ji může i někdo z rodiny.
+H: Překročte limity s BigFont
+P: Pro mnoho slabozrakých je největší písmo Androidu stále příliš malé. BigFont ho nastaví na libovolnou hodnotu od 100 % do 1000 % ve všech aplikacích, zdarma a bez rootu. Její lupa pomocí fotoaparátu zvětší dopisy, etikety a účty až 8x, má svítilnu, tlačítko zmrazení a vysoký kontrast a umí číst tištěný text nahlas.
+S: Nainstalujte BigFont :: Stáhněte si ji zdarma z Google Play. Nastavit vám ji může i někdo z rodiny.
 S: Vyberte velikost :: Udělejte si 30sekundový test zraku nebo zadejte procenta a podívejte se na náhled.
 S: Klepněte na Použít :: Jednou povolte úpravu nastavení systému. Všechny aplikace budou používat novou velikost.
 S: Otevřete lupu :: Namiřte fotoaparát na tištěný text, přibližte, zmrazte obraz nebo ho nechte aplikaci přečíst nahlas.
@@ -154,14 +154,14 @@ L: Přidejte zkratku přístupnosti, aby bylo zvětšení vždy na jedno klepnut
 L: Zeptejte se očního lékaře na služby pro slabozraké. Poradí i s pomůckami a osvětlením.
 H: Časté otázky
 Q: Jaké nastavení telefonu je pro slabozraké nejlepší? :: Začněte největší velikostí písma, tučným textem a vysokým kontrastem. Pak přidejte Zvětšení a Poslechnout vybraný text.
-Q: Může mi telefon číst text nahlas? :: Ano. Poslechnout vybraný text přečte to, na co klepnete, TalkBack čte všechno a lupa v Biggy čte tištěný text přes fotoaparát.
-Q: Existuje větší velikost písma, než je maximum Androidu? :: Ano. Biggy zvýší systémovou velikost písma až na 1000 % ve všech aplikacích.
+Q: Může mi telefon číst text nahlas? :: Ano. Poslechnout vybraný text přečte to, na co klepnete, TalkBack čte všechno a lupa v BigFont čte tištěný text přes fotoaparát.
+Q: Existuje větší velikost písma, než je maximum Androidu? :: Ano. BigFont zvýší systémovou velikost písma až na 1000 % ve všech aplikacích.
 Q: Funguje to na telefonech Samsung a Xiaomi? :: Ano. Tyto možnosti mají všechny značky s Androidem. Názvy nabídek se trochu liší, proto název vyhledejte v Nastavení.
 ''',
 '''
 T: Jaká velikost písma je nejlepší pro čtení na telefonu?
 D: Jak velký by měl být text na vašem telefonu? Jednoduchý test, doporučené velikosti podle věku a zraku a postup, jak v Androidu nastavit správnou velikost písma, i nad vestavěné maximum.
-A: Nejlepší velikost písma je ta nejmenší, kterou snadno přečtete s telefonem v pohodlné vzdálenosti 35 až 40 centimetrů, bez mhouření očí a bez přibližování telefonu. Pro většinu dospělých do 40 let je to výchozí velikost nebo o stupeň větší. Mnoha lidem nad 45 let vyhovuje 130 % až 200 % a slabozrací mohou potřebovat 300 % i víc. Android končí na 200 % a bezplatná aplikace Biggy dosáhne 1000 %.
+A: Nejlepší velikost písma je ta nejmenší, kterou snadno přečtete s telefonem v pohodlné vzdálenosti 35 až 40 centimetrů, bez mhouření očí a bez přibližování telefonu. Pro většinu dospělých do 40 let je to výchozí velikost nebo o stupeň větší. Mnoha lidem nad 45 let vyhovuje 130 % až 200 % a slabozrací mohou potřebovat 300 % i víc. Android končí na 200 % a bezplatná aplikace BigFont dosáhne 1000 %.
 H: Jedna nejlepší velikost neexistuje
 P: Pohodlný text závisí na třech věcech: na vašem zraku, vzdálenosti od displeje a na displeji samotném. Velikost, která je ideální na velkém telefonu drženém blízko, je příliš malá na malém telefonu drženém na délku paže. Nejvíc záleží na věku, protože po čtyřicítce oko hůř zaostřuje nablízko a potřebuje víc kontrastu a víc světla.
 H: Jednoduchý test, který můžete udělat hned
@@ -187,14 +187,14 @@ L: Vzdálenost: telefon držený příliš blízko unavuje oči i s velkým text
 H: Jak změnit velikost písma v Androidu
 P: Otevřete Nastavení, přejděte do části Displej a zvolte Velikost písma, na telefonech Samsung Velikost a styl písma. Posuňte posuvník a sledujte ukázkový text. Vestavěný rozsah končí na 200 % v Androidu 14 a novějším a přibližně na 130 % ve starších verzích.
 H: Když potřebujete víc než maximum
-P: Biggy je bezplatná aplikace pro Android, která nastaví systémovou velikost písma od 100 % do 1000 % ve všech aplikacích, bez rootu. Velikost navrhne pomocí 30sekundového testu zraku a před použitím ukáže náhled.
-S: Nainstalujte Biggy :: Stáhněte si ji zdarma z Google Play.
+P: BigFont je bezplatná aplikace pro Android, která nastaví systémovou velikost písma od 100 % do 1000 % ve všech aplikacích, bez rootu. Velikost navrhne pomocí 30sekundového testu zraku a před použitím ukáže náhled.
+S: Nainstalujte BigFont :: Stáhněte si ji zdarma z Google Play.
 S: Udělejte si test zraku :: Držte telefon ve své obvyklé vzdálenosti pro čtení a vyberte nejmenší řádek, který snadno přečtete.
 S: Zkontrolujte náhled a použijte :: Podívejte se na náhled, klepněte na Použít a jednou povolte úpravu nastavení systému.
 S: Nastavte velikosti pro jednotlivé aplikace :: Pro chat a aplikace na čtení použijte větší velikost a pro mapy a bankovnictví menší.
 H: Časté otázky
 Q: Jaká je výchozí velikost písma v Androidu? :: Výchozí je 100 %. Posuvník v Nastavení dosáhne 200 % v Androidu 14 a novějším a přibližně 130 % ve starších verzích.
-Q: Jaká velikost písma je nejlepší pro seniory? :: Mnoho seniorů čte pohodlně při 130 % až 200 % a někteří potřebují víc. Udělejte si minutový test nebo test zraku v Biggy a najděte tu svou.
+Q: Jaká velikost písma je nejlepší pro seniory? :: Mnoho seniorů čte pohodlně při 130 % až 200 % a někteří potřebují víc. Udělejte si minutový test nebo test zraku v BigFont a najděte tu svou.
 Q: Škodí větší písmo očím? :: Ne. Větší text snižuje námahu. Oči neoslabuje.
-Q: Mohu mít v různých aplikacích různé velikosti? :: Android má jednu velikost pro celý telefon. S funkcí velikosti textu pro jednotlivé aplikace v Biggy může mít každá aplikace vlastní.
+Q: Mohu mít v různých aplikacích různé velikosti? :: Android má jednu velikost pro celý telefon. S funkcí velikosti textu pro jednotlivé aplikace v BigFont může mít každá aplikace vlastní.
 ''')

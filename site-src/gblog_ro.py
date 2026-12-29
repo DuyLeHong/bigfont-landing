@@ -3,7 +3,7 @@ gb('ro',
 '''
 T: De ce textul de pe telefon se citește mai greu după 40 de ani și ce poți face
 D: După patruzeci de ani, scrisul mărunt de pe telefon a devenit dintr-odată neclar? Este prezbiopia, o schimbare normală a ochiului. Află de ce apare, cum o recunoști și cum îți setezi telefonul Android ca să citești din nou comod.
-A: De la aproximativ 40 de ani, cristalinul ochiului își pierde treptat elasticitatea, așa că devine mai greu să focalizezi pe lucruri apropiate, cum este ecranul telefonului. Se numește prezbiopie și apare la aproape toată lumea. Ochelarii de citit o corectează, iar un text mai mare și mai gros pe telefon elimină cea mai mare parte din efortul zilnic. Dacă cea mai mare dimensiune a fontului din Android este încă prea mică, aplicația gratuită Biggy o mărește până la 1000%.
+A: De la aproximativ 40 de ani, cristalinul ochiului își pierde treptat elasticitatea, așa că devine mai greu să focalizezi pe lucruri apropiate, cum este ecranul telefonului. Se numește prezbiopie și apare la aproape toată lumea. Ochelarii de citit o corectează, iar un text mai mare și mai gros pe telefon elimină cea mai mare parte din efortul zilnic. Dacă cea mai mare dimensiune a fontului din Android este încă prea mică, aplicația gratuită BigFont o mărește până la 1000%.
 H: Ce se schimbă la ochi după 40 de ani
 P: Ca să focalizeze pe ceva apropiat, un mușchi mic din interiorul ochiului face cristalinul mai bombat. La un ochi tânăr cristalinul este moale și acest lucru se întâmplă instantaneu. Cu vârsta, cristalinul se rigidizează, nu se mai poate curba suficient, iar cel mai apropiat punct pe care îl vezi clar se îndepărtează. Medicii oftalmologi numesc acest lucru prezbiopie. Nu este o boală și nu este cauzată de folosirea telefonului.
 P: Majoritatea oamenilor o observă prima dată între 40 și 45 de ani. Se accentuează lent până în jurul vârstei de 65 de ani, apoi se stabilizează. Cei care au văzut perfect toată viața sunt adesea cei mai surprinși, pentru că nu au avut niciodată nevoie de ochelari.
@@ -25,8 +25,8 @@ L: Mărește Dimensiunea afișării dacă butoanele și tastele sunt greu de nim
 L: Ai grijă să fie destulă lumină în jur și evită ecranul luminos într-o cameră întunecată.
 L: Ține telefonul puțin mai departe și clipește des.
 H: Când nici cea mai mare dimensiune a fontului nu ajunge
-P: Glisorul pentru dimensiunea fontului din Android se oprește la 200% pe Android 14 și versiunile ulterioare și la aproximativ 130% pe versiunile mai vechi. Pentru mulți oameni de peste 50 de ani este încă prea puțin, mai ales fără ochelari. Biggy este o aplicație Android gratuită care setează dimensiunea fontului în toate aplicațiile la orice valoare între 100% și 1000%, fără root.
-S: Instalează Biggy :: Descarc-o gratuit din Google Play și deschide-o.
+P: Glisorul pentru dimensiunea fontului din Android se oprește la 200% pe Android 14 și versiunile ulterioare și la aproximativ 130% pe versiunile mai vechi. Pentru mulți oameni de peste 50 de ani este încă prea puțin, mai ales fără ochelari. BigFont este o aplicație Android gratuită care setează dimensiunea fontului în toate aplicațiile la orice valoare între 100% și 1000%, fără root.
+S: Instalează BigFont :: Descarc-o gratuit din Google Play și deschide-o.
 S: Fă testul de vedere de 30 de secunde :: Citește rândurile de exemplu de la o lungime de braț, iar aplicația îți propune o dimensiune potrivită ochilor tăi.
 S: Uită-te la previzualizare :: Vezi cum vor arăta mesajele și meniurile înainte să se schimbe ceva.
 S: Atinge Aplică :: Permite o singură dată aplicației să modifice setările de sistem. Noua dimensiune apare imediat în toate aplicațiile.
@@ -35,12 +35,12 @@ H: Întrebări frecvente
 Q: La ce vârstă începe prezbiopia? :: De obicei între 40 și 45 de ani. Avansează lent până în jurul vârstei de 65 de ani.
 Q: Folosirea telefonului cauzează prezbiopie? :: Nu. Prezbiopia este rigidizarea naturală a cristalinului odată cu vârsta. Privitul îndelungat la ecran poate obosi ochii, dar nu cauzează prezbiopie.
 Q: Un font mai mare îmi slăbește ochii? :: Nu. Un font mai mare doar reduce efortul de citire. Nu îți schimbă ochii.
-Q: Ce dimensiune a fontului este bună după 50 de ani? :: Depinde de vederea ta și de ecran. Mulți oameni se simt comod între 130% și 200%. Fă testul de vedere din Biggy și urcă încă o treaptă dacă cititul cere în continuare efort.
+Q: Ce dimensiune a fontului este bună după 50 de ani? :: Depinde de vederea ta și de ecran. Mulți oameni se simt comod între 130% și 200%. Fă testul de vedere din BigFont și urcă încă o treaptă dacă cititul cere în continuare efort.
 ''',
 '''
 T: Te obosește telefonul la ochi? Regula 20-20-20 și 8 setări care ajută
 D: Ochii uscați, care ustură sau obosiți după mult timp pe telefon sunt semne de oboseală oculară digitală. Află despre regula 20-20-20, obiceiurile care protejează ochii și setările Android care fac cititul mai puțin obositor.
-A: Oboseala oculară digitală înseamnă oboseala, uscăciunea și vederea încețoșată care apar când privești mult timp un ecran. Cea mai simplă soluție este regula 20-20-20: la fiecare 20 de minute, privește timp de 20 de secunde ceva aflat la 20 de picioare, adică aproximativ 6 metri. Clipitul mai des, ținerea telefonului mai departe și mărirea textului reduc și mai mult solicitarea. Dacă cel mai mare font de pe telefonul tău Android este încă mic, aplicația gratuită Biggy îl mărește până la 1000%.
+A: Oboseala oculară digitală înseamnă oboseala, uscăciunea și vederea încețoșată care apar când privești mult timp un ecran. Cea mai simplă soluție este regula 20-20-20: la fiecare 20 de minute, privește timp de 20 de secunde ceva aflat la 20 de picioare, adică aproximativ 6 metri. Clipitul mai des, ținerea telefonului mai departe și mărirea textului reduc și mai mult solicitarea. Dacă cel mai mare font de pe telefonul tău Android este încă mic, aplicația gratuită BigFont îl mărește până la 1000%.
 H: Ce este oboseala oculară digitală
 P: Când citești pe telefon, ochii mențin mult timp focalizarea de aproape și clipești mult mai rar decât de obicei, adesea cam la jumătate. Suprafața ochiului se usucă, iar mușchii care focalizează obosesc. Medicii numesc acest lucru oboseală oculară digitală sau sindromul vederii la calculator.
 P: Este neplăcută, dar la majoritatea oamenilor este temporară și trece cu odihnă. Dacă simptomele persistă și după ce îți odihnești ochii, mergi la un medic oftalmolog, pentru că adevărata cauză poate fi ochiul uscat, ochelarii nepotriviți sau altă problemă.
@@ -68,9 +68,9 @@ L: Luminozitate adaptivă: potrivește ecranul cu lumina din jur.
 L: Temă întunecată: mai puțină strălucire seara.
 L: Lumină de noapte sau Confort vizual: culori mai calde după apus.
 L: Luminozitate redusă suplimentar: coboară luminozitatea sub minimul obișnuit pentru cititul în pat.
-H: Fă textul atât de mare cât ai nevoie cu Biggy
-P: Dacă te apleci spre ecran chiar și la cea mai mare dimensiune a fontului, textul este prea mic pentru tine. Biggy setează dimensiunea fontului din Android de la 100% la 1000% în toate aplicațiile, gratuit și fără root, ca să poți citi cu telefonul la o distanță comodă.
-S: Instalează Biggy :: Ia-o gratuit din Google Play.
+H: Fă textul atât de mare cât ai nevoie cu BigFont
+P: Dacă te apleci spre ecran chiar și la cea mai mare dimensiune a fontului, textul este prea mic pentru tine. BigFont setează dimensiunea fontului din Android de la 100% la 1000% în toate aplicațiile, gratuit și fără root, ca să poți citi cu telefonul la o distanță comodă.
+S: Instalează BigFont :: Ia-o gratuit din Google Play.
 S: Găsește-ți dimensiunea :: Fă testul de vedere de 30 de secunde sau alege o dimensiune din listă.
 S: Aplic-o :: Permite o singură dată modificarea setărilor de sistem și atinge Aplică.
 S: Ajustează fiecare aplicație :: Dă aplicațiilor de citit o dimensiune mai mare și lasă hărțile sau aplicațiile bancare mai mici.
@@ -83,7 +83,7 @@ Q: Fonturile mai mari ajută la oboseala ochilor? :: Da. Textul mai mare îți p
 '''
 T: Cum citești ecranul telefonului în soare puternic
 D: Nu vezi ecranul telefonului afară? Iată setările și trucurile simple care fac un ecran Android lizibil în lumina directă a soarelui: luminozitate, contrast, temă deschisă, text mai mare și aldin și altele.
-A: Ca să citești telefonul în soare puternic, ridică luminozitatea la maximum sau lasă activată luminozitatea adaptivă, treci la tema deschisă, activează textul aldin și cu contrast ridicat și mărește fontul. Apoi întoarce ecranul de la soare, caută umbră și șterge sticla. Literele mari și groase rămân lizibile chiar și când ecranul pare șters, iar aplicația gratuită Biggy mărește textul din Android până la 1000%.
+A: Ca să citești telefonul în soare puternic, ridică luminozitatea la maximum sau lasă activată luminozitatea adaptivă, treci la tema deschisă, activează textul aldin și cu contrast ridicat și mărește fontul. Apoi întoarce ecranul de la soare, caută umbră și șterge sticla. Literele mari și groase rămân lizibile chiar și când ecranul pare șters, iar aplicația gratuită BigFont mărește textul din Android până la 1000%.
 H: De ce se estompează ecranul la soare
 P: Ecranul telefonului își produce singur lumina, iar afară trebuie să concureze cu soarele. Lumina directă a soarelui este de multe ori mai puternică decât orice ecran de telefon, iar sticla mai și reflectă cerul ca o oglindă. Ambele scad contrastul dintre litere și fundal, de aceea textul subțire și mic dispare primul.
 H: Soluții rapide care funcționează oriunde
@@ -102,11 +102,11 @@ L: Dimensiunea fontului: literele mari rezistă la strălucire mult mai bine dec
 L: Timp până la oprirea ecranului: un timp mai lung împiedică ecranul să se întunece în timp ce citești.
 H: De ce contează cel mai mult afară textul mare și aldin
 P: Strălucirea ia din contrast, iar ochiul are nevoie de mai mult contrast ca să distingă detaliile mici. De aceea la soare mai poți citi un titlu, dar nu și scrisul mărunt de sub el. Mărirea și îngroșarea textului este singura schimbare care funcționează pe orice telefon, inclusiv pe modelele mai vechi cu ecrane mai slabe.
-P: Android se oprește la 200% dimensiune a fontului de la versiunea 14 și la aproximativ 130% pe versiunile mai vechi. Biggy ajunge la 1000% în toate aplicațiile, așa că poți avea pregătită o dimensiune mare pentru afară și poți reveni acasă la cea obișnuită.
-S: Instalează Biggy :: Descarc-o gratuit din Google Play.
+P: Android se oprește la 200% dimensiune a fontului de la versiunea 14 și la aproximativ 130% pe versiunile mai vechi. BigFont ajunge la 1000% în toate aplicațiile, așa că poți avea pregătită o dimensiune mare pentru afară și poți reveni acasă la cea obișnuită.
+S: Instalează BigFont :: Descarc-o gratuit din Google Play.
 S: Alege o dimensiune pentru afară :: Încearcă mai întâi 150% până la 200% și uită-te la previzualizare.
 S: Atinge Aplică :: Permite o singură dată aplicației să modifice setările de sistem. Textul se mărește în toate aplicațiile.
-S: Adaugă caseta sau widgetul :: Ține la îndemână caseta din Setări rapide sau widgetul Biggy, ca să schimbi dimensiunea cu o atingere când ieși afară.
+S: Adaugă caseta sau widgetul :: Ține la îndemână caseta din Setări rapide sau widgetul BigFont, ca să schimbi dimensiunea cu o atingere când ieși afară.
 H: Atenție la căldură și la baterie
 P: Luminozitatea maximă consumă multă baterie, iar un telefon ținut la soare se încălzește repede. Când se supraîncălzește, reduce singur luminozitatea ca să protejeze ecranul și bateria. Ține telefonul la umbră, coboară luminozitatea când intri înăuntru și nu îl lăsa pe bordul mașinii.
 H: Întrebări frecvente
@@ -118,7 +118,7 @@ Q: Un font mai mare ajută afară? :: Da. Literele mari și groase rămân lizib
 '''
 T: Vedere slabă și Android: 10 setări de accesibilitate care fac telefonul din nou ușor de folosit
 D: Un ghid practic de Android pentru persoanele cu vedere slabă, cataractă, degenerescență maculară sau glaucom și pentru familiile lor: text mai mare, mărire, contrast, opțiuni de culoare, citire cu voce tare și control vocal.
-A: Android are instrumente bune pentru vederea slabă: text mai mare și aldin, contrast ridicat, mărire, corecția culorilor, Selectează și ascultă, cititorul de ecran TalkBack și controlul vocal cu Asistentul Google. Începe cu dimensiunea textului și contrastul, apoi adaugă mărirea și citirea cu voce tare. Când fontul maxim încorporat este prea mic, aplicația gratuită Biggy îl ridică până la 1000% și adaugă o lupă cu cameră care citește cu voce tare textul tipărit.
+A: Android are instrumente bune pentru vederea slabă: text mai mare și aldin, contrast ridicat, mărire, corecția culorilor, Selectează și ascultă, cititorul de ecran TalkBack și controlul vocal cu Asistentul Google. Începe cu dimensiunea textului și contrastul, apoi adaugă mărirea și citirea cu voce tare. Când fontul maxim încorporat este prea mic, aplicația gratuită BigFont îl ridică până la 1000% și adaugă o lupă cu cameră care citește cu voce tare textul tipărit.
 H: Ce înseamnă vederea slabă
 P: Vederea slabă este o vedere redusă pe care ochelarii, lentilele de contact sau operația nu o pot corecta complet. Cauzele frecvente sunt degenerescența maculară legată de vârstă, cataracta, glaucomul și boala oculară diabetică. Unii oameni pierd din claritate, alții pierd centrul sau marginile câmpului vizual, iar mulți au probleme cu strălucirea și cu contrastul slab. De aceea nu există o singură setare potrivită pentru toți și merită încercată fiecare dintre opțiunile de mai jos.
 H: 1. Dimensiunea fontului
@@ -141,9 +141,9 @@ H: 9. Control vocal
 P: Asistentul Google poate suna, trimite mesaje, seta alarme și deschide aplicații cu ajutorul vocii. Tastarea vocală, adică tasta cu microfon de pe tastatură, înlocuiește cea mai mare parte a scrisului.
 H: 10. Un ecran de pornire simplu
 P: Elimină aplicațiile pe care nu le folosești, păstrează o singură pagină cu pictograme mari și pune cele mai importante contacte pe ecranul de pornire. Mai puțină aglomerație înseamnă mai puțin căutat.
-H: Treci dincolo de limite cu Biggy
-P: Pentru multe persoane cu vedere slabă, cel mai mare font din Android este încă prea mic. Biggy îl setează la orice valoare între 100% și 1000% în toate aplicațiile, gratuit și fără root. Lupa folosește camera ca să mărească scrisori, etichete și facturi de până la 8 ori, are lanternă, buton de înghețare a imaginii și contrast ridicat și poate citi cu voce tare textul tipărit.
-S: Instalează Biggy :: Descarc-o gratuit din Google Play. O poate configura pentru tine și cineva din familie.
+H: Treci dincolo de limite cu BigFont
+P: Pentru multe persoane cu vedere slabă, cel mai mare font din Android este încă prea mic. BigFont îl setează la orice valoare între 100% și 1000% în toate aplicațiile, gratuit și fără root. Lupa folosește camera ca să mărească scrisori, etichete și facturi de până la 8 ori, are lanternă, buton de înghețare a imaginii și contrast ridicat și poate citi cu voce tare textul tipărit.
+S: Instalează BigFont :: Descarc-o gratuit din Google Play. O poate configura pentru tine și cineva din familie.
 S: Alege o dimensiune :: Fă testul de vedere de 30 de secunde sau tastează un procent, apoi uită-te la previzualizare.
 S: Atinge Aplică :: Permite o singură dată modificarea setărilor de sistem. Toate aplicațiile folosesc noua dimensiune.
 S: Deschide lupa :: Îndreaptă camera spre textul tipărit, mărește, îngheață imaginea sau lasă aplicația să îl citească cu voce tare.
@@ -154,14 +154,14 @@ L: Adaugă comanda rapidă de accesibilitate, ca mărirea să fie mereu la o ati
 L: Întreabă medicul oftalmolog despre serviciile pentru vedere slabă. Acolo primești sfaturi și despre dispozitive ajutătoare și iluminat.
 H: Întrebări frecvente
 Q: Care este cea mai bună setare de telefon pentru vederea slabă? :: Începe cu cea mai mare dimensiune a fontului, textul aldin și contrastul ridicat. Apoi adaugă Mărirea și Selectează și ascultă.
-Q: Îmi poate citi telefonul textul cu voce tare? :: Da. Selectează și ascultă citește ce atingi, TalkBack citește totul, iar lupa din Biggy citește textul tipărit prin cameră.
-Q: Există o dimensiune a fontului mai mare decât maximul din Android? :: Da. Biggy ridică dimensiunea fontului de sistem până la 1000% în toate aplicațiile.
+Q: Îmi poate citi telefonul textul cu voce tare? :: Da. Selectează și ascultă citește ce atingi, TalkBack citește totul, iar lupa din BigFont citește textul tipărit prin cameră.
+Q: Există o dimensiune a fontului mai mare decât maximul din Android? :: Da. BigFont ridică dimensiunea fontului de sistem până la 1000% în toate aplicațiile.
 Q: Funcționează pe telefoanele Samsung și Xiaomi? :: Da. Toate mărcile Android au aceste opțiuni. Numele meniurilor diferă puțin, așa că caută denumirea în Setări.
 ''',
 '''
 T: Care este cea mai bună dimensiune a fontului pentru citit pe telefon?
 D: Cât de mare ar trebui să fie textul de pe telefonul tău? Un test simplu, dimensiuni recomandate după vârstă și vedere și cum setezi dimensiunea potrivită a fontului pe Android, chiar și peste maximul încorporat.
-A: Cea mai bună dimensiune a fontului este cea mai mică pe care o citești ușor ținând telefonul la o distanță comodă de 35–40 de centimetri, fără să mijești ochii și fără să apropii telefonul. Pentru majoritatea adulților sub 40 de ani este dimensiunea implicită sau cu o treaptă mai sus. Mulți oameni de peste 45 de ani se simt comod între 130% și 200%, iar persoanele cu vedere slabă pot avea nevoie de 300% sau mai mult. Android se oprește la 200%, iar aplicația gratuită Biggy ajunge la 1000%.
+A: Cea mai bună dimensiune a fontului este cea mai mică pe care o citești ușor ținând telefonul la o distanță comodă de 35–40 de centimetri, fără să mijești ochii și fără să apropii telefonul. Pentru majoritatea adulților sub 40 de ani este dimensiunea implicită sau cu o treaptă mai sus. Mulți oameni de peste 45 de ani se simt comod între 130% și 200%, iar persoanele cu vedere slabă pot avea nevoie de 300% sau mai mult. Android se oprește la 200%, iar aplicația gratuită BigFont ajunge la 1000%.
 H: Nu există o singură dimensiune ideală
 P: Un text comod depinde de trei lucruri: vederea ta, distanța față de ecran și ecranul în sine. O dimensiune perfectă pe un telefon mare ținut aproape este prea mică pe un telefon mic ținut la o lungime de braț. Vârsta contează cel mai mult, pentru că după 40 de ani ochiul focalizează mai greu de aproape și are nevoie de mai mult contrast și de mai multă lumină.
 H: Un test simplu pe care îl poți face acum
@@ -187,14 +187,14 @@ L: Distanță: un telefon ținut prea aproape obosește ochii chiar și cu text 
 H: Cum schimbi dimensiunea fontului pe Android
 P: Deschide Setări, mergi la Afișaj și alege Dimensiunea fontului sau, pe telefoanele Samsung, Dimensiune și stil font. Mută glisorul și urmărește textul de exemplu. Intervalul încorporat se termină la 200% pe Android 14 și versiunile ulterioare și la aproximativ 130% pe versiunile mai vechi.
 H: Când ai nevoie de mai mult decât maximul
-P: Biggy este o aplicație Android gratuită care setează dimensiunea fontului de sistem de la 100% la 1000% în toate aplicațiile, fără root. Îți propune o dimensiune printr-un test de vedere de 30 de secunde și arată o previzualizare înainte de aplicare.
-S: Instalează Biggy :: Descarc-o gratuit din Google Play.
+P: BigFont este o aplicație Android gratuită care setează dimensiunea fontului de sistem de la 100% la 1000% în toate aplicațiile, fără root. Îți propune o dimensiune printr-un test de vedere de 30 de secunde și arată o previzualizare înainte de aplicare.
+S: Instalează BigFont :: Descarc-o gratuit din Google Play.
 S: Fă testul de vedere :: Ține telefonul la distanța ta obișnuită de citit și alege cel mai mic rând pe care îl citești ușor.
 S: Previzualizează și aplică :: Verifică previzualizarea, atinge Aplică și permite o singură dată modificarea setărilor de sistem.
 S: Setează dimensiuni pe aplicații :: Folosește o dimensiune mai mare pentru aplicațiile de chat și de citit și una mai mică pentru hărți și bancă.
 H: Întrebări frecvente
 Q: Care este dimensiunea implicită a fontului pe Android? :: Valoarea implicită este 100%. Glisorul din Setări ajunge la 200% pe Android 14 și versiunile ulterioare și la aproximativ 130% pe versiunile mai vechi.
-Q: Ce dimensiune a fontului este cea mai bună pentru vârstnici? :: Mulți vârstnici citesc comod între 130% și 200%, iar unii au nevoie de mai mult. Fă testul de un minut sau testul de vedere din Biggy ca să o găsești pe a ta.
+Q: Ce dimensiune a fontului este cea mai bună pentru vârstnici? :: Mulți vârstnici citesc comod între 130% și 200%, iar unii au nevoie de mai mult. Fă testul de un minut sau testul de vedere din BigFont ca să o găsești pe a ta.
 Q: Un font mai mare face rău ochilor? :: Nu. Textul mai mare reduce efortul. Nu slăbește ochii.
-Q: Pot folosi dimensiuni diferite în aplicații diferite? :: Android are o singură dimensiune pentru tot telefonul. Cu funcția Biggy de dimensiune a textului pe aplicație, fiecare aplicație o poate avea pe a ei.
+Q: Pot folosi dimensiuni diferite în aplicații diferite? :: Android are o singură dimensiune pentru tot telefonul. Cu funcția BigFont de dimensiune a textului pe aplicație, fiecare aplicație o poate avea pe a ei.
 ''')

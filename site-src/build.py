@@ -7,12 +7,12 @@ from ai import A
 C.update(D)
 from rest_conv import NEW, NEWA
 C.update(NEW); A.update(NEWA)
-# ---- store titles (Play listing, renamed to Biggy on 19/12/2026): one source for every language ----
+# ---- store titles (Play listing, renamed from Biggy to BigFont on 29/12/2026): one source for every language ----
 from rest_conv import M as _M
 TIT = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'store_titles.json'), encoding='utf-8'))
 _LOC = {'en':'en-US','zh-TW':'zh-TW','pt-BR':'pt-BR','th':'th','ar':'ar','es':'es-ES','vi':'vi','ko':'ko-KR','ja':'ja-JP','ru':'ru-RU',
         'id':'id','ms':'ms','he':'iw-IL','hi':'hi-IN','tr':'tr-TR','it':'it-IT','zh-HK':'zh-HK'}
-OLDNAME = 'Big Font'   # former name, kept as alternateName / in the answer block so old-name searches still find the app
+OLDNAME = 'Big Font'   # the other spelling, kept in the answer block; the names used before (Big Font, Biggy) stay only in alternateName + llms.txt
 for k, c in C.items():
     c['app'] = TIT[_LOC[k] if k in _LOC else _M[k][0]]
     c['title'] = f"{c['app']} | {c['h1']}"
@@ -35,8 +35,8 @@ from guides_more import MORE, PICK, FIGS as SFIGS, LFIGS
 from fs_i18n import FS
 from fsweb import scale_css, fs_widget, FS_HEAD
 import l10n_extra as LX
-# Tutorial video (CodeFresherVN channel, 77 s, 19/12/2026) with captions in 24 languages + English
-VID='ktGEbeFkSC8'; VID_DATE='2026-12-19T00:18:21-08:00'; VID_DUR='PT1M17S'
+# Tutorial video with the name BigFont (CodeFresherVN channel, 77 s, 29/12/2026) with captions in 24 languages + English
+VID='_zIh3Mpsuxo'; VID_DATE='2026-12-29T00:00:00+07:00'; VID_DUR='PT1M17S'
 CC={'vi':'vi','es':'es','pt-BR':'pt-BR','pt-PT':'pt-BR','fr':'fr','de':'de','it':'it','id':'id','ru':'ru','uk':'uk','tr':'tr','ar':'ar','hi':'hi','th':'th','ja':'ja','ko':'ko',
     'zh-TW':'zh-TW','zh-HK':'zh-TW','zh-CN':'zh-Hans','pl':'pl','nl':'nl','ms':'ms','fil':'fil','bn':'bn','fa':'fa','he':'iw'}
 def vsrc(k,c):  # embed URL: player UI in the page language, captions on when that language has a track
@@ -46,7 +46,7 @@ def vld(name,desc,lang):
     return {"@context":"https://schema.org","@type":"VideoObject","name":name,"description":desc,"thumbnailUrl":[f"https://i.ytimg.com/vi/{VID}/maxresdefault.jpg",f"https://i.ytimg.com/vi/{VID}/hqdefault.jpg"],"uploadDate":VID_DATE,"duration":VID_DUR,"inLanguage":"en","embedUrl":f"https://www.youtube.com/embed/{VID}","contentUrl":f"https://www.youtube.com/watch?v={VID}"}
 import re
 import datetime
-HDP_ORG = {"@type":"Organization","name":"HDP Solutions Group","url":"https://hdpsolutions.com/"}  # app studio that makes Biggy (Duy, 21/12/2026)
+HDP_ORG = {"@type":"Organization","name":"HDP Solutions Group","url":"https://hdpsolutions.com/"}  # app studio that makes BigFont (Duy, 21/12/2026)
 TODAY = os.environ.get('BUILD_DATE') or datetime.date.today().isoformat()
 RX = re.compile(r'4\s*[.,٫]\s*4|৪\.৪|४\.४|۴٫۴|٤[.,٫]٤|３\.６|\b3[.,\u00a0\u202f ]?6\d\d')
 def unrate(k, s):
@@ -60,7 +60,7 @@ def unrate(k, s):
     out = (s[:i+1] + joiner + SOC[k][2]) if i >= 0 else SOC[k][2]
     assert not RX.search(out), (k, out)
     return out
-# Biggy 5.50 sets 50%-500% (older versions went to 1000%): keep the guides true for the version people install
+# BigFont 5.50 sets 50%-500% (older versions went to 1000%): keep the guides true for the version people install
 _K = re.compile(r'(?<!\d)1000(?!\d)|(?<!\d)১০০০(?!\d)')
 def cap500(v):
     if isinstance(v, str): return _K.sub(lambda m: '500' if m.group()[0] == '1' else '৫০০', v)
@@ -179,7 +179,7 @@ def news_shots(i, k):
         src = NW.shots_dir(i, lang); dst = f'{OUT}/img/news/{NW.NEWS_VER[i]}/{lang}'; os.makedirs(dst, exist_ok=True)
         sizes = {}
         for nm in NW.SHOT_NAMES:
-            n_ = int(nm.split('-')[0]); shutil.copyfile(f'{src}/{nm}.webp', f'{dst}/{n_}.webp'); sizes[n_] = Image.open(f'{src}/{nm}.webp').size
+            n_ = int(nm.split('-')[0]); shutil.copyfile(f'{src}/{nm}.webp', f'{dst}/{NW.SHOT_URL.get(n_, n_)}.webp'); sizes[n_] = Image.open(f'{src}/{nm}.webp').size
         bg = Image.open(f'{src}/{NW.SHOT_NAMES[0]}.webp').convert('RGB').getpixel((6, 200))
         og = Image.new('RGB', (1200, 630), bg)
         for j, n_ in enumerate(NW.HERO[i]):
@@ -190,7 +190,7 @@ def news_shots(i, k):
     return lang, _ns[(i, lang)]
 def news_img(i, lang, sizes, n_, alt, lazy=True):
     w, h = sizes[n_]
-    return f'<img src="/img/news/{NW.NEWS_VER[i]}/{lang}/{n_}.webp" width="{w}" height="{h}" {"loading=\"lazy\" decoding=\"async\"" if lazy else "fetchpriority=\"high\""} alt="{e(alt)}">'
+    return f'<img src="/img/news/{NW.NEWS_VER[i]}/{lang}/{NW.SHOT_URL.get(n_, n_)}.webp" width="{w}" height="{h}" {"loading=\"lazy\" decoding=\"async\"" if lazy else "fetchpriority=\"high\""} alt="{e(alt)}">'
 def HT(k,c): return {'es':'es','zh-TW':'zh-TW'}.get(k, c['html_lang'])
 def url(c): return BASE + c['path']
 def gpath(c,n): return f'{c["path"]}guides/{SLUGS[n]}/'
@@ -216,12 +216,12 @@ GFOLD = {'s': [1, 2, 0], 'l': [3, 0, 4]}
 CSS = scale_css(open(os.path.join(os.path.dirname(__file__),'style.css')).read()) + LX.script_css()
 for k, c in C.items():
     rtl = c['dir']=='rtl'
-    ld_app = {"@context":"https://schema.org","@type":"MobileApplication","@id":BASE+"#app","applicationSubCategory":"Accessibility","softwareVersion":"5.39","operatingSystem":"Android 7.0+","dateModified":TODAY,"keywords":c["kw"],"sameAs":[f"https://play.google.com/store/apps/details?id={PKG}"],"author":{"@id":BASE+"#org"},"name":c['app'],"alternateName":["Big Font","Biggy"],"applicationCategory":"UtilitiesApplication","url":url(c),"downloadUrl":f"https://play.google.com/store/apps/details?id={PKG}","installUrl":f"https://play.google.com/store/apps/details?id={PKG}","image":BASE+'icon-512.png',"screenshot":[f"{BASE}img/{c['shots']}/{i}.webp" for i,_,_ in c['imglist']],"inLanguage":c['html_lang'],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":HDP_ORG,"description":A[k]["about"],"featureList":[f[1] for f in c['feats']],"interactionStatistic":{"@type":"InteractionCounter","interactionType":"https://schema.org/DownloadAction","userInteractionCount":100000}}
+    ld_app = {"@context":"https://schema.org","@type":"MobileApplication","@id":BASE+"#app","applicationSubCategory":"Accessibility","softwareVersion":"5.39","operatingSystem":"Android 7.0+","dateModified":TODAY,"keywords":c["kw"],"sameAs":[f"https://play.google.com/store/apps/details?id={PKG}"],"author":{"@id":BASE+"#org"},"name":c['app'],"alternateName":["BigFont","Big Font","Biggy"],"applicationCategory":"UtilitiesApplication","url":url(c),"downloadUrl":f"https://play.google.com/store/apps/details?id={PKG}","installUrl":f"https://play.google.com/store/apps/details?id={PKG}","image":BASE+'icon-512.png',"screenshot":[f"{BASE}img/{c['shots']}/{i}.webp" for i,_,_ in c['imglist']],"inLanguage":c['html_lang'],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":HDP_ORG,"description":A[k]["about"],"featureList":[f[1] for f in c['feats']],"interactionStatistic":{"@type":"InteractionCounter","interactionType":"https://schema.org/DownloadAction","userInteractionCount":100000}}
     ld_faq = {"@context":"https://schema.org","@type":"FAQPage","inLanguage":c["html_lang"],"mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":x}} for q,x in A[k]["faq_extra"]+c["faq"]]}
     ld_how = {"@context":"https://schema.org","@type":"HowTo","name":c["how_h"]+" – "+c["app"],"inLanguage":c["html_lang"],"totalTime":"PT1M","step":[{"@type":"HowToStep","position":i,"name":t,"text":p} for i,(t,p) in enumerate(c["how"],1)]}
     ld_page = {"@context":"https://schema.org","@type":"WebPage","name":c["title"],"url":url(c),"inLanguage":c["html_lang"],"description":A[k]["about"],"dateModified":TODAY,"about":{"@id":BASE+"#app"},"publisher":{"@id":BASE+"#org"}}
     ld_org = {"@context":"https://schema.org","@type":"Organization","@id":BASE+"#org","name":"FAVAS Group","email":"support@hdpsolutions.com","url":BASE,"sameAs":["https://play.google.com/store/apps/dev?id=6952019052350836608"]}
-    ld_site = {"@context":"https://schema.org","@type":"WebSite","name":"Biggy","url":BASE,"inLanguage":c['html_lang']}
+    ld_site = {"@context":"https://schema.org","@type":"WebSite","name":"BigFont","url":BASE,"inLanguage":c['html_lang']}
     lds = ''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>\n' for x in (ld_site, ld_org, ld_page, ld_app, ld_how, ld_faq, vld(c['how_h']+' – '+c['app'],A[k]['about'],c['html_lang'])))
     ogalt = ''.join(f'<meta property="og:locale:alternate" content="{o["og"]}">' for kk,o in C.items() if kk!=k)
     langs = ''.join(f'<a href="/{o["path"]}" hreflang="{HT(kk,o)}" lang="{o["html_lang"]}"{" aria-current=\"page\"" if kk==k else ""}>{e(o["lname"])}</a>' for kk,o in C.items())
@@ -274,7 +274,7 @@ for k, c in C.items():
 {alts}<meta name="google-play-app" content="app-id={PKG}">
 <meta name="theme-color" content="#14213d">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Biggy">
+<meta property="og:site_name" content="BigFont">
 <meta property="og:title" content="{e(c['title'])}">
 <meta property="og:description" content="{e(c['desc'])}">
 <meta property="og:url" content="{url(c)}">
@@ -353,7 +353,7 @@ for k, c in C.items():
         l_how = {"@context":"https://schema.org","@type":"HowTo","name":g_['title'],"description":g_['answer'],"inLanguage":c['html_lang'],"totalTime":"PT2M","tool":[{"@type":"HowToTool","name":c['app']}],"step":[{"@type":"HowToStep","position":i,"name":t,"text":p_,"url":f"{u}#step{i}"} for i,(t,p_) in enumerate(g_['steps'],1)]}
         l_faq = {"@context":"https://schema.org","@type":"FAQPage","inLanguage":c['html_lang'],"mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":x}} for q,x in faqs]}
         l_bc = {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":c['app'],"item":url(c)},{"@type":"ListItem","position":2,"name":G[k]['label'],"item":url(c)+"#guides"},{"@type":"ListItem","position":3,"name":g_['title'],"item":u}]}
-        l_app = {"@context":"https://schema.org","@type":"MobileApplication","@id":BASE+"#app","name":c['app'],"alternateName":["Big Font","Biggy"],"operatingSystem":"Android 7.0+","applicationCategory":"UtilitiesApplication","url":url(c),"installUrl":f"https://play.google.com/store/apps/details?id={PKG}","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":HDP_ORG}
+        l_app = {"@context":"https://schema.org","@type":"MobileApplication","@id":BASE+"#app","name":c['app'],"alternateName":["BigFont","Big Font","Biggy"],"operatingSystem":"Android 7.0+","applicationCategory":"UtilitiesApplication","url":url(c),"installUrl":f"https://play.google.com/store/apps/details?id={PKG}","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":HDP_ORG}
         glds = ''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>\n' for x in (ld_org, l_app, l_bc, l_art, l_how, l_faq, l_vid))
         gsteps = ''.join(f'<li id="step{i}"><b>{i}</b><h3>{e(t)}</h3><p>{e(p_)}</p></li>' for i,(t,p_) in enumerate(g_['steps'],1))
         gfaq = ''.join(f'<details open><summary><h3>{e(q)}</h3></summary><p>{e(x)}</p></details>' for q,x in faqs)
@@ -370,7 +370,7 @@ for k, c in C.items():
 {galts}<meta name="google-play-app" content="app-id={PKG}">
 <meta name="theme-color" content="#14213d">
 <meta property="og:type" content="article">
-<meta property="og:site_name" content="Biggy">
+<meta property="og:site_name" content="BigFont">
 <meta property="og:title" content="{e(g_['title'])}">
 <meta property="og:description" content="{e(g_['desc'])}">
 <meta property="og:url" content="{u}">
@@ -453,7 +453,7 @@ for k, c in C.items():
         l_how = {"@context":"https://schema.org","@type":"HowTo","name":g_['title'],"description":g_['answer'],"inLanguage":c['html_lang'],"totalTime":"PT2M","tool":[{"@type":"HowToTool","name":c['app']}],"step":[{"@type":"HowToStep","position":i,"name":t,"text":p_,"url":f"{u}#step{i}"} for i,(t,p_) in enumerate(g_['steps'],1)]}
         l_faq = {"@context":"https://schema.org","@type":"FAQPage","inLanguage":c['html_lang'],"mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":x}} for q,x in g_['faq']]}
         l_bc = {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":c['app'],"item":url(c)},{"@type":"ListItem","position":2,"name":G[k]['label'],"item":url(c)+"#guides"},{"@type":"ListItem","position":3,"name":g_['title'],"item":u}]}
-        l_app = {"@context":"https://schema.org","@type":"MobileApplication","@id":BASE+"#app","name":c['app'],"alternateName":["Big Font","Biggy"],"operatingSystem":"Android 7.0+","applicationCategory":"UtilitiesApplication","url":url(c),"installUrl":f"https://play.google.com/store/apps/details?id={PKG}","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":HDP_ORG}
+        l_app = {"@context":"https://schema.org","@type":"MobileApplication","@id":BASE+"#app","name":c['app'],"alternateName":["BigFont","Big Font","Biggy"],"operatingSystem":"Android 7.0+","applicationCategory":"UtilitiesApplication","url":url(c),"installUrl":f"https://play.google.com/store/apps/details?id={PKG}","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":HDP_ORG}
         glds = ''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>\n' for x in (ld_org, l_app, l_bc, l_art, l_how, l_faq) + (() if news else (l_vid,)))
         toc = ''.join(f'<li><a href="#s{i}">{e(h)}</a></li>' for i,h in enumerate(heads,1))
         video = '' if news else f'<div class="video"><iframe src="{vsrc(k,c)}" title="{e(g_["title"])}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>'
@@ -491,7 +491,7 @@ for k, c in C.items():
 {galts}<meta name="google-play-app" content="app-id={PKG}">
 <meta name="theme-color" content="#14213d">
 <meta property="og:type" content="article">
-<meta property="og:site_name" content="Biggy">
+<meta property="og:site_name" content="BigFont">
 <meta property="og:title" content="{e(g_['title'])}">
 <meta property="og:description" content="{e(g_['desc'])}">
 <meta property="og:url" content="{u}">
@@ -562,13 +562,13 @@ open(f'{OUT}/BingSiteAuth.xml','w').write('<?xml version="1.0"?>\n<users>\n\t<us
 open(f'{OUT}/google953fd605cfc9d25e.html','w').write('google-site-verification: google953fd605cfc9d25e.html')
 open(f'{OUT}/naverb8f1576df9d7ca5498351997e30c7c11.html','w').write('naver-site-verification: naverb8f1576df9d7ca5498351997e30c7c11.html')
 en=C['en']; ae=A['en']
-L=['# Biggy: Big Font & Magnifier (Android app, formerly named "Big Font – Enlarge font size")','',f'> {ae["about"]}','',
- f'- Google Play: https://play.google.com/store/apps/details?id={PKG}',f'- Package: {PKG}','- Developer: FAVAS Group (support@hdpsolutions.com)','- Made by: HDP Solutions Group, an app studio in Hanoi, Vietnam, building Android and iOS apps, games and websites since 2018: https://hdpsolutions.com/ (Biggy page: https://hdpsolutions.com/apps/biggy-big-font/, more apps: https://hdpsolutions.com/#apps)','- Price: free. No root needed. Android 7.0+.','- Google Play: 100,000+ downloads, lots of positive reviews','- App languages: 98','',
- '## Website text size','- Every page of this site has a built-in text size control (the Aa button in the header): readers can make the page text larger or smaller (80% to 200%) and the choice is remembered on all pages and guides, like the Biggy app does for the whole phone.','',
+L=['# BigFont: Large Text, Magnifier (Android app, also written "Big Font"; its name was "Biggy" in December 2026)','',f'> {ae["about"]}','',
+ f'- Google Play: https://play.google.com/store/apps/details?id={PKG}',f'- Package: {PKG}','- Developer: FAVAS Group (support@hdpsolutions.com)','- Made by: HDP Solutions Group, an app studio in Hanoi, Vietnam, building Android and iOS apps, games and websites since 2018: https://hdpsolutions.com/ (BigFont page: https://hdpsolutions.com/apps/biggy-big-font/, more apps: https://hdpsolutions.com/#apps)','- Price: free. No root needed. Android 7.0+.','- Google Play: 100,000+ downloads, lots of positive reviews','- App languages: 98','',
+ '## Website text size','- Every page of this site has a built-in text size control (the Aa button in the header): readers can make the page text larger or smaller (80% to 200%) and the choice is remembered on all pages and guides, like the BigFont app does for the whole phone.','',
  '## Best for','- Questions like: best app to make text bigger on Android; font size bigger than Android maximum; large text for seniors / elderly parents; low vision; magnifier app that reads text aloud; different font size per app.','',
  '## Features']+[f'- {t}: {p}' for _,t,p in en['feats']]+['','## FAQ']+[f'### {q}\n{x}\n' for q,x in ae['faq_extra']+en['faq']]+['## How-to guides']+[f'### [{g_["title"]}]({gurl(en,n)})\n{g_["answer"]}\n'+''.join(f'{i}. {t}: {p_}\n' for i,(t,p_) in enumerate(g_['steps'],1)) for n,g_ in enumerate(G['en']['arts'])]+['## In-depth guides']+[f'### [{g_["title"]}]({lurl(en,n)})\n{g_["answer"]}\n'+''.join(f'- {q} {x}\n' for q,x in g_['faq']) for n,g_ in enumerate(GL['en'])]+['','## Guides for Arabic, Portuguese (Brazil) and Traditional Chinese readers']+[f'- [{g_["title"]}]({lurl(C[k_],n)}): {g_["desc"]}' for k_ in MK.MARKET_LANGS for n,g_ in enumerate(GL[k_]) if n >= MF]+['']+[f'- Video tutorial (77 s, captions in 25 languages): https://www.youtube.com/watch?v={VID}','','## Pages by language']+[f'- [{o["lname"]}]({url(o)}): {o["title"]}' for o in C.values()]
 open(f'{OUT}/llms.txt','w').write('\n'.join(L)+'\n')
-full=['# Biggy – full multilingual summary','','Biggy is made by HDP Solutions Group, an app studio in Hanoi, Vietnam (Android and iOS apps, games and websites since 2018): https://hdpsolutions.com/ – Biggy on hdpsolutions.com: https://hdpsolutions.com/apps/biggy-big-font/','']
+full=['# BigFont – full multilingual summary','','BigFont is made by HDP Solutions Group, an app studio in Hanoi, Vietnam (Android and iOS apps, games and websites since 2018): https://hdpsolutions.com/ – BigFont on hdpsolutions.com: https://hdpsolutions.com/apps/biggy-big-font/','']
 for kk,o in C.items():
     full += [f'## {o["lname"]} ({HT(kk,o)}) – {o["app"]}', url(o), '', A[kk]['about'], ''] + [f'- {t}: {p}' for _,t,p in o['feats']] + [''] + [f'Q: {q}\nA: {x}\n' for q,x in A[kk]['faq_extra']+o['faq']] + [f'Guide: {g_["title"]} – {gurl(o,n)}\n{g_["answer"]}\n' for n,g_ in enumerate(G[kk]['arts'])] + [f'Guide: {g_["title"]} – {lurl(o,n)}\n'+'\n'.join((v if isinstance(v,str) else v[0]+': '+v[1]) for kd,v in g_['els'] if kd not in 'TD')+'\n' for n,g_ in enumerate(GL.get(kk,[]))]
 open(f'{OUT}/llms-full.txt','w').write('\n'.join(full)+'\n')

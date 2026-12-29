@@ -52,12 +52,12 @@ L: 180% to 200%: you hold the phone at arm's length or reach for your glasses to
 L: 250% to 300%: you read with glasses and small letters are still blurred.
 L: 400% to 500%: you have low vision and prefer a few very large words on the screen.
 H: Check the preview, then apply
-P: Open Custom size in Biggy and move the slider or tap plus and minus. A short sample chat grows and shrinks as you move, so you see the result before anything changes on the phone. After you tap Apply, an Undo button stays on the screen. If the text is too large, one tap brings back the size you had before.
+P: Open Custom size in BigFont and move the slider or tap plus and minus. A short sample chat grows and shrinks as you move, so you see the result before anything changes on the phone. After you tap Apply, an Undo button stays on the screen. If the text is too large, one tap brings back the size you had before.
 H: What to do when one app looks wrong
-P: Text that is three times larger needs three times more room, and not every app is ready for it. Buttons may be cut off or a line may end too early. You do not have to make the whole phone smaller for that. Open Per-app sizes in the Tools tab, choose the app and give it a smaller size. Biggy switches to it when you open that app and goes back to your large size when you leave.
+P: Text that is three times larger needs three times more room, and not every app is ready for it. Buttons may be cut off or a line may end too early. You do not have to make the whole phone smaller for that. Open Per-app sizes in the Tools tab, choose the app and give it a smaller size. BigFont switches to it when you open that app and goes back to your large size when you leave.
 H: Keep your size and switch it quickly
-P: Some phones forget the text size after a restart or a system update. Turn on Keep my text size in the settings of Biggy and the app puts your size back. There you can also add a button to Quick Settings, which switches between normal and large text when you swipe down, and a home screen widget with A− and A+ buttons.
-Q: Will very large text damage my phone or my apps? :: No. Biggy changes the same setting that Android uses for its own font size. Your photos, messages and apps stay as they are, and 100% brings back the normal look.
+P: Some phones forget the text size after a restart or a system update. Turn on Keep my text size in the settings of BigFont and the app puts your size back. There you can also add a button to Quick Settings, which switches between normal and large text when you swipe down, and a home screen widget with A− and A+ buttons.
+Q: Will very large text damage my phone or my apps? :: No. BigFont changes the same setting that Android uses for its own font size. Your photos, messages and apps stay as they are, and 100% brings back the normal look.
 Q: Why does the text stay small in some apps? :: Some games and a few other apps draw text at a fixed size and ignore the Android setting. For those, use the magnification gesture in the Android accessibility settings.
 Q: Is it better to raise the font size or the display size? :: Raise the font size first, because only the text grows. Raise the display size as well if buttons and icons are hard to tap.
 ''', '''
@@ -66,7 +66,7 @@ P: Ask your parent to open a message and read it to you. If they move the phone 
 H: Choose a size they can read without effort
 P: Do the eye check together, in the light they normally sit in and with the glasses they normally wear. Take the size it suggests and open a real chat. A good size lets them read a whole message aloud without stopping. For many people over 70 that is between 150% and 250%. If they hesitate, go one step larger.
 H: Put the family one tap away
-P: A long contact list is hard to use for someone who sees poorly or forgets names. In the Tools tab of Biggy, open Call family and add the people they call most, by name and number or from the contacts. After that one tap makes the call. Put yourself first in the list.
+P: A long contact list is hard to use for someone who sees poorly or forgets names. In the Tools tab of BigFont, open Call family and add the people they call most, by name and number or from the contacts. After that one tap makes the call. Put yourself first in the list.
 H: Let the phone read to them
 P: On days when the eyes are tired, listening is easier. Read screen adds a round button that stays on top of the apps: one tap reads the screen aloud, another tap stops it. Read papers does the same for letters, bills and medicine boxes with the camera. Show both once, slowly, and let your parent try them alone.
 H: Checklist before you hand the phone back
@@ -76,12 +76,12 @@ L: The screen stays on for at least one minute before it turns off.
 L: The home screen holds only the apps they use, with the phone and messages at the bottom.
 L: Your number is the first one in Call family.
 P: Change only a few things on one day. New places for old buttons confuse people more than small text does. Come back after a week, ask what is still difficult and adjust one thing at a time.
-Q: The text became small again on my mother's phone. What happened? :: Some phones reset the text size after a restart or an update. Open the settings of Biggy and turn on Keep my text size, and it will be put back.
+Q: The text became small again on my mother's phone. What happened? :: Some phones reset the text size after a restart or an update. Open the settings of BigFont and turn on Keep my text size, and it will be put back.
 Q: Can my parent change the size by accident? :: The size changes only when someone taps Apply or the widget. If that happens, Undo or a tap on the usual size in the list brings it back.
 Q: Do I need a special phone for seniors? :: Usually not. A normal Android phone with large text, few icons and one-tap calls to the family is enough for most people, and they keep the apps the rest of the family uses.
 ''', '''
 H: Magnifier, Read papers or Read screen: which one do you need?
-P: Biggy has three tools for text that is hard to read. All of them are in the Tools tab.
+P: BigFont has three tools for text that is hard to read. All of them are in the Tools tab.
 L: Magnifier: for a quick look at a price tag, a menu or a serial number. You see the live picture, only larger.
 L: Read papers: for a letter, a bill or a leaflet. It takes a picture, shows the words in large text and reads them aloud.
 L: Read screen: for text that is already on the phone, such as a message or a news page.
@@ -92,11 +92,11 @@ L: Turn on the light, but tilt the phone a little on shiny paper so that the lam
 L: Wipe the camera lens. A fingerprint makes every letter look blurred.
 L: Zoom only as far as you need. At a lower zoom you see whole words and lose the line less often.
 H: Have a letter or a medicine box read aloud
-P: Open Read papers, point the camera at the whole page and take a picture. You can also choose a photo that is already on the phone, for example one that a relative sent you. Biggy finds the words, shows them in large text and reads them aloud. It recognizes printed text in Latin letters, Chinese, Japanese, Korean and Devanagari. For medicines, always compare the dose with the box or ask your pharmacist.
+P: Open Read papers, point the camera at the whole page and take a picture. You can also choose a photo that is already on the phone, for example one that a relative sent you. BigFont finds the words, shows them in large text and reads them aloud. It recognizes printed text in Latin letters, Chinese, Japanese, Korean and Devanagari. For medicines, always compare the dose with the box or ask your pharmacist.
 H: When the small text is on the phone itself
-P: A camera cannot magnify its own screen. Raise the text size of the whole phone on the first tab of Biggy, and turn on Read screen for long texts. A round button then stays on top of your apps. Tap it to listen and tap it again to stop.
+P: A camera cannot magnify its own screen. Raise the text size of the whole phone on the first tab of BigFont, and turn on Read screen for long texts. A round button then stays on top of your apps. Tap it to listen and tap it again to stop.
 Q: Does the magnifier need the internet? :: No, the magnifier works without a connection. Read papers may download a small text module the first time, so open it once while you have Wi-Fi.
-Q: Are my letters and photos sent anywhere? :: No. Biggy finds the words on the phone itself and sends nothing.
+Q: Are my letters and photos sent anywhere? :: No. BigFont finds the words on the phone itself and sends nothing.
 Q: Is a phone as good as a real magnifying glass? :: For short texts it is often better, because it adds light, contrast and a voice. For reading a book for an hour, a magnifying glass with a stand or an e-reader is more comfortable.
 ''')
 

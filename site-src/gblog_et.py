@@ -3,7 +3,7 @@ gb('et',
 '''
 T: Miks on pärast 40. eluaastat telefonis teksti raskem lugeda ja mida ette võtta
 D: Olete üle 40 ja väike tekst telefonis on järsku udune? See on presbüoopia, silma tavaline muutus. Lugege, miks see tekib, kuidas seda ära tunda ja kuidas seadistada Android-telefon nii, et saaksite jälle mugavalt lugeda.
-A: Umbes 40. eluaasta paiku kaotab silmalääts tasapisi elastsuse, mistõttu on raskem teravustada lähedasi asju, näiteks telefoni ekraani. Seda nimetatakse presbüoopiaks ehk vanaeanägevuseks ja see puudutab peaaegu kõiki. Seda korrigeerivad lugemisprillid ning suurem ja paksem tekst telefonis võtab ära suurema osa igapäevasest pingutusest. Kui Androidi suurim fondi suurus on ikka liiga väike, suurendab tasuta rakendus Biggy seda kuni 1000%.
+A: Umbes 40. eluaasta paiku kaotab silmalääts tasapisi elastsuse, mistõttu on raskem teravustada lähedasi asju, näiteks telefoni ekraani. Seda nimetatakse presbüoopiaks ehk vanaeanägevuseks ja see puudutab peaaegu kõiki. Seda korrigeerivad lugemisprillid ning suurem ja paksem tekst telefonis võtab ära suurema osa igapäevasest pingutusest. Kui Androidi suurim fondi suurus on ikka liiga väike, suurendab tasuta rakendus BigFont seda kuni 1000%.
 H: Mis muutub silmades pärast 40. eluaastat
 P: Et teravustada midagi lähedast, muudab väike lihas silma sees läätse kumeramaks. Noores silmas on lääts pehme ja see toimub hetkega. Vanusega muutub lääts jäigemaks, ei suuda enam piisavalt painduda ja lähim punkt, mida näete teravalt, nihkub kaugemale. Silmaarstid nimetavad seda presbüoopiaks. See ei ole haigus ja seda ei põhjusta telefoni kasutamine.
 P: Enamik inimesi märkab seda esimest korda 40. ja 45. eluaasta vahel. See süveneb aeglaselt umbes 65. eluaastani ja jääb siis püsima. Inimesed, kes on kogu elu suurepäraselt näinud, on sageli kõige üllatunumad, sest nad pole kunagi varem prille vajanud.
@@ -25,8 +25,8 @@ L: Suurendage Kuvamissuurust, kui nuppe ja klahve on raske tabada.
 L: Hoolitsege, et ümberringi oleks piisavalt valgust, ja vältige heledat ekraani pimedas toas.
 L: Hoidke telefoni veidi kaugemal ja pilgutage sageli.
 H: Kui isegi suurimast fondi suurusest ei piisa
-P: Androidi fondi suuruse liugur peatub Android 14 ja uuemates versioonides 200% juures ning vanemates versioonides umbes 130% juures. Paljudele üle 50-aastastele on see ikka liiga väike, eriti ilma prillideta. Biggy on tasuta Androidi rakendus, mis määrab fondi suuruse kõigis rakendustes mis tahes väärtusele vahemikus 100% kuni 1000%, ilma juurõigusteta.
-S: Installige Biggy :: Laadige see tasuta alla Google Playst ja avage.
+P: Androidi fondi suuruse liugur peatub Android 14 ja uuemates versioonides 200% juures ning vanemates versioonides umbes 130% juures. Paljudele üle 50-aastastele on see ikka liiga väike, eriti ilma prillideta. BigFont on tasuta Androidi rakendus, mis määrab fondi suuruse kõigis rakendustes mis tahes väärtusele vahemikus 100% kuni 1000%, ilma juurõigusteta.
+S: Installige BigFont :: Laadige see tasuta alla Google Playst ja avage.
 S: Tehke 30-sekundiline nägemiskontroll :: Lugege näidisridu käsivarre kauguselt ja rakendus soovitab teie silmadele sobiva suuruse.
 S: Vaadake eelvaadet :: Näete, millised näevad sõnumid ja menüüd välja, enne kui midagi muutub.
 S: Puudutage nuppu Rakenda :: Lubage rakendusel üks kord süsteemiseadeid muuta. Uus suurus rakendub kohe kõigis rakendustes.
@@ -35,12 +35,12 @@ H: Korduma kippuvad küsimused
 Q: Mis vanuses algab presbüoopia? :: Tavaliselt 40. ja 45. eluaasta vahel. See süveneb aeglaselt umbes 65. eluaastani.
 Q: Kas telefoni kasutamine põhjustab presbüoopiat? :: Ei. Presbüoopia on läätse loomulik jäigastumine vanusega. Pikk ekraani vaatamine võib silmi väsitada, kuid ei põhjusta seda.
 Q: Kas suurem tekst nõrgestab mu silmi? :: Ei. Suurem tekst vähendab ainult lugemisel vajalikku pingutust. See ei muuda teie silmi.
-Q: Milline fondi suurus sobib üle 50-aastastele? :: See oleneb teie nägemisest ja ekraanist. Paljudele sobib 130% kuni 200%. Tehke Biggy nägemiskontroll ja lisage veel üks samm, kui lugemine nõuab endiselt pingutust.
+Q: Milline fondi suurus sobib üle 50-aastastele? :: See oleneb teie nägemisest ja ekraanist. Paljudele sobib 130% kuni 200%. Tehke BigFont nägemiskontroll ja lisage veel üks samm, kui lugemine nõuab endiselt pingutust.
 ''',
 '''
 T: Kas telefon väsitab silmi? 20-20-20 reegel ja 8 seadet, mis aitavad
 D: Kuivad, kipitavad või väsinud silmad pärast pikka aega telefonis on digitaalse silmade väsimuse märgid. Tutvuge 20-20-20 reegliga, silmi säästvate harjumustega ja Androidi seadetega, mis teevad lugemise vähem väsitavaks.
-A: Digitaalne silmade väsimus on väsimus, kuivus ja udune nägemine, mis tekib pikast ekraani vaatamisest. Lihtsaim abi on 20-20-20 reegel: vaadake iga 20 minuti järel 20 sekundit midagi, mis on 20 jala ehk umbes 6 meetri kaugusel. Sagedasem pilgutamine, telefoni kaugemal hoidmine ja suurem tekst vähendavad koormust veelgi. Kui teie Android-telefoni suurim font on ikka liiga väike, suurendab tasuta rakendus Biggy seda kuni 1000%.
+A: Digitaalne silmade väsimus on väsimus, kuivus ja udune nägemine, mis tekib pikast ekraani vaatamisest. Lihtsaim abi on 20-20-20 reegel: vaadake iga 20 minuti järel 20 sekundit midagi, mis on 20 jala ehk umbes 6 meetri kaugusel. Sagedasem pilgutamine, telefoni kaugemal hoidmine ja suurem tekst vähendavad koormust veelgi. Kui teie Android-telefoni suurim font on ikka liiga väike, suurendab tasuta rakendus BigFont seda kuni 1000%.
 H: Mis on digitaalne silmade väsimus
 P: Telefonis lugedes hoiavad silmad kaua lähifookust ja te pilgutate palju harvemini kui tavaliselt, sageli poole vähem. Silma pind kuivab ja teravustavad lihased väsivad. Arstid nimetavad seda digitaalseks silmade väsimuseks või arvutinägemise sündroomiks.
 P: See on ebamugav, kuid enamikul inimestel ajutine ja möödub puhkusega. Kui vaevused jätkuvad ka pärast silmade puhkamist, käige silmaarsti juures, sest tegelik põhjus võib olla kuiv silm, vananenud prilliretsept või muu probleem.
@@ -68,9 +68,9 @@ L: Kohanduv heledus: sobitab ekraani ümbritseva valgusega.
 L: Tume teema: õhtul vähem pimestamist.
 L: Öövalgus või Silmade mugavus: soojemad värvid pärast päikeseloojangut.
 L: Eriti tuhm: langetab heleduse alla tavalise miinimumi voodis lugemiseks.
-H: Tehke tekst Biggyga nii suureks, kui vajate
-P: Kui kummardute ka suurima fondi suurusega ekraani poole, on tekst teie jaoks liiga väike. Biggy määrab Androidi fondi suuruse kõigis rakendustes vahemikus 100% kuni 1000%, tasuta ja ilma juurõigusteta, nii et saate lugeda, hoides telefoni mugaval kaugusel.
-S: Installige Biggy :: Hankige see tasuta Google Playst.
+H: Tehke tekst BigFontiga nii suureks, kui vajate
+P: Kui kummardute ka suurima fondi suurusega ekraani poole, on tekst teie jaoks liiga väike. BigFont määrab Androidi fondi suuruse kõigis rakendustes vahemikus 100% kuni 1000%, tasuta ja ilma juurõigusteta, nii et saate lugeda, hoides telefoni mugaval kaugusel.
+S: Installige BigFont :: Hankige see tasuta Google Playst.
 S: Leidke oma suurus :: Tehke 30-sekundiline nägemiskontroll või valige suurus loendist.
 S: Rakendage see :: Lubage üks kord süsteemiseadete muutmine ja puudutage nuppu Rakenda.
 S: Kohandage üksikuid rakendusi :: Andke lugemisrakendustele suurem suurus ning jätke kaardid või pangarakendused väiksemaks.
@@ -83,7 +83,7 @@ Q: Kas suurem font aitab silmade väsimuse vastu? :: Jah. Suurem tekst võimalda
 '''
 T: Kuidas lugeda telefoni ekraani eredas päikeses
 D: Te ei näe õues telefoni ekraani? Siin on seaded ja lihtsad nipid, mis teevad Androidi ekraani otseses päikesevalguses loetavaks: heledus, kontrast, hele teema, suurem ja paksem tekst ning muu.
-A: Telefoni lugemiseks eredas päikeses keerake heledus maksimumi või jätke kohanduv heledus sisse, lülituge heledale teemale, lülitage sisse paks tekst ja suure kontrastsusega tekst ning suurendage fonti. Seejärel pöörake ekraan päikesest eemale, otsige varju ja pühkige klaas puhtaks. Suured ja paksud tähed jäävad loetavaks ka siis, kui ekraan paistab pleekinud, ning tasuta rakendus Biggy suurendab Androidi teksti kuni 1000%.
+A: Telefoni lugemiseks eredas päikeses keerake heledus maksimumi või jätke kohanduv heledus sisse, lülituge heledale teemale, lülitage sisse paks tekst ja suure kontrastsusega tekst ning suurendage fonti. Seejärel pöörake ekraan päikesest eemale, otsige varju ja pühkige klaas puhtaks. Suured ja paksud tähed jäävad loetavaks ka siis, kui ekraan paistab pleekinud, ning tasuta rakendus BigFont suurendab Androidi teksti kuni 1000%.
 H: Miks ekraan päikeses kahvatub
 P: Telefoni ekraan tekitab ise valgust ja peab õues päikesega võistlema. Otsene päikesevalgus on mitu korda tugevam kui ükski telefoni ekraan ning klaas peegeldab lisaks taevast nagu peegel. Mõlemad vähendavad kontrasti tähtede ja tausta vahel, mistõttu kaob peen ja väike tekst esimesena.
 H: Kiired lahendused, mis toimivad kõikjal
@@ -102,11 +102,11 @@ L: Fondi suurus: suured tähed taluvad peegeldust palju paremini kui väikesed.
 L: Ekraani ajalõpp: pikem aeg ei lase ekraanil lugemise ajal tuhmuda.
 H: Miks on õues kõige tähtsam suur paks tekst
 P: Peegeldus võtab kontrasti ära ja silm vajab väikeste detailide eristamiseks rohkem kontrasti. Seepärast saate päikeses veel pealkirja lugeda, aga mitte selle all olevat väikest teksti. Teksti suuremaks ja paksemaks tegemine on ainus muudatus, mis toimib igas telefonis, ka nõrgema ekraaniga vanemates mudelites.
-P: Android peatub alates versioonist 14 fondi suuruse 200% juures ja vanemates versioonides umbes 130% juures. Biggy ulatub kõigis rakendustes 1000%-ni, nii et võite hoida õue jaoks valmis suure suuruse ja kodus tavalise juurde naasta.
-S: Installige Biggy :: Laadige see tasuta alla Google Playst.
+P: Android peatub alates versioonist 14 fondi suuruse 200% juures ja vanemates versioonides umbes 130% juures. BigFont ulatub kõigis rakendustes 1000%-ni, nii et võite hoida õue jaoks valmis suure suuruse ja kodus tavalise juurde naasta.
+S: Installige BigFont :: Laadige see tasuta alla Google Playst.
 S: Valige õue jaoks suurus :: Proovige kõigepealt 150% kuni 200% ja vaadake eelvaadet.
 S: Puudutage nuppu Rakenda :: Lubage rakendusel üks kord süsteemiseadeid muuta. Tekst muutub suuremaks kõigis rakendustes.
-S: Lisage paan või vidin :: Hoidke Kiirseadete paan või Biggy vidin käepärast, et õue minnes ühe puudutusega suurust vahetada.
+S: Lisage paan või vidin :: Hoidke Kiirseadete paan või BigFont vidin käepärast, et õue minnes ühe puudutusega suurust vahetada.
 H: Jälgige kuumust ja akut
 P: Täisheledus tühjendab akut kiiresti ja telefon kuumeneb päikeses ruttu. Ülekuumenedes tuhmistab see ekraani ise, et kaitsta ekraani ja akut. Hoidke telefoni varjus, vähendage siseruumis jälle heledust ja ärge jätke seda auto armatuurlauale.
 H: Korduma kippuvad küsimused
@@ -118,7 +118,7 @@ Q: Kas suurem font aitab õues? :: Jah. Suured ja paksud tähed jäävad loetava
 '''
 T: Vaegnägemine ja Android: 10 juurdepääsetavuse seadet, mis teevad telefoni taas kasutatavaks
 D: Praktiline Androidi juhend vaegnägemise, katarakti, kollatähni degeneratsiooni või glaukoomiga inimestele ja nende peredele: suurem tekst, suurendus, kontrast, värvivalikud, ettelugemine ja häälega juhtimine.
-A: Androidil on vaegnägijatele võimsad tööriistad: suurem ja paks tekst, suur kontrastsus, suurendus, värvide korrigeerimine, funktsioon „Vali ja kuula“, ekraanilugeja TalkBack ning häälega juhtimine Google'i assistendiga. Alustage teksti suurusest ja kontrastist, seejärel lisage suurendus ja ettelugemine. Kui sisseehitatud suurim font on liiga väike, tõstab tasuta rakendus Biggy selle kuni 1000% ja lisab kaameraga luubi, mis loeb trükitud teksti ette.
+A: Androidil on vaegnägijatele võimsad tööriistad: suurem ja paks tekst, suur kontrastsus, suurendus, värvide korrigeerimine, funktsioon „Vali ja kuula“, ekraanilugeja TalkBack ning häälega juhtimine Google'i assistendiga. Alustage teksti suurusest ja kontrastist, seejärel lisage suurendus ja ettelugemine. Kui sisseehitatud suurim font on liiga väike, tõstab tasuta rakendus BigFont selle kuni 1000% ja lisab kaameraga luubi, mis loeb trükitud teksti ette.
 H: Mida tähendab vaegnägemine
 P: Vaegnägemine on nõrgenenud nägemine, mida prillid, kontaktläätsed või operatsioon ei suuda täielikult korrigeerida. Sagedased põhjused on vanusega seotud kollatähni degeneratsioon, katarakt, glaukoom ja diabeetiline silmahaigus. Mõni kaotab teravuse, mõni vaatevälja keskosa või servad ning paljusid häirivad pimestamine ja nõrk kontrast. Seepärast pole ühte kõigile sobivat seadet ja tasub proovida kõiki allpool toodud võimalusi.
 H: 1. Fondi suurus
@@ -141,9 +141,9 @@ H: 9. Häälega juhtimine
 P: Google'i assistent saab hääle abil helistada, sõnumeid saata, äratusi seada ja rakendusi avada. Häälsisestus ehk klaviatuuri mikrofoniklahv asendab suurema osa tippimisest.
 H: 10. Lihtsam avakuva
 P: Eemaldage rakendused, mida te ei kasuta, jätke üks leht suurte ikoonidega ja pange tähtsaimad kontaktid avakuvale. Vähem segadust tähendab vähem otsimist.
-H: Piiridest kaugemale Biggyga
-P: Paljudele vaegnägijatele on Androidi suurim font ikka liiga väike. Biggy määrab selle kõigis rakendustes mis tahes väärtusele vahemikus 100% kuni 1000%, tasuta ja ilma juurõigusteta. Selle luup suurendab kaamera abil kirju, silte ja arveid kuni 8 korda, sellel on taskulamp, pildi külmutamise nupp ja suur kontrastsus ning see oskab trükitud teksti ette lugeda.
-S: Installige Biggy :: Laadige see tasuta alla Google Playst. Selle võib teile seadistada ka pereliige.
+H: Piiridest kaugemale BigFontiga
+P: Paljudele vaegnägijatele on Androidi suurim font ikka liiga väike. BigFont määrab selle kõigis rakendustes mis tahes väärtusele vahemikus 100% kuni 1000%, tasuta ja ilma juurõigusteta. Selle luup suurendab kaamera abil kirju, silte ja arveid kuni 8 korda, sellel on taskulamp, pildi külmutamise nupp ja suur kontrastsus ning see oskab trükitud teksti ette lugeda.
+S: Installige BigFont :: Laadige see tasuta alla Google Playst. Selle võib teile seadistada ka pereliige.
 S: Valige suurus :: Tehke 30-sekundiline nägemiskontroll või sisestage protsent ja vaadake eelvaadet.
 S: Puudutage nuppu Rakenda :: Lubage üks kord süsteemiseadete muutmine. Kõik rakendused kasutavad uut suurust.
 S: Avage luup :: Suunake kaamera trükitud tekstile, suumige, külmutage pilt või laske rakendusel see ette lugeda.
@@ -154,14 +154,14 @@ L: Lisage juurdepääsetavuse otsetee, et suurendus oleks alati ühe puudutuse k
 L: Küsige silmaarstilt vaegnägijate teenuste kohta. Seal nõustatakse ka abivahendite ja valgustuse osas.
 H: Korduma kippuvad küsimused
 Q: Milline telefoni seade on vaegnägijale parim? :: Alustage suurimast fondi suurusest, paksust tekstist ja suurest kontrastsusest. Seejärel lisage Suurendus ja „Vali ja kuula“.
-Q: Kas telefon saab mulle teksti ette lugeda? :: Jah. „Vali ja kuula“ loeb ette selle, mida puudutate, TalkBack loeb kõike ja Biggy luup loeb trükitud teksti kaamera kaudu.
-Q: Kas on olemas Androidi maksimumist suurem fondi suurus? :: Jah. Biggy tõstab süsteemi fondi suuruse kõigis rakendustes kuni 1000%.
+Q: Kas telefon saab mulle teksti ette lugeda? :: Jah. „Vali ja kuula“ loeb ette selle, mida puudutate, TalkBack loeb kõike ja BigFont luup loeb trükitud teksti kaamera kaudu.
+Q: Kas on olemas Androidi maksimumist suurem fondi suurus? :: Jah. BigFont tõstab süsteemi fondi suuruse kõigis rakendustes kuni 1000%.
 Q: Kas see töötab Samsungi ja Xiaomi telefonides? :: Jah. Need valikud on kõigil Androidi tootjatel. Menüüde nimed erinevad veidi, seega otsige nime menüüst Seaded.
 ''',
 '''
 T: Milline fondi suurus on telefonis lugemiseks parim?
 D: Kui suur peaks tekst teie telefonis olema? Lihtne test, soovituslikud suurused vanuse ja nägemise järgi ning kuidas määrata Androidis õige fondi suurus, isegi üle sisseehitatud maksimumi.
-A: Parim fondi suurus on väikseim, mida loete hõlpsalt, hoides telefoni mugaval 35–40 sentimeetri kaugusel, silmi kissitamata ja telefoni lähemale toomata. Enamiku alla 40-aastaste täiskasvanute jaoks on see vaikesuurus või üks samm suurem. Paljudele üle 45-aastastele sobib 130% kuni 200% ning vaegnägijad võivad vajada 300% või rohkem. Android peatub 200% juures ja tasuta rakendus Biggy ulatub 1000%-ni.
+A: Parim fondi suurus on väikseim, mida loete hõlpsalt, hoides telefoni mugaval 35–40 sentimeetri kaugusel, silmi kissitamata ja telefoni lähemale toomata. Enamiku alla 40-aastaste täiskasvanute jaoks on see vaikesuurus või üks samm suurem. Paljudele üle 45-aastastele sobib 130% kuni 200% ning vaegnägijad võivad vajada 300% või rohkem. Android peatub 200% juures ja tasuta rakendus BigFont ulatub 1000%-ni.
 H: Ühte parimat suurust ei ole
 P: Mugav tekst oleneb kolmest asjast: teie nägemisest, kaugusest ekraanini ja ekraanist endast. Suurus, mis on täiuslik suurel lähedal hoitaval telefonil, on liiga väike väikesel telefonil käsivarre kaugusel. Kõige rohkem loeb vanus, sest pärast 40. eluaastat on silmal raskem lähedale teravustada ning see vajab rohkem kontrasti ja valgust.
 H: Lihtne test, mille saate kohe teha
@@ -187,14 +187,14 @@ L: Kaugus: liiga lähedal hoitud telefon väsitab silmi ka suure tekstiga.
 H: Kuidas muuta Androidis fondi suurust
 P: Avage Seaded, minge jaotisse Ekraan ja valige Fondi suurus, Samsungi telefonides Fondi suurus ja stiil. Liigutage liugurit ja jälgige näidisteksti. Sisseehitatud vahemik peatub Android 14 ja uuemates versioonides 200% juures ning vanemates versioonides umbes 130% juures.
 H: Kui vajate maksimumist rohkem
-P: Biggy on tasuta Androidi rakendus, mis määrab süsteemi fondi suuruse kõigis rakendustes vahemikus 100% kuni 1000%, ilma juurõigusteta. See soovitab suurust 30-sekundilise nägemiskontrolliga ja näitab enne rakendamist eelvaadet.
-S: Installige Biggy :: Laadige see tasuta alla Google Playst.
+P: BigFont on tasuta Androidi rakendus, mis määrab süsteemi fondi suuruse kõigis rakendustes vahemikus 100% kuni 1000%, ilma juurõigusteta. See soovitab suurust 30-sekundilise nägemiskontrolliga ja näitab enne rakendamist eelvaadet.
+S: Installige BigFont :: Laadige see tasuta alla Google Playst.
 S: Tehke nägemiskontroll :: Hoidke telefoni oma tavalisel lugemiskaugusel ja valige väikseim rida, mida loete hõlpsalt.
 S: Vaadake eelvaadet ja rakendage :: Kontrollige eelvaadet, puudutage nuppu Rakenda ja lubage üks kord süsteemiseadete muutmine.
 S: Määrake suurused rakenduste kaupa :: Kasutage vestluse ja lugemisrakenduste jaoks suuremat suurust ning kaartide ja panganduse jaoks väiksemat.
 H: Korduma kippuvad küsimused
 Q: Mis on Androidi vaikimisi fondi suurus? :: Vaikimisi on 100%. Seadete liugur ulatub Android 14 ja uuemates versioonides 200%-ni ning vanemates versioonides umbes 130%-ni.
-Q: Milline fondi suurus on eakatele parim? :: Paljud eakad loevad mugavalt vahemikus 130% kuni 200% ja mõni vajab rohkem. Tehke üheminutiline test või Biggy nägemiskontroll, et leida oma suurus.
+Q: Milline fondi suurus on eakatele parim? :: Paljud eakad loevad mugavalt vahemikus 130% kuni 200% ja mõni vajab rohkem. Tehke üheminutiline test või BigFont nägemiskontroll, et leida oma suurus.
 Q: Kas suurem font on silmadele halb? :: Ei. Suurem tekst vähendab pingutust. See ei nõrgesta silmi.
-Q: Kas eri rakendustes võivad olla eri suurused? :: Androidil on kogu telefoni jaoks üks suurus. Biggy rakendusepõhise teksti suuruse funktsiooniga võib igal rakendusel olla oma suurus.
+Q: Kas eri rakendustes võivad olla eri suurused? :: Androidil on kogu telefoni jaoks üks suurus. BigFont rakendusepõhise teksti suuruse funktsiooniga võib igal rakendusel olla oma suurus.
 ''')

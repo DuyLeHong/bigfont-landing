@@ -3,7 +3,7 @@ gb('lv',
 '''
 T: Kāpēc pēc 40 gadu vecuma tekstu tālrunī lasīt ir grūtāk un ko darīt
 D: Jums ir pāri 40 un sīkais teksts tālrunī pēkšņi ir izplūdis? Tā ir presbiopija, parasta acs pārmaiņa. Uzziniet, kāpēc tā rodas, kā to atpazīt un kā iestatīt Android tālruni, lai atkal lasītu ērti.
-A: Ap 40 gadu vecumu acs lēca pamazām zaudē elastību, tāpēc kļūst grūtāk fokusēt tuvus priekšmetus, piemēram, tālruņa ekrānu. To sauc par presbiopiju jeb vecuma tālredzību, un tā skar gandrīz ikvienu. To koriģē lasāmbrilles, bet lielāks un treknāks teksts tālrunī novērš lielāko daļu ikdienas piepūles. Ja lielākais Android fonta lielums joprojām ir par mazu, bezmaksas lietotne Biggy to palielina līdz 1000%.
+A: Ap 40 gadu vecumu acs lēca pamazām zaudē elastību, tāpēc kļūst grūtāk fokusēt tuvus priekšmetus, piemēram, tālruņa ekrānu. To sauc par presbiopiju jeb vecuma tālredzību, un tā skar gandrīz ikvienu. To koriģē lasāmbrilles, bet lielāks un treknāks teksts tālrunī novērš lielāko daļu ikdienas piepūles. Ja lielākais Android fonta lielums joprojām ir par mazu, bezmaksas lietotne BigFont to palielina līdz 1000%.
 H: Kas mainās acīs pēc 40
 P: Lai fokusētu kaut ko tuvu, mazs muskulis acs iekšpusē padara lēcu izliektāku. Jaunā acī lēca ir mīksta, un tas notiek acumirklī. Ar gadiem lēca kļūst stingrāka, vairs nespēj pietiekami izliekties, un tuvākais punkts, ko redzat skaidri, attālinās. Acu ārsti to sauc par presbiopiju. Tā nav slimība, un to neizraisa tālruņa lietošana.
 P: Lielākā daļa cilvēku to pirmo reizi pamana 40 līdz 45 gadu vecumā. Tā lēnām pastiprinās līdz aptuveni 65 gadiem un pēc tam nostabilizējas. Cilvēki, kas visu mūžu redzējuši lieliski, bieži ir visvairāk pārsteigti, jo brilles viņiem nekad nav bijušas vajadzīgas.
@@ -25,8 +25,8 @@ L: Palieliniet Attēlojuma lielumu, ja grūti trāpīt pa pogām un taustiņiem.
 L: Gādājiet, lai apkārt būtu pietiekami daudz gaismas, un izvairieties no spilgta ekrāna tumšā istabā.
 L: Turiet tālruni nedaudz tālāk un bieži mirkšķiniet.
 H: Kad nepietiek pat ar lielāko fonta lielumu
-P: Android fonta lieluma slīdnis apstājas pie 200% Android 14 un jaunākās versijās un pie aptuveni 130% vecākās versijās. Daudziem cilvēkiem pēc 50 tas joprojām ir par maz, īpaši bez brillēm. Biggy ir bezmaksas Android lietotne, kas iestata fonta lielumu visās lietotnēs uz jebkuru vērtību no 100% līdz 1000%, bez root piekļuves.
-S: Instalējiet Biggy :: Lejupielādējiet to bez maksas no Google Play un atveriet.
+P: Android fonta lieluma slīdnis apstājas pie 200% Android 14 un jaunākās versijās un pie aptuveni 130% vecākās versijās. Daudziem cilvēkiem pēc 50 tas joprojām ir par maz, īpaši bez brillēm. BigFont ir bezmaksas Android lietotne, kas iestata fonta lielumu visās lietotnēs uz jebkuru vērtību no 100% līdz 1000%, bez root piekļuves.
+S: Instalējiet BigFont :: Lejupielādējiet to bez maksas no Google Play un atveriet.
 S: Veiciet 30 sekunžu redzes pārbaudi :: Izlasiet parauga rindas izstieptas rokas attālumā, un lietotne ieteiks jūsu acīm piemērotu lielumu.
 S: Apskatiet priekšskatījumu :: Redzat, kā izskatīsies ziņas un izvēlnes, pirms kaut kas mainās.
 S: Pieskarieties Lietot :: Vienreiz atļaujiet lietotnei mainīt sistēmas iestatījumus. Jaunais lielums uzreiz tiek lietots visās lietotnēs.
@@ -35,12 +35,12 @@ H: Bieži uzdotie jautājumi
 Q: Kādā vecumā sākas presbiopija? :: Parasti 40 līdz 45 gadu vecumā. Tā lēnām progresē līdz aptuveni 65 gadiem.
 Q: Vai tālruņa lietošana izraisa presbiopiju? :: Nē. Presbiopija ir dabiska lēcas sacietēšana ar vecumu. Ilga skatīšanās ekrānā var nogurdināt acis, taču to neizraisa.
 Q: Vai lielāks teksts novājinās manas acis? :: Nē. Lielāks teksts tikai samazina piepūli lasot. Tas nemaina jūsu acis.
-Q: Kāds fonta lielums ir piemērots cilvēkiem pēc 50? :: Tas atkarīgs no jūsu redzes un ekrāna. Daudziem ir ērti no 130% līdz 200%. Veiciet redzes pārbaudi lietotnē Biggy un pievienojiet vēl vienu soli, ja lasīt joprojām ir grūti.
+Q: Kāds fonta lielums ir piemērots cilvēkiem pēc 50? :: Tas atkarīgs no jūsu redzes un ekrāna. Daudziem ir ērti no 130% līdz 200%. Veiciet redzes pārbaudi lietotnē BigFont un pievienojiet vēl vienu soli, ja lasīt joprojām ir grūti.
 ''',
 '''
 T: Vai tālrunis nogurdina acis? 20-20-20 likums un 8 iestatījumi, kas palīdz
 D: Sausas, dedzinošas vai nogurušas acis pēc ilga laika ar tālruni ir digitālā acu noguruma pazīmes. Uzziniet par 20-20-20 likumu, ieradumiem, kas saudzē acis, un Android iestatījumiem, ar kuriem lasīšana nogurdina mazāk.
-A: Digitālais acu nogurums ir nogurums, sausums un neskaidra redze pēc ilgas skatīšanās ekrānā. Vienkāršākais līdzeklis ir 20-20-20 likums: ik pēc 20 minūtēm 20 sekundes skatieties uz kaut ko, kas atrodas 20 pēdu jeb aptuveni 6 metru attālumā. Biežāka mirkšķināšana, tālāk turēts tālrunis un lielāks teksts slodzi samazina vēl vairāk. Ja lielākais fonts jūsu Android tālrunī joprojām ir par mazu, bezmaksas lietotne Biggy to palielina līdz 1000%.
+A: Digitālais acu nogurums ir nogurums, sausums un neskaidra redze pēc ilgas skatīšanās ekrānā. Vienkāršākais līdzeklis ir 20-20-20 likums: ik pēc 20 minūtēm 20 sekundes skatieties uz kaut ko, kas atrodas 20 pēdu jeb aptuveni 6 metru attālumā. Biežāka mirkšķināšana, tālāk turēts tālrunis un lielāks teksts slodzi samazina vēl vairāk. Ja lielākais fonts jūsu Android tālrunī joprojām ir par mazu, bezmaksas lietotne BigFont to palielina līdz 1000%.
 H: Kas ir digitālais acu nogurums
 P: Lasot tālrunī, acis ilgi notur fokusu tuvumā, un jūs mirkšķināt daudz retāk nekā parasti, bieži uz pusi retāk. Acs virsma izžūst, un fokusējošie muskuļi nogurst. Ārsti to sauc par digitālo acu nogurumu vai datorredzes sindromu.
 P: Tas ir nepatīkami, taču lielākajai daļai cilvēku īslaicīgi un pēc atpūtas pāriet. Ja sūdzības turpinās arī pēc tam, kad acis atpūtušās, apmeklējiet acu ārstu, jo īstais cēlonis var būt sausā acs, novecojusi briļļu recepte vai cita problēma.
@@ -68,9 +68,9 @@ L: Adaptīvais spilgtums: pielāgo ekrānu apkārtējai gaismai.
 L: Tumšais motīvs: mazāk apžilbinājuma vakarā.
 L: Nakts gaisma vai Acu komforts: siltākas krāsas pēc saulrieta.
 L: Īpaši blāvs: samazina spilgtumu zem parastā minimuma lasīšanai gultā.
-H: Palieliniet tekstu, cik vajag, ar Biggy
-P: Ja arī ar lielāko fonta lielumu liecaties pie ekrāna, teksts jums ir par mazu. Biggy iestata Android fonta lielumu no 100% līdz 1000% visās lietotnēs, bez maksas un bez root piekļuves, lai varētu lasīt, turot tālruni ērtā attālumā.
-S: Instalējiet Biggy :: Iegūstiet to bez maksas pakalpojumā Google Play.
+H: Palieliniet tekstu, cik vajag, ar BigFont
+P: Ja arī ar lielāko fonta lielumu liecaties pie ekrāna, teksts jums ir par mazu. BigFont iestata Android fonta lielumu no 100% līdz 1000% visās lietotnēs, bez maksas un bez root piekļuves, lai varētu lasīt, turot tālruni ērtā attālumā.
+S: Instalējiet BigFont :: Iegūstiet to bez maksas pakalpojumā Google Play.
 S: Atrodiet savu lielumu :: Veiciet 30 sekunžu redzes pārbaudi vai izvēlieties lielumu no saraksta.
 S: Lietojiet to :: Vienreiz atļaujiet mainīt sistēmas iestatījumus un pieskarieties Lietot.
 S: Pielāgojiet atsevišķas lietotnes :: Lasīšanas lietotnēm piešķiriet lielāku lielumu, bet kartes vai banku lietotnes atstājiet mazākas.
@@ -83,7 +83,7 @@ Q: Vai lielāks fonts palīdz pret acu nogurumu? :: Jā. Lielāks teksts ļauj t
 '''
 T: Kā lasīt tālruņa ekrānu spilgtā saulē
 D: Ārā neredzat tālruņa ekrānu? Šeit ir iestatījumi un vienkārši paņēmieni, ar kuriem Android ekrāns ir salasāms tiešā saules gaismā: spilgtums, kontrasts, gaišais motīvs, lielāks un treknāks teksts un vēl citi.
-A: Lai lasītu tālruni spilgtā saulē, iestatiet maksimālo spilgtumu vai atstājiet ieslēgtu adaptīvo spilgtumu, pārslēdziet gaišo motīvu, ieslēdziet treknrakstu un augsta kontrasta tekstu un palieliniet fontu. Pēc tam pagrieziet ekrānu prom no saules, atrodiet ēnu un noslaukiet stiklu. Lieli, biezi burti paliek salasāmi pat tad, kad ekrāns izskatās izbalējis, un bezmaksas lietotne Biggy palielina Android tekstu līdz 1000%.
+A: Lai lasītu tālruni spilgtā saulē, iestatiet maksimālo spilgtumu vai atstājiet ieslēgtu adaptīvo spilgtumu, pārslēdziet gaišo motīvu, ieslēdziet treknrakstu un augsta kontrasta tekstu un palieliniet fontu. Pēc tam pagrieziet ekrānu prom no saules, atrodiet ēnu un noslaukiet stiklu. Lieli, biezi burti paliek salasāmi pat tad, kad ekrāns izskatās izbalējis, un bezmaksas lietotne BigFont palielina Android tekstu līdz 1000%.
 H: Kāpēc ekrāns saulē izbalē
 P: Tālruņa ekrāns pats rada gaismu, un ārā tam jāsacenšas ar sauli. Tieša saules gaisma ir daudzkārt spēcīgāka par jebkura tālruņa ekrānu, turklāt stikls atspoguļo debesis kā spogulis. Abi šie faktori samazina kontrastu starp burtiem un fonu, tāpēc plāns un sīks teksts pazūd pirmais.
 H: Ātri risinājumi, kas darbojas visur
@@ -102,11 +102,11 @@ L: Fonta lielums: lieli burti iztur atspīdumu daudz labāk nekā mazi.
 L: Ekrāna noildze: ilgāks laiks neļauj ekrānam aptumšoties, kamēr lasāt.
 H: Kāpēc ārā vissvarīgākais ir liels treknraksta teksts
 P: Atspīdums atņem kontrastu, un acij vajag vairāk kontrasta, lai saskatītu sīkas detaļas. Tāpēc saulē vēl varat izlasīt virsrakstu, bet ne sīko tekstu zem tā. Teksta palielināšana un treknraksts ir vienīgā izmaiņa, kas darbojas katrā tālrunī, arī vecākos modeļos ar vājāku ekrānu.
-P: Android kopš 14. versijas apstājas pie 200% fonta lieluma un vecākās versijās pie aptuveni 130%. Biggy sasniedz 1000% visās lietotnēs, tāpēc varat turēt gatavu lielu lielumu ārai un mājās atgriezties pie ierastā.
-S: Instalējiet Biggy :: Lejupielādējiet to bez maksas no Google Play.
+P: Android kopš 14. versijas apstājas pie 200% fonta lieluma un vecākās versijās pie aptuveni 130%. BigFont sasniedz 1000% visās lietotnēs, tāpēc varat turēt gatavu lielu lielumu ārai un mājās atgriezties pie ierastā.
+S: Instalējiet BigFont :: Lejupielādējiet to bez maksas no Google Play.
 S: Izvēlieties lielumu ārai :: Vispirms izmēģiniet 150% līdz 200% un apskatiet priekšskatījumu.
 S: Pieskarieties Lietot :: Vienreiz atļaujiet lietotnei mainīt sistēmas iestatījumus. Teksts kļūst lielāks visās lietotnēs.
-S: Pievienojiet elementu vai logrīku :: Turiet pa rokai Ātro iestatījumu elementu vai Biggy logrīku, lai, izejot ārā, mainītu lielumu ar vienu pieskārienu.
+S: Pievienojiet elementu vai logrīku :: Turiet pa rokai Ātro iestatījumu elementu vai BigFont logrīku, lai, izejot ārā, mainītu lielumu ar vienu pieskārienu.
 H: Uzmanieties no karstuma un taupiet akumulatoru
 P: Pilns spilgtums ātri tērē akumulatoru, un tālrunis saulē ātri sakarst. Kad tas pārkarst, tas pats aptumšo ekrānu, lai pasargātu displeju un akumulatoru. Turiet tālruni ēnā, iekštelpās atkal samaziniet spilgtumu un neatstājiet to uz automašīnas paneļa.
 H: Bieži uzdotie jautājumi
@@ -118,7 +118,7 @@ Q: Vai lielāks fonts palīdz ārā? :: Jā. Lieli, biezi burti paliek salasāmi
 '''
 T: Vāja redze un Android: 10 pieejamības iestatījumi, ar kuriem tālrunis atkal ir lietojams
 D: Praktisks Android ceļvedis cilvēkiem ar vāju redzi, kataraktu, makulas deģenerāciju vai glaukomu un viņu ģimenēm: lielāks teksts, palielināšana, kontrasts, krāsu iespējas, lasīšana balsī un balss vadība.
-A: Android ir spēcīgi rīki vājredzīgajiem: lielāks un treknāks teksts, augsts kontrasts, palielināšana, krāsu korekcija, funkcija “Atlasīt, lai izrunātu”, ekrāna lasītājs TalkBack un balss vadība ar Google asistentu. Sāciet ar teksta lielumu un kontrastu, pēc tam pievienojiet palielināšanu un lasīšanu balsī. Kad iebūvētais lielākais fonts ir par mazu, bezmaksas lietotne Biggy to paceļ līdz 1000% un pievieno lupu ar kameru, kas drukātu tekstu nolasa balsī.
+A: Android ir spēcīgi rīki vājredzīgajiem: lielāks un treknāks teksts, augsts kontrasts, palielināšana, krāsu korekcija, funkcija “Atlasīt, lai izrunātu”, ekrāna lasītājs TalkBack un balss vadība ar Google asistentu. Sāciet ar teksta lielumu un kontrastu, pēc tam pievienojiet palielināšanu un lasīšanu balsī. Kad iebūvētais lielākais fonts ir par mazu, bezmaksas lietotne BigFont to paceļ līdz 1000% un pievieno lupu ar kameru, kas drukātu tekstu nolasa balsī.
 H: Ko nozīmē vāja redze
 P: Vāja redze ir pavājināta redze, ko brilles, kontaktlēcas vai operācija nevar pilnībā koriģēt. Bieži cēloņi ir vecuma makulas deģenerācija, katarakta, glaukoma un diabētiska acu slimība. Daži zaudē asumu, citi redzes lauka centru vai malas, un daudziem traucē apžilbinājums un vājš kontrasts. Tāpēc nav viena iestatījuma visiem, un ir vērts izmēģināt katru no tālāk minētajām iespējām.
 H: 1. Fonta lielums
@@ -141,9 +141,9 @@ H: 9. Balss vadība
 P: Google asistents ar balsi var zvanīt, sūtīt ziņas, iestatīt modinātājus un atvērt lietotnes. Rakstīšana ar balsi, proti, mikrofona taustiņš tastatūrā, aizstāj lielāko daļu rakstīšanas.
 H: 10. Vienkāršāks sākuma ekrāns
 P: Noņemiet lietotnes, kuras neizmantojat, atstājiet vienu lapu ar lielām ikonām un svarīgākās kontaktpersonas novietojiet sākuma ekrānā. Mazāk nekārtības nozīmē mazāk meklēšanas.
-H: Pāri ierobežojumiem ar Biggy
-P: Daudziem vājredzīgajiem lielākais Android fonts joprojām ir par mazu. Biggy to iestata uz jebkuru vērtību no 100% līdz 1000% visās lietotnēs, bez maksas un bez root piekļuves. Tās lupa ar kameru palielina vēstules, etiķetes un rēķinus līdz 8 reizēm, tai ir lukturītis, attēla sastindzināšanas poga un augsts kontrasts, un tā var nolasīt drukātu tekstu balsī.
-S: Instalējiet Biggy :: Lejupielādējiet to bez maksas no Google Play. To jums var iestatīt arī ģimenes loceklis.
+H: Pāri ierobežojumiem ar BigFont
+P: Daudziem vājredzīgajiem lielākais Android fonts joprojām ir par mazu. BigFont to iestata uz jebkuru vērtību no 100% līdz 1000% visās lietotnēs, bez maksas un bez root piekļuves. Tās lupa ar kameru palielina vēstules, etiķetes un rēķinus līdz 8 reizēm, tai ir lukturītis, attēla sastindzināšanas poga un augsts kontrasts, un tā var nolasīt drukātu tekstu balsī.
+S: Instalējiet BigFont :: Lejupielādējiet to bez maksas no Google Play. To jums var iestatīt arī ģimenes loceklis.
 S: Izvēlieties lielumu :: Veiciet 30 sekunžu redzes pārbaudi vai ievadiet procentus un apskatiet priekšskatījumu.
 S: Pieskarieties Lietot :: Vienreiz atļaujiet mainīt sistēmas iestatījumus. Visas lietotnes izmantos jauno lielumu.
 S: Atveriet lupu :: Pavērsiet kameru pret drukātu tekstu, pietuviniet, sastindziniet attēlu vai ļaujiet lietotnei to nolasīt balsī.
@@ -154,14 +154,14 @@ L: Pievienojiet pieejamības saīsni, lai palielināšana vienmēr būtu viena p
 L: Pajautājiet acu ārstam par pakalpojumiem vājredzīgajiem. Viņi konsultē arī par palīglīdzekļiem un apgaismojumu.
 H: Bieži uzdotie jautājumi
 Q: Kurš tālruņa iestatījums ir vislabākais vājredzīgajiem? :: Sāciet ar lielāko fonta lielumu, treknrakstu un augstu kontrastu. Pēc tam pievienojiet Palielināšanu un “Atlasīt, lai izrunātu”.
-Q: Vai tālrunis var man nolasīt tekstu balsī? :: Jā. “Atlasīt, lai izrunātu” nolasa to, kam pieskaraties, TalkBack nolasa visu, un Biggy lupa nolasa drukātu tekstu caur kameru.
-Q: Vai ir lielāks fonta lielums par Android maksimumu? :: Jā. Biggy paceļ sistēmas fonta lielumu līdz 1000% visās lietotnēs.
+Q: Vai tālrunis var man nolasīt tekstu balsī? :: Jā. “Atlasīt, lai izrunātu” nolasa to, kam pieskaraties, TalkBack nolasa visu, un BigFont lupa nolasa drukātu tekstu caur kameru.
+Q: Vai ir lielāks fonta lielums par Android maksimumu? :: Jā. BigFont paceļ sistēmas fonta lielumu līdz 1000% visās lietotnēs.
 Q: Vai tas darbojas Samsung un Xiaomi tālruņos? :: Jā. Šīs iespējas ir visiem Android ražotājiem. Izvēlņu nosaukumi nedaudz atšķiras, tāpēc meklējiet nosaukumu Iestatījumos.
 ''',
 '''
 T: Kāds fonta lielums ir vislabākais lasīšanai tālrunī?
 D: Cik lielam jābūt tekstam jūsu tālrunī? Vienkāršs tests, ieteicamie lielumi pēc vecuma un redzes un kā Android iestatīt pareizo fonta lielumu, pat virs iebūvētā maksimuma.
-A: Labākais fonta lielums ir mazākais, ko viegli lasāt, turot tālruni ērtā 35 līdz 40 centimetru attālumā, nemiedzot acis un netuvinot tālruni. Lielākajai daļai pieaugušo līdz 40 gadiem tas ir noklusējuma lielums vai vienu soli lielāks. Daudziem pēc 45 ir ērti no 130% līdz 200%, bet vājredzīgajiem var būt vajadzīgi 300% vai vairāk. Android apstājas pie 200%, bet bezmaksas lietotne Biggy sasniedz 1000%.
+A: Labākais fonta lielums ir mazākais, ko viegli lasāt, turot tālruni ērtā 35 līdz 40 centimetru attālumā, nemiedzot acis un netuvinot tālruni. Lielākajai daļai pieaugušo līdz 40 gadiem tas ir noklusējuma lielums vai vienu soli lielāks. Daudziem pēc 45 ir ērti no 130% līdz 200%, bet vājredzīgajiem var būt vajadzīgi 300% vai vairāk. Android apstājas pie 200%, bet bezmaksas lietotne BigFont sasniedz 1000%.
 H: Viena labākā lieluma nav
 P: Ērts teksts ir atkarīgs no trim lietām: jūsu redzes, attāluma līdz ekrānam un paša ekrāna. Lielums, kas ir ideāls lielā tuvu turētā tālrunī, ir par mazu mazā tālrunī izstieptas rokas attālumā. Vissvarīgākais ir vecums, jo pēc 40 acij grūtāk fokusēt tuvumā un tai vajag vairāk kontrasta un gaismas.
 H: Vienkāršs tests, ko varat veikt tūlīt
@@ -187,14 +187,14 @@ L: Attālums: pārāk tuvu turēts tālrunis nogurdina acis pat ar lielu tekstu.
 H: Kā mainīt fonta lielumu Android ierīcē
 P: Atveriet Iestatījumus, dodieties uz Displejs un izvēlieties Fonta lielums, Samsung tālruņos Fonta lielums un stils. Pārvietojiet slīdni un vērojiet parauga tekstu. Iebūvētais diapazons apstājas pie 200% Android 14 un jaunākās versijās un pie aptuveni 130% vecākās versijās.
 H: Kad vajag vairāk par maksimumu
-P: Biggy ir bezmaksas Android lietotne, kas iestata sistēmas fonta lielumu no 100% līdz 1000% visās lietotnēs, bez root piekļuves. Tā iesaka lielumu ar 30 sekunžu redzes pārbaudi un pirms lietošanas parāda priekšskatījumu.
-S: Instalējiet Biggy :: Lejupielādējiet to bez maksas no Google Play.
+P: BigFont ir bezmaksas Android lietotne, kas iestata sistēmas fonta lielumu no 100% līdz 1000% visās lietotnēs, bez root piekļuves. Tā iesaka lielumu ar 30 sekunžu redzes pārbaudi un pirms lietošanas parāda priekšskatījumu.
+S: Instalējiet BigFont :: Lejupielādējiet to bez maksas no Google Play.
 S: Veiciet redzes pārbaudi :: Turiet tālruni ierastajā lasīšanas attālumā un izvēlieties mazāko rindu, ko viegli izlasāt.
 S: Pārbaudiet priekšskatījumu un lietojiet :: Apskatiet priekšskatījumu, pieskarieties Lietot un vienreiz atļaujiet mainīt sistēmas iestatījumus.
 S: Iestatiet lielumus pa lietotnēm :: Tērzēšanai un lasīšanas lietotnēm izmantojiet lielāku lielumu, bet kartēm un bankai mazāku.
 H: Bieži uzdotie jautājumi
 Q: Kāds ir noklusējuma fonta lielums Android ierīcē? :: Noklusējums ir 100%. Slīdnis Iestatījumos sasniedz 200% Android 14 un jaunākās versijās un aptuveni 130% vecākās versijās.
-Q: Kāds fonta lielums ir vislabākais senioriem? :: Daudzi seniori ērti lasa no 130% līdz 200%, un dažiem vajag vairāk. Veiciet vienas minūtes testu vai redzes pārbaudi lietotnē Biggy, lai atrastu savu.
+Q: Kāds fonta lielums ir vislabākais senioriem? :: Daudzi seniori ērti lasa no 130% līdz 200%, un dažiem vajag vairāk. Veiciet vienas minūtes testu vai redzes pārbaudi lietotnē BigFont, lai atrastu savu.
 Q: Vai lielāks fonts kaitē acīm? :: Nē. Lielāks teksts samazina piepūli. Tas nenovājina acis.
-Q: Vai dažādās lietotnēs var būt dažādi lielumi? :: Android ir viens lielums visam tālrunim. Ar Biggy funkciju teksta lielumam pa lietotnēm katrai lietotnei var būt savs.
+Q: Vai dažādās lietotnēs var būt dažādi lielumi? :: Android ir viens lielums visam tālrunim. Ar BigFont funkciju teksta lielumam pa lietotnēm katrai lietotnei var būt savs.
 ''')

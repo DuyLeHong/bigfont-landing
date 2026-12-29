@@ -3,7 +3,7 @@ gb('sl',
 '''
 T: Zakaj je besedilo na telefonu po 40. letu težje brati in kaj lahko storite
 D: Ste starejši od 40 let in je drobno besedilo na telefonu nenadoma zamegljeno? To je starovidnost, običajna sprememba očesa. Preberite, zakaj nastane, kako jo prepoznate in kako nastavite telefon Android, da boste spet udobno brali.
-A: Okoli 40. leta očesna leča postopoma izgublja prožnost, zato je težje izostriti bližnje stvari, kot je zaslon telefona. To se imenuje starovidnost ali presbiopija in doleti skoraj vsakogar. Popravijo jo očala za branje, večje in krepkejše besedilo na telefonu pa odpravi večino vsakodnevnega naprezanja. Če je največja velikost pisave v Androidu še vedno majhna, jo brezplačna aplikacija Biggy poveča do 1000 %.
+A: Okoli 40. leta očesna leča postopoma izgublja prožnost, zato je težje izostriti bližnje stvari, kot je zaslon telefona. To se imenuje starovidnost ali presbiopija in doleti skoraj vsakogar. Popravijo jo očala za branje, večje in krepkejše besedilo na telefonu pa odpravi večino vsakodnevnega naprezanja. Če je največja velikost pisave v Androidu še vedno majhna, jo brezplačna aplikacija BigFont poveča do 1000 %.
 H: Kaj se v očeh spremeni po 40. letu
 P: Da oko izostri nekaj bližnjega, majhna mišica v očesu lečo bolj izboči. V mladem očesu je leča mehka in to se zgodi takoj. Z leti leča otrdi, ne more se več dovolj upogniti in najbližja točka, ki jo vidite ostro, se oddalji. Očesni zdravniki temu pravijo presbiopija. Ni bolezen in je ne povzroča uporaba telefona.
 P: Večina ljudi jo prvič opazi med 40. in 45. letom. Počasi se stopnjuje do približno 65. leta in se nato ustali. Ljudje, ki so vse življenje odlično videli, so pogosto najbolj presenečeni, ker očal prej nikoli niso potrebovali.
@@ -25,8 +25,8 @@ L: Povečajte Velikost prikaza, če težko zadenete gumbe in tipke.
 L: Poskrbite za dovolj svetlobe okoli sebe in se izogibajte svetlemu zaslonu v temni sobi.
 L: Telefon držite nekoliko dlje in pogosto mežikajte.
 H: Ko tudi največja velikost pisave ni dovolj
-P: Drsnik za velikost pisave v Androidu se ustavi pri 200 % v Androidu 14 in novejših ter pri približno 130 % v starejših različicah. Za številne starejše od 50 let je to še vedno premalo, zlasti brez očal. Biggy je brezplačna aplikacija za Android, ki velikost pisave v vseh aplikacijah nastavi na poljubno vrednost od 100 % do 1000 %, brez root dostopa.
-S: Namestite Biggy :: Prenesite jo brezplačno iz Googla Play in jo odprite.
+P: Drsnik za velikost pisave v Androidu se ustavi pri 200 % v Androidu 14 in novejših ter pri približno 130 % v starejših različicah. Za številne starejše od 50 let je to še vedno premalo, zlasti brez očal. BigFont je brezplačna aplikacija za Android, ki velikost pisave v vseh aplikacijah nastavi na poljubno vrednost od 100 % do 1000 %, brez root dostopa.
+S: Namestite BigFont :: Prenesite jo brezplačno iz Googla Play in jo odprite.
 S: Opravite 30-sekundni test vida :: Preberite vzorčne vrstice na razdalji iztegnjene roke in aplikacija predlaga velikost, ki ustreza vašim očem.
 S: Oglejte si predogled :: Vidite, kako bodo videti sporočila in meniji, še preden se karkoli spremeni.
 S: Tapnite Uporabi :: Aplikaciji enkrat dovolite spreminjanje sistemskih nastavitev. Nova velikost se takoj uporabi v vseh aplikacijah.
@@ -35,12 +35,12 @@ H: Pogosta vprašanja
 Q: Pri kateri starosti se začne starovidnost? :: Običajno med 40. in 45. letom. Počasi napreduje do približno 65. leta.
 Q: Ali uporaba telefona povzroča starovidnost? :: Ne. Starovidnost je naravno otrdevanje leče z leti. Dolgo gledanje v zaslon lahko utrudi oči, vendar je ne povzroča.
 Q: Ali bo večje besedilo oslabilo moje oči? :: Ne. Večje besedilo le zmanjša napor pri branju. Vaših oči ne spremeni.
-Q: Katera velikost pisave je primerna za starejše od 50 let? :: Odvisno od vašega vida in zaslona. Številnim ustreza 130 % do 200 %. Opravite test vida v aplikaciji Biggy in dodajte še en korak, če branje še vedno zahteva napor.
+Q: Katera velikost pisave je primerna za starejše od 50 let? :: Odvisno od vašega vida in zaslona. Številnim ustreza 130 % do 200 %. Opravite test vida v aplikaciji BigFont in dodajte še en korak, če branje še vedno zahteva napor.
 ''',
 '''
 T: Vam telefon utruja oči? Pravilo 20-20-20 in 8 nastavitev, ki pomagajo
 D: Suhe, pekoče ali utrujene oči po dolgem času s telefonom so znaki digitalne obremenitve oči. Spoznajte pravilo 20-20-20, navade, ki varujejo oči, in nastavitve Androida, s katerimi je branje manj naporno.
-A: Digitalna obremenitev oči je utrujenost, suhost in zamegljen vid zaradi dolgega gledanja v zaslon. Najpreprostejša pomoč je pravilo 20-20-20: vsakih 20 minut 20 sekund glejte nekaj, kar je oddaljeno 20 čevljev, torej približno 6 metrov. Pogostejše mežikanje, večja razdalja do telefona in večje besedilo obremenitev še zmanjšajo. Če je največja pisava v vašem telefonu Android še vedno majhna, jo brezplačna aplikacija Biggy poveča do 1000 %.
+A: Digitalna obremenitev oči je utrujenost, suhost in zamegljen vid zaradi dolgega gledanja v zaslon. Najpreprostejša pomoč je pravilo 20-20-20: vsakih 20 minut 20 sekund glejte nekaj, kar je oddaljeno 20 čevljev, torej približno 6 metrov. Pogostejše mežikanje, večja razdalja do telefona in večje besedilo obremenitev še zmanjšajo. Če je največja pisava v vašem telefonu Android še vedno majhna, jo brezplačna aplikacija BigFont poveča do 1000 %.
 H: Kaj je digitalna obremenitev oči
 P: Ko berete na telefonu, oči dolgo držijo ostrino na blizu, mežikate pa veliko redkeje kot običajno, pogosto za polovico manj. Površina očesa se izsuši, mišice, ki ostrijo, pa se utrudijo. Zdravniki temu pravijo digitalna obremenitev oči ali sindrom računalniškega vida.
 P: Neprijetno je, vendar pri večini ljudi prehodno in po počitku mine. Če težave trajajo tudi potem, ko si oči odpočijejo, obiščite očesnega zdravnika, saj je pravi vzrok lahko suho oko, zastarela dioptrija ali kaj drugega.
@@ -68,9 +68,9 @@ L: Prilagodljiva svetlost: zaslon uskladi s svetlobo okoli vas.
 L: Temna tema: manj bleščanja zvečer.
 L: Nočna svetloba ali Zaščita oči: toplejše barve po sončnem zahodu.
 L: Dodatna zatemnitev: svetlost zniža pod običajni minimum za branje v postelji.
-H: Povečajte besedilo po potrebi z aplikacijo Biggy
-P: Če se tudi pri največji velikosti pisave nagibate k zaslonu, je besedilo za vas premajhno. Biggy nastavi velikost pisave v Androidu od 100 % do 1000 % v vseh aplikacijah, brezplačno in brez root dostopa, tako da lahko berete s telefonom na udobni razdalji.
-S: Namestite Biggy :: Dobite jo brezplačno v Googlu Play.
+H: Povečajte besedilo po potrebi z aplikacijo BigFont
+P: Če se tudi pri največji velikosti pisave nagibate k zaslonu, je besedilo za vas premajhno. BigFont nastavi velikost pisave v Androidu od 100 % do 1000 % v vseh aplikacijah, brezplačno in brez root dostopa, tako da lahko berete s telefonom na udobni razdalji.
+S: Namestite BigFont :: Dobite jo brezplačno v Googlu Play.
 S: Poiščite svojo velikost :: Opravite 30-sekundni test vida ali izberite velikost s seznama.
 S: Uporabite jo :: Enkrat dovolite spreminjanje sistemskih nastavitev in tapnite Uporabi.
 S: Prilagodite posamezne aplikacije :: Aplikacijam za branje določite večjo velikost, zemljevide ali bančne aplikacije pa pustite manjše.
@@ -83,7 +83,7 @@ Q: Ali večja pisava pomaga proti utrujenosti oči? :: Da. Večje besedilo omogo
 '''
 T: Kako brati zaslon telefona na močnem soncu
 D: Zunaj ne vidite zaslona telefona? Tu so nastavitve in preprosti triki, s katerimi je zaslon Androida berljiv na neposrednem soncu: svetlost, kontrast, svetla tema, večje in krepkejše besedilo in še kaj.
-A: Da boste telefon brali na močnem soncu, nastavite svetlost na največ ali pustite prilagodljivo svetlost vklopljeno, preklopite na svetlo temo, vklopite krepko in visokokontrastno besedilo ter povečajte pisavo. Nato obrnite zaslon stran od sonca, poiščite senco in obrišite steklo. Velike, debele črke ostanejo berljive, tudi ko je zaslon videti izpran, brezplačna aplikacija Biggy pa besedilo v Androidu poveča do 1000 %.
+A: Da boste telefon brali na močnem soncu, nastavite svetlost na največ ali pustite prilagodljivo svetlost vklopljeno, preklopite na svetlo temo, vklopite krepko in visokokontrastno besedilo ter povečajte pisavo. Nato obrnite zaslon stran od sonca, poiščite senco in obrišite steklo. Velike, debele črke ostanejo berljive, tudi ko je zaslon videti izpran, brezplačna aplikacija BigFont pa besedilo v Androidu poveča do 1000 %.
 H: Zakaj zaslon na soncu zbledi
 P: Zaslon telefona ustvarja lastno svetlobo in mora zunaj tekmovati s soncem. Neposredna sončna svetloba je večkrat močnejša od katerega koli zaslona telefona, steklo pa poleg tega odseva nebo kot ogledalo. Oboje zmanjša kontrast med črkami in ozadjem, zato tanko in drobno besedilo izgine prvo.
 H: Hitre rešitve, ki delujejo povsod
@@ -102,11 +102,11 @@ L: Velikost pisave: velike črke prenesejo bleščanje veliko bolje kot majhne.
 L: Časovna omejitev zaslona: daljši čas prepreči, da bi se zaslon med branjem zatemnil.
 H: Zakaj je zunaj najpomembnejše veliko krepko besedilo
 P: Bleščanje jemlje kontrast, oko pa potrebuje več kontrasta, da razloči drobne podrobnosti. Zato na soncu še lahko preberete naslov, drobnega besedila pod njim pa ne. Večje in krepkejše besedilo je edina sprememba, ki deluje na vsakem telefonu, tudi na starejših modelih s šibkejšim zaslonom.
-P: Android se od različice 14 ustavi pri 200 % velikosti pisave, v starejših različicah pa pri približno 130 %. Biggy doseže 1000 % v vseh aplikacijah, tako da imate lahko pripravljeno veliko velikost za zunaj in se doma vrnete na običajno.
-S: Namestite Biggy :: Prenesite jo brezplačno iz Googla Play.
+P: Android se od različice 14 ustavi pri 200 % velikosti pisave, v starejših različicah pa pri približno 130 %. BigFont doseže 1000 % v vseh aplikacijah, tako da imate lahko pripravljeno veliko velikost za zunaj in se doma vrnete na običajno.
+S: Namestite BigFont :: Prenesite jo brezplačno iz Googla Play.
 S: Izberite velikost za zunaj :: Najprej poskusite 150 % do 200 % in si oglejte predogled.
 S: Tapnite Uporabi :: Aplikaciji enkrat dovolite spreminjanje sistemskih nastavitev. Besedilo se poveča v vseh aplikacijah.
-S: Dodajte ploščico ali pripomoček :: Imejte pri roki ploščico Hitrih nastavitev ali pripomoček Biggy, da ob odhodu ven velikost spremenite z enim dotikom.
+S: Dodajte ploščico ali pripomoček :: Imejte pri roki ploščico Hitrih nastavitev ali pripomoček BigFont, da ob odhodu ven velikost spremenite z enim dotikom.
 H: Pazite na toploto in baterijo
 P: Polna svetlost hitro prazni baterijo, telefon na soncu pa se hitro segreje. Ko se pregreje, sam zatemni zaslon, da zaščiti zaslon in baterijo. Telefon imejte v senci, svetlost v notranjih prostorih spet znižajte in ga ne puščajte na armaturni plošči avtomobila.
 H: Pogosta vprašanja
@@ -118,7 +118,7 @@ Q: Ali večja pisava pomaga zunaj? :: Da. Velike, debele črke ostanejo berljive
 '''
 T: Slabovidnost in Android: 10 nastavitev dostopnosti, s katerimi je telefon spet uporaben
 D: Praktičen vodnik po Androidu za ljudi s slabovidnostjo, sivo mreno, degeneracijo rumene pege ali glavkomom in za njihove družine: večje besedilo, povečava, kontrast, barvne možnosti, branje na glas in glasovno upravljanje.
-A: Android ima zmogljiva orodja za slabovidne: večje in krepko besedilo, visok kontrast, povečavo, popravljanje barv, Izberite in poslušajte, bralnik zaslona TalkBack in glasovno upravljanje z Google Pomočnikom. Začnite z velikostjo besedila in kontrastom, nato dodajte povečavo in branje na glas. Ko je vgrajena največja pisava premajhna, jo brezplačna aplikacija Biggy dvigne do 1000 % in doda povečevalno steklo s kamero, ki tiskano besedilo prebere na glas.
+A: Android ima zmogljiva orodja za slabovidne: večje in krepko besedilo, visok kontrast, povečavo, popravljanje barv, Izberite in poslušajte, bralnik zaslona TalkBack in glasovno upravljanje z Google Pomočnikom. Začnite z velikostjo besedila in kontrastom, nato dodajte povečavo in branje na glas. Ko je vgrajena največja pisava premajhna, jo brezplačna aplikacija BigFont dvigne do 1000 % in doda povečevalno steklo s kamero, ki tiskano besedilo prebere na glas.
 H: Kaj pomeni slabovidnost
 P: Slabovidnost je zmanjšan vid, ki ga očala, kontaktne leče ali operacija ne morejo povsem popraviti. Pogosti vzroki so starostna degeneracija rumene pege, siva mrena, glavkom in diabetična očesna bolezen. Nekateri izgubijo ostrino, drugi sredino ali robove vidnega polja, številne pa motita bleščanje in šibek kontrast. Zato ni ene nastavitve za vse in je vredno preizkusiti vsako od spodnjih možnosti.
 H: 1. Velikost pisave
@@ -141,9 +141,9 @@ H: 9. Glasovno upravljanje
 P: Google Pomočnik lahko z glasom kliče, pošilja sporočila, nastavlja alarme in odpira aplikacije. Glasovno tipkanje, torej tipka z mikrofonom na tipkovnici, nadomesti večino tipkanja.
 H: 10. Preprostejši začetni zaslon
 P: Odstranite aplikacije, ki jih ne uporabljate, pustite eno stran z velikimi ikonami in najpomembnejše stike postavite na začetni zaslon. Manj nereda pomeni manj iskanja.
-H: Prek omejitev z aplikacijo Biggy
-P: Za številne slabovidne je največja pisava Androida še vedno premajhna. Biggy jo nastavi na poljubno vrednost od 100 % do 1000 % v vseh aplikacijah, brezplačno in brez root dostopa. Njeno povečevalno steklo s kamero poveča pisma, nalepke in račune do 8-krat, ima svetilko, gumb za zamrznitev in visok kontrast ter lahko tiskano besedilo prebere na glas.
-S: Namestite Biggy :: Prenesite jo brezplačno iz Googla Play. Nastavi vam jo lahko tudi družinski član.
+H: Prek omejitev z aplikacijo BigFont
+P: Za številne slabovidne je največja pisava Androida še vedno premajhna. BigFont jo nastavi na poljubno vrednost od 100 % do 1000 % v vseh aplikacijah, brezplačno in brez root dostopa. Njeno povečevalno steklo s kamero poveča pisma, nalepke in račune do 8-krat, ima svetilko, gumb za zamrznitev in visok kontrast ter lahko tiskano besedilo prebere na glas.
+S: Namestite BigFont :: Prenesite jo brezplačno iz Googla Play. Nastavi vam jo lahko tudi družinski član.
 S: Izberite velikost :: Opravite 30-sekundni test vida ali vnesite odstotek in si oglejte predogled.
 S: Tapnite Uporabi :: Enkrat dovolite spreminjanje sistemskih nastavitev. Vse aplikacije bodo uporabljale novo velikost.
 S: Odprite povečevalno steklo :: Kamero usmerite v tiskano besedilo, približajte, zamrznite sliko ali pustite, da jo aplikacija prebere na glas.
@@ -154,14 +154,14 @@ L: Dodajte bližnjico za dostopnost, da bo povečava vedno oddaljena en dotik.
 L: Očesnega zdravnika vprašajte za storitve za slabovidne. Svetujejo tudi o pripomočkih in osvetlitvi.
 H: Pogosta vprašanja
 Q: Katera nastavitev telefona je najboljša za slabovidne? :: Začnite z največjo velikostjo pisave, krepkim besedilom in visokim kontrastom. Nato dodajte Povečavo in Izberite in poslušajte.
-Q: Mi lahko telefon bere besedilo na glas? :: Da. Izberite in poslušajte prebere, kar tapnete, TalkBack prebere vse, povečevalno steklo v aplikaciji Biggy pa prebere tiskano besedilo prek kamere.
-Q: Ali obstaja večja velikost pisave od največje v Androidu? :: Da. Biggy dvigne sistemsko velikost pisave do 1000 % v vseh aplikacijah.
+Q: Mi lahko telefon bere besedilo na glas? :: Da. Izberite in poslušajte prebere, kar tapnete, TalkBack prebere vse, povečevalno steklo v aplikaciji BigFont pa prebere tiskano besedilo prek kamere.
+Q: Ali obstaja večja velikost pisave od največje v Androidu? :: Da. BigFont dvigne sistemsko velikost pisave do 1000 % v vseh aplikacijah.
 Q: Ali to deluje na telefonih Samsung in Xiaomi? :: Da. Te možnosti imajo vse znamke z Androidom. Imena menijev se nekoliko razlikujejo, zato ime poiščite v Nastavitvah.
 ''',
 '''
 T: Katera velikost pisave je najboljša za branje na telefonu?
 D: Kako veliko naj bo besedilo na vašem telefonu? Preprost test, priporočene velikosti glede na starost in vid ter kako v Androidu nastaviti pravo velikost pisave, tudi nad vgrajeno največjo vrednostjo.
-A: Najboljša velikost pisave je najmanjša, ki jo zlahka berete s telefonom na udobni razdalji 35 do 40 centimetrov, brez mežanja in brez približevanja telefona. Za večino odraslih, mlajših od 40 let, je to privzeta velikost ali korak več. Številnim starejšim od 45 let ustreza 130 % do 200 %, slabovidni pa lahko potrebujejo 300 % ali več. Android se ustavi pri 200 %, brezplačna aplikacija Biggy pa doseže 1000 %.
+A: Najboljša velikost pisave je najmanjša, ki jo zlahka berete s telefonom na udobni razdalji 35 do 40 centimetrov, brez mežanja in brez približevanja telefona. Za večino odraslih, mlajših od 40 let, je to privzeta velikost ali korak več. Številnim starejšim od 45 let ustreza 130 % do 200 %, slabovidni pa lahko potrebujejo 300 % ali več. Android se ustavi pri 200 %, brezplačna aplikacija BigFont pa doseže 1000 %.
 H: Ene najboljše velikosti ni
 P: Udobno besedilo je odvisno od treh stvari: vašega vida, razdalje do zaslona in samega zaslona. Velikost, ki je popolna na velikem telefonu blizu oči, je premajhna na majhnem telefonu na razdalji iztegnjene roke. Največ pomeni starost, saj oko po 40. letu težje ostri na blizu ter potrebuje več kontrasta in več svetlobe.
 H: Preprost test, ki ga lahko opravite takoj
@@ -187,14 +187,14 @@ L: Razdalja: telefon preblizu oči jih utruja tudi z velikim besedilom.
 H: Kako spremeniti velikost pisave v Androidu
 P: Odprite Nastavitve, pojdite na Zaslon in izberite Velikost pisave, na telefonih Samsung Velikost in slog pisave. Premikajte drsnik in opazujte vzorčno besedilo. Vgrajeni razpon se ustavi pri 200 % v Androidu 14 in novejših ter pri približno 130 % v starejših različicah.
 H: Ko potrebujete več od največje vrednosti
-P: Biggy je brezplačna aplikacija za Android, ki sistemsko velikost pisave nastavi od 100 % do 1000 % v vseh aplikacijah, brez root dostopa. Velikost predlaga s 30-sekundnim testom vida in pred uporabo pokaže predogled.
-S: Namestite Biggy :: Prenesite jo brezplačno iz Googla Play.
+P: BigFont je brezplačna aplikacija za Android, ki sistemsko velikost pisave nastavi od 100 % do 1000 % v vseh aplikacijah, brez root dostopa. Velikost predlaga s 30-sekundnim testom vida in pred uporabo pokaže predogled.
+S: Namestite BigFont :: Prenesite jo brezplačno iz Googla Play.
 S: Opravite test vida :: Telefon držite na svoji običajni razdalji za branje in izberite najmanjšo vrstico, ki jo zlahka preberete.
 S: Preverite predogled in uporabite :: Oglejte si predogled, tapnite Uporabi in enkrat dovolite spreminjanje sistemskih nastavitev.
 S: Nastavite velikosti po aplikacijah :: Za klepet in aplikacije za branje uporabite večjo velikost, za zemljevide in bančništvo pa manjšo.
 H: Pogosta vprašanja
 Q: Kakšna je privzeta velikost pisave v Androidu? :: Privzeta je 100 %. Drsnik v Nastavitvah doseže 200 % v Androidu 14 in novejših ter približno 130 % v starejših različicah.
-Q: Katera velikost pisave je najboljša za starejše? :: Številni starejši udobno berejo med 130 % in 200 %, nekateri potrebujejo več. Opravite enominutni test ali test vida v aplikaciji Biggy in poiščite svojo.
+Q: Katera velikost pisave je najboljša za starejše? :: Številni starejši udobno berejo med 130 % in 200 %, nekateri potrebujejo več. Opravite enominutni test ali test vida v aplikaciji BigFont in poiščite svojo.
 Q: Ali večja pisava škodi očem? :: Ne. Večje besedilo zmanjša napor. Oči ne oslabi.
-Q: Ali imam lahko v različnih aplikacijah različne velikosti? :: Android ima eno velikost za ves telefon. S funkcijo aplikacije Biggy za velikost besedila po aplikacijah ima lahko vsaka aplikacija svojo.
+Q: Ali imam lahko v različnih aplikacijah različne velikosti? :: Android ima eno velikost za ves telefon. S funkcijo aplikacije BigFont za velikost besedila po aplikacijah ima lahko vsaka aplikacija svojo.
 ''')
