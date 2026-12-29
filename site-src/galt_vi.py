@@ -69,7 +69,7 @@ Q: BigFont có miễn phí không? :: Có. BigFont miễn phí tải và sử d�
 ''', '''
 T: Lựa chọn thay thế BIG Launcher: điện thoại dễ dùng cho người già mà không đổi màn hình chính
 D: Đang tìm ứng dụng thay thế BIG Launcher cho người già? BigFont giữ nguyên chiếc điện thoại bố mẹ đã quen và làm nó dễ dùng: chữ to mọi ứng dụng, gọi người thân một chạm, đọc thành tiếng, cài từ máy của bạn. Miễn phí.
-A: BIG Launcher cho người già thay màn hình chính bằng các nút lớn. BigFont là lựa chọn miễn phí cho những gia đình muốn giữ nguyên chiếc điện thoại bố mẹ đã quen dùng. BigFont phóng to chữ mọi ứng dụng từ 50% đến 500%, gọi người thân bằng một lần chạm, đọc to màn hình và giấy tờ, và bạn có thể cài sẵn cho bố mẹ qua đường link hoặc mã QR. Không có gì mới phải học, không có bản đầy đủ nào phải mua.
+A: BIG Launcher cho người già thay màn hình chính bằng các nút lớn. BigFont là lựa chọn miễn phí cho những gia đình muốn giữ nguyên chiếc điện thoại bố mẹ đã quen dùng. BigFont phóng to chữ mọi ứng dụng từ 50% đến 500%, gọi người thân bằng một lần chạm, đọc to màn hình và giấy tờ, và bạn có thể cài sẵn cho bố mẹ qua đường link hoặc mã QR. Không có gì mới phải học.
 H: Vì sao nhiều gia đình không muốn đổi màn hình chính
 P: Một launcher cho người già thay đổi toàn bộ giao diện điện thoại. Với một số người, đó là lựa chọn đúng. Nhưng với nhiều người khác, đó là thay đổi lớn: các biểu tượng quen thuộc biến mất, ảnh và Zalo nằm ở chỗ mới, và mọi người trong nhà muốn giúp cũng phải học một hệ thống mới. Khi có trục trặc, không ai còn nhớ launcher đã được cài như thế nào.
 P: Thường thì vấn đề thật sự đơn giản hơn nhiều: chữ quá nhỏ, danh bạ quá dài, và giấy tờ in khó đọc. BigFont giải quyết đúng những vấn đề đó và để mọi thứ khác nguyên chỗ cũ.
