@@ -30,7 +30,7 @@ C['en'] = dict(
  faq_h='Frequently asked questions',
  faq=[
   ('Is BigFont free?','Yes. BigFont is free to download and use on Google Play.'),
-  ('How big can the text get?','Up to 1000%, far larger than the maximum Android offers in its own settings. You can also enter a custom percentage.'),
+  ('How big can the text get?','From 50% up to 500%, far larger than the maximum Android offers in its own settings. If a size turns out too big, one tap on Undo brings back the previous one.'),
   ('Do I need to root my phone?','No. BigFont only asks for permission to change system settings, which Android grants with one switch.'),
   ('Why does BigFont ask for the Accessibility Service?','Only for the optional per-app text size, so it can detect which app is open and switch the size. BigFont does not collect or share what you see or type.'),
   ('Which phones does it work on?','Android phones and tablets from Samsung, Xiaomi, OPPO, vivo, realme, Google Pixel, Motorola, Huawei and others, including foldables.'),

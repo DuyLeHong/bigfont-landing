@@ -1,0 +1,62 @@
+{
+"android-accessibility-settings-for-low-vision": {
+"t": "I-Android nokubona okubuthaka: izilungiselelo ezingu-10"
+},
+"android-read-text-aloud": {
+"t": "Yenza ifoni ye-Android ifunde umbhalo ngokuzwakalayo"
+},
+"best-font-size-for-reading-on-phone": {
+"t": "Yimuphi usayizi wefonti ongcono wokufunda efonini?"
+},
+"big-font-change-font-size-alternative": {
+"t": "Enye indlela yamahhala ye-Big Font (change font size)"
+},
+"big-launcher-alternative-seniors": {
+"t": "Esikhundleni se-BIG Launcher: ifoni elula yabadala"
+},
+"bigger-text-than-android-maximum": {
+"t": "Yenza umbhalo ube mkhulu kunomkhawulo we-Android"
+},
+"biggy-5-50-new-design-read-aloud-call-family": {
+"t": "I-BigFont 5.50: ukubukeka okusha, umbhalo ofika ku-500%"
+},
+"dark-mode-or-light-mode-for-eyes": {
+"t": "Imodi emnyama noma ekhanyayo: iyiphi engcono emehlweni?"
+},
+"different-font-size-for-each-app-android": {
+"t": "Usayizi wefonti ohlukile wohlelo ngalunye ku-Android"
+},
+"font-size-vs-display-size-android": {
+"t": "Usayizi wefonti nosayizi wesibonisi: uyini umehluko?"
+},
+"magnifier-app-alternative-reads-aloud": {
+"t": "I-app yesikhulisi efunda umbhalo omncane ngokuzwakalayo"
+},
+"make-android-phone-easier-to-read": {
+"t": "Umbhalo wefoni mncane kakhulu? Izindlela ezingu-9"
+},
+"make-web-pages-bigger-android-browser": {
+"t": "Ungawakhulisa kanjani amakhasi ewebhu ku-Chrome"
+},
+"make-whatsapp-text-bigger": {
+"t": "Ungawenza kanjani umbhalo we-WhatsApp ube mkhulu"
+},
+"phone-camera-magnifier-read-aloud": {
+"t": "Sebenzisa ifoni njengesibonakhulu esifunda ngokuzwakalayo"
+},
+"phone-eye-strain-20-20-20-rule": {
+"t": "Ifoni ikhathaza amehlo akho? Umthetho ka-20-20-20"
+},
+"phone-text-size-changed-by-itself-reset": {
+"t": "Usayizi wombhalo wefoni uzishintshele? Uwubuyisela kanje"
+},
+"read-phone-screen-in-sunlight": {
+"t": "Indlela yokufunda isikrini sefoni elangeni"
+},
+"set-up-phone-for-elderly-parents": {
+"t": "Indlela yokusethela abazali asebekhulile ifoni"
+},
+"why-phone-text-is-harder-to-read-after-40": {
+"t": "Kungani kuba nzima ukufunda efonini ngemva kweminyaka engu-40"
+}
+}

@@ -1,0 +1,62 @@
+{
+"android-accessibility-settings-for-low-vision": {
+"t": "Нашар көретіндерге арналған Android: 10 параметр"
+},
+"android-read-text-aloud": {
+"t": "Android-та мәтінді дауыстап оқуды қалай қосуға болады"
+},
+"best-font-size-for-reading-on-phone": {
+"t": "Телефоннан оқу үшін қандай қаріп өлшемі ең жақсы?"
+},
+"big-font-change-font-size-alternative": {
+"t": "Big Font (change font size) қолданбасының тегін баламасы"
+},
+"big-launcher-alternative-seniors": {
+"t": "BIG Launcher баламасы: егде адамдарға оңай телефон"
+},
+"bigger-text-than-android-maximum": {
+"t": "Android-та қаріпті ең үлкен өлшемнен қалай үлкейтеді"
+},
+"biggy-5-50-new-design-read-aloud-call-family": {
+"t": "BigFont 5.50: жаңа көрініс, 500%-ға дейінгі мәтін"
+},
+"dark-mode-or-light-mode-for-eyes": {
+"t": "Қараңғы режим бе, жарық режим бе: көзге қайсысы жақсы?"
+},
+"different-font-size-for-each-app-android": {
+"t": "Android-та әр қолданбаға бөлек қаріп өлшемі"
+},
+"font-size-vs-display-size-android": {
+"t": "Қаріп өлшемі мен дисплей өлшемі: айырмашылығы неде?"
+},
+"magnifier-app-alternative-reads-aloud": {
+"t": "Ұсақ жазуға арналған, дауыстап оқитын лупа қолданбасы"
+},
+"make-android-phone-easier-to-read": {
+"t": "Телефондағы әріптер ұсақ па? Мәтінді үлкейтудің 9 жолы"
+},
+"make-web-pages-bigger-android-browser": {
+"t": "Android-те Chrome-да қаріпті қалай үлкейтуге болады"
+},
+"make-whatsapp-text-bigger": {
+"t": "WhatsApp пен Telegram-да қаріпті қалай үлкейтуге болады"
+},
+"phone-camera-magnifier-read-aloud": {
+"t": "Телефондағы лупа: мәтінді үлкейтіп, дауыстап оқиды"
+},
+"phone-eye-strain-20-20-20-rule": {
+"t": "Телефоннан көз шаршай ма? 20-20-20 ережесі"
+},
+"phone-text-size-changed-by-itself-reset": {
+"t": "Телефондағы қаріп өзі өзгеріп кетті ме? Қалай қайтарады"
+},
+"read-phone-screen-in-sunlight": {
+"t": "Күн астында телефон экраны көрінбей ме? Не істеу керек"
+},
+"set-up-phone-for-elderly-parents": {
+"t": "Қарт ата-анаға телефонды қалай баптауға болады"
+},
+"why-phone-text-is-harder-to-read-after-40": {
+"t": "40 жастан кейін телефоннан оқу неге қиындайды"
+}
+}
