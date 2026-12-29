@@ -38,7 +38,7 @@ Q: Uma fonte maior enfraquece os olhos? :: Não. Uma fonte maior só reduz o esf
 Q: Qual tamanho de fonte é bom para quem tem mais de 50 anos? :: Depende da sua visão e da tela. Muita gente fica confortável entre 130% e 200%. Faça o teste de visão do BigFont e suba mais um nível se ler ainda exigir esforço.
 ''',
 '''
-T: Olhos cansados por causa do celular? A regra 20-20-20 e 8 ajustes que ajudam
+T: Vista cansada por causa do celular? A regra 20-20-20 e 8 ajustes que ajudam
 D: Olhos secos, ardendo ou cansados depois de muito tempo no celular são sinais de fadiga ocular digital. Conheça a regra 20-20-20, os hábitos que protegem os olhos e os ajustes do Android que deixam a leitura menos cansativa.
 A: A fadiga ocular digital é o cansaço, o ressecamento e a visão embaçada que surgem quando se olha para uma tela por muito tempo. O remédio mais simples é a regra 20-20-20: a cada 20 minutos, olhe para algo a 20 pés (cerca de 6 metros) de distância por 20 segundos. Piscar mais, segurar o celular mais longe e aumentar o texto reduzem ainda mais o esforço. Se a maior fonte do seu Android ainda for pequena, o app gratuito BigFont aumenta até 1000%.
 H: O que é a fadiga ocular digital
@@ -68,7 +68,7 @@ L: Brilho adaptável: ajusta a tela à luz ao redor.
 L: Tema escuro: menos ofuscamento à noite.
 L: Modo noturno ou conforto visual: cores mais quentes depois do pôr do sol.
 L: Mais escuro: reduz o brilho abaixo do mínimo normal para ler na cama.
-H: Deixe o texto do tamanho que você precisa com o BigFont
+H: Deixe a letra do tamanho que você precisa com o BigFont
 P: Se no maior tamanho de fonte você ainda se inclina na direção da tela, o texto está pequeno demais para você. O BigFont define o tamanho da fonte do Android de 100% a 1000% em todos os apps, grátis e sem root, para você ler com o celular a uma distância confortável.
 S: Instale o BigFont :: Baixe grátis no Google Play.
 S: Descubra o seu tamanho :: Faça o teste de visão de 30 segundos ou escolha um tamanho na lista.
@@ -81,7 +81,7 @@ Q: O modo escuro reduz o cansaço visual? :: Ele reduz o ofuscamento em ambiente
 Q: Fontes maiores ajudam contra o cansaço visual? :: Sim. Um texto maior permite segurar o celular mais longe e ler sem apertar os olhos, o que reduz o esforço.
 ''',
 '''
-T: Como enxergar a tela do celular sob sol forte
+T: Como enxergar a tela do celular no sol
 D: Não consegue ver o celular na rua? Veja os ajustes e truques simples que deixam a tela do Android legível sob sol direto: brilho, contraste, tema claro, texto maior e em negrito, e mais.
 A: Para ler o celular sob sol forte, aumente o brilho ao máximo ou deixe o brilho adaptável ativado, mude para o tema claro, ative o texto em negrito e em alto contraste e aumente a fonte. Depois vire a tela para longe do sol, procure sombra e limpe o vidro. Letras grandes e grossas continuam legíveis mesmo quando a tela parece desbotada, e o app gratuito BigFont amplia o texto do Android até 1000%.
 H: Por que a tela some no sol
@@ -116,7 +116,7 @@ Q: Por que minha tela escurece no sol? :: Provavelmente o celular está quente. 
 Q: Uma fonte maior ajuda ao ar livre? :: Sim. Letras grandes e em negrito continuam legíveis com muito menos contraste que as pequenas.
 ''',
 '''
-T: Baixa visão e Android: 10 ajustes de acessibilidade que deixam o celular usável de novo
+T: Baixa visão no Android: 10 ajustes de acessibilidade que facilitam o uso do celular
 D: Guia prático do Android para pessoas com baixa visão, catarata, degeneração macular ou glaucoma, e para suas famílias: texto grande, ampliação, contraste, opções de cor, leitura em voz alta e controle por voz.
 A: O Android tem boas ferramentas para baixa visão: texto grande e em negrito, alto contraste, ampliação, correção de cor, Selecionar para ouvir, o leitor de tela TalkBack e controle por voz com o Google Assistente. Comece pelo tamanho do texto e pelo contraste, depois acrescente a ampliação e a leitura em voz alta. Quando a fonte máxima do sistema é pequena demais, o app gratuito BigFont aumenta até 1000% e traz uma lupa com câmera que lê texto impresso em voz alta.
 H: O que significa baixa visão
@@ -159,8 +159,8 @@ Q: Existe um tamanho de fonte maior que o máximo do Android? :: Sim. O BigFont 
 Q: Funciona em celulares Samsung e Xiaomi? :: Sim. Todas as marcas de Android têm essas opções. Os nomes dos menus mudam um pouco, então pesquise o nome em Configurações.
 ''',
 '''
-T: Qual é o melhor tamanho de fonte para ler no celular?
-D: De que tamanho deve ser o texto do seu celular? Um teste simples, tamanhos recomendados por idade e visão, e como definir o tamanho de fonte certo no Android, até acima do máximo do sistema.
+T: Qual é o melhor tamanho de letra para ler no celular?
+D: De que tamanho deve ser a letra do seu celular? Um teste simples, tamanhos recomendados por idade e visão, e como definir o tamanho de fonte certo no Android, até acima do máximo do sistema.
 A: O melhor tamanho de fonte é o menor que você lê com facilidade com o celular a uma distância confortável de 35 a 40 centímetros, sem apertar os olhos e sem aproximar o aparelho. Para a maioria dos adultos com menos de 40 anos, é o padrão ou um nível acima. Muita gente com mais de 45 fica confortável entre 130% e 200%, e pessoas com baixa visão podem precisar de 300% ou mais. O Android para em 200%, e o app gratuito BigFont chega a 1000%.
 H: Não existe um único tamanho ideal
 P: Um texto confortável depende de três coisas: a sua visão, a distância até a tela e a própria tela. Um tamanho perfeito num celular grande segurado de perto fica pequeno demais num celular compacto com o braço esticado. A idade é o que mais pesa, porque depois dos 40 o olho foca pior de perto e precisa de mais contraste e mais luz.

@@ -1,8 +1,8 @@
 {
  "title": "Textgrößen-Test: So sieht große Schrift auf dem Handy aus",
- "meta": "Kostenloser Online-Test für die Textgröße. Schieben Sie den Regler von 100 % bis 1000 % und sehen Sie, wie Nachrichten, eine Benachrichtigung und die Einstellungen auf einem Android-Handy aussehen würden. Nichts zu installieren.",
+ "meta": "Kostenloser Online-Test für die Textgröße. Schieben Sie den Regler von 100 % bis 500 % und sehen Sie, wie Nachrichten, eine Benachrichtigung und die Einstellungen auf einem Android-Handy aussehen würden. Nichts zu installieren.",
  "h1": "Textgrößen-Test: Wie groß sollte die Schrift auf Ihrem Handy sein?",
- "answer": "Schieben Sie den Regler und sehen Sie, wie Nachrichten, eine Benachrichtigung und der Einstellungsbildschirm in jeder Größe aussehen. Die Android-Einstellungen enden bei 200 % (auf älteren Handys bei etwa 130 %). BigFont geht in jeder App bis 1000 %.",
+ "answer": "Schieben Sie den Regler und sehen Sie, wie Nachrichten, eine Benachrichtigung und der Einstellungsbildschirm in jeder Größe aussehen. Die Android-Einstellungen enden bei 200 % (auf älteren Handys bei etwa 130 %). BigFont geht in jeder App bis 500 %.",
  "crumb": "Textgrößen-Test",
  "size_label": "Textgröße",
  "chip_normal": "Normal",
@@ -34,6 +34,6 @@
  "q3": "Ist die Vorschau genau?",
  "a3": "Sie kommt nahe heran, aber jedes Handy und jede App stellt Text etwas anders dar. Nutzen Sie sie zum Vergleichen der Größen und stellen Sie die Größe dann in BigFont genau ein. Die App zeigt eine Live-Vorschau, bevor Sie auf Anwenden tippen.",
  "card_title": "Textgrößen-Test: So sieht große Schrift auf dem Handy aus",
- "card_desc": "Probieren Sie Größen von 100 % bis 1000 % auf einem Beispiel-Handybildschirm aus, bevor Sie etwas an Ihrem Handy ändern.",
+ "card_desc": "Probieren Sie Größen von 100 % bis 500 % auf einem Beispiel-Handybildschirm aus, bevor Sie etwas an Ihrem Handy ändern.",
  "guide_link": "Nicht sicher, welche Größe Sie brauchen? Machen Sie den Textgrößen-Test."
 }

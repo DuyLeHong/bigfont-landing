@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 gt('de',
 '''
-T: WhatsApp-Schrift größer machen auf Android (und in anderen Chat-Apps)
+T: WhatsApp-Schrift vergrößern auf Android (und in anderen Chat-Apps)
 D: WhatsApp-Nachrichten zu klein? So ändern Sie die Schriftgröße in WhatsApp und vergrößern die ganze App mit Android oder der kostenlosen App BigFont bis 500 %.
 A: So wird die Schrift in WhatsApp größer: WhatsApp öffnen, auf die drei Punkte tippen, dann Einstellungen, Chats, Schriftgröße, und Groß wählen. Das ändert nur die Nachrichten. Sollen auch Chatliste, Namen und Menüs größer werden, erhöhen Sie die Schriftgröße des Handys. Reicht das Maximum von Android nicht, geht die kostenlose App BigFont bis 500 %.
 H: Die Schriftgröße in WhatsApp ändern
@@ -33,7 +33,7 @@ Q: Sehen andere meine große Schrift? :: Nein. Die Größe ändert sich nur auf 
 Q: Kann ich nur die Nachricht vergrößern, die ich gerade lese? :: In WhatsApp selbst nicht. Mit der Vergrößerungsgeste aus den Bedienungshilfen von Android können Sie einen Teil des Bildschirms kurz vergrößern.
 Q: Bei großer Schrift sind Wörter abgeschnitten. Was tun? :: Gehen Sie eine Stufe zurück, oder lassen Sie das Handy auf Ihrer Größe und geben Sie nur dieser App über Größen pro App eine kleinere.
 ''', '''
-T: Webseiten auf Android vergrößern: Chrome und andere Browser
+T: Schrift auf Webseiten vergrößern unter Android: Chrome und andere Browser
 D: Winzige Schrift auf Webseiten? So zoomen Sie eine Seite, stellen in Chrome eine größere Schrift für alle Seiten ein, nutzen den Lesemodus und lösen hartnäckige Fälle.
 A: Öffnen Sie in Chrome auf Android eine Seite, tippen Sie auf die drei Punkte, dann auf Zoom, und bewegen Sie den Regler. Der Text wird größer, und die Zeilen passen trotzdem auf den Bildschirm. Für alle Webseiten öffnen Sie in Chrome Einstellungen, Bedienungshilfen und erhöhen den Standardzoom. Soll die Schrift auch in anderen Apps groß sein, ändern Sie die Schriftgröße des Handys oder nutzen die kostenlose App BigFont bis 500 %.
 H: Eine Seite oder alle Seiten in Chrome zoomen
@@ -95,7 +95,7 @@ Q: Welche Sprachen kann das Handy vorlesen? :: Bildschirm vorlesen spricht jede 
 Q: Können andere mithören? :: Ja, der Ton kommt aus dem Lautsprecher. Nutzen Sie für private Nachrichten Kopfhörer.
 Q: Warum liest das Handy mit fremdem Akzent? :: Die Stimme ist auf eine andere Sprache eingestellt. Ändern Sie die Sprache in den Android-Einstellungen unter Sprachausgabe.
 ''', '''
-T: Schriftgröße am Handy hat sich von selbst geändert? So wird sie normal
+T: Schriftgröße am Handy hat sich von selbst geändert? So stellen Sie sie zurück
 D: Schrift am Handy plötzlich riesig oder winzig? Erfahren Sie, warum sich die Größe ändert, wie Sie sie in einer Minute zurücksetzen und nach Updates behalten.
 A: Ist die Schrift auf dem Handy plötzlich zu groß oder zu klein, öffnen Sie Einstellungen, Display, dann Schriftgröße oder Anzeigegröße und Text, und schieben Sie den Regler auf Standard oder tippen Sie auf Zurücksetzen. Wirkt der ganze Bildschirm vergrößert, schalten Sie in den Bedienungshilfen die Vergrößerung aus. Damit es nicht wieder passiert, kann die kostenlose App BigFont Ihre Größe nach jedem Neustart wiederherstellen.
 H: Warum sich die Schriftgröße ändert

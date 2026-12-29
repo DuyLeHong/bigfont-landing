@@ -1,8 +1,8 @@
 {
  "title": "Test della dimensione del testo: guarda quanto è grande il testo sul telefono",
- "meta": "Test gratuito online della dimensione del testo. Sposta il cursore dal 100% al 1000% e guarda come apparirebbero i messaggi, una notifica e le impostazioni su un telefono Android. Niente da installare.",
+ "meta": "Test gratuito online della dimensione del testo. Sposta il cursore dal 100% al 500% e guarda come apparirebbero i messaggi, una notifica e le impostazioni su un telefono Android. Niente da installare.",
  "h1": "Test della dimensione del testo: quanto dovrebbe essere grande il testo sul tuo telefono?",
- "answer": "Sposta il cursore e guarda come appaiono i messaggi, una notifica e la schermata delle impostazioni a ogni dimensione. Le impostazioni di Android si fermano al 200% (circa il 130% sui telefoni più vecchi). BigFont arriva fino al 1000% in tutte le app.",
+ "answer": "Sposta il cursore e guarda come appaiono i messaggi, una notifica e la schermata delle impostazioni a ogni dimensione. Le impostazioni di Android si fermano al 200% (circa il 130% sui telefoni più vecchi). BigFont arriva fino al 500% in tutte le app.",
  "crumb": "Test della dimensione del testo",
  "size_label": "Dimensione testo",
  "chip_normal": "Normale",
@@ -34,6 +34,6 @@
  "q3": "L'anteprima è esatta?",
  "a3": "È molto simile, ma ogni telefono e ogni app mostrano il testo in modo leggermente diverso. Usala per confrontare le dimensioni, poi regola con precisione in BigFont, che mostra un'anteprima dal vivo prima che tu tocchi Applica.",
  "card_title": "Test della dimensione del testo: guarda quanto è grande il testo sul telefono",
- "card_desc": "Prova dimensioni dal 100% al 1000% su uno schermo di telefono di esempio prima di cambiare qualcosa sul tuo telefono.",
+ "card_desc": "Prova dimensioni dal 100% al 500% su uno schermo di telefono di esempio prima di cambiare qualcosa sul tuo telefono.",
  "guide_link": "Non sai quale dimensione ti serve? Prova il test della dimensione del testo."
 }

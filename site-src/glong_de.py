@@ -69,7 +69,7 @@ Q: Funktioniert das auf Samsung, Xiaomi, OPPO und anderen Marken? :: Ja. Die App
 Q: Ist es sicher, den Bedienungshilfen-Dienst zu aktivieren? :: BigFont nutzt den Dienst nur, um für diese Funktion die geöffnete App zu erkennen, und erfasst oder teilt keine Bildschirminhalte. Sie können ihn jederzeit ausschalten.
 ''',
 '''
-T: Text auf dem Handy zu klein? 9 Wege, ein Android-Handy besser lesbar zu machen
+T: Schrift auf dem Handy zu klein? 9 Wege, Android besser lesbar zu machen
 D: Ein vollständiger Ratgeber für ein augenfreundlicheres Android-Handy: größerer und kräftigerer Text, größere Schaltflächen, besserer Kontrast, dunkles Design, Zoom, Vorlesen und eine Lupe für Kleingedrucktes.
 A: Um ein Android-Handy besser lesbar zu machen, erhöhen Sie zuerst die Schriftgröße, aktivieren dann fetten Text und hohen Kontrast, erhöhen die Anzeigegröße, wenn Schaltflächen schwer zu treffen sind, und nutzen das dunkle Design mit angenehmer Helligkeit gegen Blendung. Wenn die größte eingebaute Schriftgröße noch zu klein ist, hebt die kostenlose App BigFont sie auf bis zu 1000 % und bietet zusätzlich eine Kameralupe, die gedruckten Text vorliest.
 H: 1. Schriftgröße erhöhen

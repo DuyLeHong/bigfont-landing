@@ -69,7 +69,7 @@ Q: Funciona en Samsung, Xiaomi, OPPO i altres marques? :: Sí. Funciona en telè
 Q: És segur activar el servei d'accessibilitat? :: BigFont només fa servir el servei per detectar l'aplicació oberta per a aquesta funció i no recull ni comparteix el contingut de la pantalla. El podeu desactivar quan vulgueu.
 ''',
 '''
-T: El text del telèfon és massa petit? 9 maneres de fer que un telèfon Android sigui més fàcil de llegir
+T: La lletra del mòbil és massa petita? 9 maneres de llegir millor a Android
 D: Una guia completa per fer que un telèfon Android cansi menys la vista: text més gran i més gruixut, botons més grans, millor contrast, tema fosc, zoom, lectura en veu alta i una lupa per a la lletra petita impresa.
 A: Perquè un telèfon Android sigui més fàcil de llegir, primer augmenteu la mida de la lletra, després activeu el text en negreta i l'alt contrast, augmenteu la mida de visualització si costa encertar els botons i feu servir el tema fosc amb una brillantor còmoda per reduir l'enlluernament. Si fins i tot la lletra integrada més gran encara és petita, l'aplicació gratuïta BigFont l'augmenta fins al 1000 % i afegeix una lupa amb la càmera que llegeix el text imprès en veu alta.
 H: 1. Augmenteu la mida de la lletra

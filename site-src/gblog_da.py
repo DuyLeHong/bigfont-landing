@@ -116,7 +116,7 @@ Q: Hvorfor dæmpes min skærm i solen? :: Telefonen er sandsynligvis varm. Den s
 Q: Hjælper større skrift udenfor? :: Ja. Store, fede bogstaver kan læses ved meget lavere kontrast end små.
 ''',
 '''
-T: Nedsat syn og Android: 10 hjælpefunktioner, der gør telefonen brugbar igen
+T: Nedsat syn og Android: 10 hjælpefunktioner, der gør telefonen nemmere at bruge
 D: En praktisk Android-guide til personer med nedsat syn, grå stær, makuladegeneration eller grøn stær og til deres pårørende: større tekst, forstørrelse, kontrast, farvemuligheder, oplæsning og stemmestyring.
 A: Android har stærke værktøjer til nedsat syn: større og fed tekst, høj kontrast, forstørrelse, farvekorrigering, Tekstoplæsning, skærmlæseren TalkBack og stemmestyring med Google Assistent. Begynd med tekststørrelse og kontrast, og tilføj derefter forstørrelse og oplæsning. Når den indbyggede største skrift er for lille, hæver gratisappen BigFont den op til 1000 % og tilføjer en kameralup, der læser trykt tekst højt.
 H: Hvad nedsat syn betyder

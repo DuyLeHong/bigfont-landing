@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 gb('nl',
 '''
-T: Waarom tekst op je telefoon na je 40e moeilijker te lezen is en wat je eraan doet
+T: Waarom lezen op je telefoon na je 40e lastiger wordt en wat je eraan doet
 D: Zijn kleine letters op je telefoon na je veertigste ineens wazig? Dat is presbyopie, een normale verandering van het oog. Lees waarom het gebeurt, hoe je het herkent en hoe je je Android-telefoon instelt om weer prettig te lezen.
 A: Vanaf ongeveer je 40e verliest de lens in je oog langzaam zijn soepelheid, waardoor scherpstellen op dingen dichtbij, zoals een telefoonscherm, moeilijker wordt. Dat heet presbyopie of ouderdomsverziendheid en bijna iedereen krijgt het. Een leesbril corrigeert het, en grotere en vettere tekst op je telefoon neemt het grootste deel van de dagelijkse inspanning weg. Is de grootste lettergrootte van Android nog te klein, dan vergroot de gratis app BigFont die tot 1000%.
 H: Wat er na je 40e in je ogen verandert
@@ -116,7 +116,7 @@ Q: Waarom dimt mijn scherm in de zon? :: De telefoon is waarschijnlijk warm. Hij
 Q: Helpt een groter lettertype buiten? :: Ja. Grote, vette letters blijven leesbaar bij een veel lager contrast dan kleine letters.
 ''',
 '''
-T: Slechtziendheid en Android: 10 toegankelijkheidsinstellingen die je telefoon weer bruikbaar maken
+T: Slechtziend en Android: 10 toegankelijkheidsinstellingen die je telefoon makkelijker maken
 D: Een praktische Android-gids voor mensen met slechtziendheid, staar, maculadegeneratie of glaucoom en voor hun familie: grotere tekst, vergroting, contrast, kleuropties, voorlezen en spraakbesturing.
 A: Android heeft sterke hulpmiddelen bij slechtziendheid: grotere en vette tekst, hoog contrast, vergroting, kleurcorrectie, Selecteer om voor te lezen, de schermlezer TalkBack en spraakbesturing met Google Assistent. Begin met tekstgrootte en contrast, en voeg daarna vergroting en voorlezen toe. Is het ingebouwde maximum te klein, dan vergroot de gratis app BigFont de letters tot 1000% en voegt hij een camera-vergrootglas toe dat gedrukte tekst voorleest.
 H: Wat slechtziendheid betekent

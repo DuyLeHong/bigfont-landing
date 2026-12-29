@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 gb('ca',
 '''
-T: Per què costa més llegir el text del mòbil després dels 40 i què hi podeu fer
+T: Per què costa més llegir al mòbil després dels 40 i què hi podeu fer
 D: Teniu més de 40 anys i el text petit del mòbil de sobte es veu borrós? És la presbícia, un canvi normal de l'ull. Vegeu per què passa, com reconèixer-la i com configurar el mòbil Android per tornar a llegir còmodament.
 A: Cap als 40 anys, el cristal·lí de l'ull perd flexibilitat a poc a poc i costa més enfocar coses properes com la pantalla del mòbil. Això s'anomena presbícia o vista cansada i afecta gairebé tothom. Les ulleres de lectura la corregeixen, i un text més gran i més gruixut al mòbil elimina la major part de l'esforç diari. Si la mida de lletra més gran d'Android encara és petita, l'aplicació gratuïta BigFont l'augmenta fins al 1000%.
 H: Què canvia als ulls després dels 40
@@ -116,7 +116,7 @@ Q: Per què la pantalla s'atenua al sol? :: Probablement el mòbil està calent.
 Q: Una lletra més gran ajuda a l'exterior? :: Sí. Les lletres grans i gruixudes continuen sent llegibles amb un contrast molt més baix que les petites.
 ''',
 '''
-T: Baixa visió i Android: 10 ajustos d'accessibilitat que fan que el mòbil torni a ser útil
+T: Baixa visió i Android: 10 ajustos d'accessibilitat que fan el mòbil més fàcil de fer servir
 D: Guia pràctica d'Android per a persones amb baixa visió, cataractes, degeneració macular o glaucoma i per a les seves famílies: text més gran, ampliació, contrast, opcions de color, lectura en veu alta i control per veu.
 A: Android té eines potents per a la baixa visió: text més gran i en negreta, alt contrast, ampliació, correcció de color, Selecciona per parlar, el lector de pantalla TalkBack i control per veu amb l'Assistent de Google. Comenceu per la mida del text i el contrast, i després afegiu-hi l'ampliació i la lectura en veu alta. Quan el màxim de lletra integrat és massa petit, l'aplicació gratuïta BigFont el puja fins al 1000% i afegeix una lupa amb la càmera que llegeix el text imprès en veu alta.
 H: Què vol dir baixa visió

@@ -33,7 +33,7 @@ Q: Els altres veuen la meva lletra gran? :: No. La mida només canvia al teu mò
 Q: Puc ampliar només el missatge que llegeixo? :: A WhatsApp, no. Amb el gest d'ampliació de l'accessibilitat d'Android pots ampliar una part de la pantalla una estona.
 Q: Amb lletra gran es tallen paraules. Què faig? :: Baixa un nivell, o deixa el mòbil a la teva mida i dona'n una de més petita només a aquella aplicació.
 ''', '''
-T: Com ampliar pàgines web a Android: Chrome i altres navegadors
+T: Com fer més gran la lletra de les pàgines web a Android: Chrome i altres navegadors
 D: El text dels webs és minúscul? Amplia una pàgina o tots els llocs a Chrome a Android, fes servir el mode de lectura i arregla les pàgines que no creixen.
 A: A Chrome per a Android, obre una pàgina, toca els tres punts, després Zoom, i mou el control lliscant. El text creix i les línies encara caben a la pantalla. Per a tots els llocs, obre a Chrome Configuració, Accessibilitat i augmenta el zoom predeterminat. Si també vols lletra gran a les altres aplicacions, canvia la mida del mòbil o fes servir BigFont, gratis, fins al 500%.
 H: Una pàgina o totes les pàgines a Chrome

@@ -35,7 +35,7 @@ Q: Une police plus grande ralentit-elle le téléphone ou consomme-t-elle plus d
 Q: Puis-je annuler la modification ? :: Oui. Ramenez le curseur en arrière dans Paramètres, ou touchez réinitialiser dans BigFont pour revenir aussitôt à 100 %.
 ''',
 '''
-T: Comment définir une taille de police différente pour chaque application sur Android
+T: Comment régler une taille de police différente pour chaque application sur Android
 D: Android n'a qu'une seule taille de police pour tout le téléphone. Ce guide montre comment donner à chaque application sa propre taille, par exemple un grand texte dans la messagerie et un texte normal dans les cartes, avec l'application gratuite BigFont.
 A: Android seul ne peut pas régler la taille de police par application : le réglage du système s'applique à tout le téléphone. Pour utiliser des tailles différentes, installez l'application gratuite BigFont, activez la fonction de taille par application et choisissez un pourcentage pour chaque application souhaitée. BigFont change ensuite la taille automatiquement chaque fois que vous ouvrez l'une d'elles.
 H: Pourquoi une seule taille ne convient pas à toutes les applications
@@ -69,8 +69,8 @@ Q: Fonctionne-t-elle sur Samsung, Xiaomi, OPPO et d'autres marques ? :: Oui. Ell
 Q: Est-il sûr d'activer le service d'accessibilité ? :: BigFont n'utilise le service que pour détecter l'application ouverte pour cette fonction et ne collecte ni ne partage le contenu de l'écran. Vous pouvez le désactiver quand vous voulez.
 ''',
 '''
-T: Texte du téléphone trop petit ? 9 façons de rendre un téléphone Android plus lisible
-D: Un guide complet pour reposer vos yeux sur un téléphone Android : texte plus grand et plus épais, boutons plus gros, meilleur contraste, thème sombre, zoom, lecture à voix haute et loupe pour les petits caractères imprimés.
+T: Écriture trop petite sur le téléphone ? 9 façons de rendre Android plus lisible
+D: L'écriture de votre téléphone est trop petite ? Un guide complet pour reposer vos yeux sur Android : police plus grande et en gras, boutons plus gros, meilleur contraste, thème sombre, zoom, lecture à voix haute et loupe pour les petits caractères imprimés.
 A: Pour rendre un téléphone Android plus lisible, augmentez d'abord la taille de police, puis activez le texte en gras et le contraste élevé, augmentez la taille d'affichage si les boutons sont difficiles à toucher, et utilisez le thème sombre avec une luminosité confortable pour réduire l'éblouissement. Si la plus grande taille de police intégrée reste trop petite, l'application gratuite BigFont la porte jusqu'à 1000 % et ajoute une loupe par caméra qui lit à voix haute le texte imprimé.
 H: 1. Augmentez la taille de police
 P: C'est le changement le plus utile. Ouvrez Paramètres, allez dans Affichage et déplacez le curseur Taille de police vers la droite. Le texte des messages, des contacts, des e-mails et de la plupart des applications grandit aussitôt. Android s'arrête à 200 % sur la version 14 et suivantes, et à environ 130 % sur les versions plus anciennes.

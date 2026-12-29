@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 gb('ro',
 '''
-T: De ce textul de pe telefon se citește mai greu după 40 de ani și ce poți face
+T: De ce se citește mai greu pe telefon după 40 de ani și ce poți face
 D: După patruzeci de ani, scrisul mărunt de pe telefon a devenit dintr-odată neclar? Este prezbiopia, o schimbare normală a ochiului. Află de ce apare, cum o recunoști și cum îți setezi telefonul Android ca să citești din nou comod.
 A: De la aproximativ 40 de ani, cristalinul ochiului își pierde treptat elasticitatea, așa că devine mai greu să focalizezi pe lucruri apropiate, cum este ecranul telefonului. Se numește prezbiopie și apare la aproape toată lumea. Ochelarii de citit o corectează, iar un text mai mare și mai gros pe telefon elimină cea mai mare parte din efortul zilnic. Dacă cea mai mare dimensiune a fontului din Android este încă prea mică, aplicația gratuită BigFont o mărește până la 1000%.
 H: Ce se schimbă la ochi după 40 de ani

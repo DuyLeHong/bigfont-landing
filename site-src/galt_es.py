@@ -67,7 +67,7 @@ Q: ¿En qué idiomas lee BigFont en voz alta? :: BigFont usa la voz de tu teléf
 Q: ¿Leer papeles envía mis cartas a algún sitio? :: No. BigFont encuentra las palabras en tu propio teléfono con los servicios de Google Play y no envía nada. La primera vez, el teléfono puede descargar un pequeño módulo de texto.
 Q: ¿BigFont es gratis? :: Sí. BigFont es gratis para descargar y usar.
 ''', '''
-T: Una alternativa a BIG Launcher: un teléfono fácil para mayores sin cambiar la pantalla de inicio
+T: Una alternativa a BIG Launcher: un celular fácil para adultos mayores sin cambiar la pantalla de inicio
 D: ¿Buscas una alternativa a BIG Launcher para mayores? BigFont mantiene el teléfono que tus padres ya conocen y lo hace fácil: letra grande en todas las apps, llamadas a la familia con un toque, lectura en voz alta y configuración desde tu teléfono. Gratis.
 A: BIG Launcher para mayores sustituye la pantalla de inicio por botones grandes. BigFont es una alternativa gratis para las familias que prefieren mantener el teléfono que sus padres ya conocen. Agranda la letra de todas las apps, del 50% al 500%, llama a la familia con un toque, lee la pantalla y los papeles en voz alta, y puedes configurarlo para tus padres con un enlace o un código QR. Nada nuevo que aprender y ninguna versión completa que comprar.
 H: Por qué muchas familias no quieren una pantalla de inicio nueva

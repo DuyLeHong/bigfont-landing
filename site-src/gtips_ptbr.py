@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 gt('pt-BR',
 '''
-T: Como aumentar a letra do WhatsApp no Android (e de outros apps de conversa)
+T: Como aumentar a letra do WhatsApp no celular Android
 D: As mensagens do WhatsApp estão pequenas demais? Mude a letra no próprio WhatsApp e aumente o app inteiro com o ajuste do Android ou com o BigFont, grátis, até 500%.
 A: Para aumentar a letra do WhatsApp, abra o WhatsApp, toque nos três pontos, depois em Configurações, Conversas, Tamanho da fonte e escolha Grande. Isso muda só as mensagens. Para aumentar também a lista de conversas, os nomes e os menus, aumente o tamanho do texto do celular. Se o máximo do Android ainda for pouco, o app gratuito BigFont chega a 500%.
 H: Mudar a letra dentro do WhatsApp
@@ -33,7 +33,7 @@ Q: As outras pessoas veem minha letra grande? :: Não. O tamanho muda só no seu
 Q: Dá para aumentar só a mensagem que estou lendo? :: No próprio WhatsApp, não. Você pode usar o gesto de ampliação da acessibilidade do Android para aumentar por um momento uma parte da tela.
 Q: Com a letra muito grande, algumas palavras ficam cortadas. O que faço? :: Diminua um passo, ou deixe o celular no seu tamanho e use um menor só nesse app em Tamanhos por aplicativo.
 ''', '''
-T: Como aumentar as páginas da internet no Android: Chrome e outros navegadores
+T: Como aumentar a letra dos sites no Android: Chrome e outros navegadores
 D: Sites com letra minúscula? Veja como dar zoom em uma página, definir um tamanho maior para todos os sites no Chrome, usar o modo de leitura e resolver sites teimosos.
 A: No Chrome do Android, abra a página, toque nos três pontos, depois em Zoom e mova o controle. A letra cresce e as linhas continuam cabendo na tela. Para aumentar todos os sites, abra Configurações, Acessibilidade, dentro do Chrome, e aumente o zoom padrão. Para ter letra grande nos outros apps também, mude o tamanho do texto do celular ou use o BigFont, grátis, até 500%.
 H: Zoom em uma página ou em todas no Chrome
@@ -63,7 +63,7 @@ Q: Como volto ao tamanho normal? :: Leve o zoom do navegador de volta a 100%. No
 Q: Dar zoom gasta mais dados móveis? :: Não. A página já está no seu celular. Só muda o jeito de mostrar.
 Q: Existe um jeito rápido de ver uma palavra pequena? :: Sim. Afaste dois dedos sobre a página para chegar perto e junte os dedos para voltar.
 ''', '''
-T: Como fazer o celular Android ler em voz alta: mensagens, sites e papéis
+T: Como fazer o celular ler em voz alta: mensagens, sites e papéis no Android
 D: Deixe o celular ler para você. Como usar o Selecionar para ouvir no Android, escolher voz e velocidade e ouvir mensagens, sites, cartas e caixas de remédio com o BigFont.
 A: O Android lê a tela em voz alta com o Selecionar para ouvir: abra Configurações, Acessibilidade, Selecionar para ouvir e ative o atalho. O app gratuito BigFont deixa isso mais simples com um botão redondo que lê qualquer tela, e também lê cartas, contas e caixas de remédio com a câmera.
 H: Selecionar para ouvir, o leitor que já vem no Android

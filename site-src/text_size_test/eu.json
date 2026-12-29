@@ -1,8 +1,8 @@
 {
  "title": "Testuaren tamainaren proba: ikusi testua zein handia den mugikorrean",
- "meta": "Testuaren tamaina probatzeko doako lineako tresna. Mugitu graduatzailea % 100etik % 1000ra eta ikusi nolakoak liratekeen mezuak, jakinarazpen bat eta ezarpenak Android mugikor batean. Ez dago ezer instalatu beharrik.",
+ "meta": "Testuaren tamaina probatzeko doako lineako tresna. Mugitu graduatzailea % 100etik % 500era eta ikusi nolakoak liratekeen mezuak, jakinarazpen bat eta ezarpenak Android mugikor batean. Ez dago ezer instalatu beharrik.",
  "h1": "Testuaren tamainaren proba: zein handia izan behar du testuak zure mugikorrean?",
- "answer": "Mugitu graduatzailea eta ikusi nolakoak diren mezuak, jakinarazpen bat eta ezarpenen pantaila tamaina bakoitzean. Androiden berezko ezarpenak % 200ean gelditzen dira (% 130 inguruan mugikor zaharragoetan). BigFont-ek % 1000raino handitzen du aplikazio guztietan.",
+ "answer": "Mugitu graduatzailea eta ikusi nolakoak diren mezuak, jakinarazpen bat eta ezarpenen pantaila tamaina bakoitzean. Androiden berezko ezarpenak % 200ean gelditzen dira (% 130 inguruan mugikor zaharragoetan). BigFont-ek % 500eraino handitzen du aplikazio guztietan.",
  "crumb": "Testuaren tamainaren proba",
  "size_label": "Testuaren tamaina",
  "chip_normal": "Normala",
@@ -34,6 +34,6 @@
  "q3": "Zehatza al da aurrebista?",
  "a3": "Gertukoa da, baina mugikor eta aplikazio bakoitzak testua apur bat desberdin erakusten du. Erabili tamainak alderatzeko, eta gero doitu fin BigFont-en; aplikatu aurretik zuzeneko aurrebista erakusten du.",
  "card_title": "Testuaren tamainaren proba: ikusi testua zein handia den mugikorrean",
- "card_desc": "Probatu % 100etik % 1000rako tamainak adibide-pantaila batean, zure mugikorrean ezer aldatu aurretik.",
+ "card_desc": "Probatu % 100etik % 500erako tamainak adibide-pantaila batean, zure mugikorrean ezer aldatu aurretik.",
  "guide_link": "Ez dakizu zein tamaina behar duzun? Egin testuaren tamainaren proba."
 }
