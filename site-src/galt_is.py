@@ -3,7 +3,7 @@ ga('is',
 '''
 T: Besti ókeypis valkosturinn við Big Font (change font size): BigFont
 D: Ertu að leita að valkosti við Big Font (change font size)? BigFont stækkar texta í öllum forritum frá 50% upp í 500%, allar stærðir ókeypis, með Afturkalla í einni snertingu, stærð fyrir hvert forrit og upplestri.
-A: Ef þú notar Big Font (change font size) og vilt meira er BigFont ókeypis valkosturinn sem gerir allt í einu forriti. Það stillir textastærð alls símans frá 50% upp í 500% og allar stærðir eru ókeypis, án PRO-leyfis. Þú sérð útkomuna áður en þú virkjar hana, afturkallar með einni snertingu og getur gefið hverju forriti sína eigin stærð. BigFont les líka bréf og skjáinn upphátt, hringir í fjölskylduna með einni snertingu og leyfir þér að setja það upp fyrir foreldra þína úr þínum eigin síma.
+A: Ef þú notar Big Font (change font size) og vilt meira er BigFont ókeypis valkosturinn sem gerir allt í einu forriti. Það stillir textastærð alls símans frá 50% upp í 500% og allar stærðir eru ókeypis. Þú sérð útkomuna áður en þú virkjar hana, afturkallar með einni snertingu og getur gefið hverju forriti sína eigin stærð. BigFont les líka bréf og skjáinn upphátt, hringir í fjölskylduna með einni snertingu og leyfir þér að setja það upp fyrir foreldra þína úr þínum eigin síma.
 H: Af hverju fólk leitar að valkosti
 P: Big Font (change font size) er eitt elsta leturforritið á Google Play og sinnir aðalhlutverki sínu vel: það stækkar kerfistexta frá 25% upp í 500%. En samkvæmt síðu þess á Google Play þarf greitt PRO-leyfi fyrir stærðir frá 251% og upp úr. Og það er einmitt fólkið sem þarf mjög stóran texta sem notar þessar stærðir á hverjum degi.
 P: Aðrir vilja meira en sleða. Þeir vilja sjá útkomuna áður en eitthvað breytist, komast auðveldlega til baka þegar textinn verður of stór og fá hjálp þegar jafnvel stór texti dugar ekki, til dæmis með bréfi frá bankanum eða löngum skilaboðum.
@@ -31,7 +31,7 @@ P: Þú getur haldið báðum forritunum en leyfðu aðeins öðru þeirra að b
 H: Algengar spurningar
 Q: Er BigFont virkilega ókeypis í 300%, 400% og 500%? :: Já. Allar stærðir frá 50% upp í 500% eru ókeypis í BigFont.
 Q: Virkar BigFont á Samsung-, Xiaomi-, Google Pixel- og Motorola-símum? :: Já. BigFont virkar á Android 7.0 og nýrri, á símum, spjaldtölvum og samanbrjótanlegum símum frá öllum helstu framleiðendum, án rótaraðgangs.
-Q: Munu forrit líta illa út með mjög stórum texta? :: Yfir 200% geta sum forrit skorið orð, þess vegna varar BigFont þig við fyrirfram. Prófaðu fyrst 150% eða 200% og notaðu Afturkalla ef það er of mikið.
+Q: Munu forrit líta illa út með mjög stórum texta? :: Yfir 200% geta sum forrit skorið af orðum, þess vegna varar BigFont þig við fyrirfram. Prófaðu fyrst 150% eða 200% og notaðu Afturkalla ef það er of mikið.
 Q: Get ég notað BigFont samhliða Big Font (change font size)? :: Þú getur sett bæði upp en leyfðu aðeins öðru að stilla textastærðina. Annars getur annað forritið breytt stærðinni sem hitt stillti.
 ''', '''
 T: Betra stækkunarglersforrit fyrir smátt letur: BigFont les það upphátt
@@ -42,7 +42,7 @@ P: Stækkunargler, raunverulegt eða í símanum, stækkar stafi. Það dugar fy
 P: Það sem flestir vilja í raun er einfalt: beina símanum að blaðinu og fá orðin í stórum, skýrum texta, eða bara heyra þau.
 H: BigFont les smátt letur upphátt
 P: Í BigFont opnar þú flipann Verkfæri og ýtir á Lesa blöð. Beindu myndavélinni að blaðinu og taktu mynd, eða veldu mynd sem er þegar í símanum. BigFont finnur orðin, sýnir þau í stórum texta og les þau upphátt. Ekki lengur að færa símann línu fyrir línu yfir blaðið.
-P: Fyrir fljótlegt yfirlit er líka Stækkunarglerið: það þysjar allt að tífalt, kveikir ljósið í myrkri, frystir myndina svo þú getir haldið henni kyrri og er með háskerpusýn með gulum stöfum á svörtu fyrir fölnað letur.
+P: Fyrir fljótlegt yfirlit er líka Stækkunarglerið: það þysjar allt að tífalt, kveikir ljósið í myrkri, frystir myndina svo þú getir haldið henni kyrri og er með sýn með miklum birtuskilum, gulum stöfum á svörtu, fyrir fölnað letur.
 H: BigFont og Magnifier & Microscope [Cozy] hlið við hlið
 L: Stækkunargler með aðdrætti, ljósi og frystingu: bæði forritin. BigFont þysjar allt að tífalt.
 L: Les prentaðan texta upphátt: BigFont. Síða Cozy á Google Play nefnir engan upplestur.
@@ -69,7 +69,7 @@ Q: Er BigFont ókeypis? :: Já. BigFont er ókeypis að sækja og nota.
 ''', '''
 T: Valkostur við BIG Launcher: auðveldari sími fyrir eldri borgara án nýs heimaskjás
 D: Ertu að leita að valkosti við BIG Launcher for Seniors? BigFont heldur símanum sem foreldrar þínir þekkja nú þegar og gerir hann auðveldari: stór texti í öllum forritum, Hringja í fjölskyldu með einni snertingu, upplestur og uppsetning úr þínum eigin síma. Ókeypis.
-A: BIG Launcher for Seniors skiptir út heimaskjánum fyrir stóra hnappa. BigFont er ókeypis valkostur fyrir fjölskyldur sem vilja halda símanum sem foreldrið þekkir nú þegar. Það stækkar texta allra forrita frá 50% upp í 500%, hringir í fjölskylduna með einni snertingu, les skjáinn og bréf upphátt, og þú getur sett það upp fyrir foreldrið með tengli eða QR-kóða. Ekkert nýtt að læra og engin full útgáfa til að kaupa.
+A: BIG Launcher for Seniors skiptir út heimaskjánum fyrir stóra hnappa. BigFont er ókeypis valkostur fyrir fjölskyldur sem vilja halda símanum sem foreldrið þekkir nú þegar. Það stækkar texta allra forrita frá 50% upp í 500%, hringir í fjölskylduna með einni snertingu, les skjáinn og bréf upphátt, og þú getur sett það upp fyrir foreldrið með tengli eða QR-kóða. Ekkert nýtt að læra.
 H: Af hverju margar fjölskyldur vilja ekki nýjan heimaskjá
 P: Ræsiforrit fyrir eldri borgara breytir útliti alls símans. Fyrir suma er það rétta lausnin. Fyrir marga aðra er það mikil breyting: kunnugleg tákn hverfa, myndir og skilaboð færast á nýja staði og hver ættingi sem hjálpar þarf að læra nýtt kerfi. Þegar eitthvað fer úrskeiðis man enginn hvernig ræsiforritið var sett upp.
 P: Oft er raunverulega vandamálið einfaldara: stafirnir eru of litlir, tengiliðalistinn of langur og löng skilaboð erfið aflestrar. BigFont leysir einmitt þetta og lætur allt annað vera á sínum stað.

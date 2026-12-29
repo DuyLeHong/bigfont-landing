@@ -5,15 +5,15 @@ T: Teckenstorlek och visningsstorlek på Android: vad är skillnaden och vilken 
 D: Teckenstorlek, visningsstorlek, fet text och förstoring gör en Android-telefon lättare att läsa, men de gör olika saker. Den här guiden förklarar vad varje inställning ändrar, när du ska använda den och hur du kommer förbi den inbyggda gränsen.
 A: Teckenstorleken ändrar bara texten. Visningsstorleken gör allt större: text, ikoner, knappar och bilder. Förstoring zoomar in på en del av skärmen en stund. Om orden är svåra att läsa, höj teckenstorleken först. Om knapparna också är svåra att träffa, höj även visningsstorleken. Om den största teckenstorleken fortfarande är för liten höjer gratisappen BigFont den upp till 1000 %.
 H: Vad teckenstorleken ändrar
-P: Teckenstorleken är den inställning de flesta behöver. Den förstorar bokstäverna i meddelanden, kontakter, e-post, inställningar och alla appar som följer systeminställningen, medan ikoner och bilder förblir desamma. Eftersom bara texten växer ser apparnas layout likadan ut, bara bekvämare att läsa.
+P: Teckenstorleken är den inställning de flesta behöver. Den förstorar bokstäverna i meddelanden, kontakter, e-post, inställningar och alla appar som följer systeminställningen, medan ikoner och bilder ser ut som förut. Eftersom bara texten växer ser apparnas layout likadan ut, bara bekvämare att läsa.
 P: Du hittar den i Inställningar under Skärm, oftast som Teckenstorlek eller Teckenstorlek och stil. Reglaget stannar vid ett maxvärde som Android bestämmer: 200 % på Android 14 och senare och ungefär 130 % på äldre versioner. Vissa tillverkare lägger till ett eller två steg, men för många med nedsatt syn är taket fortfarande lågt.
 H: Vad visningsstorleken ändrar
 P: Visningsstorleken, som heter Skärmzoom på Samsung-telefoner, skalar hela gränssnittet. Texten blir större, och det blir även ikoner, knappar, tangentbordet och bilder. Det hjälper när problemet är små tryckytor, till exempel om du ofta träffar fel tangent.
-P: Priset är utrymme. Med stor visningsstorlek får mindre innehåll plats på skärmen, så du rullar mer, och vissa appar byter till en trång layout. De flesta telefoner erbjuder bara tre eller fyra steg, så den kan inte ersätta ett verkligt större teckensnitt.
+P: Det kostar utrymme. Med stor visningsstorlek får mindre innehåll plats på skärmen, så du rullar mer, och vissa appar byter till en trång layout. De flesta telefoner erbjuder bara tre eller fyra steg, så den kan inte ersätta riktigt stor text.
 H: Vad fet text och hög kontrast gör
-P: Fet text gör varje bokstav tjockare, och text med hög kontrast lägger till en kontur eller en starkare färg runt orden. Ingen av dem gör texten större, men tunna grå bokstäver syns mycket bättre, särskilt utomhus. De tar ingen plats på skärmen, så de är värda att slå på tillsammans med ett större teckensnitt.
+P: Fet text gör varje bokstav tjockare, och text med hög kontrast lägger till en kontur eller en starkare färg runt orden. Ingen av dem gör texten större, men tunna grå bokstäver syns mycket bättre, särskilt utomhus. De tar ingen plats på skärmen, så de är värda att slå på tillsammans med större text.
 H: Vad förstoring gör
-P: Förstoring är en tillfällig zoom. När du har slagit på den i Inställningar under Tillgänglighet trycker du på en genväg eller trycker tre gånger på skärmen, och telefonen zoomar in som ett förstoringsglas. Sedan drar du med två fingrar för att flytta dig. Det passar för en liten detalj då och då, som en bildtext eller ett gatunamn på en karta.
+P: Förstoring är en tillfällig zoom. När du har slagit på den i Inställningar under Tillgänglighet trycker du på en genväg eller trycker tre gånger på skärmen, och telefonen zoomar in som ett förstoringsglas. Sedan drar du med två fingrar för att flytta vyn. Det passar för en liten detalj då och då, som en bildtext eller ett gatunamn på en karta.
 P: För daglig läsning är det tröttsamt, eftersom du måste flytta den förstorade vyn fram och tillbaka för att följa varje rad. Om du behöver förstoring varje dag är din teckenstorlek för liten.
 H: Vilken inställning ska du ändra?
 L: Texten är för liten men knapparna fungerar bra: höj teckenstorleken.
@@ -39,8 +39,8 @@ T: Så ställer du in olika teckenstorlek för varje app på Android
 D: Android har bara en teckenstorlek för hela telefonen. Den här guiden visar hur du ger varje app sin egen storlek, till exempel stor text i meddelandeappen och vanlig text i kartor, med gratisappen BigFont.
 A: Android kan inte på egen hand ställa in teckenstorlek per app: systemets teckenstorlek gäller hela telefonen. Vill du använda olika storlekar installerar du gratisappen BigFont, slår på funktionen för storlek per app och väljer en procentsats för varje app du vill. Därefter byter BigFont storlek automatiskt varje gång du öppnar någon av de apparna.
 H: Varför en storlek inte passar alla appar
-P: Appar är utformade på väldigt olika sätt. En meddelandeapp består mest av text, så ett stort teckensnitt gör läsningen bekväm. En bankapp, kartapp eller shoppingapp samlar många siffror och knappar på en skärm, och samma stora teckensnitt kan trycka text utanför kanten eller dölja knappar.
-P: Därför hamnar de som behöver stor text ofta i en kompromiss: ett teckensnitt som är för litet för att läsa meddelanden, eftersom ett större förstör en eller två appar. En egen storlek för varje app tar bort den kompromissen.
+P: Appar är utformade på väldigt olika sätt. En meddelandeapp består mest av text, så stor text gör läsningen bekväm. En bankapp, kartapp eller shoppingapp samlar många siffror och knappar på en skärm, och samma stora text kan hamna utanför kanten eller dölja knappar.
+P: Därför hamnar de som behöver stor text ofta i en kompromiss: en text som är för liten för att läsa meddelanden, eftersom en större förstör en eller två appar. En egen storlek för varje app tar bort den kompromissen.
 H: Vad Android erbjuder på egen hand
 P: I Inställningar kan du ändra teckenstorlek och visningsstorlek, men båda gäller överallt. Nyare Android-versioner låter dig välja språk per app, men det finns inget motsvarande val för textstorlek. Vissa appar har en egen inställning, som teckenstorleken i WhatsApp eller textzoom i Chrome, men var och en fungerar bara i den appen och måste ställas in en i taget.
 H: Så ställer du in storlek per app med BigFont
@@ -79,11 +79,11 @@ P: Om reglagets sista steg inte räcker installerar du BigFont från Google Play
 H: 3. Slå på fet text och hög kontrast
 P: I samma meny under Skärm eller Tillgänglighet slår du på Fet text och Text med hög kontrast. Bokstäverna blir tjockare och mörkare, vilket hjälper mycket med tunn grå text på vit bakgrund. De här alternativen tar ingen extra plats på skärmen.
 H: 4. Höj visningsstorleken
-P: Visningsstorleken, eller Skärmzoom på Samsung, förstorar ikoner, knappar och tangentbordet tillsammans med texten. Använd den när du ofta missar den tangent eller knapp du siktade på. Höj ett steg i taget, eftersom varje skärm kommer att visa mindre innehåll.
+P: Visningsstorleken, eller Skärmzoom på Samsung, förstorar ikoner, knappar och tangentbordet tillsammans med texten. Använd den när du ofta missar den tangent eller knapp du siktade på. Höj ett steg i taget, eftersom mindre innehåll får plats på varje skärm.
 H: 5. Minska bländning med mörkt tema och ljusstyrka
-P: En ljus vit skärm tröttar ut ögonen, särskilt på kvällen. Mörkt tema visar ljus text på mörk bakgrund, och många med känsliga ögon tycker att det är mildare. Låt adaptiv ljusstyrka vara på så att skärmen anpassar sig efter ljuset i rummet, och prova nattljus eller ögonkomfortläget när det har blivit mörkt.
+P: En ljus vit skärm tröttar ut ögonen, särskilt på kvällen. Mörkt tema visar ljus text på mörk bakgrund, och många med känsliga ögon tycker att det är skonsammare. Låt adaptiv ljusstyrka vara på så att skärmen anpassar sig efter ljuset i rummet, och prova nattljus eller ögonkomfortläget när det har blivit mörkt.
 H: 6. Ge varje app sin egen storlek
-P: En storlek som är perfekt i meddelandeappen kan vara för stor för kartor eller banken. Med funktionen för storlek per app i BigFont kan du läsa meddelanden i 180 % och behålla allt annat på 120 %. Appen byter själv när du öppnar var och en.
+P: En storlek som är perfekt i meddelandeappen kan vara för stor för kartor eller banken. Med funktionen för storlek per app i BigFont kan du läsa meddelanden i 180 % och behålla allt annat på 120 %. Appen byter själv storlek när du öppnar dem.
 H: 7. Zooma in när du behöver titta närmare
 P: Slå på Förstoring i Inställningar under Tillgänglighet. En genväg eller tre tryck zoomar in på valfri del av skärmen, vilket är praktiskt för foton, kartor eller appar som struntar i teckenstorleken. I en webbläsare kan du också nypa för att zooma eller höja textzoomen i inställningarna.
 H: 8. Låt telefonen läsa för dig

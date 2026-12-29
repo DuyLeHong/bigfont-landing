@@ -10,19 +10,19 @@ P: Ouvrez Taille personnalisée dans BigFont et déplacez le curseur ou touchez 
 H: Que faire si une application s’affiche mal ?
 P: Un texte trois fois plus grand demande trois fois plus de place, et toutes les applications n’y sont pas préparées. Un bouton peut être coupé ou une ligne s’arrêter trop tôt. Inutile de réduire le texte de tout le téléphone pour cela. Ouvrez Tailles par application dans l’onglet Outils, choisissez l’application et donnez-lui une taille plus petite. BigFont change de taille quand vous l’ouvrez et revient au grand texte quand vous la quittez.
 H: Gardez votre taille et changez-la vite
-P: Certains téléphones oublient la taille du texte après un redémarrage ou une mise à jour. Activez Garder ma taille de texte dans les paramètres de BigFont et l’application la rétablit. Vous pouvez aussi y ajouter un bouton aux Réglages rapides, qui passe du texte normal au grand texte quand vous balayez vers le bas, et un widget avec des boutons A− et A+ sur l’écran d’accueil.
+P: Certains téléphones oublient la taille du texte après un redémarrage ou une mise à jour. Activez Garder ma taille de texte dans les paramètres de BigFont et l’application la rétablit. Vous pouvez aussi y ajouter aux Réglages rapides un bouton, qui passe du texte normal au grand texte quand vous balayez vers le bas, et un widget avec des boutons A− et A+ sur l’écran d’accueil.
 Q: Un texte très grand peut-il abîmer mon téléphone ou mes applications ? :: Non. BigFont modifie le même réglage qu’Android pour la taille du texte. Vos photos, messages et applications ne changent pas, et 100 % rétablit l’affichage normal.
 Q: Pourquoi le texte reste-t-il petit dans certaines applications ? :: Certains jeux et quelques applications utilisent une taille fixe et ignorent le réglage d’Android. Dans ce cas, utilisez le geste d’agrandissement dans les paramètres d’accessibilité d’Android.
 Q: Vaut-il mieux augmenter la taille du texte ou la taille d’affichage ? :: Commencez par le texte, car lui seul grandit. Augmentez aussi la taille d’affichage si les boutons et les icônes sont difficiles à toucher.
 ''', '''
-H: Avant de commencer : observez comment ils utilisent leur téléphone
-P: Demandez à votre parent d’ouvrir un message et de vous le lire. S’il éloigne le téléphone, l’incline ou devine des mots, le texte est trop petit. Notez les trois ou quatre applications qu’il ouvre chaque jour. Ce sont celles-là qu’il faut bien régler ; le reste peut attendre une autre visite.
+H: Avant de commencer : observez comment votre proche utilise son téléphone
+P: Demandez à votre proche d’ouvrir un message et de vous le lire. S’il éloigne le téléphone, l’incline ou devine des mots, le texte est trop petit. Notez les trois ou quatre applications qu’il ouvre chaque jour. Ce sont celles-là qu’il faut bien régler ; le reste peut attendre une autre visite.
 H: Choisissez une taille lisible sans effort
-P: Faites ensemble le Test de la vue, à l’endroit où votre parent s’assoit d’habitude et avec ses lunettes habituelles. Prenez la taille proposée et ouvrez une vraie conversation. La bonne taille permet de lire un message entier à voix haute sans s’arrêter. Pour beaucoup de personnes de plus de 70 ans, elle se situe entre 150 % et 250 %. En cas d’hésitation, montez d’un cran.
+P: Faites ensemble le Test de la vue, à l’endroit où votre proche s’assoit d’habitude et avec ses lunettes habituelles. Prenez la taille proposée et ouvrez une vraie conversation. La bonne taille permet de lire un message entier à voix haute sans s’arrêter. Pour beaucoup de personnes de plus de 70 ans, elle se situe entre 150 % et 250 %. En cas d’hésitation, montez d’un cran.
 H: La famille à portée d’un doigt
-P: Une longue liste de contacts est difficile à utiliser quand on voit mal ou qu’on oublie les noms. Dans l’onglet Outils de BigFont, ouvrez Appeler la famille et ajoutez les personnes que votre parent appelle le plus, avec leur nom et leur numéro ou depuis les contacts. Ensuite, il suffit de toucher un nom pour appeler. Mettez-vous en premier.
-H: Laissez le téléphone lire à leur place
-P: Quand les yeux sont fatigués, écouter est plus facile. Lire l’écran ajoute un bouton rond qui reste au-dessus des applications : on le touche pour entendre l’écran, on le touche encore pour arrêter. Lire un papier fait la même chose avec les lettres, les factures et les boîtes de médicaments grâce à l’appareil photo. Montrez chaque outil une fois, lentement, puis laissez votre parent essayer seul.
+P: Une longue liste de contacts est difficile à utiliser quand on voit mal ou qu’on oublie les noms. Dans l’onglet Outils de BigFont, ouvrez Appeler la famille et ajoutez les personnes que votre proche appelle le plus, avec leur nom et leur numéro ou depuis les contacts. Ensuite, il suffit de toucher un nom pour appeler. Mettez-vous en premier.
+H: Laissez le téléphone lire à sa place
+P: Quand les yeux sont fatigués, écouter est plus facile. Lire l’écran ajoute un bouton rond qui reste au-dessus des applications : on le touche pour entendre l’écran, on le touche encore pour arrêter. Lire un papier fait la même chose avec les lettres, les factures et les boîtes de médicaments grâce à l’appareil photo. Montrez chaque outil une fois, lentement, puis laissez votre proche essayer seul.
 H: À vérifier avant de rendre le téléphone
 L: La taille du texte est réglée et Garder ma taille de texte est activé.
 L: La sonnerie et le volume des appels s’entendent depuis la pièce voisine.
@@ -31,8 +31,8 @@ L: L’écran d’accueil ne contient que les applications utiles, avec le tél�
 L: Votre numéro est le premier dans Appeler la famille.
 P: Changez peu de choses le même jour. Un bouton déplacé déroute plus qu’un petit texte. Revenez au bout d’une semaine, demandez ce qui reste difficile et ajustez une chose à la fois.
 Q: Le texte est redevenu petit sur le téléphone de ma mère. Que s’est-il passé ? :: Certains téléphones réinitialisent la taille du texte après un redémarrage ou une mise à jour. Ouvrez les paramètres de BigFont et activez Garder ma taille de texte pour qu’elle soit rétablie.
-Q: Mon parent peut-il changer la taille par erreur ? :: La taille ne change que si quelqu’un touche Appliquer ou le widget. Dans ce cas, Annuler ou la taille habituelle dans la liste remet tout en ordre.
-Q: Faut-il un téléphone spécial pour seniors ? :: En général, non. Un téléphone Android ordinaire avec un grand texte, peu d’icônes et des appels à la famille en un geste suffit à la plupart, et ils gardent les applications du reste de la famille.
+Q: Mon proche peut-il changer la taille par erreur ? :: La taille ne change que si quelqu’un touche Appliquer ou le widget. Dans ce cas, Annuler ou la taille habituelle dans la liste remet tout en ordre.
+Q: Faut-il un téléphone spécial pour seniors ? :: En général, non. Un téléphone Android ordinaire avec un grand texte, peu d’icônes et des appels à la famille en un geste suffit à la plupart des seniors, qui gardent ainsi les mêmes applications que le reste de la famille.
 ''', '''
 H: Loupe, Lire un papier ou Lire l’écran : lequel vous faut-il ?
 P: BigFont propose trois outils pour les textes difficiles à lire. Tous se trouvent dans l’onglet Outils.

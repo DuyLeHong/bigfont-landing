@@ -19,10 +19,10 @@ H: Înainte de a începe: vezi cum folosesc telefonul
 P: Roagă-i pe mama sau pe tata să deschidă un mesaj și să ți-l citească. Dacă îndepărtează telefonul, îl înclină sau ghicește cuvinte, textul e prea mic. Notează cele trei-patru aplicații pe care le deschide zilnic. Acelea trebuie reglate bine; restul poate aștepta până la vizita următoare.
 H: Alege o dimensiune pe care o citesc fără efort
 P: Faceți împreună Testul de vedere, la lumina de unde stau de obicei și cu ochelarii obișnuiți. Folosește dimensiunea propusă și deschide o conversație reală. La o dimensiune bună, un mesaj întreg se citește cu voce tare fără oprire. Pentru mulți oameni de peste 70 de ani e între 150% și 250%. Dacă ezită, mai urcă o treaptă.
-H: Familia la o atingere distanță
+H: Familia, la o singură atingere
 P: O listă lungă de contacte e grea pentru cineva care vede slab sau uită numele. În fila Instrumente din BigFont, deschide Sună familia și adaugă persoanele pe care le sună cel mai des, cu nume și număr sau din contacte. Apoi e de ajuns o atingere ca să sune. Pune-te pe tine pe primul loc.
 H: Lasă telefonul să le citească
-P: Când ochii sunt obosiți, e mai ușor să asculți. Citește ecranul adaugă un buton rotund care rămâne peste aplicații: o atingere citește ecranul cu voce tare, încă una oprește. Citește hârtii face același lucru cu scrisori, facturi și cutii de medicamente, cu ajutorul camerei. Arată-le pe amândouă o dată, încet, apoi lasă-i să încerce singuri.
+P: Când ochii sunt obosiți, e mai ușor să asculți. Citește ecranul adaugă un buton rotund care rămâne peste aplicații: o atingere citește ecranul cu voce tare, încă una oprește citirea. Citește hârtii face același lucru cu scrisori, facturi și cutii de medicamente, cu ajutorul camerei. Arată-le pe amândouă o dată, încet, apoi lasă-i să încerce singuri.
 H: Verifică înainte să dai telefonul înapoi
 L: Dimensiunea textului e setată și Păstrează dimensiunea textului e activat.
 L: Soneria și volumul apelului se aud din camera alăturată.

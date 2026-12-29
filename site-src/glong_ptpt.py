@@ -9,7 +9,7 @@ P: O tamanho do tipo de letra é a definição de que a maioria das pessoas prec
 P: Encontra-a em Definições, em Ecrã, normalmente com o nome Tamanho do tipo de letra ou Tamanho e estilo do tipo de letra. O controlo de deslize para num máximo definido pelo Android: 200% no Android 14 e posteriores, e cerca de 130% nas versões mais antigas. Alguns fabricantes acrescentam um ou dois níveis, mas para muitas pessoas com baixa visão o teto continua baixo.
 H: O que o tamanho de visualização altera
 P: O tamanho de visualização, chamado Zoom do ecrã nos telemóveis Samsung, redimensiona toda a interface. O texto fica maior, e também os ícones, os botões, o teclado e as imagens. Ajuda quando o problema são as áreas de toque pequenas, por exemplo quando carrega muitas vezes na tecla errada.
-P: O preço é o espaço. Com um tamanho de visualização grande, cabe menos conteúdo no ecrã, por isso desliza mais, e algumas aplicações passam para uma disposição apertada. A maioria dos telemóveis oferece apenas três ou quatro níveis, pelo que não substitui uma letra realmente maior.
+P: O preço a pagar é o espaço. Com um tamanho de visualização grande, cabe menos conteúdo no ecrã, por isso desliza mais, e algumas aplicações passam para uma disposição apertada. A maioria dos telemóveis oferece apenas três ou quatro níveis, pelo que não substitui uma letra realmente maior.
 H: O que fazem o texto a negrito e o alto contraste
 P: O texto a negrito engrossa cada letra, e o texto de alto contraste acrescenta um contorno ou uma cor mais forte à volta das palavras. Nenhum dos dois aumenta o texto, mas as letras finas e cinzentas ficam muito mais nítidas, sobretudo no exterior. Não ocupam espaço no ecrã, por isso vale a pena ativá-los juntamente com uma letra maior.
 H: O que faz a ampliação
@@ -40,7 +40,7 @@ D: O Android tem apenas um tamanho de letra para todo o telemóvel. Este guia mo
 A: O Android, por si só, não consegue definir o tamanho de letra por aplicação: a definição do sistema aplica-se a todo o telemóvel. Para usar tamanhos diferentes, instale a aplicação gratuita BigFont, ative a funcionalidade de tamanho por aplicação e escolha uma percentagem para cada aplicação que quiser. Depois disso, o BigFont muda o tamanho automaticamente sempre que abre uma delas.
 H: Porque é que um único tamanho não serve para todas as aplicações
 P: As aplicações são concebidas de formas muito diferentes. Uma aplicação de mensagens é quase toda texto, por isso uma letra grande torna a leitura confortável. Uma aplicação bancária, de mapas ou de compras reúne muitos números e botões num único ecrã, e a mesma letra grande pode empurrar o texto para fora da margem ou esconder botões.
-P: É por isso que quem precisa de texto grande acaba muitas vezes por ceder: uma letra demasiado pequena para ler mensagens, porque uma maior estraga uma ou duas aplicações. Um tamanho próprio para cada aplicação elimina esse compromisso.
+P: É por isso que quem precisa de texto grande acaba muitas vezes por ceder: uma letra demasiado pequena para ler mensagens, porque uma maior estraga uma ou duas aplicações. Um tamanho próprio para cada aplicação acaba com essa cedência.
 H: O que o Android oferece por si só
 P: Em Definições pode alterar o tamanho do tipo de letra e o tamanho de visualização, mas ambos se aplicam em todo o lado. As versões recentes do Android permitem escolher um idioma por aplicação, mas não existe uma opção equivalente para o tamanho do texto. Algumas aplicações têm a sua própria definição, como o tamanho da letra no WhatsApp ou o zoom de texto no Chrome, mas cada uma só funciona dentro dessa aplicação e tem de ser definida uma a uma.
 H: Como definir um tamanho por aplicação com o BigFont
@@ -64,7 +64,7 @@ L: Se um ecrã de uma aplicação parecer desformatado, reduza o tamanho só par
 L: Para voltar a um único tamanho, desative a funcionalidade por aplicação. O seu tamanho geral é mantido.
 H: Perguntas frequentes
 Q: O Android consegue definir o tamanho de letra por aplicação sem uma aplicação adicional? :: Não. O tamanho do tipo de letra do sistema aplica-se a todas as aplicações. Só algumas têm a sua própria definição de texto.
-Q: A funcionalidade de tamanho por aplicação é gratuita? :: Sim. Faz parte do BigFont, que é de transferência gratuita.
+Q: A funcionalidade de tamanho por aplicação é gratuita? :: Sim. Faz parte do BigFont, que pode transferir gratuitamente.
 Q: Funciona em Samsung, Xiaomi, OPPO e outras marcas? :: Sim. Funciona em telemóveis e tablets Android das principais marcas, incluindo dobráveis, com Android 7.0 ou posterior.
 Q: É seguro ativar o serviço de acessibilidade? :: O BigFont usa o serviço apenas para detetar a aplicação aberta para esta funcionalidade e não recolhe nem partilha o conteúdo do ecrã. Pode desativá-lo quando quiser.
 ''',
@@ -87,7 +87,7 @@ P: Um tamanho perfeito na aplicação de mensagens pode ser demasiado grande par
 H: 7. Aproxime quando precisar de ver de perto
 P: Ative Ampliação em Definições, em Acessibilidade. Um atalho ou três toques aproximam qualquer parte do ecrã, o que é prático para fotografias, mapas ou aplicações que ignoram o tamanho de letra. Num navegador, também pode afastar dois dedos para ampliar ou aumentar o zoom de texto nas definições.
 H: 8. Deixe o telemóvel ler por si
-P: Quando os olhos estão cansados, ouvir é mais fácil do que ler. Selecionar para ouvir, em Acessibilidade, lê em voz alta tudo o que toca no ecrã. O TalkBack vai mais longe e descreve tudo, o que ajuda quem quase não vê o ecrã.
+P: Quando os olhos estão cansados, ouvir é mais fácil do que ler. Selecionar para falar, em Acessibilidade, lê em voz alta tudo o que toca no ecrã. O TalkBack vai mais longe e descreve tudo, o que ajuda quem quase não vê o ecrã.
 H: 9. Use a câmara como lupa para o papel
 P: As letras miúdas não estão só no telemóvel. A lupa do BigFont usa a câmara para ampliar até 8 vezes rótulos de medicamentos, faturas e ementas, com lanterna, botão para fixar a imagem e alto contraste, e consegue ler em voz alta o texto impresso.
 H: Configuração rápida em dois minutos

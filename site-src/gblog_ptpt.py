@@ -70,7 +70,7 @@ L: Luz noturna ou Proteção ocular: cores mais quentes depois do pôr do sol.
 L: Escurecimento extra: baixa o brilho abaixo do mínimo normal para ler na cama.
 H: Aumente o texto tanto quanto precisar com o BigFont
 P: Se mesmo com o maior tamanho de letra se inclina para o ecrã, o texto é demasiado pequeno para si. O BigFont define o tamanho da letra do Android de 100% a 1000% em todas as aplicações, gratuitamente e sem root, para que possa ler com o telemóvel a uma distância confortável.
-S: Instale o BigFont :: Obtenha-o gratuitamente no Google Play.
+S: Instale o BigFont :: Transfira-o gratuitamente no Google Play.
 S: Encontre o seu tamanho :: Faça o teste de visão de 30 segundos ou escolha um tamanho da lista.
 S: Aplique :: Permita uma vez a modificação das definições do sistema e toque em Aplicar.
 S: Ajuste cada aplicação :: Dê um tamanho maior às aplicações de leitura e mantenha os mapas ou as aplicações do banco mais pequenos.
@@ -118,7 +118,7 @@ Q: Uma letra maior ajuda na rua? :: Sim. As letras grandes e grossas continuam l
 '''
 T: Baixa visão no Android: 10 definições de acessibilidade que facilitam o uso do telemóvel
 D: Um guia prático do Android para pessoas com baixa visão, cataratas, degenerescência macular ou glaucoma e para as suas famílias: texto maior, ampliação, contraste, opções de cor, leitura em voz alta e controlo por voz.
-A: O Android tem boas ferramentas para a baixa visão: texto maior e a negrito, alto contraste, ampliação, correção de cor, Selecionar para ouvir, o leitor de ecrã TalkBack e controlo por voz com o Assistente Google. Comece pelo tamanho do texto e pelo contraste e depois acrescente a ampliação e a leitura em voz alta. Quando o máximo de letra do sistema é demasiado pequeno, a aplicação gratuita BigFont aumenta-o até 1000% e acrescenta uma lupa com câmara que lê em voz alta o texto impresso.
+A: O Android tem boas ferramentas para a baixa visão: texto maior e a negrito, alto contraste, ampliação, correção de cor, Selecionar para falar, o leitor de ecrã TalkBack e controlo por voz com o Assistente Google. Comece pelo tamanho do texto e pelo contraste e depois acrescente a ampliação e a leitura em voz alta. Quando o máximo de letra do sistema é demasiado pequeno, a aplicação gratuita BigFont aumenta-o até 1000% e acrescenta uma lupa com câmara que lê em voz alta o texto impresso.
 H: O que significa baixa visão
 P: A baixa visão é uma visão reduzida que os óculos, as lentes de contacto ou a cirurgia não conseguem corrigir por completo. As causas mais comuns são a degenerescência macular da idade, as cataratas, o glaucoma e a doença ocular diabética. Algumas pessoas perdem nitidez, outras perdem o centro ou as margens do campo de visão, e muitas têm dificuldade com o encandeamento e o fraco contraste. Por isso não há uma definição única que sirva a todos, e vale a pena experimentar cada uma das opções abaixo.
 H: 1. Tamanho do tipo de letra
@@ -126,21 +126,21 @@ P: Em Definições, em Ecrã, ponha o tamanho do tipo de letra no máximo. Isto 
 H: 2. Texto a negrito e de alto contraste
 P: As letras mais grossas e escuras ajudam quando a sensibilidade ao contraste está reduzida, o que é comum com cataratas e degenerescência macular. Os dois interruptores estão no menu Ecrã ou Acessibilidade.
 H: 3. Tamanho de visualização
-P: O tamanho de visualização aumenta os ícones, os botões e o teclado juntamente com o texto, o que torna o telemóvel mais fácil de usar quando é difícil acertar nos alvos.
+P: O tamanho de visualização aumenta os ícones, os botões e o teclado juntamente com o texto, o que torna o telemóvel mais fácil de usar quando é difícil acertar nos botões.
 H: 4. Ampliação
 P: Ative a Ampliação no menu Acessibilidade. Um botão de atalho ou um toque triplo amplia o ecrã como uma lupa. Pode ampliar o ecrã inteiro ou apenas uma janela móvel, e as versões recentes do Android conseguem acompanhar o texto enquanto escreve.
 H: 5. Tema escuro e inversão de cores
 P: Muitas pessoas com problemas de encandeamento leem com mais conforto letras claras sobre fundo preto. O tema escuro faz isso nas aplicações que o suportam, e a Inversão de cores impõe-no em todo o lado.
 H: 6. Correção de cor
-P: Se confunde certas cores, a correção de cor desloca-as para serem mais fáceis de distinguir. Também existe um modo de escala de cinzentos.
-H: 7. Selecionar para ouvir
-P: Com o Selecionar para ouvir, toca num texto ou desenha uma moldura à volta de parte do ecrã e o telemóvel lê em voz alta. É ideal quando consegue ver o ecrã, mas os textos longos o cansam.
+P: Se confunde certas cores, a correção de cor ajusta-as para serem mais fáceis de distinguir. Também existe um modo de escala de cinzentos.
+H: 7. Selecionar para falar
+P: Com o Selecionar para falar, toca num texto ou desenha uma moldura à volta de parte do ecrã e o telemóvel lê em voz alta. É ideal quando consegue ver o ecrã, mas os textos longos o cansam.
 H: 8. TalkBack
-P: O TalkBack é o leitor de ecrã completo do Android. Diz em voz alta tudo o que está debaixo do dedo e controla-se com gestos. Exige prática e dá acesso total ao telemóvel a pessoas com muito pouca visão.
+P: O TalkBack é o leitor de ecrã completo do Android. Diz em voz alta tudo o que está debaixo do dedo e controla-se com gestos. Exige prática, mas dá acesso total ao telemóvel a pessoas com muito pouca visão.
 H: 9. Controlo por voz
 P: O Assistente Google pode ligar, enviar mensagens, definir alarmes e abrir aplicações com a voz. A escrita por voz, isto é, a tecla do microfone no teclado, substitui a maior parte da escrita.
 H: 10. Um ecrã principal simples
-P: Remova as aplicações que não usa, fique com uma só página de ícones grandes e ponha os contactos mais importantes no ecrã principal. Menos confusão significa procurar menos.
+P: Remova as aplicações que não usa, fique com uma só página de ícones grandes e ponha os contactos mais importantes no ecrã principal. Com menos confusão, encontra tudo mais depressa.
 H: Vá além dos limites com o BigFont
 P: Para muitas pessoas com baixa visão, a maior letra do Android ainda é demasiado pequena. O BigFont define qualquer valor entre 100% e 1000% em todas as aplicações, gratuitamente e sem root. A sua lupa usa a câmara para ampliar cartas, rótulos e faturas até 8x, com lanterna, botão de congelar e alto contraste, e consegue ler em voz alta o texto impresso.
 S: Instale o BigFont :: Transfira-o gratuitamente no Google Play. Um familiar também o pode configurar por si.
@@ -149,12 +149,12 @@ S: Toque em Aplicar :: Permita uma vez a modificação das definições do siste
 S: Abra a lupa :: Aponte a câmara para o texto impresso, amplie, congele a imagem ou deixe a aplicação lê-lo em voz alta.
 H: Conselhos para os familiares
 L: Mude uma coisa de cada vez e deixe a pessoa usá-la durante um dia.
-L: Anote o que alterou, para poder ser desfeito.
+L: Anote o que alterou, para o poder desfazer.
 L: Adicione o atalho de acessibilidade para a ampliação estar sempre a um toque.
 L: Pergunte ao oftalmologista pelas consultas de baixa visão. Também aconselham sobre ajudas e iluminação.
 H: Perguntas frequentes
-Q: Qual é a melhor definição do telemóvel para a baixa visão? :: Comece pelo maior tamanho de letra, pelo texto a negrito e pelo alto contraste. Depois acrescente a Ampliação e o Selecionar para ouvir.
-Q: O telemóvel consegue ler-me o texto em voz alta? :: Sim. O Selecionar para ouvir lê aquilo em que toca, o TalkBack lê tudo e a lupa do BigFont lê texto impresso através da câmara.
+Q: Qual é a melhor definição do telemóvel para a baixa visão? :: Comece pelo maior tamanho de letra, pelo texto a negrito e pelo alto contraste. Depois acrescente a Ampliação e o Selecionar para falar.
+Q: O telemóvel consegue ler-me o texto em voz alta? :: Sim. O Selecionar para falar lê aquilo em que toca, o TalkBack lê tudo e a lupa do BigFont lê texto impresso através da câmara.
 Q: Existe um tamanho de letra maior do que o máximo do Android? :: Sim. O BigFont aumenta o tamanho da letra do sistema até 1000% em todas as aplicações.
 Q: Funciona em telemóveis Samsung e Xiaomi? :: Sim. Todas as marcas Android têm estas opções. Os nomes dos menus variam um pouco, por isso pesquise o nome em Definições.
 ''',
@@ -178,7 +178,7 @@ L: Dos 55 aos 70: 130% a 200%.
 L: Mais de 70, ou leitura sem óculos: 150% a 300%.
 L: Baixa visão: 300% ou mais, com texto a negrito e alto contraste.
 H: Maior nem sempre é melhor
-P: Um texto muito grande tem um custo. Cabem menos palavras por linha, por isso desliza mais, e algumas aplicações cortam etiquetas ou escondem botões. O objetivo é ler com facilidade, não atingir o número mais alto. Se uma aplicação ficar desformatada no tamanho de que gosta, dê um tamanho mais pequeno só a essa aplicação e mantenha o texto grande em todas as outras.
+P: Um texto muito grande tem um custo. Cabem menos palavras por linha, por isso desliza mais, e algumas aplicações cortam palavras ou escondem botões. O objetivo é ler com facilidade, não atingir o número mais alto. Se uma aplicação ficar desformatada no tamanho de que gosta, dê um tamanho mais pequeno só a essa aplicação e mantenha o texto grande em todas as outras.
 H: O tamanho é apenas uma parte da legibilidade
 L: Espessura: com o mesmo tamanho, o negrito lê-se melhor do que o texto fino.
 L: Contraste: preto sobre branco ou branco sobre preto é melhor do que cinzento sobre cinzento.

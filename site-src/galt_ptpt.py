@@ -3,7 +3,7 @@ ga('pt-PT',
 '''
 T: A melhor alternativa gratuita ao Big Font (Fonte Grande): BigFont
 D: Procura uma alternativa à aplicação Big Font (Fonte Grande)? O BigFont aumenta a letra em todas as aplicações, de 50% a 500%, com todos os tamanhos grátis, Anular com um toque, um tamanho para cada aplicação e leitura em voz alta.
-A: Se usa o Big Font (Fonte Grande) e quer mais, o BigFont é a alternativa gratuita que faz tudo numa só aplicação. Define o tamanho da letra de todo o telemóvel de 50% a 500%, e todos os tamanhos são grátis, sem licença PRO para comprar. Vê uma pré-visualização antes de aplicar, anula com um toque e pode dar a cada aplicação o seu próprio tamanho. O BigFont também lê em voz alta o ecrã e as cartas em papel, liga à família com um toque e pode ser configurado para os seus pais a partir do seu próprio telemóvel.
+A: Se usa o Big Font (Fonte Grande) e quer mais, o BigFont é a alternativa gratuita que faz tudo numa só aplicação. Define o tamanho da letra de todo o telemóvel de 50% a 500%, e todos os tamanhos são grátis. Vê uma pré-visualização antes de aplicar, anula com um toque e pode dar a cada aplicação o seu próprio tamanho. O BigFont também lê em voz alta o ecrã e as cartas em papel, liga à família com um toque e pode ser configurado para os seus pais a partir do seu próprio telemóvel.
 H: Porque é que muitas pessoas procuram uma alternativa
 P: O Big Font (Fonte Grande) é uma das aplicações de letra mais antigas no Google Play e faz bem o seu trabalho principal: aumenta o texto do sistema de 25% a 500%. Mas, segundo a sua página no Google Play, os tamanhos a partir de 251% precisam de uma licença PRO paga. E quem precisa de letra muito grande é precisamente quem usa esses tamanhos todos os dias.
 P: Outros querem mais do que um cursor. Querem ver o resultado antes de mudar alguma coisa, voltar atrás facilmente se a letra ficar grande demais e ter ajuda quando a letra grande não chega, como ao ler uma fatura da luz ou o folheto de um medicamento.
@@ -25,23 +25,23 @@ P: Alguns telemóveis perdem o tamanho da letra depois de reiniciar ou atualizar
 H: Como mudar para o BigFont em dois minutos
 S: Instale o BigFont :: Transfira-o grátis do Google Play com o botão desta página.
 S: Escolha um tamanho :: Toque em Aplicar num tamanho da lista, ou abra Tamanho personalizado e mova o cursor.
-S: Permita a definição uma vez :: O Android pergunta uma vez se o BigFont pode alterar as definições do sistema. Ative e volte atrás.
+S: Dê a autorização uma vez :: O Android pergunta uma vez se o BigFont pode alterar as definições do sistema. Ative e volte atrás.
 S: Manter ou anular :: Veja as suas mensagens do WhatsApp. Se o tamanho estiver bom, toque em Concluído; se não, toque em Anular.
 P: Pode manter as duas aplicações, mas só uma deve alterar o tamanho da letra do sistema, para que não se anulem uma à outra. Depois de escolher o seu tamanho no BigFont, pode desinstalar a aplicação antiga se já não precisar dela.
 H: Perguntas frequentes
 Q: O BigFont é mesmo grátis a 300%, 400% e 500%? :: Sim. Todos os tamanhos de 50% a 500% são grátis no BigFont.
 Q: O BigFont funciona em telemóveis Samsung, Xiaomi, OPPO e Motorola? :: Sim. O BigFont funciona no Android 7.0 e posterior, em telemóveis, tablets e dobráveis de todas as grandes marcas, e não precisa de root.
-Q: As aplicações vão ficar estranhas com letra muito grande? :: Acima de 200% algumas aplicações podem cortar palavras, por isso o BigFont avisa primeiro. Experimente primeiro 150% ou 200% e use Anular se ficar grande demais.
+Q: As aplicações vão ficar estranhas com letra muito grande? :: Acima de 200% algumas aplicações podem cortar palavras, por isso o BigFont avisa primeiro. Comece por 150% ou 200% e use Anular se ficar grande demais.
 Q: Posso usar o BigFont e o Big Font (Fonte Grande) ao mesmo tempo? :: Pode instalar os dois, mas deixe só um definir o tamanho da letra. Caso contrário, cada aplicação pode alterar o tamanho que a outra definiu.
 ''', '''
 T: Uma aplicação de lupa melhor para letra pequena: o BigFont lê-a em voz alta
 D: Procura uma alternativa à Lupa & Microscópio [Cozy] ou a outras aplicações de lupa? O BigFont amplia a letra pequena com a câmara e uma luz, e também lê em voz alta cartas, faturas e caixas de medicamentos, grátis.
-A: As aplicações de lupa como a Lupa & Microscópio [Cozy] tornam a letra pequena maior, mas continua a ter de a ler. O BigFont é uma alternativa gratuita que vai um passo mais longe: a sua lupa com a câmara amplia com luz, e Ler papéis tira uma fotografia a uma carta, a uma fatura ou a uma caixa de medicamentos, mostra as palavras em letra grande e lê-as em voz alta. O BigFont também aumenta a letra de todo o telemóvel, por isso uma só aplicação ajuda com o papel e com o ecrã.
+A: As aplicações de lupa como a Lupa & Microscópio [Cozy] tornam a letra pequena maior, mas continua a ter de a ler. O BigFont é uma alternativa gratuita que vai um passo mais longe: a sua lupa usa a câmara e amplia com luz, e Ler papéis tira uma fotografia a uma carta, a uma fatura ou a uma caixa de medicamentos, mostra as palavras em letra grande e lê-as em voz alta. O BigFont também aumenta a letra de todo o telemóvel, por isso uma só aplicação ajuda com o papel e com o ecrã.
 H: Quando uma lupa não chega
 P: Uma lupa, verdadeira ou no telemóvel, torna as letras maiores. Chega para uma etiqueta de preço. Não chega para uma carta do banco com duas páginas, o pequeno folheto numa caixa de comprimidos ou uma ementa num restaurante com pouca luz. Move o telemóvel linha a linha, a imagem treme e, ao fim de poucos minutos, os olhos estão cansados.
 P: O que a maioria das pessoas quer é simples: apontar o telemóvel para o papel e ter as palavras em letra grande e nítida, ou simplesmente ouvi-las.
 H: O BigFont lê a letra pequena em voz alta
-P: No BigFont, abra o separador Ferramentas e toque em Ler papéis. Aponte a câmara para o papel e tire uma fotografia, ou escolha uma que já esteja no telemóvel. O BigFont encontra as palavras, mostra-as em letra grande e lê-as em voz alta. Acabou mover o telemóvel linha a linha sobre o papel.
+P: No BigFont, abra o separador Ferramentas e toque em Ler papéis. Aponte a câmara para o papel e tire uma fotografia, ou escolha uma que já esteja no telemóvel. O BigFont encontra as palavras, mostra-as em letra grande e lê-as em voz alta. Já não precisa de mover o telemóvel linha a linha sobre o papel.
 P: Para uma olhadela rápida há também a Lupa: amplia até 10 vezes, acende a luz no escuro, congela a imagem para a manter parada e tem uma vista de alto contraste com letras amarelas sobre preto para impressão desbotada.
 H: BigFont e Lupa & Microscópio [Cozy] lado a lado
 L: Lupa com zoom, luz e congelar imagem: as duas aplicações. O BigFont amplia até 10 vezes.
@@ -62,14 +62,14 @@ S: Abra Ferramentas :: Toque no separador Ferramentas, em baixo, e depois em Ler
 S: Tire uma fotografia :: Segure o telemóvel sobre o papel, com boa luz, e tire uma fotografia. Uma fotografia da galeria também serve.
 S: Ouça :: O BigFont mostra as palavras em letra grande e lê-as em voz alta. Toque em parar quando terminar.
 H: Perguntas frequentes
-Q: O BigFont é uma boa alternativa a uma aplicação de lupa? :: Sim. O BigFont tem uma lupa com a câmara com zoom, luz e congelar imagem, e também lê texto impresso em voz alta, o que a maioria das aplicações de lupa não faz.
+Q: O BigFont é uma boa alternativa a uma aplicação de lupa? :: Sim. O BigFont tem uma lupa que usa a câmara, com zoom, luz e imagem congelada, e também lê texto impresso em voz alta, o que a maioria das aplicações de lupa não faz.
 Q: Em que línguas o BigFont lê em voz alta? :: O BigFont fala com a voz do seu telemóvel Android, por isso Ler o ecrã lê nas línguas que o telemóvel sabe falar. Ler papéis reconhece texto impresso em letras latinas, como o português, e também em chinês, japonês, coreano e devanágari.
 Q: Ler papéis envia as minhas cartas para algum lado? :: Não. O BigFont encontra as palavras no seu telemóvel com os serviços do Google Play e não envia nada. Da primeira vez, o telemóvel pode transferir um pequeno módulo de texto.
 Q: O BigFont é grátis? :: Sim. O BigFont é grátis para transferir e usar.
 ''', '''
 T: Uma alternativa ao BIG Launcher: um telemóvel fácil para idosos sem mudar o ecrã principal
 D: Procura uma alternativa ao BIG Launcher para Seniores? O BigFont mantém o telemóvel que os seus pais já conhecem e torna-o fácil: letra grande em todas as aplicações, chamadas à família com um toque, leitura em voz alta e configuração a partir do seu telemóvel. Grátis.
-A: O BIG Launcher para Seniores substitui o ecrã principal por botões grandes. O BigFont é uma alternativa gratuita para famílias que preferem manter o telemóvel que os pais já conhecem. Aumenta a letra de todas as aplicações, de 50% a 500%, liga à família com um toque, lê em voz alta o ecrã e as cartas em papel, e pode configurá-lo para os seus pais com um link ou um código QR. Nada de novo para aprender e nenhuma versão completa para comprar.
+A: O BIG Launcher para Seniores substitui o ecrã principal por botões grandes. O BigFont é uma alternativa gratuita para famílias que preferem manter o telemóvel que os pais já conhecem. Aumenta a letra de todas as aplicações, de 50% a 500%, liga à família com um toque, lê em voz alta o ecrã e as cartas em papel, e pode configurá-lo para os seus pais com um link ou um código QR. Nada de novo para aprender.
 H: Porque é que muitas famílias não querem um novo ecrã principal
 P: Um launcher para seniores muda todo o aspeto do telemóvel. Para algumas pessoas é a escolha certa. Para muitas outras é uma grande mudança: os ícones que conhecem desaparecem, as fotografias e o WhatsApp ficam num sítio novo, e cada familiar que ajuda também tem de aprender um sistema novo. Quando algo corre mal, ninguém se lembra de como o launcher foi configurado.
 P: Muitas vezes os verdadeiros problemas são mais simples: as letras são pequenas demais, a lista de contactos é longa demais e os papéis impressos são difíceis de ler. O BigFont resolve exatamente estes problemas e deixa tudo o resto onde estava.

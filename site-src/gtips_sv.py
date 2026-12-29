@@ -56,7 +56,7 @@ S: Välj en storlek :: Tryck på Tillämpa bredvid en storlek i listan, eller ö
 S: Öppna din favoritsida :: Läs några rader på vanligt avstånd. Blev sidan för stor minskar du zoomen i webbläsaren.
 S: Ge webbläsaren en egen storlek :: Om bara webbplatserna behöver en annan storlek ställer du in den i Storlek per app på fliken Verktyg.
 H: Låt telefonen läsa långa artiklar
-P: En lång artikel tröttar i alla storlekar. Slå på Läs upp skärmen i BigFont så ligger en rund knapp ovanpå dina appar. Tryck på den så läser telefonen upp det som står på skärmen, tryck igen så tystnar den. Det fungerar i webbläsaren, nyhetsappar och meddelanden.
+P: En lång artikel är tröttsam i alla storlekar. Slå på Läs upp skärmen i BigFont så ligger en rund knapp ovanpå dina appar. Tryck på den så läser telefonen upp det som står på skärmen, tryck igen så tystnar den. Det fungerar i webbläsaren, nyhetsappar och meddelanden.
 H: Vanliga frågor
 Q: Jag har gjort telefonens text större. Varför är vissa webbplatser ändå små? :: En del webbläsare och webbplatser har egna storlekar och struntar i telefonens inställning. Höj zoomen i webbläsaren också.
 Q: Hur kommer jag tillbaka till normal storlek? :: Ställ webbläsarens zoom på 100 %. I BigFont trycker du på Ångra eller väljer 100 % i listan.
@@ -135,7 +135,7 @@ A: För de flesta är ljust läge, alltså mörka bokstäver på ljus bakgrund, 
 H: Vad studierna säger
 P: Forskare har jämfört de två lägena i årtionden. Personer med normal syn, unga som gamla, läser oftast mörka bokstäver på ljus bakgrund snabbare och med färre fel. En ljus bakgrund gör pupillen mindre, och en mindre pupill ger en skarpare bild. Ju mindre texten är, desto större är fördelen.
 P: I samma studier märkte många ingen skillnad. Man kan alltså gilla mörkt läge och ändå läsa lite långsammare med det. Ögontröttheten var ungefär lika stor i båda lägena.
-H: Vem kan läsa bäst med vad
+H: Vem läser bäst med vilket läge
 L: Astigmatism: ljusa bokstäver på svart ser ofta ut att glöda eller bli suddiga. Prova ljust läge först.
 L: Grå starr: en ljus bakgrund kan blända. Många tycker att mörkt läge är lättare.
 L: Ljuskänslighet eller migrän: mörkt läge med låg ljusstyrka är ofta skönare.

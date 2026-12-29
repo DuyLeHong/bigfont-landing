@@ -3,13 +3,13 @@ ga('da',
 '''
 T: Det bedste gratis alternativ til Big Font-skift skriftstørrelse: BigFont
 D: Leder du efter et alternativ til appen Big Font-skift skriftstørrelse? BigFont gør teksten større i alle apps, fra 50 % til 500 %, med alle størrelser gratis, Fortryd med ét tryk, en størrelse til hver app og oplæsning.
-A: Hvis du bruger Big Font-skift skriftstørrelse og vil have mere, er BigFont det gratis alternativ, der klarer det hele i én app. Den indstiller tekststørrelsen på hele telefonen fra 50 % til 500 %, og alle størrelser er gratis, uden nogen PRO-licens at købe. Du ser en forhåndsvisning, før du anvender, fortryder med ét tryk og kan give hver app sin egen størrelse. BigFont læser også skærmen og papirbreve op, ringer til familien med ét tryk og kan sættes op til en forælder fra din egen telefon.
+A: Hvis du bruger Big Font-skift skriftstørrelse og vil have mere, er BigFont det gratis alternativ, der klarer det hele i én app. Den indstiller tekststørrelsen på hele telefonen fra 50 % til 500 %, og alle størrelser er gratis. Du ser en forhåndsvisning, før du anvender, fortryder med ét tryk og kan give hver app sin egen størrelse. BigFont læser også skærmen og papirbreve op, ringer til familien med ét tryk og kan sættes op til en forælder fra din egen telefon.
 H: Hvorfor mange leder efter et alternativ
 P: Big Font-skift skriftstørrelse er en af de ældste skrift-apps på Google Play, og den klarer sin hovedopgave godt: den forstørrer systemteksten fra 25 % til 500 %. Men ifølge dens side på Google Play kræver størrelser fra 251 % og opefter en betalt PRO-licens. Og dem, der har brug for meget stor tekst, er netop dem, der bruger de store størrelser hver dag.
-P: Andre vil have mere end en skyder. De vil se resultatet, før noget ændres, nemt kunne gå tilbage, hvis teksten bliver for stor, og få hjælp, når større tekst ikke er nok, som når de skal læse en elregning eller indlægssedlen til en medicin.
-H: BigFont: alle størrelser er gratis, og ét tryk fortryder
-P: Åbn BigFont, og den første skærm viser den størrelse, du bruger nu, og en liste med færdige størrelser, hver med en eksempellinje. Tryk på Anvend, og hele telefonen ændres: WhatsApp, beskeder, indstillinger, browseren og alle apps, der følger systemets tekststørrelse. Under Brugerdefineret størrelse vælger du en hvilken som helst størrelse fra 50 % til 500 % med en skyder eller plus- og minusknapper, og en eksempelchat viser resultatet med det samme.
-P: Når du har anvendt en størrelse, viser BigFont den nye størrelse og en Fortryd-knap. Er den for stor, bringer ét tryk den tidligere størrelse tilbage. Alle størrelser er en del af den gratis app.
+P: Andre vil have mere end en skyder. De vil se resultatet, før noget ændres, nemt kunne gå tilbage, hvis teksten bliver for stor, og få hjælp, når større tekst ikke er nok, som når de skal læse en elregning eller indlægssedlen til et lægemiddel.
+H: BigFont: alle størrelser er gratis, og du fortryder med ét tryk
+P: Når du åbner BigFont, viser den første skærm den størrelse, du bruger nu, og en liste med færdige størrelser, hver med en eksempellinje. Tryk på Anvend, og hele telefonen ændres: WhatsApp, beskeder, indstillinger, browseren og alle apps, der følger systemets tekststørrelse. Under Brugerdefineret størrelse vælger du en hvilken som helst størrelse fra 50 % til 500 % med en skyder eller plus- og minusknapper, og en eksempelchat viser resultatet med det samme.
+P: Når du har anvendt en størrelse, viser BigFont den nye størrelse og en Fortryd-knap. Er den for stor, får du den tidligere størrelse tilbage med ét tryk. Alle størrelser er en del af den gratis app.
 H: BigFont og Big Font-skift skriftstørrelse side om side
 L: Tekststørrelse: BigFont 50 % til 500 %, alt gratis. Big Font-skift skriftstørrelse: 25 % til 500 %, fra 251 % kræves PRO.
 L: Fortryd: BigFont viser en Fortryd-knap efter hver ændring.
@@ -20,19 +20,19 @@ L: Familie: BigFont kan sættes op til en forælder med et link eller en QR-kode
 P: Oplysningerne om den anden app stammer fra dens side på Google Play i december 2026 og kan ændre sig.
 H: Mere end en skriftskyder
 P: Fanen Værktøjer i BigFont samler alt det, der hjælper, når større tekst ikke er nok. Størrelse pr. app giver hver app sin egen størrelse. Synstjekket tester dine øjne på en armslængdes afstand og foreslår en størrelse. Luppen gør kameraet til et forstørrelsesglas med lys. Læs papirer op fotograferer et brev, en regning eller en medicinæske, viser ordene med stor tekst og læser dem op. Læs skærmen op lægger en rund knap oven på dine apps, som læser enhver skærm op. Ring til familien ringer til dem, du holder af, med ét tryk.
-H: En størrelse, der bliver, og en knap i Kvikindstillinger
-P: Nogle telefoner mister tekststørrelsen efter en genstart eller opdatering. Behold min tekststørrelse i BigFont sætter din størrelse igen af sig selv. En knap i Kvikindstillinger skifter mellem normal og stor tekst fra toppen af skærmen, og en widget på startskærmen har knapperne A- og A+, så du sjældent behøver at åbne appen. Lyse, mørke eller automatiske farver skåner øjnene dag og nat.
+H: En størrelse, der bliver, og en knap i Kvikmenuen
+P: Nogle telefoner mister tekststørrelsen efter en genstart eller opdatering. Behold min tekststørrelse i BigFont indstiller automatisk din størrelse igen. En knap i Kvikmenuen skifter mellem normal og stor tekst fra toppen af skærmen, og en widget på startskærmen har knapperne A- og A+, så du sjældent behøver at åbne appen. Lyse, mørke eller automatiske farver skåner øjnene dag og nat.
 H: Sådan skifter du til BigFont på to minutter
 S: Installer BigFont :: Hent den gratis fra Google Play med knappen på denne side.
 S: Vælg en størrelse :: Tryk på Anvend ved en størrelse på listen, eller åbn Brugerdefineret størrelse og flyt skyderen.
 S: Tillad indstillingen én gang :: Android spørger én gang, om BigFont må ændre systemindstillinger. Slå det til, og gå tilbage.
-S: Behold eller fortryd :: Se på dine beskeder i WhatsApp. Passer størrelsen, tryk på Færdig; hvis ikke, tryk på Fortryd.
+S: Behold eller fortryd :: Se på dine beskeder i WhatsApp. Passer størrelsen, trykker du på Færdig, ellers på Fortryd.
 P: Du kan beholde begge apps, men kun én app bør ændre systemets skriftstørrelse, så størrelserne ikke overskriver hinanden. Når du har valgt din størrelse i BigFont, kan du fjerne den gamle app, hvis du ikke længere har brug for den.
 H: Ofte stillede spørgsmål
 Q: Er BigFont virkelig gratis ved 300 %, 400 % og 500 %? :: Ja. Alle størrelser fra 50 % til 500 % er gratis i BigFont.
 Q: Virker BigFont på telefoner fra Samsung, Motorola, OnePlus og Google Pixel? :: Ja. BigFont virker på Android 7.0 og nyere, på telefoner, tablets og foldbare telefoner fra alle store mærker, og kræver ikke root.
-Q: Ser mine apps forkerte ud med meget stor tekst? :: Over 200 % kan nogle apps klippe ord af, derfor advarer BigFont dig først. Prøv 150 % eller 200 % først, og brug Fortryd, hvis størrelsen er for stor.
-Q: Kan jeg bruge BigFont og Big Font-skift skriftstørrelse sammen? :: Du kan installere begge, men lad kun én af dem indstille tekststørrelsen. Ellers kan hver app ændre den størrelse, den anden har sat.
+Q: Ser mine apps forkerte ud med meget stor tekst? :: Over 200 % kan nogle apps klippe ord af, og derfor advarer BigFont dig først. Prøv 150 % eller 200 % først, og brug Fortryd, hvis størrelsen er for stor.
+Q: Kan jeg bruge BigFont og Big Font-skift skriftstørrelse sammen? :: Du kan installere begge, men lad kun én af dem indstille tekststørrelsen. Ellers kan den ene app ændre den størrelse, den anden har sat.
 ''', '''
 T: En bedre lup-app til lille tekst: BigFont læser den op
 D: Leder du efter et alternativ til Forstørrer & Mikroskop [Cozy] eller andre lup-apps? BigFont forstørrer lille tekst med kameraet og et lys, og læser også breve, regninger og medicinæsker op, gratis.
@@ -69,14 +69,14 @@ Q: Er BigFont gratis? :: Ja. BigFont er gratis at hente og bruge.
 ''', '''
 T: Et alternativ til BIG Launcher: en nem telefon til ældre uden ny startskærm
 D: Leder du efter et alternativ til BIG Launcher til ældre? BigFont beholder den telefon, dine forældre allerede kender, og gør den nem: stor tekst i alle apps, opkald til familien med ét tryk, oplæsning og opsætning fra din egen telefon. Gratis.
-A: BIG Launcher til ældre erstatter startskærmen med store knapper. BigFont er et gratis alternativ for familier, der hellere vil beholde den telefon, forældrene allerede kender. Den gør teksten i alle apps større, fra 50 % til 500 %, ringer til familien med ét tryk, læser skærmen og papirbreve op, og du kan sætte den op til en forælder med et link eller en QR-kode. Intet nyt at lære og ingen fuld version at købe.
+A: BIG Launcher til ældre erstatter startskærmen med store knapper. BigFont er et gratis alternativ for familier, der hellere vil beholde den telefon, forældrene allerede kender. Den gør teksten i alle apps større, fra 50 % til 500 %, ringer til familien med ét tryk, læser skærmen og papirbreve op, og du kan sætte den op til en forælder med et link eller en QR-kode. Intet nyt at lære.
 H: Hvorfor mange familier ikke vil have en ny startskærm
 P: En launcher til ældre ændrer hele telefonens udseende. For nogle er det det rigtige valg. For mange andre er det en stor ændring: de kendte ikoner forsvinder, billederne og WhatsApp ligger et nyt sted, og hvert familiemedlem, der hjælper, skal også lære et nyt system. Når noget går galt, kan ingen huske, hvordan launcheren var sat op.
 P: Ofte er de egentlige problemer enklere: bogstaverne er for små, kontaktlisten er for lang, og trykte papirer er svære at læse. BigFont løser netop de problemer og lader alt andet blive, hvor det var.
 H: Samme telefon, bare større og enklere
 P: BigFont erstatter ikke startskærmen. Den ændrer systemets tekststørrelse, så alle apps, personen allerede bruger, bliver større: WhatsApp, beskeder, telefon-appen, indstillinger og browseren. Vælg en færdig størrelse som 130 % eller 160 %, eller en hvilken som helst størrelse op til 500 %, og fortryd med ét tryk, hvis det bliver for meget. Hver app kan også få sin egen størrelse.
 H: Opkald med ét tryk og oplæsning
-P: Ring til familien samler de personer, din forælder ringer mest til, på én skærm. Tilføj dem med navn og nummer eller fra kontakterne, og derefter ringer ét tryk op, uden at lede i en lang liste. Læs skærmen op tilføjer en rund knap, der læser enhver skærm op, og Læs papirer op læser breve, regninger og medicinæsker op med kameraet. En lup med lys hjælper med menukort og prisskilte.
+P: Ring til familien samler de personer, din forælder ringer mest til, på én skærm. Tilføj dem med navn og nummer eller fra kontakterne, og derefter ringer din forælder op med ét tryk uden at skulle lede i en lang liste. Læs skærmen op tilføjer en rund knap, der læser enhver skærm op, og Læs papirer op læser breve, regninger og medicinæsker op med kameraet. En lup med lys hjælper med menukort og prisskilte.
 H: BigFont og BIG Launcher side om side
 L: Startskærm: BigFont beholder den. BIG Launcher erstatter den med sin egen.
 L: Stor tekst i alle apps: BigFont, fra 50 % til 500 %. BIG Launcher forstørrer sine egne skærme.
@@ -87,7 +87,7 @@ L: SOS-knap og en helt tilpasset startskærm: BIG Launcher, hvis du har brug for
 L: Pris: BigFont er gratis. BIG Launcher har en begrænset gratis version og en betalt fuld version.
 P: Oplysningerne om den anden app stammer fra dens side på Google Play i december 2026 og kan ændre sig.
 H: Sæt den op til en forælder, fra din egen telefon
-P: Vælg tekststørrelsen på din egen telefon, og send den som et link, eller vis en QR-kode. Når din forælder åbner BigFont fra linket, er størrelsen klar, uden indstillinger at forklare i telefonen. Nem opsætning i appen finder også en god størrelse i tre enkle trin. Behold min tekststørrelse sørger for, at størrelsen kommer tilbage efter en genstart, og lyse, mørke eller automatiske farver gør det behageligt om aftenen.
+P: Vælg tekststørrelsen på din egen telefon, og send den som et link, eller vis en QR-kode. Når din forælder åbner BigFont fra linket, er størrelsen klar, og du slipper for at forklare indstillinger over telefonen. Nem opsætning i appen finder også en god størrelse i tre enkle trin. Behold min tekststørrelse sørger for, at størrelsen kommer tilbage efter en genstart, og lyse, mørke eller automatiske farver gør det behageligt om aftenen.
 H: Sådan gør du en forælders telefon nem på fem minutter
 S: Installer BigFont på deres telefon :: Hent den gratis fra Google Play med knappen på denne side.
 S: Vælg størrelsen sammen :: Brug Nem opsætning eller listen med størrelser. Bed dem læse en besked på deres sædvanlige afstand.

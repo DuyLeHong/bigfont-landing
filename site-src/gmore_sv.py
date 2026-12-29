@@ -6,7 +6,7 @@ L: 180 % till 200 %: du håller telefonen långt bort eller letar efter glasögo
 L: 250 % till 300 %: små bokstäver är suddiga även med glasögon.
 L: 400 % till 500 %: du har nedsatt syn och vill hellre ha några få mycket stora ord på skärmen.
 H: Titta på förhandsvisningen och tillämpa sedan
-P: Öppna Anpassad storlek i BigFont och dra i reglaget eller tryck på plus och minus. En exempelchatt växer och krymper samtidigt, så du ser resultatet innan något ändras på telefonen. När du har tryckt på Tillämpa finns knappen Ångra kvar på skärmen. Är texten för stor tar ett tryck dig tillbaka till den förra storleken.
+P: Öppna Anpassad storlek i BigFont och dra i reglaget eller tryck på plus och minus. En exempelchatt växer och krymper samtidigt, så du ser resultatet innan något ändras på telefonen. När du har tryckt på Tillämpa finns knappen Ångra kvar på skärmen. Är texten för stor kommer du tillbaka till den förra storleken med ett tryck.
 H: Om en app ser konstig ut
 P: Tre gånger större text behöver tre gånger så mycket plats, och alla appar är inte beredda på det. En knapp kan bli avskuren eller en rad sluta för tidigt. Du behöver inte göra texten mindre i hela telefonen för det. Öppna Storlek per app på fliken Verktyg, välj appen och ge den en mindre storlek. BigFont byter när du öppnar appen och går tillbaka till stor text när du lämnar den.
 H: Behåll storleken och byt snabbt

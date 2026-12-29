@@ -19,7 +19,7 @@ P: Suenter avair applitgà ina grondezza di BigFont la nova grondezza e mussa in
 H: Leger palpiris: brevs, quints e stgatlas da medicaments legids ad auta vusch
 P: La scrittira pitschna sin palpiri è savens anc pli greva da leger che quella sin il telefonin. Avra Leger palpiris, drizza la camera sin ina brev, in quint u ina stgatla da medicaments e fa ina foto. BigFont chatta ils pleds, als mussa en text grond ed als legia ad auta vusch. Ti pos era tscherner ina foto ch'è gia sin tes telefonin.
 H: Leger il visur: in buttun radund che legia ad auta vusch mintga visur
-P: Activescha Leger il visur ed in buttun radund resta sur tias apps. Tippa sin el e BigFont legia ad auta vusch ils pleds sin il visur, saja quai in messadi, in artitgel da novitads u ina pagina d'internet. Tippa anc ina giada per fermar e tira il buttun per al spustar. BigFont legia mo cura che ti tippas sin il buttun, sursiglia ils pleds-clav e na memorisescha u tramette nagut.
+P: Activescha Leger il visur ed in buttun radund resta sur tias apps. Tippa sin el e BigFont legia ad auta vusch ils pleds sin il visur, saja quai in messadi, in artitgel da novitads u ina pagina d'internet. Tippa anc ina giada per fermar e tira il buttun per al spustar. BigFont legia mo cura che ti tippas sin il buttun, sursiglia ils pleds-clav e na memorisescha u trametta nagut.
 H: Telefonar a la famiglia cun in tip
 P: Agiunta las persunas che ti cloms il pli savens, cun scriver in num ed in numer u cun tscherner ord tes contacts. Suenter cumenza in tip il clom, senza stuair tschertgar en ina lunga glista da contacts. Quai è in bel regal per geniturs e tats e tattas che han difficultads cun il cudesch da telefon normal.
 H: Colurs cleras u stgiras, ed ina grondezza che resta
@@ -32,7 +32,7 @@ S: Emprova ils novs utensils :: Avra il register Utensils ed emprova Leger palpi
 H: Dumondas frequentas
 Q: È BigFont 5.50 gratuit? :: Gea. BigFont è gratuit da chargiar giu e da duvrar.
 Q: Tge è la pli gronda grondezza dal text en BigFont 5.50? :: 500% da la grondezza normala, e la pli pitschna è 50%. Grondezzas sur 200% èn fitg grondas, emprova pia l'emprim 150% u 200%.
-Q: Vesa Leger il visur mes pleds-clav? :: Na. BigFont legia mo cura che ti tippas sin il buttun radund, sursiglia ils champs da pleds-clav e na memorisescha u tramette betg quai ch'è sin il visur.
+Q: Vesa Leger il visur mes pleds-clav? :: Na. BigFont legia mo cura che ti tippas sin il buttun radund, sursiglia ils champs da pleds-clav e na memorisescha u trametta betg quai ch'è sin il visur.
 Q: Tge telefonins survegnan l'actualisaziun? :: Telefonins e tablets Android cun Android 7.0 u pli nov, inclus Samsung, Xiaomi, OPPO, vivo e Pixel sco era telefonins plegabels.
 Q: Perd jau mia grondezza dal text suenter l'actualisaziun? :: Na. La grondezza che ti dovras ussa resta la medema suenter l'actualisaziun.
 ''')

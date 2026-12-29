@@ -3,7 +3,7 @@ gt('ro',
 '''
 T: Cum mărești scrisul în WhatsApp pe Android (și în alte aplicații de chat)
 D: Mesajele din WhatsApp sunt prea mici? Schimbă mărimea fontului în aplicație, apoi mărește totul din setările Android sau cu BigFont, gratuit, până la 500%.
-A: Ca să mărești scrisul în WhatsApp, deschide aplicația, atinge cele trei puncte, mergi la Setări, Conversații și Dimensiune font și alege Mare. Asta schimbă doar mesajele. Dacă vrei mai mari și lista de conversații, numele și meniurile, crește dimensiunea fontului din telefon. Dacă și cea mai mare dimensiune din Android e prea mică, aplicația gratuită BigFont ajunge la 500%.
+A: Ca să mărești scrisul în WhatsApp, deschide aplicația, atinge cele trei puncte, mergi la Setări, Conversații și Dimensiune font și alege Mare. Asta schimbă doar mesajele. Dacă vrei mai mari și lista de conversații, numele și meniurile, mărește dimensiunea fontului din telefon. Dacă și cea mai mare dimensiune din Android e prea mică, aplicația gratuită BigFont ajunge la 500%.
 H: Schimbă mărimea fontului în WhatsApp
 P: WhatsApp are propria mărime a fontului, cu trei variante: Mică, Medie și Mare. Schimbarea se aplică imediat în toate conversațiile și nimeni altcineva nu o vede.
 L: Deschide WhatsApp și atinge cele trei puncte de sus.
@@ -11,7 +11,7 @@ L: Atinge Setări, apoi Conversații.
 L: Atinge Dimensiune font și alege Mare.
 P: Mare e doar puțin mai mare decât Medie. Lista de conversații, numele, meniurile și tastatura rămân la fel. De aceea, pentru mulți, pasul acesta nu ajunge.
 H: Mărește totul în WhatsApp
-P: WhatsApp urmează dimensiunea fontului din telefon. Când o crești, se măresc împreună mesajele, lista de conversații, numele și setările. Pe majoritatea telefoanelor, glisorul e în Setări, Afișaj, apoi Dimensiunea fontului sau Dimensiunea afișajului și textul. Android 14 și versiunile mai noi ajung la 200%, cele vechi se opresc pe la 130%.
+P: WhatsApp urmează dimensiunea fontului din telefon. Când o mărești, se măresc împreună mesajele, lista de conversații, numele și setările. Pe majoritatea telefoanelor, glisorul e în Setări, Afișaj, apoi Dimensiunea fontului sau Dimensiunea afișajului și textul. Android 14 și versiunile mai noi ajung la 200%, cele vechi se opresc pe la 130%.
 P: Mai întâi pune la loc Medie în WhatsApp. Cele două setări se adună și găsești mai ușor o dimensiune comodă dacă schimbi doar una.
 H: Peste limita Android, cu BigFont
 P: Dacă încă apropii telefonul de față ca să citești un mesaj, scrisul e prea mic pentru tine. BigFont setează dimensiunea textului pe tot telefonul, de la 50% la 500%, gratuit și fără root.
@@ -35,11 +35,11 @@ Q: La dimensiune mare, unele cuvinte sunt tăiate. Ce fac? :: Coboară cu o trea
 ''', '''
 T: Cum mărești scrisul paginilor web pe Android: Chrome și alte browsere
 D: Textul de pe site-uri e minuscul? Mărește o pagină sau toate site-urile în Chrome pe Android, folosește modul de citire și repară paginile care nu se măresc.
-A: În Chrome pe Android, deschide o pagină, atinge cele trei puncte, apoi Zoom, și mută glisorul. Textul crește, iar rândurile încap în continuare pe ecran. Pentru toate site-urile, deschide în Chrome Setări, Accesibilitate și crește zoomul prestabilit. Dacă vrei text mare și în alte aplicații, schimbă dimensiunea fontului din telefon sau folosește BigFont, gratuit, până la 500%.
+A: În Chrome pe Android, deschide o pagină, atinge cele trei puncte, apoi Zoom, și mută glisorul. Textul crește, iar rândurile încap în continuare pe ecran. Pentru toate site-urile, deschide în Chrome Setări, Accesibilitate și mărește zoomul prestabilit. Dacă vrei text mare și în alte aplicații, schimbă dimensiunea fontului din telefon sau folosește BigFont, gratuit, până la 500%.
 H: Mărește o pagină sau toate paginile în Chrome
 P: Când depărtezi două degete, pagina se mărește, dar trebuie s-o tragi la stânga și la dreapta pentru fiecare rând. Zoomul din meniul Chrome e mai bun pentru citit, fiindcă textul se rearanjează după lățimea ecranului.
 L: Un singur site: atinge cele trei puncte, apoi Zoom, și mută glisorul. Chrome ține minte dimensiunea pentru acel site.
-L: Toate site-urile: atinge cele trei puncte, Setări, Accesibilitate și crește zoomul prestabilit.
+L: Toate site-urile: atinge cele trei puncte, Setări, Accesibilitate și mărește zoomul prestabilit.
 L: Dacă Zoom lipsește din meniu, activează afișarea lui în aceeași pagină Accesibilitate.
 H: Alte browsere
 P: Samsung Internet, Firefox, Opera, Edge și majoritatea browserelor au o setare asemănătoare. Caută Accesibilitate, Dimensiunea textului sau Zoom în setările browserului. În Firefox, deschide Accesibilitate și dezactivează dimensiunea automată a fontului, apoi poți muta singur glisorul.
@@ -58,7 +58,7 @@ S: Dă browserului propria dimensiune :: Dacă doar site-urile au nevoie de alt�
 H: Lasă telefonul să-ți citească articolele lungi
 P: Un articol lung obosește la orice dimensiune. Activează Citește ecranul în BigFont și un buton rotund rămâne deasupra aplicațiilor. Îl atingi și telefonul citește cu voce tare ce e pe ecran, îl atingi din nou și se oprește. Merge în browser, în aplicații de știri și în mesaje.
 H: Întrebări frecvente
-Q: Am mărit textul telefonului. De ce unele site-uri sunt tot mici? :: Unele browsere și site-uri au propria dimensiune și ignoră setarea telefonului. Crește și zoomul browserului.
+Q: Am mărit textul telefonului. De ce unele site-uri sunt tot mici? :: Unele browsere și site-uri au propria dimensiune și ignoră setarea telefonului. Mărește și zoomul browserului.
 Q: Cum revin la dimensiunea normală? :: Pune zoomul browserului la 100%. În BigFont, atinge Anulează sau alege 100% din listă.
 Q: Zoomul consumă mai multe date? :: Nu. Pagina e deja pe telefon. Se schimbă doar felul în care e afișată.
 Q: Există o cale rapidă pentru un singur cuvânt mic? :: Da. Depărtează două degete pe pagină ca să vezi de aproape, apoi apropie-le ca să revii.
@@ -91,7 +91,7 @@ L: Când ochelarii sunt în altă cameră.
 L: Când înveți o limbă și vrei să auzi cum se pronunță un cuvânt.
 H: Întrebări frecvente
 Q: E nevoie de internet pentru citirea cu voce tare? :: De obicei nu. Dacă vocea limbii tale e pe telefon, merge și fără conexiune. Citește hârtii poate descărca prima dată un mic modul pentru text.
-Q: Ce limbi poate citi telefonul? :: Citește ecranul citește orice limbă pentru care telefonul are o voce. Citește hârtii recunoaște textul tipărit latin, chinezesc, japonez, coreean și devanagari.
+Q: Ce limbi poate citi telefonul? :: Citește ecranul citește orice limbă pentru care telefonul are o voce. Citește hârtii recunoaște text tipărit cu litere latine, în chineză, japoneză, coreeană și devanagari.
 Q: Aud și ceilalți? :: Da, vocea iese din difuzor. Folosește căști pentru mesajele private.
 Q: De ce citește telefonul cu un accent ciudat? :: Vocea e setată pe altă limbă. Schimbă limba în setările Android de transformare a textului în vorbire.
 ''', '''
@@ -113,7 +113,7 @@ L: Mută glisorul fontului la poziția prestabilită. Pe multe telefoane e a dou
 L: Verifică și glisorul pentru dimensiunea afișajului, de dedesubt. Acela schimbă pictogramele și butoanele.
 P: Dacă literele sunt atât de mari încât nu ajungi la glisor, întoarce telefonul pe orizontală sau scrie „font” în căutarea de sus din Setări.
 H: Resetează cu BigFont din trei atingeri
-P: BigFont arată dimensiunea actuală sus, pe primul ecran, așa că vezi imediat problema. Pentru normal, alege 100% din listă sau orice altă dimensiune de la 50% la 500%.
+P: BigFont arată dimensiunea actuală sus, pe primul ecran, așa că vezi imediat problema. Pentru dimensiunea normală, alege 100% din listă sau orice altă dimensiune de la 50% la 500%.
 S: Deschide BigFont :: Dacă n-o ai încă, instaleaz-o gratuit din Google Play.
 S: Găsește 100% în listă :: Rândul de probă de lângă fiecare dimensiune arată cât de mari vor fi literele.
 S: Atinge Aplicați :: Tot telefonul se schimbă imediat.
@@ -145,12 +145,12 @@ P: Sunt doar puncte de pornire. Dacă vederea se schimbă brusc sau se încețo�
 H: Modul întunecat noaptea
 P: Într-o cameră întunecată, un ecran alb e mult mai luminos decât tot ce e în jur și orbește. Modul întunecat ajută, dar la fel de mult ajută să scazi luminozitatea. Și albul pur pe negru pur poate obosi, de aceea multe aplicații folosesc gri deschis pe gri închis. Nu te aștepta ca modul întunecat să te adoarmă. Ajută mai mult să lași telefonul mai devreme.
 H: Mărimea literelor contează mai mult decât culoarea
-P: Literele mici și subțiri se citesc greu în orice culoare. În modul întunecat și mai greu, fiindcă liniile luminoase par că se întind. Dacă îți place modul întunecat, mărește textul cu o treaptă și activează textul îngroșat.
+P: Literele mici și subțiri se citesc greu în orice culoare. În modul întunecat și mai greu, fiindcă liniile luminoase par că se întind. Dacă îți place modul întunecat, mărește textul cu o treaptă și activează textul aldin.
 S: Instalează BigFont :: Ia-o gratuit din Google Play.
 S: Fă testul de vedere :: Ține telefonul la distanța obișnuită și găsește cel mai mic rând pe care îl citești comod.
 S: Atinge Aplicați :: O dimensiune de la 50% la 500% merge în toate aplicațiile, în ambele moduri.
 S: Compară modurile :: Citește același mesaj în amândouă și păstrează-l pe cel care obosește mai puțin.
-H: Cum setezi pe Android
+H: Cum le setezi pe Android
 L: Deschide Setări, apoi Afișaj, și activează sau dezactivează tema întunecată.
 L: Multe telefoane au acolo un program: luminos ziua, întunecat de la apus la răsărit.
 L: Activează luminozitatea automată, ca ecranul să se potrivească luminii din cameră.
@@ -159,6 +159,6 @@ L: BigFont are propria opțiune în setări: culori automate, luminoase sau înt
 H: Întrebări frecvente
 Q: Modul întunecat protejează ochii de afecțiuni? :: Nu există dovezi bune. Ecranele nu strică ochii sănătoși ai adulților. Modul întunecat ține de confort.
 Q: Modul întunecat economisește bateria? :: Pe ecranele OLED da, pentru că pixelii negri sunt stinși. Economia e mare la luminozitate ridicată și mică la luminozitate scăzută. Pe LCD, aproape deloc.
-Q: Care mod e mai bun pentru vârstnici? :: Studiile arată un avantaj al modului luminos și la cititorii în vârstă. La cataractă sau orbire puternică, poate fi mai bun cel întunecat. Lasă-i să le încerce pe amândouă cu litere mari.
+Q: Care mod e mai bun pentru vârstnici? :: Studiile arată un avantaj al modului luminos și la cititorii în vârstă. La cataractă sau dacă lumina deranjează tare, poate fi mai bun cel întunecat. Lasă-i să le încerce pe amândouă cu litere mari.
 Q: Textul gri pe alb e o problemă? :: Da, contrastul mic obosește. Textul cu contrast ridicat din setările Android face literele mai închise.
 ''')

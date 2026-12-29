@@ -6,7 +6,7 @@ L: 180 % til 200 %: du holder telefonen langt væk eller leder efter brillerne f
 L: 250 % til 300 %: små bogstaver er slørede, selv med briller.
 L: 400 % til 500 %: du er svagsynet og vil hellere have få, meget store ord på skærmen.
 H: Se forhåndsvisningen, og anvend bagefter
-P: Åbn Brugerdefineret størrelse i BigFont, og træk i skyderen, eller tryk på plus og minus. En eksempelchat vokser og skrumper imens, så du ser resultatet, før noget ændres på telefonen. Når du har trykket på Anvend, bliver knappen Fortryd stående på skærmen. Er teksten for stor, giver ét tryk dig den forrige størrelse tilbage.
+P: Åbn Brugerdefineret størrelse i BigFont, og træk i skyderen, eller tryk på plus og minus. En eksempelchat vokser og skrumper imens, så du ser resultatet, før noget ændres på telefonen. Når du har trykket på Anvend, bliver knappen Fortryd stående på skærmen. Er teksten for stor, får du den forrige størrelse tilbage med ét tryk.
 H: Hvis en app ser forkert ud
 P: Tre gange større tekst kræver tre gange så meget plads, og det er ikke alle apps klar til. En knap kan være skåret af, eller en linje kan slutte for tidligt. Du behøver ikke gøre teksten mindre på hele telefonen af den grund. Åbn Størrelse pr. app på fanen Værktøjer, vælg appen, og giv den en mindre størrelse. BigFont skifter, når du åbner appen, og går tilbage til stor tekst, når du forlader den.
 H: Behold størrelsen, og skift hurtigt

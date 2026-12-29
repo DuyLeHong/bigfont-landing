@@ -12,11 +12,11 @@ L: Tippa sin Grondezza da la scrittira e tscherna Grond.
 P: Grond è mo in pau pli grond che mesaun. La glista da chats, ils nums, ils menus e la tastatura restan tuttina. Perquai na basta quest pass betg per blera glieud.
 H: Far pli grond tut en WhatsApp
 P: WhatsApp suonda la grondezza da la scrittira dal telefonin. Sche ti l'augmentas, creschan ils messadis, la glista da chats, ils nums ed ils parameters ensemen. Sin la gronda part dals telefonins è il regulatur en Parameters, Visur e lura Grondezza da la scrittira u Grondezza dal visur e text. Android 14 e pli nov va fin 200%, versiuns pli veglias sa ferman tar var 130%.
-P: Metta l'emprim WhatsApp puspè sin mesaun. Ils dus parameters s'adeschan, ed i è pli simpel da chattar la dretga grondezza sche ti midas mo in.
+P: Metta l'emprim WhatsApp puspè sin mesaun. Ils dus parameters s'adeschan, ed igl è pli simpel da chattar la dretga grondezza sche ti midas mo in.
 H: Sur il limit dad Android ora cun BigFont
 P: Sche ti stos anc adina tegnair il telefonin datiers da la fatscha per leger in messadi, èn ils custabs memia pitschens per tai. BigFont regla la grondezza dal text da l'entir telefonin da 50% fin 500%, gratuitamain e senza root.
 S: Installescha BigFont :: Telechargia l'app gratuitamain da Google Play cun il buttun sin questa pagina.
-S: Avra Grondezza individuala :: Stuscha il regulatur e guarda il chat d'exempel. Uschè gronds vegnan tes messadis.
+S: Avra Grondezza individuala :: Stauscha il regulatur e guarda il chat d'exempel. Uschè gronds vegnan tes messadis.
 S: Tippa sin Applitgar :: Permetta a BigFont ina giada da midar ils parameters dal sistem. La nova grondezza vala en tut las apps.
 S: Avra in vair chat :: Legia in lung messadi. Sch'i na va betg bain, tippa sin Revocar en BigFont ed emprova la proxima grondezza.
 H: Chats gronds, tut l'auter sco adina
@@ -35,14 +35,14 @@ Q: Cun custabs gronds vegnan pleds tagliads giu. Tge far? :: Va enavos in pass, 
 ''', '''
 T: Engrondir paginas d'internet sin Android: Chrome ed auters navigaturs
 D: È il text sin paginas d'internet memia pitschen? Engrondescha ina pagina u tut en Chrome, dovra il modus da lectura e schlia paginas che na creschan betg.
-A: Avra ina pagina en Chrome sin Android, tippa sin ils trais puncts, lura sin Zoom, e stuscha il regulatur. Il text vegn pli grond e las lingias han anc adina plazza sin il visur. Per tut las paginas avras ti en Chrome Parameters ed Accessibilitad ed augmentas il zoom da standard. Sche ti vuls text grond er en autras apps, mida la scrittira dal telefonin u dovra gratuitamain BigFont fin 500%.
+A: Avra ina pagina en Chrome sin Android, tippa sin ils trais puncts, lura sin Zoom, e stauscha il regulatur. Il text vegn pli grond e las lingias han anc adina plazza sin il visur. Per tut las paginas avras ti en Chrome Parameters ed Accessibilitad ed augmentas il zoom da standard. Sche ti vuls text grond er en autras apps, mida la scrittira dal telefonin u dovra gratuitamain BigFont fin 500%.
 H: Ina pagina u tut las paginas en Chrome
 P: Sche ti spreidas dus dets, vegn la pagina pli gronda, ma ti la stos stuschar vi e nà tar mintga lingia. Per leger è il zoom en il menu da Chrome meglier, perquai ch'il text s'adatta a la largezza dal visur.
-L: Ina pagina: tippa sin ils trais puncts, lura sin Zoom, e stuscha il regulatur. Chrome tegna endament la grondezza per questa pagina.
+L: Ina pagina: tippa sin ils trais puncts, lura sin Zoom, e stauscha il regulatur. Chrome tegna endament la grondezza per questa pagina.
 L: Tut las paginas: tippa sin ils trais puncts, Parameters, Accessibilitad ed augmenta il zoom da standard.
 L: Sch'il zoom manca en il menu, activescha el sin la medema pagina d'accessibilitad.
 H: Auters navigaturs
-P: Samsung Internet, Firefox, Opera, Edge e la gronda part dals navigaturs han in parameter sumegliant. Tschertga Accessibilitad, Grondezza dal text u Zoom. En Firefox avras ti Accessibilitad, deactiveschas la grondezza automatica e stuschas lura sez il regulatur.
+P: Samsung Internet, Firefox, Opera, Edge e la gronda part dals navigaturs han in parameter sumegliant. Tschertga Accessibilitad, Grondezza dal text u Zoom. En Firefox avras ti Accessibilitad, deactiveschas la grondezza automatica e stauschas lura sez il regulatur.
 H: Sch'ina pagina na vul betg crescher
 P: Inqualas paginas bloccheschan il zoom, autras mussan il text sco maletg. Per il solit gida quai:
 L: Activescha il zoom sfurzà en l'accessibilitad dal navigatur.
@@ -53,7 +53,7 @@ H: La medema grondezza sin l'entir telefonin
 P: Igl è mulestus sche la pagina è gronda, ma la lingia d'adressa, ils messadis ed ils parameters restan pitschens. Engrondescha l'emprim il text dal telefonin ed adatta lura il navigatur. Android sa ferma tar 200% a partir da la versiun 14 e tar var 130% sin versiuns pli veglias. BigFont funcziuna da 50% fin 500%.
 S: Installescha BigFont :: Telechargia l'app gratuitamain da Google Play.
 S: Tscherna ina grondezza :: Tippa sin Applitgar sper ina grondezza da la glista u avra Grondezza individuala.
-S: Avra tia pagina preferida :: Legia in pèr lingias da la distanza usitada. Sch'i è memia grond, sminuescha il zoom dal navigatur.
+S: Avra tia pagina preferida :: Legia in pèr lingias da la distanza usitada. Sch'igl è memia grond, sminuescha il zoom dal navigatur.
 S: Dà al navigatur in'atgna grondezza :: Sche mo l'internet dovra in'autra grondezza, la definescha en la grondezza per app en il register Utensils.
 H: Lascha leger il telefonin artitgels lungs
 P: In artitgel lung stancla en mintga grondezza. Activescha Leger il visur en BigFont, ed in buttun radund resta sur tias apps. Tippa sin el ed il telefonin legia ad auta vusch quai ch'è sin il visur, tippa anc ina giada ed el tascha. Quai funcziuna en il navigatur, en apps da novitads ed en messadis.
@@ -97,7 +97,7 @@ Q: Pertge legia il telefonin cun in accent curius? :: La vusch è reglada sin in
 ''', '''
 T: S'ha la grondezza dal text midada da sasez? Uschia la restabileschas ti
 D: Èn ils custabs dal telefonin tuttenina gigantics u minims? Vesair pertge, returnar en ina minuta a la normala e la mantegnair suenter actualisaziuns.
-A: Sch'il text dal telefonin è tuttenina memia grond u memia pitschen, avra Parameters, Visur, lura Grondezza da la scrittira u Grondezza dal visur e text, e stuscha il regulatur enavos sin la posiziun da standard u tippa sin Restabilir. Sch'il visur entir para engrondì, deactivescha l'engrondiment en l'Accessibilitad. Per che quai na capitia betg pli, po l'app gratuita BigFont restabilir tia grondezza suenter mintga restart.
+A: Sch'il text dal telefonin è tuttenina memia grond u memia pitschen, avra Parameters, Visur, lura Grondezza da la scrittira u Grondezza dal visur e text, e stauscha il regulatur enavos sin la posiziun da standard u tippa sin Restabilir. Sch'il visur entir para engrondì, deactivescha l'engrondiment en l'Accessibilitad. Per che quai na capitia betg pli, po l'app gratuita BigFont restabilir tia grondezza suenter mintga restart.
 H: Pertge che la grondezza sa mida
 P: In telefonin na mida betg ils custabs senza motiv. Quai èn ils motivs usitads:
 L: In'actualisaziun dal sistem u in restart ha mess enavos il parameter.
@@ -109,7 +109,7 @@ H: Restabilir la grondezza dal text en Android
 P: Ils nums varieschan in pau tenor marca, ma la via è bunamain la medema sin Samsung, Xiaomi, Google Pixel, Motorola, Nothing, OPPO e Fairphone.
 L: Avra Parameters e tippa sin Visur. Sin intgins telefonins è quai sut Accessibilitad.
 L: Tippa sin Grondezza da la scrittira, u sin Grondezza dal visur e text.
-L: Stuscha il regulatur da la scrittira enavos sin la posiziun da standard. Sin blers telefonins è quai il segund u terz pass.
+L: Stauscha il regulatur da la scrittira enavos sin la posiziun da standard. Sin blers telefonins è quai il segund u terz pass.
 L: Controllescha er il regulatur per la grondezza dal visur sutvart. El mida icons e buttuns.
 P: Sch'ils custabs èn uschè gronds che ti na cuntanschas betg il regulatur, volva il telefonin en furmat travers u scriva "scrittira" en la tschertga sisum en ils parameters.
 H: Restabilir cun BigFont en trais tippadas
@@ -127,7 +127,7 @@ H: Dumondas frequentas
 Q: Tge è la grondezza normala dal text sin in telefonin? :: Il standard è 100%, ed ils parameters dad Android scrivan per il solit Standard. Sche ti has fadia da leger, emprova l'emprim 130% u 150%.
 Q: Perd jau insatge sche jau restabilesch la grondezza? :: Na. Fotos, messadis ed apps restan sco ch'els èn. Mo la grondezza dals custabs sa mida.
 Q: Pertge è mo ina app memia gronda? :: Questa app ha in'atgna grondezza dal text. Controllescha l'emprim ses parameters, per exempel Chats u Preschentaziun, e lura la grondezza per app en BigFont.
-Q: Pertge èn mo ils icons pli gronds? :: Quai è la grondezza dal visur, betg la grondezza da la scrittira. Stuscha il segund regulatur sin la medema pagina enavos sin il standard.
+Q: Pertge èn mo ils icons pli gronds? :: Quai è la grondezza dal visur, betg la grondezza da la scrittira. Stauscha il segund regulatur sin la medema pagina enavos sin il standard.
 ''', '''
 T: Modus stgir u modus cler: tge è meglier per ils egls?
 D: È il modus stgir propi meglier per ils egls? Tge che studis din, cura ch'el gida, cura ch'il modus cler è pli simpel e co reglar omadus sin Android.

@@ -6,7 +6,7 @@ L: 180% fin 200%: ti tegnas il telefonin lontan u tschertgas ils egliers per leg
 L: 250% fin 300%: ils custabs pitschens èn nuncler er cun egliers.
 L: 400% fin 500%: ti vesas mal e vuls paucs pleds fitg gronds sin il visur.
 H: L'emprim guardar, lura applitgar
-P: Avra en BigFont la grondezza individuala e stuscha il regulatur u tutga plus e minus. In chat d'exempel crescha e sa restrenscha a medem temp, uschia vesas ti il resultat avant ch'insatge sa mida sin il telefonin. Suenter avair tutgà Applitgar resta il buttun Revocar sin il visur. Sch'il text è memia grond, returna la grondezza da pli baud cun in tutg.
+P: Avra en BigFont la grondezza individuala e stauscha il regulatur u tutga plus e minus. In chat d'exempel crescha e sa restrenscha a medem temp, uschia vesas ti il resultat avant ch'insatge sa mida sin il telefonin. Suenter avair tutgà Applitgar resta il buttun Revocar sin il visur. Sch'il text è memia grond, returna la grondezza da pli baud cun in tutg.
 H: Sch'ina app na vesa betg ora bain
 P: Text trais giadas pli grond dovra trais giadas dapli plazza, e betg mintga app è preparada. In buttun po esser taglià giu u ina lingia finescha memia baud. Ti na stos betg reducir il text da l'entir telefonin per quai. Avra en il register Utensils la grondezza per app, tscherna l'app e dà ad ella ina grondezza pli pitschna. BigFont mida la grondezza cur che ti avras questa app e returna al text grond cur che ti la bandunas.
 H: Mantegnair la grondezza e midar spert

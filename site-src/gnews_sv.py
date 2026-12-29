@@ -2,26 +2,26 @@
 gn('sv',
 '''
 T: BigFont 5.50: nytt utseende, text upp till 500 % och en telefon som läser högt
-D: BigFont 5.50 för Android har en enklare design med stora knappar, textstorlekar från 50 % till 500 % med Ångra i ett tryck och tre nya verktyg: Läs upp papper, Läs upp skärmen och Ring familjen. Se riktiga skärmbilder av den nya versionen.
+D: BigFont 5.50 för Android har en enklare design med stora knappar, textstorlekar från 50 % till 500 % med Ångra med ett tryck och tre nya verktyg: Läs upp papper, Läs upp skärmen och Ring familjen. Se riktiga skärmbilder av den nya versionen.
 A: BigFont 5.50 är appens största uppdatering hittills. Den har en ny, enklare design med stora knappar, ställer in textstorleken i hela telefonen från 50 % till 500 % och ångrar en ändring med ett tryck. Tre nya verktyg gör vardagen lättare: Läs upp papper läser brev och räkningar högt, Läs upp skärmen läser vilken skärm som helst högt och Ring familjen ringer dina nära och kära med ett tryck. Uppdateringen är gratis på Google Play.
 H: Nyheter i BigFont 5.50
 L: En ny design: stora knappar, enkla skärmar, ljusa eller mörka färger.
 L: Textstorlekar från 50 % till 500 %, med förhandsvisning och en Ångra-knapp.
 L: Läs upp papper: kameran läser ett brev, en räkning eller en medicinförpackning högt.
 L: Läs upp skärmen: en rund knapp läser orden på vilken skärm som helst högt.
-L: Ring familjen: ett tryck ringer de personer du ringer oftast.
+L: Ring familjen: ring dem du ringer oftast med ett tryck.
 L: Behåll min textstorlek: din storlek kommer tillbaka när telefonen har startat om.
 H: En enklare skärm med stora knappar
 P: BigFont har nu bara två flikar. Textstorlek visar storleken du använder nu och en lista med färdiga storlekar, var och en med en exempelrad, så att du ser hur stor texten blir innan du trycker på Tillämpa. Verktyg innehåller allt annat. Knapparna är stora, orden är korta och appen är lätt att använda även när telefonens text är mycket stor.
 H: Valfri storlek från 50 % till 500 %, och ett tryck för att ångra
 P: På skärmen Anpassad storlek drar du i ett reglage eller trycker på plus och minus, och en exempelchatt visar resultatet direkt. Android självt stannar vid 200 % på nya telefoner och vid ungefär 130 % på äldre. BigFont går upp till 500 % i alla appar som följer systemets textstorlek och kräver ingen root.
-P: När du har tillämpat en storlek berättar BigFont den nya storleken och visar en Ångra-knapp. Om texten är för stor eller för liten får du tillbaka den tidigare storleken med ett tryck. Över 200 % kan vissa appar klippa av ord, så appen varnar dig först, och du kan alltid gå tillbaka till normal storlek.
+P: När du har tillämpat en storlek visar BigFont den nya storleken och en Ångra-knapp. Om texten är för stor eller för liten får du tillbaka den tidigare storleken med ett tryck. Över 200 % kan vissa appar klippa av ord, så appen varnar dig först, och du kan alltid gå tillbaka till normal storlek.
 H: Läs upp papper: brev, räkningar och medicinförpackningar lästa högt
 P: Finstilt text på papper är ofta svårare att läsa än telefonen. Öppna Läs upp papper, rikta kameran mot ett brev, en räkning eller en medicinförpackning och ta en bild. BigFont hittar orden, visar dem med stor text och läser dem högt. Du kan också välja ett foto som redan finns i telefonen.
 H: Läs upp skärmen: en rund knapp som läser vilken skärm som helst högt
 P: Slå på Läs upp skärmen så ligger en rund knapp kvar ovanpå dina appar. Tryck på den så läser BigFont orden på skärmen högt, i ett meddelande, en nyhetsartikel eller på en webbsida. Tryck igen för att stoppa och dra knappen för att flytta den. BigFont läser bara när du trycker på knappen, hoppar över lösenord och sparar eller skickar ingenting.
 H: Ring familjen med ett tryck
-P: Lägg till de personer du ringer oftast genom att skriva namn och nummer eller välja dem bland dina kontakter. Sedan ringer du dem med ett tryck, utan att leta i en lång kontaktlista. Det är en omtänksam sak att ställa in åt föräldrar och far- och morföräldrar som tycker att en vanlig telefonbok är svår att använda.
+P: Lägg till de personer du ringer oftast genom att skriva namn och nummer eller välja dem bland dina kontakter. Sedan ringer du dem med ett tryck, utan att leta i en lång kontaktlista. Det är omtänksamt att ställa in det åt föräldrar och far- och morföräldrar som tycker att en vanlig telefonbok är svår att använda.
 H: Ljusa eller mörka färger, och en storlek som stannar kvar
 P: I inställningarna väljer du ljusa färger, mörka färger eller automatiskt. Behåll min textstorlek ställer in din storlek igen om telefonen tappar den efter en omstart, vilket händer på vissa märken. Knappen i Snabbinställningar, widgeten på startskärmen, förstoringsglaset, synkontrollen och en egen textstorlek för varje app finns kvar.
 H: Så får du uppdateringen

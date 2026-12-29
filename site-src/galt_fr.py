@@ -3,7 +3,7 @@ ga('fr',
 '''
 T: La meilleure alternative gratuite à Big Font (change font size) : BigFont
 D: Vous cherchez une alternative à l'appli Big Font (change font size) ? BigFont agrandit le texte dans toutes les applis, de 50 % à 500 %, toutes les tailles sont gratuites, avec bouton Annuler, une taille par appli et la lecture à voix haute.
-A: Si vous utilisez Big Font (change font size) et voulez davantage, BigFont est l'alternative gratuite qui fait tout dans une seule appli. Elle règle la taille du texte de tout le téléphone de 50 % à 500 %, et toutes les tailles sont gratuites, sans licence PRO à acheter. Vous voyez un aperçu avant d'appliquer, vous annulez d'un geste et vous pouvez donner à chaque appli sa propre taille. BigFont lit aussi l'écran et les papiers à voix haute, appelle la famille d'une seule touche et se configure pour vos parents depuis votre propre téléphone.
+A: Si vous utilisez Big Font (change font size) et voulez davantage, BigFont est l'alternative gratuite qui fait tout dans une seule appli. Elle règle la taille du texte de tout le téléphone de 50 % à 500 %, et toutes les tailles sont gratuites. Vous voyez un aperçu avant d'appliquer, vous annulez d'un geste et vous pouvez donner à chaque appli sa propre taille. BigFont lit aussi l'écran et les papiers à voix haute, appelle la famille d'une seule touche et se configure pour vos parents depuis votre propre téléphone.
 H: Pourquoi tant de gens cherchent une alternative
 P: Big Font (change font size) est l'une des plus anciennes applis de police sur Google Play, et elle fait bien son travail principal : agrandir le texte du système de 25 % à 500 %. Mais selon sa page Google Play, les tailles à partir de 251 % demandent une licence PRO payante. Or ceux qui ont le plus besoin d'un très gros texte sont justement ceux qui utilisent ces grandes tailles tous les jours.
 P: D'autres veulent plus qu'un curseur. Ils veulent voir le résultat avant de changer quoi que ce soit, revenir facilement en arrière si le texte est trop grand, et avoir de l'aide quand le gros texte ne suffit pas, par exemple pour lire une facture d'électricité ou la notice d'un médicament.
@@ -11,7 +11,7 @@ H: BigFont : toutes les tailles gratuites, et un geste pour annuler
 P: Ouvrez BigFont : le premier écran affiche votre taille actuelle et une liste de tailles prêtes, chacune avec une ligne d'exemple. Touchez Appliquer et tout le téléphone change : WhatsApp, les messages, les paramètres, le navigateur et toutes les applis qui suivent la taille du texte du système. Dans Taille personnalisée, vous choisissez n'importe quelle taille entre 50 % et 500 % avec le curseur ou les boutons plus et moins, et une conversation d'exemple montre tout de suite le résultat.
 P: Après avoir appliqué une taille, BigFont vous indique la nouvelle taille et affiche un bouton Annuler. Si c'est trop grand, un geste remet la taille d'avant. Toutes les tailles font partie de l'appli gratuite.
 H: BigFont et Big Font (change font size) côte à côte
-L: Taille du texte : BigFont de 50 % à 500 %, tout gratuit. Big Font (change font size) : de 25 % à 500 %, à partir de 251 % il faut le PRO.
+L: Taille du texte : BigFont de 50 % à 500 %, tout gratuit. Big Font (change font size) : de 25 % à 500 %, à partir de 251 %, il faut la licence PRO.
 L: Annuler : BigFont affiche un bouton Annuler après chaque changement.
 L: Une taille par appli : BigFont peut mettre WhatsApp en gros caractères et la carte en taille normale.
 L: Test de la vue : BigFont propose en 30 secondes une taille adaptée à vos yeux.
@@ -19,29 +19,29 @@ L: Lecture à voix haute : BigFont lit l'écran et les papiers à voix haute. Bi
 L: Famille : BigFont se configure pour les parents avec un lien ou un code QR, et appelle la famille d'une seule touche.
 P: Les informations sur l'autre appli proviennent de sa page Google Play en décembre 2026 et peuvent changer.
 H: Bien plus qu'un curseur de police
-P: L'onglet Outils de BigFont réunit tout ce qui aide quand le gros texte ne suffit pas. Tailles par application donne à chaque appli sa taille. Test de la vue contrôle vos yeux à bout de bras et propose une taille. Loupe transforme l'appareil photo en loupe avec lampe. Lire un papier photographie une lettre, une facture ou une boîte de médicament, affiche les mots en gros et les lit à voix haute. Lire l'écran place au-dessus de vos applis un bouton rond qui lit n'importe quel écran à voix haute. Appeler la famille appelle ceux que vous aimez d'une seule touche.
+P: L'onglet Outils de BigFont réunit tout ce qui aide quand le gros texte ne suffit pas. Tailles par application donne à chaque appli sa taille. Test de la vue vérifie votre vue, téléphone tenu à bout de bras, et propose une taille. Loupe transforme l'appareil photo en loupe avec lampe. Lire un papier photographie une lettre, une facture ou une boîte de médicament, affiche les mots en gros et les lit à voix haute. Lire l'écran place au-dessus de vos applis un bouton rond qui lit n'importe quel écran à voix haute. Appeler la famille appelle ceux que vous aimez d'une seule touche.
 H: Une taille qui ne se perd pas, et un bouton dans les Réglages rapides
 P: Certains téléphones perdent la taille du texte après un redémarrage ou une mise à jour. Garder ma taille de texte, dans BigFont, remet votre taille tout seul. Le Bouton des Réglages rapides passe du texte normal au gros texte depuis le haut de l'écran, et le Widget de l'écran d'accueil offre des boutons A- et A+ : vous n'avez presque jamais besoin d'ouvrir l'appli. Les couleurs claires, sombres ou automatiques ménagent vos yeux de jour comme de nuit.
 H: Passer à BigFont en deux minutes
 S: Installez BigFont :: Téléchargez-la gratuitement sur Google Play avec le bouton de cette page.
 S: Choisissez une taille :: Touchez Appliquer sur une taille de la liste, ou ouvrez Taille personnalisée et déplacez le curseur.
-S: Autorisez une fois :: Android demande une fois si BigFont peut modifier les paramètres du système. Activez et revenez.
+S: Autorisez une fois :: Android demande une fois si BigFont peut modifier les paramètres du système. Activez l'option et revenez.
 S: Gardez ou annulez :: Regardez vos messages WhatsApp. Si la taille vous va, touchez Terminé ; sinon, touchez Annuler.
 P: Vous pouvez garder les deux applis, mais une seule doit modifier la taille de police du système, pour qu'elles ne se contredisent pas. Une fois votre taille choisie dans BigFont, vous pouvez désinstaller l'ancienne appli si vous n'en avez plus besoin.
 H: Questions fréquentes
 Q: BigFont est-elle vraiment gratuite à 300 %, 400 % et 500 % ? :: Oui. Toutes les tailles de 50 % à 500 % sont gratuites dans BigFont.
 Q: BigFont fonctionne-t-elle sur les téléphones Samsung, Xiaomi, OPPO et Pixel ? :: Oui. BigFont fonctionne sur Android 7.0 et plus récent, sur les téléphones, tablettes et pliables de toutes les grandes marques, et ne demande pas de root.
-Q: Les applis se déforment-elles avec un très gros texte ? :: Au-delà de 200 %, certaines applis peuvent couper des mots, c'est pourquoi BigFont vous prévient d'abord. Essayez d'abord 150 % ou 200 %, et utilisez Annuler si c'est trop grand.
-Q: Peut-on utiliser BigFont et Big Font (change font size) en même temps ? :: Vous pouvez installer les deux, mais laissez une seule régler la taille du texte. Sinon, chaque appli risque de changer la taille que l'autre vient de régler.
+Q: Les applis s'affichent-elles mal avec un très gros texte ? :: Au-delà de 200 %, certaines applis peuvent couper des mots, c'est pourquoi BigFont vous prévient d'abord. Essayez d'abord 150 % ou 200 %, et utilisez Annuler si c'est trop grand.
+Q: Peut-on utiliser BigFont et Big Font (change font size) en même temps ? :: Vous pouvez installer les deux, mais n'en laissez qu'une régler la taille du texte. Sinon, chaque appli risque de changer la taille que l'autre vient de régler.
 ''', '''
 T: Une meilleure appli loupe pour les petits caractères : BigFont les lit à voix haute
 D: Vous cherchez une alternative à Loupe & Microscope [Cozy] ou à une autre appli loupe ? BigFont grossit les petits caractères avec l'appareil photo et la lampe, et lit aussi à voix haute lettres, factures et boîtes de médicaments. Gratuit.
-A: Les applis loupe comme Loupe & Microscope [Cozy] grossissent les petits caractères, mais c'est toujours à vous de les lire. BigFont est une alternative gratuite qui va un pas plus loin : sa loupe grossit avec une lampe, et Lire un papier photographie une lettre, une facture ou une boîte de médicament, affiche les mots en gros caractères et les lit à voix haute. BigFont agrandit aussi le texte de tout le téléphone : une seule appli vous aide avec le papier et avec l'écran.
+A: Les applis loupe comme Loupe & Microscope [Cozy] grossissent les petits caractères, mais c'est toujours à vous de les lire. BigFont est une alternative gratuite qui va plus loin : sa loupe grossit avec une lampe, et Lire un papier photographie une lettre, une facture ou une boîte de médicament, affiche les mots en gros caractères et les lit à voix haute. BigFont agrandit aussi le texte de tout le téléphone : une seule appli vous aide avec le papier et avec l'écran.
 H: Quand la loupe ne suffit pas
 P: Une loupe, vraie ou dans le téléphone, rend les lettres plus grandes. Cela suffit pour une étiquette de prix. Pas pour une lettre de deux pages de la banque, la minuscule notice d'une boîte de comprimés ou le menu d'un restaurant mal éclairé. On déplace le téléphone ligne par ligne, l'image tremble, et au bout de quelques minutes les yeux fatiguent.
 P: Ce que la plupart des gens veulent vraiment est simple : viser le papier avec le téléphone et voir les mots en gros caractères bien nets, ou simplement les écouter.
 H: BigFont lit les petits caractères à voix haute
-P: Dans BigFont, ouvrez l'onglet Outils et touchez Lire un papier. Visez le papier avec l'appareil photo et prenez une photo, ou choisissez une photo déjà dans le téléphone. BigFont trouve les mots, les affiche en gros et les lit à voix haute, en français. Fini de promener le téléphone ligne par ligne sur la feuille.
+P: Dans BigFont, ouvrez l'onglet Outils et touchez Lire un papier. Visez le papier avec l'appareil photo et prenez une photo, ou choisissez une photo déjà dans le téléphone. BigFont trouve les mots, les affiche en gros et les lit à voix haute, en français. Plus besoin de promener le téléphone ligne par ligne sur la feuille.
 P: Pour un coup d'œil rapide, il y a aussi la Loupe : elle grossit jusqu'à 10 fois, allume la lampe dans le noir, fige l'image pour la regarder sans trembler et propose un mode contraste élevé, lettres jaunes sur fond noir, pour les impressions pâles.
 H: BigFont et Loupe & Microscope [Cozy] côte à côte
 L: Loupe avec zoom, lampe et image figée : les deux applis. BigFont grossit jusqu'à 10 fois.
@@ -65,11 +65,11 @@ H: Questions fréquentes
 Q: BigFont est-elle une bonne alternative à une appli loupe ? :: Oui. BigFont a une loupe avec zoom, lampe et image figée, et elle lit en plus le texte imprimé à voix haute, ce que la plupart des applis loupe ne savent pas faire.
 Q: Dans quelles langues BigFont lit-elle à voix haute ? :: BigFont utilise la voix de votre téléphone Android : Lire l'écran lit donc dans les langues que votre téléphone parle, dont le français. Lire un papier reconnaît le texte imprimé en lettres latines, comme le français, ainsi qu'en chinois, japonais, coréen et devanagari.
 Q: Lire un papier envoie-t-il mes lettres quelque part ? :: Non. BigFont reconnaît les mots sur votre téléphone avec les services Google Play et n'envoie rien. La première fois, le téléphone peut télécharger un petit module de texte.
-Q: BigFont est-elle gratuite ? :: Oui. BigFont est gratuite à télécharger et à utiliser.
+Q: BigFont est-elle gratuite ? :: Oui. Le téléchargement et l'utilisation de BigFont sont gratuits.
 ''', '''
 T: Une alternative à BIG Launcher : un téléphone simple pour les seniors sans changer l'écran d'accueil
 D: Vous cherchez une alternative à BIG Launcher pour seniors ? BigFont garde le téléphone que vos parents connaissent et le rend simple : gros texte dans toutes les applis, appel à la famille d'une touche, lecture à voix haute, réglage depuis votre téléphone. Gratuit.
-A: BIG Launcher pour seniors remplace l'écran d'accueil par de gros boutons. BigFont est une alternative gratuite pour les familles qui préfèrent garder le téléphone que leurs parents connaissent déjà. Elle agrandit le texte de toutes les applis, de 50 % à 500 %, appelle la famille d'une seule touche, lit l'écran et les papiers à voix haute, et vous pouvez la configurer pour vos parents avec un lien ou un code QR. Rien de nouveau à apprendre, et aucune version complète à acheter.
+A: BIG Launcher pour seniors remplace l'écran d'accueil par de gros boutons. BigFont est une alternative gratuite pour les familles qui préfèrent garder le téléphone que leurs parents connaissent déjà. Elle agrandit le texte de toutes les applis, de 50 % à 500 %, appelle la famille d'une seule touche, lit l'écran et les papiers à voix haute, et vous pouvez la configurer pour vos parents avec un lien ou un code QR. Rien de nouveau à apprendre.
 H: Pourquoi beaucoup de familles ne veulent pas d'un nouvel écran d'accueil
 P: Un launcher pour seniors change l'allure de tout le téléphone. Pour certains, c'est le bon choix. Pour beaucoup d'autres, c'est un grand changement : les icônes habituelles disparaissent, les photos et WhatsApp changent de place, et chaque proche qui aide doit lui aussi apprendre un nouveau système. Quand quelque chose ne va pas, plus personne ne se souvient de la façon dont le launcher a été réglé.
 P: Souvent, les vrais problèmes sont plus simples : les lettres sont trop petites, la liste de contacts trop longue, et les papiers imprimés difficiles à lire. BigFont règle exactement ces problèmes et laisse tout le reste à sa place.
@@ -97,5 +97,5 @@ H: Questions fréquentes
 Q: BigFont est-elle un launcher ? :: Non. BigFont garde l'écran d'accueil normal et rend le téléphone plus facile à lire et à utiliser. Vous pouvez l'utiliser avec un launcher si vous voulez les deux.
 Q: BigFont a-t-elle un bouton SOS ? :: Non. BigFont se concentre sur la lecture, le gros texte et les appels à la famille d'une seule touche. Si un bouton SOS est indispensable, un launcher pour seniors peut être le meilleur choix.
 Q: Puis-je configurer BigFont pour ma mère à distance ? :: Oui. Choisissez la taille sur votre téléphone et envoyez-la en lien. Quand elle ouvre BigFont depuis le lien, la taille est déjà prête.
-Q: BigFont est-elle gratuite ? :: Oui. BigFont est gratuite à télécharger et à utiliser.
+Q: BigFont est-elle gratuite ? :: Oui. Le téléchargement et l'utilisation de BigFont sont gratuits.
 ''')

@@ -9,10 +9,10 @@ L: Uusi ulkoasu: suuret painikkeet, selkeät näytöt, vaaleat tai tummat värit
 L: Tekstikoot 50–500 %, esikatselu ja Kumoa-painike.
 L: Lue paperit: kamera lukee ääneen kirjeen, laskun tai lääkepakkauksen.
 L: Lue näyttö: pyöreä painike lukee ääneen minkä tahansa näytön sanat.
-L: Soita perheelle: yksi napautus soittaa ihmisille, joille soitat useimmin.
+L: Soita perheelle: soita yhdellä napautuksella niille, joille soitat useimmin.
 L: Säilytä tekstikokoni: kokosi palaa, kun puhelin on käynnistynyt uudelleen.
 H: Selkeämpi näyttö ja suuret painikkeet
-P: BigFontissa on nyt vain kaksi välilehteä. Tekstin koko näyttää nyt käyttämäsi koon ja luettelon valmiita kokoja, joissa jokaisessa on esimerkkirivi, joten näet tekstin suuruuden ennen kuin napautat Käytä. Työkalut sisältää kaiken muun. Painikkeet ovat suuria, sanat lyhyitä, ja sovellusta on helppo käyttää silloinkin, kun puhelimen teksti on hyvin suurta.
+P: BigFontissa on nyt vain kaksi välilehteä. Tekstin koko näyttää nykyisen kokosi ja luettelon valmiita kokoja, joissa jokaisessa on esimerkkirivi, joten näet tekstin suuruuden ennen kuin napautat Käytä. Työkalut sisältää kaiken muun. Painikkeet ovat suuria, sanat lyhyitä, ja sovellusta on helppo käyttää silloinkin, kun puhelimen teksti on hyvin suurta.
 H: Mikä tahansa koko väliltä 50–500 % ja kumoaminen yhdellä napautuksella
 P: Mukautettu koko -näytössä siirrät liukusäädintä tai napautat plussaa ja miinusta, ja esimerkkikeskustelu näyttää tuloksen heti. Android itse pysähtyy uusissa puhelimissa 200 %:iin ja vanhemmissa noin 130 %:iin. BigFont yltää 500 %:iin kaikissa sovelluksissa, jotka noudattavat järjestelmän tekstikokoa, eikä se vaadi roottausta.
 P: Kun olet ottanut koon käyttöön, BigFont kertoo uuden koon ja näyttää Kumoa-painikkeen. Jos teksti on liian suurta tai liian pientä, yksi napautus palauttaa aiemman koon. Yli 200 %:n koolla jotkin sovellukset voivat katkaista sanoja, joten sovellus varoittaa ensin, ja voit aina palata normaaliin kokoon.
@@ -21,9 +21,9 @@ P: Paperin pientä tekstiä on usein vaikeampi lukea kuin puhelinta. Avaa Lue pa
 H: Lue näyttö: pyöreä painike, joka lukee minkä tahansa näytön ääneen
 P: Ota Lue näyttö käyttöön, niin pyöreä painike pysyy sovellustesi päällä. Napauta sitä, ja BigFont lukee näytön sanat ääneen viestissä, uutisartikkelissa tai verkkosivulla. Pysäytä napauttamalla uudelleen ja siirrä painiketta vetämällä. BigFont lukee vain, kun napautat painiketta, ohittaa salasanat eikä tallenna tai lähetä mitään.
 H: Soita perheelle yhdellä napautuksella
-P: Lisää ihmiset, joille soitat useimmin, kirjoittamalla nimi ja numero tai valitsemalla heidät yhteystiedoista. Sen jälkeen yksi napautus soittaa heille ilman etsimistä pitkästä yhteystietoluettelosta. Se on ystävällinen teko vanhemmille ja isovanhemmille, joiden on vaikea käyttää tavallista puhelinluetteloa.
+P: Lisää ihmiset, joille soitat useimmin, kirjoittamalla nimi ja numero tai valitsemalla heidät yhteystiedoista. Sen jälkeen soitat heille yhdellä napautuksella etsimättä pitkästä yhteystietoluettelosta. Siitä on apua etenkin vanhemmille ja isovanhemmille, joiden on vaikea käyttää tavallista puhelinluetteloa.
 H: Vaaleat tai tummat värit ja koko, joka pysyy
-P: Asetuksissa valitset vaaleat värit, tummat värit tai automaattisen. Säilytä tekstikokoni asettaa kokosi uudelleen, jos puhelin kadottaa sen uudelleenkäynnistyksen jälkeen, mitä tapahtuu joillakin merkeillä. Pika-asetusten painike, aloitusnäytön widget, suurennuslasi, näkötarkastus ja oma tekstikoko jokaiselle sovellukselle ovat edelleen mukana.
+P: Asetuksissa valitset vaaleat värit, tummat värit tai automaattisen vaihdon. Säilytä tekstikokoni asettaa kokosi uudelleen, jos puhelin kadottaa sen uudelleenkäynnistyksen jälkeen, kuten joissakin merkeissä käy. Pika-asetusten painike, aloitusnäytön widget, suurennuslasi, näöntarkistus ja oma tekstikoko jokaiselle sovellukselle ovat edelleen mukana.
 H: Näin saat päivityksen
 S: Avaa Google Play :: Hae BigFont tai käytä tämän sivun Google Play -painiketta.
 S: Napauta Päivitä :: Jos näet Avaa-painikkeen Päivitä-painikkeen sijaan, sinulla on jo uusi versio tai se saapuu puhelimeesi muutaman päivän kuluessa.

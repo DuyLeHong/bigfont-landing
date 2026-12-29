@@ -25,7 +25,7 @@ P: Bættu við fólkinu sem þú hringir oftast í með því að slá inn nafn 
 H: Ljósir eða dökkir litir og stærð sem helst
 P: Í stillingum velur þú ljósa liti, dökka liti eða sjálfvirkt. Halda textastærðinni minni stillir stærðina þína aftur ef síminn tapar henni eftir endurræsingu, sem gerist hjá sumum framleiðendum. Hnappurinn í flýtistillingum, græjan á heimaskjánum, stækkunarglerið, sjónprófið og mismunandi textastærð fyrir hvert forrit eru enn til staðar.
 H: Hvernig færðu uppfærsluna
-S: Opnaðu Google Play :: Leitaðu að BigFont eða notaðu Google Play hnappinn á þessari síðu.
+S: Opnaðu Google Play :: Leitaðu að BigFont eða notaðu Google Play-hnappinn á þessari síðu.
 S: Ýttu á Uppfæra :: Ef þú sérð Opna í stað Uppfæra ertu þegar með nýju útgáfuna eða hún berst í símann þinn innan fárra daga.
 S: Veldu stærðina þína :: Opnaðu BigFont, veldu stærð á listanum eða notaðu Sérsniðin stærð og ýttu á Virkja.
 S: Prófaðu nýju verkfærin :: Opnaðu flipann Verkfæri og prófaðu Lesa blöð, Lesa skjáinn og Hringja í fjölskyldu.
@@ -33,6 +33,6 @@ H: Algengar spurningar
 Q: Er BigFont 5.50 ókeypis? :: Já. BigFont er ókeypis að sækja og nota.
 Q: Hver er stærsta textastærðin í BigFont 5.50? :: 500% af venjulegri stærð og sú minnsta er 50%. Stærðir yfir 200% eru mjög stórar, svo prófaðu 150% eða 200% fyrst.
 Q: Sér Lesa skjáinn lykilorðin mín? :: Nei. BigFont les aðeins þegar þú ýtir á kringlótta hnappinn, sleppir lykilorðareitum og vistar hvorki né sendir það sem er á skjánum.
-Q: Hvaða símar fá uppfærsluna? :: Android símar og spjaldtölvur með Android 7.0 eða nýrra, þar á meðal Samsung, Xiaomi, OPPO, vivo og Pixel, og einnig samanbrjótanlegir símar.
+Q: Hvaða símar fá uppfærsluna? :: Android-símar og spjaldtölvur með Android 7.0 eða nýrra, þar á meðal Samsung, Xiaomi, OPPO, vivo og Pixel, og einnig samanbrjótanlegir símar.
 Q: Tapa ég textastærðinni minni eftir uppfærsluna? :: Nei. Stærðin sem þú notar núna helst sú sama eftir uppfærsluna.
 ''')

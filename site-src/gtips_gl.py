@@ -115,7 +115,7 @@ P: Se a letra é tan grande que non chegas ao control, xira o móbil en horizont
 H: Restabléceo con BigFont en tres toques
 P: BigFont amosa o tamaño actual arriba da primeira pantalla, así que ves o problema axiña. Para o normal, escolle 100 % na lista, ou calquera outro do 50 % ao 500 %.
 S: Abre BigFont :: Se aínda non a tes, instálaa gratis desde Google Play.
-S: Busca 100 % na lista :: A liña de mostra de cada tamaño ensina como de grande será a letra.
+S: Busca 100 % na lista :: A liña de mostra de cada tamaño amosa o grande que será a letra.
 S: Toca Aplicar :: Todo o móbil cambia axiña.
 S: Se cambias de idea, toca Desfacer :: Un toque devolve o tamaño anterior.
 H: Conserva o tamaño despois dun reinicio
@@ -139,7 +139,7 @@ H: Quen le mellor con que
 L: Astigmatismo: a letra clara sobre negro parece moitas veces que brilla ou que se esvae. Proba primeiro o modo claro.
 L: Cataratas: un fondo brillante pode cegar. A moitos resúltalles máis doado o escuro.
 L: Sensibilidade á luz ou xaqueca: o modo escuro con pouco brillo adoita ser máis agradable.
-L: Ler ao sol: o modo claro vese claramente mellor.
+L: Ler ao sol: o modo claro vese moito mellor.
 L: Visión normal: claro de día e, pola noite, o que che guste.
 P: Son só puntos de partida. Se a vista che cambia de súpeto ou se volve borrosa, vai ao oftalmólogo.
 H: Modo escuro pola noite
@@ -147,7 +147,7 @@ P: Nun cuarto escuro, unha pantalla branca brilla moito máis ca todo o que a ro
 H: O tamaño da letra importa máis ca a cor
 P: A letra pequena e fina custa lela en calquera cor. En modo escuro aínda máis, porque os trazos claros parecen espallarse. Se che gusta o modo escuro, amplía o texto un nivel e activa o texto en grosa.
 S: Instala BigFont :: Consíguea gratis en Google Play.
-S: Fai a proba de visión :: Ten o móbil á distancia de sempre e atopa a liña máis pequena que les con comodidade.
+S: Fai a Revisión da vista :: Ten o móbil á distancia de sempre e atopa a liña máis pequena que les con comodidade.
 S: Toca Aplicar :: Un tamaño do 50 % ao 500 % funciona en todas as aplicacións, en modo claro e escuro.
 S: Compara os dous modos :: Le a mesma mensaxe nos dous e queda co que canse menos.
 H: Como se configura en Android

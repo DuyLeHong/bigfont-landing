@@ -2,7 +2,7 @@
 gt('eu',
 '''
 T: Nola handitu WhatsApp-eko letra Android-en (eta beste txatetan)
-D: WhatsApp-eko mezuak txikiegiak dira? Aldatu tamaina aplikazioan bertan, eta gero handitu dena Android-etik edo doan BigFontekin, % 500 arte.
+D: WhatsApp-eko mezuak txikiegiak dira? Aldatu tamaina aplikazioan bertan, eta gero handitu dena Android-etik edo doan BigFontekin, % 500era arte.
 A: WhatsApp-eko letra handitzeko, ireki aplikazioa, ukitu hiru puntuak, gero Ezarpenak, Txatak eta Letra-tamaina, eta aukeratu Handia. Horrek mezuak bakarrik aldatzen ditu. Txat-zerrenda, izenak eta menuak ere handiago nahi badituzu, handitu mugikorraren letra. Android-en handiena ere txikia bada, BigFont doako aplikazioa % 500era iristen da.
 H: Aldatu tamaina WhatsApp-en barruan
 P: WhatsApp-ek bere letra-tamaina du, hiru aukerarekin: txikia, ertaina eta handia. Aldaketa berehala aplikatzen da txat guztietan, eta beste inork ez du ikusten.
@@ -30,22 +30,22 @@ L: Finkatu hiru txat garrantzitsuenak, beti goian egon daitezen.
 H: Ohiko galderak
 Q: Zergatik txikitu da bat-batean WhatsApp-eko letra? :: Normalean eguneratze batek edo berrabiarazte batek mugikorraren tamaina berrezarri du, edo norbaitek WhatsApp-ekoa aldatu du. Begiratu biak. BigFonten Mantendu nire testu-tamaina aukerak zure tamaina bere kabuz berreskuratzen du.
 Q: Besteek nire letra handia ikusten dute? :: Ez. Tamaina zure mugikorrean bakarrik aldatzen da. Besteek beren tamainan ikusten dituzte mezuak.
-Q: Irakurtzen ari naizen mezua bakarrik handitu dezaket? :: WhatsApp-en ez. Android-en irisgarritasuneko handitze-keinuarekin pantailaren zati bat une batez handitu dezakezu.
+Q: Irakurtzen ari naizen mezua bakarrik handitu dezaket? :: WhatsApp-en ez. Android-en erabilerraztasuneko handitze-keinuarekin pantailaren zati bat une batez handitu dezakezu.
 Q: Letra handiarekin hitz batzuk moztuta geratzen dira. Zer egin? :: Jaitsi maila bat, edo utzi mugikorra zure tamainan eta eman txikiagoa aplikazio horri bakarrik.
 ''', '''
 T: Nola handitu webguneak Android-en: Chrome eta beste nabigatzaileak
 D: Webguneetako testua txikiegia da? Handitu orri bat edo gune guztiak Chrome-n, erabili irakurketa modua eta konpondu hazten ez diren orriak.
-A: Android-eko Chrome-n, ireki orri bat, ukitu hiru puntuak, gero Zooma, eta mugitu graduatzailea. Testua hazi egiten da eta lerroak pantailan sartzen dira oraindik. Gune guztietarako, ireki Chrome-n Ezarpenak, Irisgarritasuna eta handitu zoom lehenetsia. Beste aplikazioetan ere letra handia nahi baduzu, aldatu mugikorraren letra edo erabili BigFont doan, % 500 arte.
+A: Android-eko Chrome-n, ireki orri bat, ukitu hiru puntuak, gero Zooma, eta mugitu graduatzailea. Testua hazi egiten da eta lerroak pantailan sartzen dira oraindik. Gune guztietarako, ireki Chrome-n Ezarpenak, Erabilerraztasuna eta handitu zoom lehenetsia. Beste aplikazioetan ere letra handia nahi baduzu, aldatu mugikorraren letra edo erabili BigFont doan, % 500era arte.
 H: Orri bat edo orri guztiak Chrome-n
 P: Bi hatz zabaltzean orria handitzen da, baina lerro bakoitzean alde batera eta bestera mugitu behar duzu. Irakurtzeko hobea da Chrome-ren menuko zooma, testua pantailaren zabalerara egokitzen delako.
 L: Gune bakarra: ukitu hiru puntuak, gero Zooma, eta mugitu graduatzailea. Chrome-k gune horren tamaina gogoratzen du.
-L: Gune guztiak: ukitu hiru puntuak, Ezarpenak, Irisgarritasuna eta handitu zoom lehenetsia.
-L: Menuan zoomik ez badago, aktibatu erakustea Irisgarritasuna orri berean.
+L: Gune guztiak: ukitu hiru puntuak, Ezarpenak, Erabilerraztasuna eta handitu zoom lehenetsia.
+L: Menuan zoomik ez badago, aktibatu erakustea Erabilerraztasuna orri berean.
 H: Beste nabigatzaileak
-P: Samsung Internet, Firefox, Opera, Edge eta nabigatzaile gehienek antzeko ezarpena dute. Bilatu Irisgarritasuna, Testuaren tamaina edo Zooma. Firefox-en, ireki Irisgarritasuna eta desaktibatu letra-tamaina automatikoa; gero zuk mugitu graduatzailea.
+P: Samsung Internet, Firefox, Opera, Edge eta nabigatzaile gehienek antzeko ezarpena dute. Bilatu Erabilerraztasuna, Testuaren tamaina edo Zooma. Firefox-en, ireki Erabilerraztasuna eta desaktibatu letra-tamaina automatikoa; gero zuk mugitu graduatzailea.
 H: Orri batek handitu nahi ez duenean
 P: Gune batzuek zooma blokeatzen dute, eta beste batzuek testua irudi gisa erakusten dute. Hau lagungarria izaten da:
-L: Aktibatu zooma behartzeko aukera nabigatzailearen irisgarritasunean.
+L: Aktibatu zooma behartzeko aukera nabigatzailearen erabilerraztasunean.
 L: Erabili irakurketa modua, baldin badago. Menuak ezkutatzen ditu, eta artikulua bakarrik uzten du.
 L: Jarri mugikorra horizontalean. Lerroak luzatu egiten dira, eta askotan letra ere hazi egiten da.
 L: Irudi, taula eta mapetarako, erabili Android-en handitze-keinua.
@@ -65,21 +65,21 @@ Q: Ba al dago modu azkarrik hitz txiki baterako? :: Bai. Zabaldu bi hatz orrian,
 ''', '''
 T: Nola egin Android mugikorrak testuak ozen irakurtzeko
 D: Utzi mugikorrari zure ordez irakurtzen: Android-en irakurketa ozena, ahotsa eta abiadura, eta mezuak, gutunak eta botika-kutxak entzutea BigFontekin.
-A: Android-ek pantaila ozen irakur dezake Select to Speak eginbidearekin: ireki Ezarpenak, Irisgarritasuna, bilatu Select to Speak eta aktibatu lasterbidea. BigFont doako aplikazioak errazago egiten du, edozein pantaila irakurtzen duen botoi biribil bakarrarekin, eta kamerarekin gutunak, fakturak eta botika-kutxak ere irakurtzen ditu ozen.
+A: Android-ek pantaila ozen irakur dezake Select to Speak eginbidearekin: ireki Ezarpenak, Erabilerraztasuna, bilatu Select to Speak eta aktibatu lasterbidea. BigFont doako aplikazioak errazago egiten du, edozein pantaila irakurtzen duen botoi biribil bakarrarekin, eta kamerarekin gutunak, fakturak eta botika-kutxak ere irakurtzen ditu ozen.
 H: Android-ek jada duen irakurgailua
 P: Eginbide honek zuk eskatzean bakarrik irakurtzen du, beraz gainerako denboran mugikorra beti bezala dabil. Aurkitzen ez baduzu, instalatu edo eguneratu Android Accessibility Suite Google Play-tik.
-L: Ireki Ezarpenak, ukitu Irisgarritasuna, gero Select to Speak, eta aktibatu lasterbidea.
-L: Ireki mezu edo orri bat eta erabili lasterbidea, adibidez irisgarritasun-botoia edo bi hatz gorantz pasatzea.
+L: Ireki Ezarpenak, ukitu Erabilerraztasuna, gero Select to Speak, eta aktibatu lasterbidea.
+L: Ireki mezu edo orri bat eta erabili lasterbidea, adibidez erabilerraztasun-botoia edo bi hatz gorantz pasatzea.
 L: Ukitu entzun nahi duzun paragrafoa, edo Erreproduzitu pantaila osorako.
 L: Beste aplikazio batean entzuten jarraitzeko, aktibatu atzeko planoko irakurketa eginbidearen ezarpenetan.
 P: Ez nahastu TalkBack-ekin. Hori itsuentzako pantaila-irakurgailu osoa da, eta ukitzeko eta hatza pasatzeko modua aldatzen du. Nahi gabe aktibatzen bada, mugikorrak arraro jokatzen du itzali arte.
 H: Aukeratu gustuko ahotsa eta abiadura
-P: Ozen irakurtzen duten aplikazio guztiek mugikorraren ahotsa erabiltzen dute. Ireki Ezarpenak, Irisgarritasuna eta testua ahots bihurtzeko aukera. Han hizkuntza aukeratu, ahots hobea instalatu eta hizketa motel dezakezu. Ahots pixka bat motelagoa askoz errazago jarraitzen da, batez ere izen, zenbaki eta helbideekin.
+P: Ozen irakurtzen duten aplikazio guztiek mugikorraren ahotsa erabiltzen dute. Ireki Ezarpenak, Erabilerraztasuna eta testua ahots bihurtzeko aukera. Han hizkuntza aukeratu, ahots hobea instalatu eta hizketa motel dezakezu. Ahots pixka bat motelagoa askoz errazago jarraitzen da, batez ere izen, zenbaki eta helbideekin.
 H: Botoi biribil bakarra keinuen ordez
 P: Bi hatzeko keinuak ez dira denontzat errazak. BigFontek botoi biribil bakarra jartzen du aplikazioen gainean. Ukitu eta mugikorrak pantaila irakurtzen du; ukitu berriro eta isildu egiten da. Traba egiten ez duen lekura eraman dezakezu.
 S: Instalatu BigFont :: Lortu doan Google Play-n, orri honetako botoiarekin.
 S: Ireki Irakurri pantaila :: Ukitu beheko Tresnak fitxa, eta gero Irakurri pantaila.
-S: Aktibatu botoi biribila :: Android-ek irisgarritasun-zerbitzu baterako baimena eskatzen du. BigFontek ukitzean bakarrik irakurtzen du, pasahitzak saltatzen ditu, eta ez du ezer gordetzen edo bidaltzen.
+S: Aktibatu botoi biribila :: Android-ek erabilerraztasun-zerbitzu baterako baimena eskatzen du. BigFontek ukitzean bakarrik irakurtzen du, pasahitzak saltatzen ditu, eta ez du ezer gordetzen edo bidaltzen.
 S: Probatu mezu batekin :: Ireki txat bat eta ukitu botoia. Doitu bolumena alboko botoiekin.
 H: Entzun gutunak, fakturak eta botika-kutxak
 P: Irakurri beharreko guztia ez dago pantailan. Ireki Irakurri paperak Tresnak fitxan eta atera argazkia orriari. BigFontek hitzak handi erakusten ditu eta ozen irakurtzen ditu. Argi onak eta paper lauak emaitza onena ematen dute. Botikekin, egiaztatu beti dosia kutxan edo galdetu farmazian.
@@ -97,7 +97,7 @@ Q: Zergatik irakurtzen du azentu arraroarekin? :: Ahotsa beste hizkuntza batean 
 ''', '''
 T: Mugikorraren letra bere kabuz aldatu da? Nola berreskuratu tamaina
 D: Mugikorraren letra bat-batean erraldoi edo ñimiño bihurtu da? Jakin zergatik, itzuli tamaina normalera minutu batean eta gorde eguneratzeen ondoren ere.
-A: Mugikorraren letra bat-batean handiegia edo txikiegia bada, ireki Ezarpenak, Pantaila, eta gero Letra-tamaina edo Bistaratzearen tamaina eta testua, eta itzuli graduatzailea leku lehenetsira, edo ukitu Berrezarri. Pantaila osoa handituta badago, desaktibatu handitzea Irisgarritasuna atalean. Berriro gerta ez dadin, BigFont doako aplikazioak zure tamaina berreskura dezake berrabiarazte bakoitzaren ondoren.
+A: Mugikorraren letra bat-batean handiegia edo txikiegia bada, ireki Ezarpenak, Pantaila, eta gero Letra-tamaina edo Bistaratzearen tamaina eta testua, eta itzuli graduatzailea leku lehenetsira, edo ukitu Berrezarri. Pantaila osoa handituta badago, desaktibatu handitzea Erabilerraztasuna atalean. Berriro gerta ez dadin, BigFont doako aplikazioak zure tamaina berreskura dezake berrabiarazte bakoitzaren ondoren.
 H: Zergatik aldatzen den letraren tamaina
 P: Mugikorrak ez du letra arrazoirik gabe aldatzen. Hauek dira ohiko arrazoiak:
 L: Sistemaren eguneratze batek edo berrabiarazte batek ezarpena berrezarri du.
@@ -107,7 +107,7 @@ L: Modu erraza aktibatu edo desaktibatu da. Bere testu- eta ikono-tamainak ditu.
 L: Hiru ukitu azkarrek edo lasterbide batek handitzea aktibatu dute, eta pantaila osoa hazi da.
 H: Berrezarri letraren tamaina Android-en
 P: Izenak pixka bat aldatzen dira markaren arabera, baina bidea ia berdina da Samsung, Xiaomi, OPPO, realme, Motorola eta Pixel gailuetan.
-L: Ireki Ezarpenak eta ukitu Pantaila. Mugikor batzuetan Irisgarritasuna atalean dago.
+L: Ireki Ezarpenak eta ukitu Pantaila. Mugikor batzuetan Erabilerraztasuna atalean dago.
 L: Ukitu Letra-tamaina, edo Bistaratzearen tamaina eta testua.
 L: Itzuli letraren graduatzailea leku lehenetsira. Mugikor askotan bigarren edo hirugarren maila da.
 L: Begiratu azpiko bistaratze-tamainaren graduatzailea ere. Horrek ikonoak eta botoiak aldatzen ditu.
@@ -119,10 +119,10 @@ S: Bilatu % 100 zerrendan :: Tamaina bakoitzaren adibide-lerroak letra zein hand
 S: Ukitu Aplikatu :: Mugikor osoa berehala aldatzen da.
 S: Iritziz aldatzen baduzu, ukitu Desegin :: Ukitu bakar batek aurreko tamaina itzultzen du.
 H: Gorde tamaina berrabiarazi ondoren
-P: Mugikor batzuek testuaren tamaina ahazten dute pizten diren bakoitzean. Ireki BigFonten ezarpenak eta aktibatu Mantendu nire testu-tamaina. Mugikorra piztean zure tamaina falta bada, BigFontek berriro jartzen du. Han, ezarpen azkarretan botoi bat ere gehi dezakezu, letra normala eta handia txandakatzeko.
+P: Mugikor batzuek testuaren tamaina ahazten dute pizten diren bakoitzean. Ireki BigFonten ezarpenak eta aktibatu Mantendu nire testu-tamaina. Mugikorra piztean zure tamaina falta bada, BigFontek berriro jartzen du. Han, ezarpen bizkorretan botoi bat ere gehi dezakezu, letra normala eta handia txandakatzeko.
 P: Testuaren tamaina aldatzen duten bi aplikazio badituzu, kendu bat. Bestela, batak bestearen lana desegiten du.
 H: Pantaila osoa handituta dagoenean
-P: Pantailaren zati bat bakarrik ikusten baduzu eta mugitu behar baduzu, arazoa ez da letra, aktibatutako handitzea baizik. Ukitu pantaila hiru aldiz azkar, edo elkartu bi hatz dena sartu arte. Gero ireki Ezarpenak, Irisgarritasuna, Handitzea eta desaktibatu lasterbidea.
+P: Pantailaren zati bat bakarrik ikusten baduzu eta mugitu behar baduzu, arazoa ez da letra, aktibatutako handitzea baizik. Ukitu pantaila hiru aldiz azkar, edo elkartu bi hatz dena sartu arte. Gero ireki Ezarpenak, Erabilerraztasuna, Handitzea eta desaktibatu lasterbidea.
 H: Ohiko galderak
 Q: Zein da mugikor baten letra-tamaina normala? :: Lehenetsia % 100 da; Android-en ezarpenetan Lehenetsia jartzen du normalean. Irakurtzea kostatzen bazaizu, probatu lehenik % 130 edo % 150.
 Q: Zerbait galduko dut tamaina berrezartzen badut? :: Ez. Argazkiak, mezuak eta aplikazioak berdin geratzen dira. Letraren tamaina bakarrik aldatzen da.
@@ -154,7 +154,7 @@ H: Nola ezarri Android-en
 L: Ireki Ezarpenak, gero Pantaila, eta aktibatu edo desaktibatu gai iluna.
 L: Mugikor askok ordutegia dute hor: egunez argia, eta iluna ilunabarretik egunsentira.
 L: Aktibatu distira automatikoa, pantaila gelako argira egoki dadin.
-L: Letra grisa ikustea kostatzen bazaizu, aktibatu kontraste handiko testua Irisgarritasuna atalean.
+L: Letra grisa ikustea kostatzen bazaizu, aktibatu kontraste handiko testua Erabilerraztasuna atalean.
 L: BigFontek bere aukera du ezarpenetan: kolore automatikoak, argiak edo ilunak.
 H: Ohiko galderak
 Q: Modu ilunak begiak kalteetatik babesten ditu? :: Ez dago horren froga onik. Pantailek ez dituzte helduen begi osasuntsuak hondatzen. Modu iluna erosotasun kontua da.

@@ -27,7 +27,7 @@ L: Abra Configurações e toque em Tela e brilho, ou só Tela nas versões antig
 L: Toque em Configurações da fonte ou Tamanho do texto.
 L: Arraste o controle para a direita e volte para salvar.
 H: OPPO, realme e outras marcas
-P: No OPPO e no realme, procure em Configurações, Tela e brilho, o item de fonte e tamanho da exibição. No Pixel e em aparelhos com Android puro, o caminho é Configurações, Tela, Tamanho da tela e texto. Se não achar, use a busca das Configurações.
+P: No OPPO e no realme, procure em Configurações, Tela e brilho, o item de fonte e tamanho da exibição. No Pixel e em aparelhos com Android puro, o caminho é Configurações, Tela, Tamanho da exibição e texto. Se não achar, use a busca das Configurações.
 H: Já está no máximo e a letra continua pequena?
 P: O Android 14 e os mais novos vão até 200%. As versões antigas param perto de 130%. Se você ainda precisa esticar o braço ou aproximar o celular do rosto, vale ir além. O BigFont ajusta a letra do celular inteiro de 50% a 500%, grátis e sem root.
 S: Instale o BigFont :: Baixe de graça no Google Play pelo botão desta página.
@@ -119,7 +119,7 @@ H: Aumentar tudo o que aparece na tela
 P: Mova o controle um passo de cada vez e volte à tela inicial para ver como ficou.
 L: Samsung: Configurações, Tela ou Visor, Zoom da tela.
 L: Motorola: Configurar, Tela, Texto e tamanho de exibição, Tamanho da exibição.
-L: Android puro: Configurações, Tela, Tamanho da tela e texto, Tamanho da exibição.
+L: Android puro: Configurações, Tela, Tamanho da exibição e texto, Tamanho da exibição.
 H: Ícones maiores só na tela inicial
 P: Se você quer ícones maiores sem mexer nos outros apps, mude apenas a tela inicial.
 L: Toque e segure em um espaço vazio da tela inicial e abra as configurações.

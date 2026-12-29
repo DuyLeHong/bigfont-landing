@@ -2,31 +2,31 @@
 gn('nl',
 '''
 T: BigFont 5.50: nieuw uiterlijk, tekst tot 500% en een telefoon die voorleest
-D: BigFont 5.50 voor Android brengt een eenvoudiger ontwerp met grote knoppen, tekstgroottes van 50% tot 500% met Ongedaan maken in één tik en drie nieuwe tools: Papieren voorlezen, Scherm voorlezen en Familie bellen. Bekijk echte schermafbeeldingen van de nieuwe versie.
-A: BigFont 5.50 is de grootste update van de app tot nu toe. De app heeft een nieuw, eenvoudiger ontwerp met grote knoppen, stelt de tekstgrootte van de hele telefoon in van 50% tot 500% en maakt een wijziging met één tik ongedaan. Drie nieuwe tools maken elke dag makkelijker: Papieren voorlezen leest brieven en rekeningen voor, Scherm voorlezen leest elk scherm voor en Familie bellen belt je dierbaren met één tik. De update is gratis in Google Play.
+D: BigFont 5.50 voor Android komt met een eenvoudiger ontwerp met grote knoppen, tekstgroottes van 50% tot 500% met Ongedaan maken met één tik en drie nieuwe tools: Papieren voorlezen, Scherm voorlezen en Familie bellen. Bekijk echte schermafbeeldingen van de nieuwe versie.
+A: BigFont 5.50 is de grootste update van de app tot nu toe. De app heeft een nieuw, eenvoudiger ontwerp met grote knoppen, stelt de tekstgrootte van de hele telefoon in van 50% tot 500% en maakt een wijziging met één tik ongedaan. Drie nieuwe tools maken het dagelijks leven makkelijker: Papieren voorlezen leest brieven en rekeningen voor, Scherm voorlezen leest elk scherm voor en Familie bellen belt je dierbaren met één tik. De update is gratis in Google Play.
 H: Wat is er nieuw in BigFont 5.50
 L: Een nieuw ontwerp: grote knoppen, eenvoudige schermen, lichte of donkere kleuren.
 L: Tekstgroottes van 50% tot 500%, met een voorbeeld en een knop Ongedaan maken.
 L: Papieren voorlezen: de camera leest een brief, een rekening of een medicijndoosje voor.
 L: Scherm voorlezen: een ronde knop leest de woorden op elk scherm voor.
-L: Familie bellen: één tik belt de mensen die je het vaakst belt.
+L: Familie bellen: met één tik bel je de mensen die je het vaakst belt.
 L: Mijn tekstgrootte behouden: je grootte komt terug nadat de telefoon opnieuw is opgestart.
 H: Een eenvoudiger scherm met grote knoppen
 P: BigFont heeft nu nog maar twee tabbladen. Tekstgrootte toont de grootte die je nu gebruikt en een lijst met kant-en-klare groottes, elk met een voorbeeldregel, zodat je ziet hoe groot het wordt voordat je op Toepassen tikt. Tools bevat al het andere. De knoppen zijn groot, de woorden kort, en de app blijft makkelijk te gebruiken, ook als de tekst van de telefoon heel groot is.
-H: Elke grootte van 50% tot 500%, en één tik om ongedaan te maken
-P: Op het scherm Aangepaste grootte verschuif je een schuifregelaar of tik je op plus en min, en een voorbeeldchat laat het resultaat meteen zien. Android zelf stopt bij 200% op nieuwe telefoons en bij ongeveer 130% op oudere. BigFont gaat tot 500% in alle apps die de tekstgrootte van het systeem volgen, en heeft geen root nodig.
-P: Nadat je een grootte hebt toegepast, vertelt BigFont de nieuwe grootte en toont een knop Ongedaan maken. Is de tekst te groot of te klein, dan brengt één tik de vorige grootte terug. Boven 200% kunnen sommige apps woorden afsnijden, daarom waarschuwt de app je eerst, en je kunt altijd terug naar de normale grootte.
+H: Elke grootte van 50% tot 500%, en ongedaan maken met één tik
+P: Op het scherm Aangepaste grootte verschuif je de regelaar of tik je op plus en min, en een voorbeeldchat laat het resultaat meteen zien. Android zelf stopt bij 200% op nieuwe telefoons en bij ongeveer 130% op oudere. BigFont gaat tot 500% in alle apps die de tekstgrootte van het systeem volgen, en heeft geen root nodig.
+P: Nadat je een grootte hebt toegepast, laat BigFont de nieuwe grootte zien, met een knop Ongedaan maken. Is de tekst te groot of te klein, dan zet één tik de vorige grootte terug. Boven 200% kunnen sommige apps woorden afkappen, daarom waarschuwt de app je eerst, en je kunt altijd terug naar de normale grootte.
 H: Papieren voorlezen: brieven, rekeningen en medicijndoosjes voorgelezen
-P: Kleine lettertjes op papier zijn vaak moeilijker te lezen dan op de telefoon. Open Papieren voorlezen, richt de camera op een brief, een rekening of een medicijndoosje en maak een foto. BigFont vindt de woorden, toont ze in grote tekst en leest ze voor. Je kunt ook een foto kiezen die al op de telefoon staat.
+P: Kleine lettertjes op papier zijn vaak moeilijker te lezen dan op de telefoon. Open Papieren voorlezen, richt de camera op een brief, een rekening of een medicijndoosje en maak een foto. BigFont vindt de woorden, toont ze in grote letters en leest ze voor. Je kunt ook een foto kiezen die al op de telefoon staat.
 H: Scherm voorlezen: een ronde knop die elk scherm voorleest
-P: Zet Scherm voorlezen aan en een ronde knop blijft boven je apps staan. Tik erop en BigFont leest de woorden op het scherm voor, in een bericht, een nieuwsartikel of een webpagina. Tik nogmaals om te stoppen en sleep de knop om hem te verplaatsen. BigFont leest alleen wanneer je op de knop tikt, slaat wachtwoorden over en bewaart of verstuurt niets.
+P: Zet Scherm voorlezen aan en er blijft een ronde knop boven je apps staan. Tik erop en BigFont leest de woorden op het scherm voor, in een bericht, een nieuwsartikel of een webpagina. Tik nogmaals om te stoppen en sleep de knop om hem te verplaatsen. BigFont leest alleen wanneer je op de knop tikt, slaat wachtwoorden over en bewaart of verstuurt niets.
 H: Familie bellen met één tik
-P: Voeg de mensen toe die je het vaakst belt, door een naam en nummer te typen of door ze uit je contacten te kiezen. Daarna belt één tik hen, zonder zoeken in een lange contactenlijst. Het is een attent gebaar om dit in te stellen voor ouders en grootouders die een gewoon telefoonboek lastig vinden.
+P: Voeg de mensen toe die je het vaakst belt, door een naam en nummer te typen of door ze uit je contacten te kiezen. Daarna bel je ze met één tik, zonder zoeken in een lange contactenlijst. Het is attent om dit in te stellen voor ouders en grootouders die een gewone contactenlijst lastig vinden.
 H: Lichte of donkere kleuren, en een grootte die blijft
 P: In de instellingen kies je lichte kleuren, donkere kleuren of automatisch. Mijn tekstgrootte behouden stelt je grootte opnieuw in als de telefoon die na een herstart kwijtraakt, wat bij sommige merken gebeurt. De knop in Snelle instellingen, de widget op het startscherm, het vergrootglas, de oogtest en een andere tekstgrootte voor elke app zijn er nog steeds.
 H: Zo krijg je de update
 S: Open Google Play :: Zoek naar BigFont of gebruik de Google Play-knop op deze pagina.
-S: Tik op Updaten :: Zie je Openen in plaats van Updaten, dan heb je de nieuwe versie al, of hij bereikt je telefoon binnen een paar dagen.
+S: Tik op Updaten :: Zie je Openen in plaats van Updaten, dan heb je de nieuwe versie al, of hij komt binnen een paar dagen op je telefoon.
 S: Kies je grootte :: Open BigFont, kies een grootte in de lijst of gebruik Aangepaste grootte, en tik op Toepassen.
 S: Probeer de nieuwe tools :: Open het tabblad Tools en probeer Papieren voorlezen, Scherm voorlezen en Familie bellen.
 H: Veelgestelde vragen

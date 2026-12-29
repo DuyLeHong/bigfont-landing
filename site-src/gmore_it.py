@@ -1,7 +1,7 @@
 gm('it', "Fai il test della vista di 30 secondi, scegli una dimensione dall'elenco o usa Dimensione personalizzata, poi guarda l'anteprima.", '''
 H: Da quale dimensione iniziare?
 P: La maggior parte delle persone ha bisogno di meno di quanto pensa. Aumenta poco alla volta, leggi qualche messaggio vero a ogni dimensione e fermati quando non strizzi più gli occhi. Questi punti di partenza vanno bene per quasi tutti:
-L: Dal 130% al 150%: leggi il telefono, ma la sera gli occhi si stancano.
+L: Dal 130% al 150%: riesci a leggere sul telefono, ma la sera gli occhi si stancano.
 L: Dal 180% al 200%: allontani il telefono o cerchi gli occhiali per leggere un messaggio.
 L: Dal 250% al 300%: anche con gli occhiali le lettere piccole restano sfocate.
 L: Dal 400% al 500%: sei ipovedente e preferisci poche parole molto grandi sullo schermo.
@@ -15,23 +15,23 @@ Q: Un testo molto grande può danneggiare il telefono o le app? :: No. BigFont m
 Q: Perché in alcune app il testo resta piccolo? :: Alcuni giochi e poche altre app usano una dimensione fissa e ignorano l'impostazione di Android. In quel caso usa il gesto di ingrandimento nelle impostazioni di accessibilità di Android.
 Q: È meglio aumentare il testo o la dimensione di visualizzazione? :: Prima il testo, perché cresce solo quello. Aumenta anche la dimensione di visualizzazione se fai fatica a toccare pulsanti e icone.
 ''', '''
-H: Prima di iniziare: guarda come usano il telefono
+H: Prima di iniziare: guarda come usa il telefono
 P: Chiedi a tuo padre o a tua madre di aprire un messaggio e di leggertelo. Se allontana il telefono, lo inclina o indovina le parole, il testo è troppo piccolo. Annota le tre o quattro app che apre ogni giorno. Sono quelle da sistemare bene; il resto può aspettare un'altra visita.
-H: Scegli una dimensione che leggano senza fatica
+H: Scegli una dimensione che legga senza fatica
 P: Fate insieme l'Esame della vista, con la luce del posto dove si siede di solito e con i suoi occhiali abituali. Usa la dimensione suggerita e apri una chat vera. Una buona dimensione permette di leggere un messaggio intero ad alta voce senza fermarsi. Per molte persone sopra i 70 anni è tra il 150% e il 250%. Se esita, sali di un livello.
 H: La famiglia a portata di tocco
-P: Una lunga lista di contatti è difficile per chi vede male o dimentica i nomi. Nella scheda Strumenti di BigFont apri Chiama la famiglia e aggiungi le persone che chiama di più, con nome e numero o dalla rubrica. Da quel momento basta un tocco per chiamare. Metti te al primo posto.
+P: Una lunga lista di contatti è difficile per chi vede male o dimentica i nomi. Nella scheda Strumenti di BigFont apri Chiama la famiglia e aggiungi le persone che chiama di più, con nome e numero o dalla rubrica. Da quel momento basta un tocco per chiamare. Mettiti al primo posto.
 H: Lascia che sia il telefono a leggere
-P: Quando gli occhi sono stanchi, ascoltare è più facile. Leggi schermo aggiunge un pulsante rotondo che resta sopra le app: un tocco legge lo schermo ad alta voce, un altro tocco lo ferma. Leggi documenti fa lo stesso con lettere, bollette e scatole di medicine usando la fotocamera. Mostra ogni strumento una volta, con calma, e poi lascia provare da soli.
+P: Quando gli occhi sono stanchi, ascoltare è più facile. Leggi schermo aggiunge un pulsante rotondo che resta sopra le app: un tocco legge lo schermo ad alta voce, un altro tocco lo ferma. Leggi documenti fa lo stesso con lettere, bollette e scatole di medicine usando la fotocamera. Mostra ogni strumento una volta, con calma, e poi lascia che ci provi senza aiuto.
 H: Controlli prima di restituire il telefono
 L: La dimensione del testo è impostata e Mantieni la mia dimensione è attivo.
 L: La suoneria e il volume delle chiamate si sentono dalla stanza accanto.
 L: Lo schermo resta acceso almeno un minuto prima di spegnersi.
-L: Nella schermata Home ci sono solo le app che usano, con telefono e messaggi in basso.
+L: Nella schermata Home ci sono solo le app che usa, con telefono e messaggi in basso.
 L: Il tuo numero è il primo in Chiama la famiglia.
 P: Cambia poche cose alla volta. Un pulsante spostato confonde più di un testo piccolo. Torna dopo una settimana, chiedi che cosa è ancora difficile e sistema una cosa per volta.
 Q: Il testo è tornato piccolo sul telefono di mia madre. Che cosa è successo? :: Alcuni telefoni azzerano la dimensione del testo dopo un riavvio o un aggiornamento. Apri le impostazioni di BigFont e attiva Mantieni la mia dimensione per ripristinarla.
-Q: Possono cambiare la dimensione per sbaglio? :: La dimensione cambia solo se qualcuno tocca Applica o il widget. In quel caso basta Annulla o un tocco sulla dimensione abituale nell'elenco.
+Q: Può cambiare la dimensione per sbaglio? :: La dimensione cambia solo se qualcuno tocca Applica o il widget. In quel caso basta Annulla o un tocco sulla dimensione abituale nell'elenco.
 Q: Serve un telefono speciale per anziani? :: Di solito no. Un normale telefono Android con testo grande, poche icone e chiamate alla famiglia con un tocco basta a quasi tutti, e restano le app che usa il resto della famiglia.
 ''', '''
 H: Lente di ingrandimento, Leggi documenti o Leggi schermo: quale ti serve?
