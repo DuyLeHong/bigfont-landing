@@ -21,10 +21,10 @@ g('ca', 'Guies',
 |Quina és la millor mida de lletra per a la gent gran?|No hi ha una mida única: depèn de la vista i de la pantalla. Comença amb la prova de visió de BigFont i puja un nivell si encara han d'arrufar els ulls.
 |Ho puc fer sense tenir el seu telèfon a les mans?|Sí. Envia'ls l'enllaç o el codi QR des de BigFont. Quan instal·lin i obrin l'aplicació, la mida que has triat estarà a punt.''',
 '''Lupa al mòbil: com ampliar la lletra petita i escoltar-la en veu alta
-|Converteix un telèfon Android en una lupa: zoom de fins a 8x en etiquetes de medicaments, cartes i factures, amb llum i contrast, i lectura del text en veu alta.
-|Pots fer servir la càmera d'un telèfon Android com a lupa. La lupa de l'aplicació gratuïta BigFont amplia fins a 8x, il·lumina la pàgina amb la llanterna, congela la imatge i llegeix el text en veu alta.
+|Converteix un telèfon Android en una lupa: zoom de fins a 10x en etiquetes de medicaments, cartes i factures, amb llum i contrast, i lectura del text en veu alta.
+|Pots fer servir la càmera d'un telèfon Android com a lupa. La lupa de l'aplicació gratuïta BigFont amplia fins a 10x, il·lumina la pàgina amb la llanterna, congela la imatge i llegeix el text en veu alta.
 |Obre la lupa|Instal·la BigFont des de Google Play, obre-la i toca la lupa. Permet l'accés a la càmera quan Android ho demani.
-|Apunta i amplia|Aguanta el telèfon sobre el text i amplia fins a 8x. Encén la llanterna si hi ha poca llum.
+|Apunta i amplia|Aguanta el telèfon sobre el text i amplia fins a 10x. Encén la llanterna si hi ha poca llum.
 |Congela la imatge|Congela la imatge per llegir sense haver de mantenir el telèfon quiet, i activa l'alt contrast si la impressió és tènue.
 |Escolta el text|Toca el botó de lectura en veu alta i el telèfon pronuncia el text que veu.
 |Útil per a etiquetes de medicaments, cartes de restaurant, factures, etiquetes de preus i instruccions en lletra petita.
@@ -53,10 +53,10 @@ g('gl', 'Guías',
 |Cal é o mellor tamaño de letra para as persoas maiores?|Non hai un tamaño único: depende da vista e da pantalla. Comeza coa proba de visión de BigFont e sube un nivel se aínda teñen que entornar os ollos.
 |Podo facelo sen ter o seu teléfono na man?|Si. Envíalles a ligazón ou o código QR desde BigFont. Cando instalen e abran a aplicación, o tamaño que escolliches estará listo.''',
 '''Lupa no móbil: como ampliar a letra pequena e escoitala en voz alta
-|Converte un teléfono Android nunha lupa: zoom de ata 8x en etiquetas de medicamentos, menús e facturas, con luz e contraste, e lectura do texto en voz alta.
-|Podes usar a cámara dun teléfono Android como lupa. A lupa da aplicación gratuíta BigFont amplía ata 8x, ilumina a páxina coa lanterna, conxela a imaxe e le o texto en voz alta.
+|Converte un teléfono Android nunha lupa: zoom de ata 10x en etiquetas de medicamentos, menús e facturas, con luz e contraste, e lectura do texto en voz alta.
+|Podes usar a cámara dun teléfono Android como lupa. A lupa da aplicación gratuíta BigFont amplía ata 10x, ilumina a páxina coa lanterna, conxela a imaxe e le o texto en voz alta.
 |Abre a lupa|Instala BigFont desde Google Play, ábrea e toca a lupa. Permite o acceso á cámara cando Android o pida.
-|Apunta e amplía|Suxeita o teléfono sobre o texto e amplía ata 8x. Acende a lanterna se hai pouca luz.
+|Apunta e amplía|Suxeita o teléfono sobre o texto e amplía ata 10x. Acende a lanterna se hai pouca luz.
 |Conxela a imaxe|Conxela a imaxe para ler sen ter que manter o teléfono quieto, e activa o alto contraste se a impresión é tenue.
 |Escoita o texto|Toca o botón de ler en voz alta e o teléfono pronuncia o texto que ve.
 |Útil para etiquetas de medicamentos, menús de restaurante, facturas, etiquetas de prezos e instrucións en letra pequena.

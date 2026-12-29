@@ -15,7 +15,7 @@ H: En enklare skärm med stora knappar
 P: BigFont har nu bara två flikar. Textstorlek visar storleken du använder nu och en lista med färdiga storlekar, var och en med en exempelrad, så att du ser hur stor texten blir innan du trycker på Tillämpa. Verktyg innehåller allt annat. Knapparna är stora, orden är korta och appen är lätt att använda även när telefonens text är mycket stor.
 H: Valfri storlek från 50 % till 500 %, och ett tryck för att ångra
 P: På skärmen Anpassad storlek drar du i ett reglage eller trycker på plus och minus, och en exempelchatt visar resultatet direkt. Android självt stannar vid 200 % på nya telefoner och vid ungefär 130 % på äldre. BigFont går upp till 500 % i alla appar som följer systemets textstorlek och kräver ingen root.
-P: När du har tillämpat en storlek visar BigFont den nya storleken och en Ångra-knapp. Om texten är för stor eller för liten får du tillbaka den tidigare storleken med ett tryck. Över 200 % kan vissa appar klippa av ord, så appen varnar dig först, och du kan alltid gå tillbaka till normal storlek.
+P: När du har tillämpat en storlek visar BigFont den nya storleken och en Ångra-knapp. Om texten är för stor eller för liten får du tillbaka den tidigare storleken med ett tryck.
 H: Läs upp papper: brev, räkningar och medicinförpackningar lästa högt
 P: Finstilt text på papper är ofta svårare att läsa än telefonen. Öppna Läs upp papper, rikta kameran mot ett brev, en räkning eller en medicinförpackning och ta en bild. BigFont hittar orden, visar dem med stor text och läser dem högt. Du kan också välja ett foto som redan finns i telefonen.
 H: Läs upp skärmen: en rund knapp som läser vilken skärm som helst högt

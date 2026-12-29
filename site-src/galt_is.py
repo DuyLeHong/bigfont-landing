@@ -31,7 +31,7 @@ P: Þú getur haldið báðum forritunum en leyfðu aðeins öðru þeirra að b
 H: Algengar spurningar
 Q: Er BigFont virkilega ókeypis í 300%, 400% og 500%? :: Já. Allar stærðir frá 50% upp í 500% eru ókeypis í BigFont.
 Q: Virkar BigFont á Samsung-, Xiaomi-, Google Pixel- og Motorola-símum? :: Já. BigFont virkar á Android 7.0 og nýrri, á símum, spjaldtölvum og samanbrjótanlegum símum frá öllum helstu framleiðendum, án rótaraðgangs.
-Q: Munu forrit líta illa út með mjög stórum texta? :: Yfir 200% geta sum forrit skorið af orðum, þess vegna varar BigFont þig við fyrirfram. Prófaðu fyrst 150% eða 200% og notaðu Afturkalla ef það er of mikið.
+Q: Á hvaða stærð á ég að byrja? :: Prófaðu fyrst 150% eða 200% og notaðu Afturkalla ef það er of mikið.
 Q: Get ég notað BigFont samhliða Big Font (change font size)? :: Þú getur sett bæði upp en leyfðu aðeins öðru að stilla textastærðina. Annars getur annað forritið breytt stærðinni sem hitt stillti.
 ''', '''
 T: Betra stækkunarglersforrit fyrir smátt letur: BigFont les það upphátt

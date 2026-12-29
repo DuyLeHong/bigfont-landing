@@ -31,7 +31,7 @@ P: Poți păstra ambele aplicații, dar doar una ar trebui să schimbe dimensiun
 H: Întrebări frecvente
 Q: Este BigFont chiar gratuit la 300%, 400% și 500%? :: Da. Fiecare dimensiune de la 50% la 500% este gratuită în BigFont.
 Q: Funcționează BigFont pe telefoane Samsung, Xiaomi, Motorola și Honor? :: Da. BigFont funcționează pe Android 7.0 și mai nou, pe telefoane, tablete și telefoane pliabile de la toate mărcile mari, și nu are nevoie de root.
-Q: Vor arăta prost aplicațiile la dimensiuni foarte mari? :: Peste 200% unele aplicații pot tăia cuvinte, de aceea BigFont te avertizează înainte. Încearcă întâi 150% sau 200% și folosește Anulează dacă e prea mare.
+Q: Cu ce dimensiune să încep? :: Încearcă întâi 150% sau 200% și folosește Anulează dacă e prea mare.
 Q: Pot folosi BigFont și Big Font (change font size) împreună? :: Le poți instala pe amândouă, dar lasă doar una să seteze dimensiunea textului. Altfel fiecare poate schimba dimensiunea setată de cealaltă.
 ''', '''
 T: O aplicație lupă mai bună pentru scrisul mărunt: BigFont îl citește cu voce tare

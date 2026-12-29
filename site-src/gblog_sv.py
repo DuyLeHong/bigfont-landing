@@ -142,7 +142,7 @@ P: Google Assistent kan ringa, skicka meddelanden, ställa alarm och öppna appa
 H: 10. En enkel startskärm
 P: Ta bort appar du inte använder, behåll en sida med stora ikoner och lägg de viktigaste kontakterna på startskärmen. Mindre röra betyder mindre letande.
 H: Gå förbi gränserna med BigFont
-P: För många med synnedsättning är Androids största teckenstorlek fortfarande för liten. BigFont ställer in den på valfritt värde mellan 100 % och 1000 % i alla appar, gratis och utan root. Förstoringsglaset använder kameran för att förstora brev, etiketter och räkningar upp till 8x, med ficklampa, frysknapp och hög kontrast, och det kan läsa upp tryckt text.
+P: För många med synnedsättning är Androids största teckenstorlek fortfarande för liten. BigFont ställer in den på valfritt värde mellan 100 % och 1000 % i alla appar, gratis och utan root. Förstoringsglaset använder kameran för att förstora brev, etiketter och räkningar upp till 10x, med ficklampa, frysknapp och hög kontrast, och det kan läsa upp tryckt text.
 S: Installera BigFont :: Ladda ner den gratis från Google Play. En anhörig kan också ställa in den åt dig.
 S: Välj en storlek :: Gör syntestet på 30 sekunder eller skriv en procentsats och titta sedan på förhandsvisningen.
 S: Tryck på Använd :: Tillåt en gång att systeminställningar ändras. Alla appar använder den nya storleken.

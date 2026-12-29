@@ -27,7 +27,7 @@ S: Instale o BigFont :: Transfira-o gratuitamente do Google Play e abra-o.
 S: Permita modificar as definições do sistema :: O Android pede isto uma única vez. Ative o interruptor e regresse à aplicação.
 S: Escolha um tamanho :: Faça o teste de visão, escolha um nível da lista ou escreva a sua própria percentagem e veja a pré-visualização.
 S: Toque em Aplicar :: O novo tamanho aparece de imediato em todas as aplicações que respeitam o tamanho do tipo de letra do sistema.
-P: Comece com um valor moderado, como 150% ou 200%, e use-o durante um dia. Os tamanhos muito grandes podem cortar o texto em algumas aplicações, por isso aumente aos poucos e defina um tamanho menor apenas para essas aplicações.
+P: Comece com um valor moderado, como 150% ou 200%, e use-o durante um dia.
 H: Perguntas frequentes
 Q: O tamanho do tipo de letra é o mesmo que o tamanho de visualização? :: Não. O tamanho do tipo de letra redimensiona apenas o texto. O tamanho de visualização redimensiona toda a interface, incluindo ícones e botões.
 Q: Porque é que algumas aplicações ignoram o meu tamanho de letra? :: Algumas aplicações, sobretudo jogos e aplicações com design próprio, usam tamanhos de texto fixos e não seguem a definição do sistema. O tamanho de visualização ou a ampliação continuam a funcionar nelas.
@@ -89,7 +89,7 @@ P: Ative Ampliação em Definições, em Acessibilidade. Um atalho ou três toqu
 H: 8. Deixe o telemóvel ler por si
 P: Quando os olhos estão cansados, ouvir é mais fácil do que ler. Selecionar para falar, em Acessibilidade, lê em voz alta tudo o que toca no ecrã. O TalkBack vai mais longe e descreve tudo, o que ajuda quem quase não vê o ecrã.
 H: 9. Use a câmara como lupa para o papel
-P: As letras miúdas não estão só no telemóvel. A lupa do BigFont usa a câmara para ampliar até 8 vezes rótulos de medicamentos, faturas e ementas, com lanterna, botão para fixar a imagem e alto contraste, e consegue ler em voz alta o texto impresso.
+P: As letras miúdas não estão só no telemóvel. A lupa do BigFont usa a câmara para ampliar até 10 vezes rótulos de medicamentos, faturas e ementas, com lanterna, botão para fixar a imagem e alto contraste, e consegue ler em voz alta o texto impresso.
 H: Configuração rápida em dois minutos
 S: Aumente o tamanho do tipo de letra :: Em Definições, em Ecrã, suba o controlo do tamanho de letra, ou use o BigFont se precisar de mais do que o máximo.
 S: Ative o texto a negrito :: No mesmo menu, ative o texto a negrito e o texto de alto contraste.

@@ -53,10 +53,10 @@ g('fr', 'Guides',
 |Quelle est la meilleure taille de police pour les seniors ?|Il n'y a pas de taille unique : cela dépend de la vue et de l'écran. Commencez par le test de vue de BigFont, puis passez à la taille au-dessus s'il faut encore plisser les yeux.
 |Puis-je le faire sans avoir son téléphone en main ?|Oui. Envoyez-lui le lien ou le QR code depuis BigFont. Quand il installe et ouvre l'application, la taille que vous avez choisie est prête.''',
 '''Loupe sur téléphone : grossir les petits caractères et les écouter à voix haute
-|Transformez un téléphone Android en loupe : zoom jusqu'à 8x sur les notices de médicaments, les menus et les factures, lumière et contraste, et lecture du texte à voix haute.
-|Vous pouvez utiliser l'appareil photo d'un téléphone Android comme une loupe. La loupe de l'application gratuite BigFont zoome jusqu'à 8x, éclaire la page avec la lampe torche, fige l'image et lit le texte à voix haute.
+|Transformez un téléphone Android en loupe : zoom jusqu'à 10x sur les notices de médicaments, les menus et les factures, lumière et contraste, et lecture du texte à voix haute.
+|Vous pouvez utiliser l'appareil photo d'un téléphone Android comme une loupe. La loupe de l'application gratuite BigFont zoome jusqu'à 10x, éclaire la page avec la lampe torche, fige l'image et lit le texte à voix haute.
 |Ouvrez la loupe|Installez BigFont depuis Google Play, ouvrez-la et touchez la loupe. Autorisez l'accès à l'appareil photo quand Android le demande.
-|Visez et zoomez|Tenez le téléphone au-dessus du texte et zoomez jusqu'à 8x. Allumez la lampe torche s'il fait sombre.
+|Visez et zoomez|Tenez le téléphone au-dessus du texte et zoomez jusqu'à 10x. Allumez la lampe torche s'il fait sombre.
 |Figez l'image|Figez l'image pour lire sans devoir tenir le téléphone immobile, et activez le contraste élevé si l'impression est pâle.
 |Écoutez le texte|Touchez le bouton de lecture à voix haute et le téléphone prononce le texte qu'il voit.
 |Pratique pour les notices de médicaments, les menus de restaurant, les factures, les étiquettes de prix et les modes d'emploi en petits caractères.
@@ -85,10 +85,10 @@ g('de', 'Anleitungen',
 |Welche Schriftgröße ist für Senioren am besten?|Die eine richtige Größe gibt es nicht: Sie hängt von der Sehkraft und vom Bildschirm ab. Beginnen Sie mit dem Sehtest in BigFont und gehen Sie eine Stufe höher, wenn noch die Augen zusammengekniffen werden.
 |Geht das auch, ohne das Handy der Eltern in der Hand zu haben?|Ja. Schicken Sie ihnen den Link oder QR-Code aus BigFont. Wenn sie die App installieren und öffnen, ist die von Ihnen gewählte Größe bereit.''',
 '''Handy als Lupe nutzen: Kleingedrucktes vergrößern und vorlesen lassen
-|Machen Sie ein Android-Handy zur Lupe: bis zu 8-facher Zoom für Beipackzettel, Speisekarten und Rechnungen, dazu Licht und Kontrast, und der Text wird vorgelesen.
-|Die Kamera eines Android-Handys lässt sich als Lupe nutzen. Die Lupe in der kostenlosen App BigFont zoomt bis zu 8-fach, beleuchtet die Seite mit der Taschenlampe, friert das Bild ein und liest den Text vor.
+|Machen Sie ein Android-Handy zur Lupe: bis zu 10-facher Zoom für Beipackzettel, Speisekarten und Rechnungen, dazu Licht und Kontrast, und der Text wird vorgelesen.
+|Die Kamera eines Android-Handys lässt sich als Lupe nutzen. Die Lupe in der kostenlosen App BigFont zoomt bis zu 10-fach, beleuchtet die Seite mit der Taschenlampe, friert das Bild ein und liest den Text vor.
 |Lupe öffnen|Installieren Sie BigFont von Google Play, öffnen Sie die App und tippen Sie auf die Lupe. Erlauben Sie den Kamerazugriff, wenn Android fragt.
-|Ausrichten und zoomen|Halten Sie das Handy über den Text und zoomen Sie bis zu 8-fach heran. Schalten Sie bei wenig Licht die Taschenlampe ein.
+|Ausrichten und zoomen|Halten Sie das Handy über den Text und zoomen Sie bis zu 10-fach heran. Schalten Sie bei wenig Licht die Taschenlampe ein.
 |Bild einfrieren|Frieren Sie das Bild ein, damit Sie lesen können, ohne das Handy ruhig zu halten, und schalten Sie bei blassem Druck den hohen Kontrast ein.
 |Text anhören|Tippen Sie auf die Vorlesen-Taste und das Handy spricht den Text, den es sieht.
 |Praktisch für Beipackzettel, Speisekarten, Rechnungen, Preisschilder und klein gedruckte Anleitungen.
@@ -117,10 +117,10 @@ g('es', 'Guías',
 |¿Cuál es el mejor tamaño de letra para personas mayores?|No hay un tamaño único: depende de su vista y de la pantalla. Empieza con la prueba de visión de BigFont y sube un nivel si todavía tienen que entrecerrar los ojos.
 |¿Puedo hacerlo sin tener su teléfono en la mano?|Sí. Envíales el enlace o el código QR desde BigFont. Cuando instalen y abran la app, el tamaño que elegiste estará listo.''',
 '''Lupa en el celular: cómo ampliar la letra pequeña y escucharla en voz alta
-|Usa tu celular Android como lupa para leer: zoom de hasta 8x en etiquetas de medicamentos, menús y facturas, con luz y contraste, y lectura del texto en voz alta.
-|Puedes usar la cámara de un teléfono Android como lupa. La lupa de la app gratuita BigFont amplía hasta 8x, ilumina la página con la linterna, congela la imagen y lee el texto en voz alta.
+|Usa tu celular Android como lupa para leer: zoom de hasta 10x en etiquetas de medicamentos, menús y facturas, con luz y contraste, y lectura del texto en voz alta.
+|Puedes usar la cámara de un teléfono Android como lupa. La lupa de la app gratuita BigFont amplía hasta 10x, ilumina la página con la linterna, congela la imagen y lee el texto en voz alta.
 |Abre la lupa|Instala BigFont desde Google Play, ábrela y toca la lupa. Permite el acceso a la cámara cuando Android lo pida.
-|Apunta y amplía|Sostén el teléfono sobre el texto y amplía hasta 8x. Enciende la linterna si hay poca luz.
+|Apunta y amplía|Sostén el teléfono sobre el texto y amplía hasta 10x. Enciende la linterna si hay poca luz.
 |Congela la imagen|Congela la imagen para leer sin tener que mantener el teléfono quieto, y activa el alto contraste si la impresión es tenue.
 |Escucha el texto|Toca el botón de leer en voz alta y el teléfono pronuncia el texto que ve.
 |Útil para etiquetas de medicamentos, menús de restaurante, facturas, etiquetas de precios e instrucciones en letra pequeña.
@@ -149,10 +149,10 @@ g('it', 'Guide',
 |Qual è la dimensione del carattere migliore per gli anziani?|Non esiste una dimensione unica: dipende dalla vista e dallo schermo. Parti dal test della vista di BigFont, poi sali di un livello se deve ancora strizzare gli occhi.
 |Posso farlo senza avere in mano il suo telefono?|Sì. Inviagli il link o il codice QR da BigFont. Quando installa e apre l'app, la dimensione che hai scelto è pronta.''',
 '''Lente d'ingrandimento sul telefono: ingrandire le scritte piccole e ascoltarle ad alta voce
-|Usa il telefono Android come lente d'ingrandimento: zoom fino a 8x su etichette dei farmaci, menu e bollette, con luce e contrasto, e lettura del testo ad alta voce.
-|Puoi usare la fotocamera di un telefono Android come lente d'ingrandimento. La lente dell'app gratuita BigFont ingrandisce fino a 8x, illumina la pagina con la torcia, blocca l'immagine e legge il testo ad alta voce.
+|Usa il telefono Android come lente d'ingrandimento: zoom fino a 10x su etichette dei farmaci, menu e bollette, con luce e contrasto, e lettura del testo ad alta voce.
+|Puoi usare la fotocamera di un telefono Android come lente d'ingrandimento. La lente dell'app gratuita BigFont ingrandisce fino a 10x, illumina la pagina con la torcia, blocca l'immagine e legge il testo ad alta voce.
 |Apri la lente|Installa BigFont da Google Play, aprila e tocca la lente. Consenti l'accesso alla fotocamera quando Android lo chiede.
-|Inquadra e ingrandisci|Tieni il telefono sopra il testo e ingrandisci fino a 8x. Accendi la torcia se c'è poca luce.
+|Inquadra e ingrandisci|Tieni il telefono sopra il testo e ingrandisci fino a 10x. Accendi la torcia se c'è poca luce.
 |Blocca l'immagine|Blocca l'immagine per leggere senza dover tenere fermo il telefono, e attiva il contrasto elevato se la stampa è sbiadita.
 |Ascolta il testo|Tocca il pulsante di lettura ad alta voce e il telefono pronuncia il testo che vede.
 |Utile per etichette dei farmaci, menu del ristorante, bollette, cartellini dei prezzi e istruzioni scritte in piccolo.
@@ -181,10 +181,10 @@ g('pt-BR', 'Guias',
 |Qual é o melhor tamanho de fonte para idosos?|Não existe um tamanho único: depende da visão e da tela. Comece pelo teste de visão do BigFont e suba um nível se eles ainda precisarem apertar os olhos.
 |Posso fazer isso sem estar com o celular deles em mãos?|Sim. Envie o link ou o QR code pelo BigFont. Quando eles instalarem e abrirem o app, o tamanho que você escolheu estará pronto.''',
 '''Lupa no celular: como ampliar letras miúdas e ouvir o texto em voz alta
-|Use o celular Android como lupa de aumento: zoom de até 8x em bulas de remédio, cardápios e boletos, com lanterna e alto contraste, e leitura do texto em voz alta.
-|Você pode usar a câmera de um celular Android como lupa. A lupa do app gratuito BigFont amplia até 8x, ilumina a página com a lanterna, congela a imagem e lê o texto em voz alta.
+|Use o celular Android como lupa de aumento: zoom de até 10x em bulas de remédio, cardápios e boletos, com lanterna e alto contraste, e leitura do texto em voz alta.
+|Você pode usar a câmera de um celular Android como lupa. A lupa do app gratuito BigFont amplia até 10x, ilumina a página com a lanterna, congela a imagem e lê o texto em voz alta.
 |Abra a lupa|Instale o BigFont pelo Google Play, abra o app e toque na lupa. Permita o acesso à câmera quando o Android pedir.
-|Aponte e amplie|Segure o celular sobre o texto e amplie até 8x. Ligue a lanterna em pouca luz.
+|Aponte e amplie|Segure o celular sobre o texto e amplie até 10x. Ligue a lanterna em pouca luz.
 |Congele a imagem|Congele a imagem para ler sem precisar manter o celular parado, e ative o alto contraste se a impressão estiver fraca.
 |Ouça o texto|Toque no botão de leitura em voz alta e o celular fala o texto que está vendo.
 |Útil para bulas de remédio, cardápios de restaurante, contas, etiquetas de preço e instruções em letras miúdas.
@@ -213,10 +213,10 @@ g('pt-PT', 'Guias',
 |Qual é o melhor tamanho de letra para idosos?|Não existe um tamanho único: depende da visão e do ecrã. Comece pelo teste de visão da BigFont e suba um nível se ainda tiverem de semicerrar os olhos.
 |Posso fazê-lo sem ter o telemóvel deles na mão?|Sim. Envie-lhes a ligação ou o código QR a partir da BigFont. Quando instalarem e abrirem a app, o tamanho que escolheu estará pronto.''',
 '''Lupa no telemóvel: como ampliar letras pequenas e ouvir o texto em voz alta
-|Transforme um telemóvel Android numa lupa: zoom até 8x em folhetos de medicamentos, ementas e faturas, com luz e contraste, e leitura do texto em voz alta.
-|Pode usar a câmara de um telemóvel Android como lupa. A lupa da app gratuita BigFont amplia até 8x, ilumina a página com a lanterna, congela a imagem e lê o texto em voz alta.
+|Transforme um telemóvel Android numa lupa: zoom até 10x em folhetos de medicamentos, ementas e faturas, com luz e contraste, e leitura do texto em voz alta.
+|Pode usar a câmara de um telemóvel Android como lupa. A lupa da app gratuita BigFont amplia até 10x, ilumina a página com a lanterna, congela a imagem e lê o texto em voz alta.
 |Abra a lupa|Instale a BigFont a partir do Google Play, abra-a e toque na lupa. Permita o acesso à câmara quando o Android pedir.
-|Aponte e amplie|Segure o telemóvel sobre o texto e amplie até 8x. Ligue a lanterna com pouca luz.
+|Aponte e amplie|Segure o telemóvel sobre o texto e amplie até 10x. Ligue a lanterna com pouca luz.
 |Congele a imagem|Congele a imagem para ler sem ter de manter o telemóvel imóvel, e ative o alto contraste se a impressão estiver esbatida.
 |Ouça o texto|Toque no botão de leitura em voz alta e o telemóvel diz o texto que está a ver.
 |Útil para folhetos de medicamentos, ementas de restaurante, faturas, etiquetas de preços e instruções em letras pequenas.
@@ -245,10 +245,10 @@ g('nl', 'Handleidingen',
 |Wat is de beste lettergrootte voor senioren?|Er is niet één juiste grootte: het hangt af van hun zicht en het scherm. Begin met de ogentest in BigFont en ga één stap groter als ze nog moeten turen.
 |Kan het ook zonder dat ik hun telefoon in handen heb?|Ja. Stuur ze de link of QR-code vanuit BigFont. Wanneer ze de app installeren en openen, staat de grootte die je hebt gekozen klaar.''',
 '''Je telefoon als vergrootglas: kleine lettertjes vergroten en laten voorlezen
-|Maak van een Android-telefoon een vergrootglas: zoom tot 8x in op bijsluiters, menukaarten en rekeningen, met licht en contrast, en laat de tekst voorlezen.
-|Je kunt de camera van een Android-telefoon als vergrootglas gebruiken. Het vergrootglas in de gratis app BigFont zoomt tot 8x in, verlicht de pagina met de zaklamp, zet het beeld stil en leest de tekst voor.
+|Maak van een Android-telefoon een vergrootglas: zoom tot 10x in op bijsluiters, menukaarten en rekeningen, met licht en contrast, en laat de tekst voorlezen.
+|Je kunt de camera van een Android-telefoon als vergrootglas gebruiken. Het vergrootglas in de gratis app BigFont zoomt tot 10x in, verlicht de pagina met de zaklamp, zet het beeld stil en leest de tekst voor.
 |Open het vergrootglas|Installeer BigFont via Google Play, open de app en tik op het vergrootglas. Geef toegang tot de camera wanneer Android daarom vraagt.
-|Richt en zoom in|Houd de telefoon boven de tekst en zoom tot 8x in. Zet bij weinig licht de zaklamp aan.
+|Richt en zoom in|Houd de telefoon boven de tekst en zoom tot 10x in. Zet bij weinig licht de zaklamp aan.
 |Zet het beeld stil|Zet het beeld stil zodat je kunt lezen zonder de telefoon stil te houden, en schakel hoog contrast in als de druk vaag is.
 |Luister naar de tekst|Tik op de voorleesknop en de telefoon spreekt de tekst uit die hij ziet.
 |Handig voor bijsluiters, menukaarten, rekeningen, prijskaartjes en gebruiksaanwijzingen in kleine lettertjes.

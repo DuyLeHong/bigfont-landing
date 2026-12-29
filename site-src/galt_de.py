@@ -31,7 +31,7 @@ P: Sie können beide Apps behalten, aber nur eine sollte die Systemschriftgröß
 H: Häufige Fragen
 Q: Ist BigFont bei 300 %, 400 % und 500 % wirklich kostenlos? :: Ja. Alle Größen von 50 % bis 500 % sind in BigFont kostenlos.
 Q: Funktioniert BigFont auf Samsung-, Xiaomi-, Motorola- und Pixel-Handys? :: Ja. BigFont läuft ab Android 7.0 auf Handys, Tablets und Foldables aller großen Marken und braucht kein Root.
-Q: Werden Apps bei sehr großer Schrift unübersichtlich? :: Über 200 % können manche Apps Wörter abschneiden, deshalb warnt BigFont vorher. Probieren Sie zuerst 150 % oder 200 % und nutzen Sie Rückgängig, wenn es zu groß ist.
+Q: Mit welcher Größe sollte ich anfangen? :: Probieren Sie zuerst 150 % oder 200 % und nutzen Sie Rückgängig, wenn es zu groß ist.
 Q: Kann ich BigFont und Big Font (change font size) zusammen nutzen? :: Sie können beide installieren, aber lassen Sie nur eine die Schriftgröße einstellen. Sonst ändert jede App die Größe, die die andere gerade eingestellt hat.
 ''', '''
 T: Eine bessere Lupen-App für Kleingedrucktes: BigFont liest es vor

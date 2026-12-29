@@ -27,7 +27,7 @@ S: Settu upp BigFont :: Sæktu það ókeypis á Google Play og opnaðu það.
 S: Leyfðu breytingar á kerfisstillingum :: Android biður aðeins um þetta einu sinni. Kveiktu á rofanum og farðu aftur í forritið.
 S: Veldu stærð :: Taktu sjónprófið, veldu þrep af listanum eða sláðu inn þína eigin prósentu og skoðaðu forskoðunina.
 S: Ýttu á Nota :: Nýja stærðin birtist strax í öllum forritum sem virða leturstærð kerfisins.
-P: Byrjaðu á hóflegu gildi, eins og 150% eða 200%, og notaðu það í einn dag. Mjög stórar stærðir geta skorið af texta í sumum forritum, svo auktu smám saman og stilltu minni stærð aðeins fyrir þau forrit.
+P: Byrjaðu á hóflegu gildi, eins og 150% eða 200%, og notaðu það í einn dag.
 H: Algengar spurningar
 Q: Er leturstærð það sama og skjástærð? :: Nei. Leturstærð breytir aðeins texta. Skjástærð breytir öllu viðmótinu, þar á meðal táknum og hnöppum.
 Q: Af hverju hunsa sum forrit leturstærðina mína? :: Fáein forrit, aðallega leikir og forrit með eigin hönnun, nota fastar textastærðir og fylgja ekki kerfisstillingunni. Skjástærð eða stækkun virkar samt í þeim.
@@ -89,7 +89,7 @@ P: Kveiktu á Stækkun í Stillingum undir Aðgengi. Flýtileið eða þrjár sn
 H: 8. Láttu símann lesa fyrir þig
 P: Þegar augun eru þreytt er auðveldara að hlusta en að lesa. Velja til að hlusta, undir Aðgengi, les upphátt allt sem þú ýtir á á skjánum. TalkBack gengur lengra og lýsir öllu, sem hjálpar fólki sem sér skjáinn varla.
 H: 9. Notaðu myndavélina sem stækkunargler fyrir pappír
-P: Smátt letur er ekki bara í símanum. Stækkunarglerið í BigFont notar myndavélina til að stækka lyfjamiða, reikninga og matseðla allt að 8 sinnum, er með vasaljós, hnapp til að frysta myndina og mikil birtuskil, og getur lesið prentaðan texta upphátt.
+P: Smátt letur er ekki bara í símanum. Stækkunarglerið í BigFont notar myndavélina til að stækka lyfjamiða, reikninga og matseðla allt að 10 sinnum, er með vasaljós, hnapp til að frysta myndina og mikil birtuskil, og getur lesið prentaðan texta upphátt.
 H: Flýtiuppsetning á tveimur mínútum
 S: Auktu leturstærðina :: Í Stillingum undir Skjár skaltu hækka leturstærðarsleðann eða nota BigFont ef þú þarft meira en hámarkið.
 S: Kveiktu á feitletruðum texta :: Í sömu valmynd skaltu kveikja á feitletruðum texta og texta með miklum birtuskilum.

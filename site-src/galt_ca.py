@@ -31,7 +31,7 @@ P: Pots mantenir totes dues aplicacions, però només una hauria de canviar la m
 H: Preguntes freqüents
 Q: BigFont és realment gratis al 300 %, 400 % i 500 %? :: Sí. Totes les mides del 50 % al 500 % són gratis a BigFont.
 Q: BigFont funciona en mòbils Samsung, Xiaomi, OPPO i Motorola? :: Sí. BigFont funciona amb Android 7.0 o posterior, en mòbils, tauletes i plegables de totes les grans marques, i no necessita root.
-Q: Les aplicacions es veuran malament amb lletra molt gran? :: Per sobre del 200 % algunes aplicacions poden tallar paraules, per això BigFont t'avisa abans. Prova primer el 150 % o el 200 % i fes servir Desfés si queda massa gran.
+Q: Amb quina mida convé començar? :: Prova primer el 150 % o el 200 % i fes servir Desfés si queda massa gran.
 Q: Puc fer servir BigFont i Big Font (change font size) alhora? :: Pots instal·lar-les totes dues, però deixa que només una ajusti la mida de la lletra. Si no, cada aplicació pot canviar la mida que ha posat l'altra.
 ''', '''
 T: Una aplicació de lupa millor per a la lletra petita: BigFont te la llegeix en veu alta

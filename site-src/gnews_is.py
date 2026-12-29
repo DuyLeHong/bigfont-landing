@@ -15,7 +15,7 @@ H: Einfaldari skjár með stórum hnöppum
 P: BigFont hefur nú aðeins tvo flipa. Textastærð sýnir stærðina sem þú notar núna og lista yfir tilbúnar stærðir, hverja með sýnishornslínu, svo þú sérð hversu stór textinn verður áður en þú ýtir á Virkja. Verkfæri geymir allt annað. Hnapparnir eru stórir, orðin stutt og forritið er auðvelt í notkun jafnvel þegar texti símans er mjög stór.
 H: Hvaða stærð sem er frá 50% upp í 500% og ein snerting til að afturkalla
 P: Á skjánum Sérsniðin stærð færir þú sleða eða ýtir á plús og mínus og sýnishornsspjall sýnir útkomuna strax. Android sjálft stoppar við 200% á nýjum símum og við um 130% á eldri símum. BigFont fer upp í 500% í öllum forritum sem fylgja textastærð kerfisins og þarf ekki rótaraðgang.
-P: Eftir að þú virkjar stærð segir BigFont þér nýju stærðina og sýnir hnappinn Afturkalla. Ef textinn er of stór eða of lítill færir ein snerting fyrri stærðina til baka. Yfir 200% geta sum forrit klippt af orðum, svo forritið varar þig við fyrst og þú getur alltaf farið aftur í venjulega stærð.
+P: Eftir að þú virkjar stærð segir BigFont þér nýju stærðina og sýnir hnappinn Afturkalla. Ef textinn er of stór eða of lítill færir ein snerting fyrri stærðina til baka.
 H: Lesa blöð: bréf, reikningar og lyfjaöskjur lesin upphátt
 P: Smátt letur á pappír er oft erfiðara að lesa en símann. Opnaðu Lesa blöð, beindu myndavélinni að bréfi, reikningi eða lyfjaöskju og taktu mynd. BigFont finnur orðin, sýnir þau með stórum texta og les þau upphátt. Þú getur líka valið mynd sem er þegar í símanum.
 H: Lesa skjáinn: kringlóttur hnappur sem les hvaða skjá sem er upphátt

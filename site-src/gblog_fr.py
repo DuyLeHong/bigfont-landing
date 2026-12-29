@@ -142,7 +142,7 @@ P: L'Assistant Google peut appeler, envoyer des messages, régler des alarmes et
 H: 10. Un écran d'accueil plus simple
 P: Retirez les applications que vous n'utilisez pas, gardez une seule page de grandes icônes et placez les contacts les plus importants sur l'écran d'accueil. Moins d'encombrement, c'est moins de temps passé à chercher.
 H: Dépassez les limites avec BigFont
-P: Pour beaucoup de personnes malvoyantes, la plus grande police d'Android reste bien trop petite. BigFont la règle de 100% à 1000% dans toutes les applications, gratuitement et sans root. Sa loupe utilise l'appareil photo pour agrandir lettres, étiquettes et factures jusqu'à 8 fois, avec lampe torche, bouton pour figer l'image et contraste élevé, et elle peut lire à voix haute le texte imprimé.
+P: Pour beaucoup de personnes malvoyantes, la plus grande police d'Android reste bien trop petite. BigFont la règle de 100% à 1000% dans toutes les applications, gratuitement et sans root. Sa loupe utilise l'appareil photo pour agrandir lettres, étiquettes et factures jusqu'à 10 fois, avec lampe torche, bouton pour figer l'image et contraste élevé, et elle peut lire à voix haute le texte imprimé.
 S: Installez BigFont :: Téléchargez-la gratuitement sur Google Play. Un proche peut aussi la configurer pour vous.
 S: Choisissez une taille :: Faites le test de la vue de 30 secondes ou saisissez un pourcentage, puis vérifiez l'aperçu.
 S: Appuyez sur Appliquer :: Autorisez une fois la modification des paramètres système. Toutes les applications utilisent la nouvelle taille.

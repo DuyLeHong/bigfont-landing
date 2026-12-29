@@ -142,7 +142,7 @@ P: Google hjálparinn getur hringt, sent skilaboð, stillt vekjara og opnað öp
 H: 10. Einfaldari heimaskjár
 P: Fjarlægðu öpp sem þú notar ekki, hafðu eina síðu með stórum táknum og settu mikilvægustu tengiliðina á heimaskjáinn. Minni óreiða þýðir minni leit.
 H: Út fyrir mörkin með BigFont
-P: Fyrir marga sjónskerta er stærsta letur Android enn of lítið. BigFont stillir það á hvaða gildi sem er frá 100% upp í 1000% í öllum öppum, ókeypis og án rótaraðgangs. Stækkunarglerið notar myndavélina til að stækka bréf, merkimiða og reikninga allt að 8-falt, er með vasaljós, frystihnapp og mikil birtuskil og getur lesið prentaðan texta upphátt.
+P: Fyrir marga sjónskerta er stærsta letur Android enn of lítið. BigFont stillir það á hvaða gildi sem er frá 100% upp í 1000% í öllum öppum, ókeypis og án rótaraðgangs. Stækkunarglerið notar myndavélina til að stækka bréf, merkimiða og reikninga allt að 10-falt, er með vasaljós, frystihnapp og mikil birtuskil og getur lesið prentaðan texta upphátt.
 S: Settu upp BigFont :: Sæktu það ókeypis á Google Play. Fjölskyldumeðlimur getur sett það upp fyrir þig.
 S: Veldu stærð :: Taktu 30 sekúndna sjónprófið eða sláðu inn prósentu og skoðaðu forskoðunina.
 S: Ýttu á Nota :: Leyfðu einu sinni að kerfisstillingum sé breytt. Öll öpp nota nýju stærðina.

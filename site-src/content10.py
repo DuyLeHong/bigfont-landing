@@ -252,7 +252,7 @@ D['it'] = mk(dict(path='it/', hl='it', html_lang='it', dir='ltr', og='it_IT', sh
  'Molto oltre il limite di Android: 150%, 200%, 300%… fino al 500%, con anteprima prima di applicare e tasto Annulla.',
  'Tocca la riga più piccola che leggi comodamente e BigFont ti suggerisce la dimensione giusta per i tuoi occhi.',
  'WhatsApp al 160%, browser al 120%: la dimensione cambia da sola quando apri ogni app.',
- 'Leggi bugiardini, menu e bollette: zoom fino a 8x, torcia, blocco immagine, alto contrasto e lettura del testo ad alta voce.',
+ 'Leggi bugiardini, menu e bollette: zoom fino a 10x, torcia, blocco immagine, alto contrasto e lettura del testo ad alta voce.',
  'Invia un link o un codice QR e imposta i caratteri sul telefono di genitori o nonni in pochi secondi.',
  'Cambia o ripristina la dimensione del testo dalla schermata Home, dalle Impostazioni rapide o dalla barra delle notifiche.',
  'Interfaccia chiara con pulsanti grandi, download leggero e nessun root.'])),
