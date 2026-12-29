@@ -83,7 +83,6 @@ L: Umbhalo omkhulu kuyo yonke i-app: i-BigFont, kusuka ku-50% kuya ku-500%. I-BI
 L: Shayela umndeni ngokuthepha kanye: zombili.
 L: Ukufunda isikrini nezincwadi ngokuzwakalayo: i-BigFont.
 L: Ukusetha kusuka efonini yakho ngesixhumanisi noma ikhodi ye-QR: i-BigFont.
-L: Inkinobho ye-SOS nesikrini sasekhaya esenziwe ngokwezifiso ngokuphelele: i-BIG Launcher, uma uzidinga.
 L: Intengo: i-BigFont imahhala. I-BIG Launcher inenguqulo yamahhala elinganiselwe nenguqulo egcwele ekhokhelwayo.
 P: Ulwazi mayelana nenye i-app luvela ekhasini layo le-Google Play ngoDisemba 2026 futhi lungashintsha.
 H: Yisethe kumzali wakho usebenzisa ifoni yakho
@@ -95,7 +94,6 @@ S: Engeza umndeni ku-Shayela umndeni :: Vula Amathuluzi, bese Shayela umndeni, b
 S: Bakhombise inkinobho eyindilinga :: Vula Funda isikrini bese ubakhombisa ukuthi ukuthepha kanye kuwufunda kanjani umlayezo ngokuzwakalayo.
 H: Imibuzo evame ukubuzwa
 Q: Ingabe i-BigFont iyi-launcher? :: Cha. I-BigFont igcina isikrini sasekhaya esijwayelekile futhi yenza ifoni ibe lula ukuyifunda nokuyisebenzisa. Ungayisebenzisa ne-launcher uma ufuna zombili.
-Q: Ingabe i-BigFont inenkinobho ye-SOS? :: Cha. I-BigFont igxile ekufundeni, embhalweni omkhulu nasekushayeleni umndeni ngokuthepha kanye. Uma inkinobho ye-SOS ibalulekile, i-launcher yabadala ingaba ukukhetha okufanele.
 Q: Ngingayisetha i-BigFont kumama wami ngikude? :: Yebo. Khetha usayizi efonini yakho bese uwuthumela njengesixhumanisi. Lapho umama wakho evula i-BigFont esixhumanisini, usayizi uzobe usulungile.
 Q: Ingabe i-BigFont imahhala? :: Yebo. I-BigFont imahhala ukuyilanda nokuyisebenzisa.
 ''')

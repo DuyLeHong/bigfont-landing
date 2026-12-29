@@ -83,7 +83,6 @@ L: Velké písmo v každé aplikaci: BigFont, od 50 % do 500 %. BIG Launcher zv�
 L: Volání rodině jedním klepnutím: obě.
 L: Čtení obrazovky a papírových dopisů nahlas: BigFont.
 L: Nastavení z vašeho telefonu odkazem nebo QR kódem: BigFont.
-L: Tlačítko SOS a plně přizpůsobená plocha: BIG Launcher, pokud je potřebujete.
 L: Cena: BigFont je zdarma. BIG Launcher má omezenou bezplatnou verzi a placenou plnou verzi.
 P: Údaje o druhé aplikaci pocházejí z její stránky v Google Play z prosince 2026 a mohou se změnit.
 H: Nastavte ho rodičům z vlastního telefonu
@@ -95,7 +94,6 @@ S: Přidejte rodinu do Zavolat rodině :: Otevřete Nástroje, pak Zavolat rodin
 S: Ukažte kulaté tlačítko :: Zapněte Číst obrazovku a ukažte, jak jedno klepnutí přečte zprávu nahlas.
 H: Časté dotazy
 Q: Je BigFont launcher? :: Ne. BigFont ponechá běžnou plochu a usnadní čtení i ovládání telefonu. Pokud chcete obojí, můžete ho používat spolu s launcherem.
-Q: Má BigFont tlačítko SOS? :: Ne. BigFont se soustředí na čtení, velké písmo a volání rodině jedním klepnutím. Pokud je tlačítko SOS nezbytné, správnou volbou může být launcher pro seniory.
 Q: Můžu BigFont nastavit mamince na dálku? :: Ano. Vyberte velikost na svém telefonu a pošlete ji jako odkaz. Když maminka otevře BigFont z odkazu, velikost je připravená.
 Q: Je BigFont zdarma? :: Ano. BigFont lze zdarma stáhnout i používat.
 ''')

@@ -83,7 +83,6 @@ L: Testu handia aplikazio guztietan: BigFont, % 50etik % 500era. BIG Launcherrek
 L: Deitu familiari ukitu batez: biek.
 L: Pantaila eta gutunak ozen irakurtzea: BigFont.
 L: Zure telefonotik prestatzea esteka edo QR kode batekin: BigFont.
-L: SOS botoia eta guztiz pertsonalizatutako hasierako pantaila: BIG Launcher, behar badituzu.
 L: Prezioa: BigFont doakoa da. BIG Launcherrek doako bertsio mugatu bat eta ordainpeko bertsio oso bat ditu.
 P: Beste aplikazioari buruzko datuak bere Google Play orritik hartu dira 2026ko abenduan, eta alda daitezke.
 H: Prestatu zure gurasoarentzat zure telefonotik
@@ -95,7 +94,6 @@ S: Gehitu familia Deitu familiari atalean :: Ireki Tresnak, gero Deitu familiari
 S: Erakutsi botoi biribila :: Aktibatu Irakurri pantaila eta erakutsi nola ukitu batek mezu bat ozen irakurtzen duen.
 H: Ohiko galderak
 Q: BigFont launcher bat al da? :: Ez. BigFontek hasierako pantaila arrunta mantentzen du eta telefonoa irakurtzeko eta erabiltzeko errazagoa egiten du. Launcher batekin batera erabil dezakezu biak nahi badituzu.
-Q: BigFontek SOS botoirik al du? :: Ez. BigFont irakurketan, testu handian eta familiari ukitu batez deitzean zentratzen da. SOS botoia ezinbestekoa bada, adinekoentzako launcher bat izan daiteke aukera egokia.
 Q: BigFont urrunetik presta dezaket nire amarentzat? :: Bai. Aukeratu tamaina zure telefonoan eta bidali esteka gisa. Zure amak BigFont estekatik irekitzen duenean, tamaina prest egongo da.
 Q: BigFont doakoa al da? :: Bai. BigFont doan deskargatu eta erabil daiteke.
 ''')

@@ -83,7 +83,6 @@ L: Chữ to trong mọi ứng dụng: BigFont, từ 50% đến 500%. BIG Launche
 L: Gọi người thân bằng một lần chạm: cả hai.
 L: Đọc to màn hình và giấy tờ: BigFont.
 L: Cài từ điện thoại của bạn qua link hoặc mã QR: BigFont.
-L: Nút SOS và màn hình chính tùy biến hoàn toàn: BIG Launcher, nếu bạn cần.
 L: Giá: BigFont miễn phí. BIG Launcher có bản miễn phí bị giới hạn và bản đầy đủ trả phí.
 P: Thông tin về ứng dụng kia lấy từ trang Google Play của ứng dụng vào tháng 12/2026 và có thể thay đổi.
 H: Cài sẵn cho bố mẹ ngay từ điện thoại của bạn
@@ -95,7 +94,6 @@ S: Thêm người nhà vào Gọi người thân :: Mở Công cụ, rồi Gọi
 S: Chỉ nút tròn :: Bật Đọc màn hình và chỉ cho bố mẹ cách chạm một lần để nghe đọc tin nhắn.
 H: Câu hỏi thường gặp
 Q: BigFont có phải là launcher không? :: Không. BigFont giữ màn hình chính bình thường và làm điện thoại dễ đọc, dễ dùng hơn. Bạn có thể dùng cùng một launcher nếu muốn cả hai.
-Q: BigFont có nút SOS không? :: Không. BigFont tập trung vào đọc, chữ to và gọi người thân một chạm. Nếu nút SOS là bắt buộc, một launcher cho người già có thể phù hợp hơn.
 Q: Tôi có cài BigFont cho mẹ từ xa được không? :: Được. Chọn cỡ chữ trên máy bạn và gửi đường link. Khi mẹ mở BigFont từ đường link, cỡ chữ đã sẵn sàng.
 Q: BigFont có miễn phí không? :: Có. BigFont miễn phí tải và sử dụng.
 ''')

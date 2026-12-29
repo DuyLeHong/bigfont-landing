@@ -83,7 +83,6 @@ L: Velik tekst u svakoj aplikaciji: BigFont, od 50 % do 500 %. BIG Launcher pove
 L: Poziv obitelji jednim dodirom: obje.
 L: Čitanje zaslona i papirnatih pisama naglas: BigFont.
 L: Postavljanje s vašeg telefona poveznicom ili QR kodom: BigFont.
-L: Gumb SOS i potpuno prilagođen početni zaslon: BIG Launcher, ako vam trebaju.
 L: Cijena: BigFont je besplatan. BIG Launcher ima ograničenu besplatnu i plaćenu punu verziju.
 P: Podaci o drugoj aplikaciji potječu s njezine stranice na Google Playu iz prosinca 2026. i mogu se promijeniti.
 H: Postavite ga roditeljima sa svog telefona
@@ -95,7 +94,6 @@ S: Dodajte obitelj u Nazovi obitelj :: Otvorite Alati, zatim Nazovi obitelj, i d
 S: Pokažite okrugli gumb :: Uključite Čitaj zaslon i pokažite kako jedan dodir naglas čita poruku.
 H: Česta pitanja
 Q: Je li BigFont launcher? :: Nije. BigFont zadržava običan početni zaslon i olakšava čitanje i korištenje telefona. Ako želite oboje, možete ga koristiti zajedno s launcherom.
-Q: Ima li BigFont gumb SOS? :: Nema. BigFont se usredotočuje na čitanje, velik tekst i pozive obitelji jednim dodirom. Ako je gumb SOS nužan, launcher za starije može biti pravi izbor.
 Q: Mogu li BigFont postaviti mami na daljinu? :: Da. Odaberite veličinu na svom telefonu i pošaljite je kao poveznicu. Kad mama otvori BigFont s poveznice, veličina je spremna.
 Q: Je li BigFont besplatan? :: Da. BigFont se besplatno preuzima i koristi.
 ''')
