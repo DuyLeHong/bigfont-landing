@@ -142,7 +142,7 @@ P: O Google Assistente pode ligar, enviar mensagens, criar alarmes e abrir apps 
 H: 10. Uma tela inicial mais simples
 P: Remova os apps que você não usa, mantenha uma única página com ícones grandes e coloque os contatos mais importantes na tela inicial. Com menos bagunça, você procura menos.
 H: Passe do limite com o BigFont
-P: Para muitas pessoas com baixa visão, a maior fonte do Android ainda é pequena demais. O BigFont define qualquer valor de 100% a 1000% em todos os apps, grátis e sem root. A lupa usa a câmera para ampliar cartas, rótulos e contas em até 8x, com lanterna, botão de congelar e alto contraste, e pode ler o texto impresso em voz alta.
+P: Para muitas pessoas com baixa visão, a maior fonte do Android ainda é pequena demais. O BigFont define qualquer valor de 100% a 1000% em todos os apps, grátis e sem root. A lupa usa a câmera para ampliar cartas, rótulos e contas em até 10x, com lanterna, botão de congelar e alto contraste, e pode ler o texto impresso em voz alta.
 S: Instale o BigFont :: Baixe grátis no Google Play. Um familiar também pode configurar para você.
 S: Escolha um tamanho :: Faça o teste de visão de 30 segundos ou digite uma porcentagem e confira a prévia.
 S: Toque em Aplicar :: Permita uma vez a alteração das configurações do sistema. Todos os apps passam a usar o novo tamanho.

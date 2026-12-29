@@ -27,7 +27,7 @@ S: Installar BigFont :: Telechargia l'app gratuitamain da Google Play ed avra el
 S: Permetter da midar ils parameters dal sistem :: Android dumonda quai mo ina giada. Activescha l'interruptur e turna a l'app.
 S: Tscherner ina grondezza :: Fa il test da la vesida, tscherna in stgalim da la glista u endatescha tia atgna procentuala, lura guarda la prevista.
 S: Tutgar Applitgar :: La nova grondezza cumpara immediat en mintga app che respecta la grondezza da la scrittira dal sistem.
-P: Cumenza cun ina valur moderada, sco 150% u 200%, e dovra ella in di. Grondezzas fitg grondas pon tagliar il text en intginas apps, perquai augmenta pass per pass e fixescha ina grondezza pli pitschna mo per questas apps.
+P: Cumenza cun ina valur moderada, sco 150% u 200%, e dovra ella in di.
 H: Dumondas frequentas
 Q: Èn la grondezza da la scrittira e la grondezza da visualisaziun il medem? :: Na. La grondezza da la scrittira mida mo il text. La grondezza da visualisaziun mida l'entira interfatscha, inclus las iconas ed ils buttuns.
 Q: Pertge ignoreschan intginas apps mia grondezza da la scrittira? :: Intginas apps, surtut gieus ed apps cun in agen design, dovran grondezzas da text fixas e na suondan betg il parameter dal sistem. En quellas funcziunan la grondezza da visualisaziun u l'engrondiment tuttina.
@@ -89,7 +89,7 @@ P: Activescha l'engrondiment en ils parameters, en la secziun Accessibilitad. In
 H: 8. Laschar ch'il telefonin legia per tai
 P: Cura ch'ils egls èn stanchels, èsi pli simpel da tadlar che da leger. La funcziun Tscherner per tadlar en la secziun Accessibilitad legia ad auta vusch tut quai che ti tutgas sin il visur. TalkBack va anc pli lunsch e descriva tut, quai che gida a persunas che na vesan strusch il visur.
 H: 9. Duvrar la camera sco marella per il palpiri
-P: La scrittira pitschna n'è betg mo sin il telefonin. La marella da BigFont dovra la camera per engrondir etichettas da medicaments, quints e cartas da menu fin ad 8 giadas, ha ina lampa, in buttun per fermar il maletg ed in contrast aut, e po er leger text stampà ad auta vusch.
+P: La scrittira pitschna n'è betg mo sin il telefonin. La marella da BigFont dovra la camera per engrondir etichettas da medicaments, quints e cartas da menu fin ad 10 giadas, ha ina lampa, in buttun per fermar il maletg ed in contrast aut, e po er leger text stampà ad auta vusch.
 H: Configuraziun svelta en duas minutas
 S: Augmentar la grondezza da la scrittira :: En ils parameters, en la secziun Visur, stauscha ensi il regulatur da la grondezza da la scrittira u dovra BigFont sche ti dovras dapli ch'il maximum.
 S: Activar il text grass :: En il medem menu, activescha il text grass ed il text cun contrast aut.

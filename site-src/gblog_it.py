@@ -142,7 +142,7 @@ P: L'Assistente Google può chiamare, inviare messaggi, impostare sveglie e apri
 H: 10. Una schermata Home semplice
 P: Rimuovi le app che non usi, tieni una sola pagina con icone grandi e metti i contatti più importanti nella schermata Home. Meno confusione, meno tempo perso a cercare.
 H: Vai oltre i limiti con BigFont
-P: Per molte persone con ipovisione il carattere più grande di Android è ancora troppo piccolo. BigFont lo imposta su qualsiasi valore dal 100% al 1000% in tutte le app, gratis e senza root. La sua lente d'ingrandimento usa la fotocamera per ingrandire lettere, etichette e bollette fino a 8x, con torcia, pulsante di fermo immagine e alto contrasto, e può leggere ad alta voce il testo stampato.
+P: Per molte persone con ipovisione il carattere più grande di Android è ancora troppo piccolo. BigFont lo imposta su qualsiasi valore dal 100% al 1000% in tutte le app, gratis e senza root. La sua lente d'ingrandimento usa la fotocamera per ingrandire lettere, etichette e bollette fino a 10x, con torcia, pulsante di fermo immagine e alto contrasto, e può leggere ad alta voce il testo stampato.
 S: Installa BigFont :: Scaricala gratis da Google Play. Può configurarla per te anche un familiare.
 S: Scegli una dimensione :: Fai il test della vista di 30 secondi o digita una percentuale, poi guarda l'anteprima.
 S: Tocca Applica :: Consenti una sola volta di modificare le impostazioni di sistema. Tutte le app usano la nuova dimensione.

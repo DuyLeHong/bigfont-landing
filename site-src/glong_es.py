@@ -27,7 +27,7 @@ S: Instala BigFont :: Descárgala gratis en Google Play y ábrela.
 S: Permite modificar los ajustes del sistema :: Android lo pide una sola vez. Activa el interruptor y vuelve a la aplicación.
 S: Elige un tamaño :: Haz la prueba de visión, elige un nivel de la lista o escribe tu propio porcentaje, y mira la vista previa.
 S: Toca Aplicar :: El nuevo tamaño aparece al instante en todas las aplicaciones que respetan el tamaño de fuente del sistema.
-P: Empieza con un valor moderado, como 150% o 200%, y úsalo un día. Los tamaños muy grandes pueden cortar el texto en algunas aplicaciones, así que sube poco a poco y pon un tamaño menor solo para esas aplicaciones.
+P: Empieza con un valor moderado, como 150% o 200%, y úsalo un día.
 H: Preguntas frecuentes
 Q: ¿El tamaño de fuente es lo mismo que el tamaño de pantalla? :: No. El tamaño de fuente solo escala el texto. El tamaño de pantalla escala toda la interfaz, incluidos iconos y botones.
 Q: ¿Por qué algunas aplicaciones ignoran mi tamaño de fuente? :: Unas pocas aplicaciones, sobre todo juegos y aplicaciones con diseño propio, usan tamaños de texto fijos y no siguen el ajuste del sistema. El tamaño de pantalla o la ampliación siguen funcionando en ellas.
@@ -89,7 +89,7 @@ P: Activa Ampliación en Ajustes, dentro de Accesibilidad. Un acceso directo o t
 H: 8. Deja que el teléfono te lea
 P: Cuando los ojos están cansados, escuchar es más fácil que leer. Seleccionar para pronunciar (en algunos teléfonos se llama Enunciar selección), en Accesibilidad, lee en voz alta lo que toques en la pantalla. TalkBack va más lejos y lo describe todo, lo que ayuda a quienes apenas ven la pantalla.
 H: 9. Usa la cámara como lupa para el papel
-P: La letra pequeña no está solo en el teléfono. La lupa de BigFont usa la cámara para ampliar hasta 8 veces etiquetas de medicamentos, recibos y menús de restaurante, con linterna, botón de congelar imagen y alto contraste, y puede leer en voz alta el texto impreso.
+P: La letra pequeña no está solo en el teléfono. La lupa de BigFont usa la cámara para ampliar hasta 10 veces etiquetas de medicamentos, recibos y menús de restaurante, con linterna, botón de congelar imagen y alto contraste, y puede leer en voz alta el texto impreso.
 H: Configuración rápida en dos minutos
 S: Sube el tamaño de fuente :: En Ajustes, dentro de Pantalla, sube el control de tamaño de fuente, o usa BigFont si necesitas más que el máximo.
 S: Activa el texto en negrita :: En el mismo menú, activa el texto en negrita y el texto de alto contraste.

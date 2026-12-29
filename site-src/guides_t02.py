@@ -7,7 +7,7 @@ g('zh-TW', '使用教學',
 |允許修改系統設定|Android 只會問一次。把開關打開，再回到 BigFont。
 |選擇大小|做 30 秒視力測試，或從清單選一個大小，預覽會顯示文字實際的樣子。
 |點「應用」|訊息、聯絡人、設定和其他所有 App 的文字會立刻變大。
-|字太大的時候，有些 App 的文字可能會被切掉。可以用「獨立應用程式字型」幫這些 App 設小一點的字，或點一下就回到 100%。
+|用「獨立應用程式字型」可以幫個別 App 設定自己的大小，也可以點一下就回到 100%。
 |Android 手機字體最大可以調到多少？|在手機的設定裡，Android 14 以上最大 200%，舊版本大約 130%。用 BigFont 最高可以到 500%。
 |需要 Root 手機嗎？|不需要。BigFont 只需要修改系統設定的權限，開啟一個開關即可授權。''',
 '''長輩手機設定教學：4 步驟把爸媽的手機調成大字、好讀
@@ -21,10 +21,10 @@ g('zh-TW', '使用教學',
 |長輩手機的字體要多大才適合？|沒有標準答案，要看視力和螢幕大小。先做 BigFont 的視力測試，如果還是要瞇著眼看，就再調大一級。
 |手機不在我手上也能設定嗎？|可以。從 BigFont 把連結或 QR Code 傳給他們，他們安裝並打開 BigFont 之後，你選的大小就已經準備好了。''',
 '''手機放大鏡怎麼用？用相機看小字，還能唸給你聽
-|把 Android 手機變成放大鏡：藥袋、菜單和帳單上的小字最高放大 8 倍，可以開燈、提高對比，還能把文字唸出來。
-|Android 手機的相機可以當放大鏡用。免費的 BigFont 內建放大鏡，最高放大 8 倍，可以開手電筒、定格畫面，還能把文字唸出來。
+|把 Android 手機變成放大鏡：藥袋、菜單和帳單上的小字最高放大 10 倍，可以開燈、提高對比，還能把文字唸出來。
+|Android 手機的相機可以當放大鏡用。免費的 BigFont 內建放大鏡，最高放大 10 倍，可以開手電筒、定格畫面，還能把文字唸出來。
 |開啟放大鏡|從 Google Play 安裝 BigFont，開啟後點選放大鏡。Android 詢問時請允許使用相機。
-|對準並放大|把手機拿到文字上方，最高可以放大 8 倍。光線不夠時就打開手電筒。
+|對準並放大|把手機拿到文字上方，最高可以放大 10 倍。光線不夠時就打開手電筒。
 |定格畫面|定格之後，手不用一直拿穩也能慢慢看；印刷比較淡的時候可以開高對比。
 |用聽的|點朗讀按鈕，手機就會把看到的文字唸出來。
 |很適合用來看藥袋、餐廳菜單、帳單、標價和說明書上的小字。
@@ -39,7 +39,7 @@ g('zh-CN', '使用教程',
 |允许修改系统设置|Android 只会问一次。把开关打开，再回到 BigFont。
 |选择大小|做 30 秒视力测试，或从列表选一个大小，预览会显示文字实际的样子。
 |点击“应用”|消息、联系人、设置和其他所有应用的文字会立刻变大。
-|字太大的时候，有些应用的文字可能会被切掉。可以用“独立应用字号”给这些应用设小一点的字，或点一下就回到 100%。
+|用“独立应用字号”可以给个别应用设置自己的大小，也可以点一下就回到 100%。
 |Android 手机字体最大可以调到多少？|在手机的设置里，Android 14 以上最大 200%，旧版本大约 130%。用 BigFont 最高可以到 500%。
 |需要 Root 手机吗？|不需要。BigFont 只需要修改系统设置的权限，打开一个开关即可授权。''',
 '''长辈手机设置教程：4 步骤把爸妈的手机调成大字、易读
@@ -53,10 +53,10 @@ g('zh-CN', '使用教程',
 |长辈手机的字体要多大才适合？|没有标准答案，要看视力和屏幕大小。先做 BigFont 的视力测试，如果还是要瞇着眼看，就再调大一级。
 |手机不在我手上也能设置吗？|可以。从 BigFont 把链接或 QR Code 传给他们，他们安装并打开 BigFont 之后，你选的大小就已经准备好了。''',
 '''手机放大镜怎么用？用相机看小字，还能读给你听
-|把 Android 手机变成放大镜：药盒、菜单和帐单上的小字最高放大 8 倍，可以开灯、提高对比，还能把文字读出来。
-|Android 手机的相机可以当放大镜用。免费的 BigFont 内置放大镜，最高放大 8 倍，可以开手电筒、定格画面，还能把文字读出来。
+|把 Android 手机变成放大镜：药盒、菜单和帐单上的小字最高放大 10 倍，可以开灯、提高对比，还能把文字读出来。
+|Android 手机的相机可以当放大镜用。免费的 BigFont 内置放大镜，最高放大 10 倍，可以开手电筒、定格画面，还能把文字读出来。
 |打开放大镜|从 Google Play 安装 BigFont，打开后点击放大镜。Android 询问时请允许使用相机。
-|对准并放大|把手机拿到文字上方，最高可以放大 8 倍。光线不够时就打开手电筒。
+|对准并放大|把手机拿到文字上方，最高可以放大 10 倍。光线不够时就打开手电筒。
 |定格画面|定格之后，手不用一直拿稳也能慢慢看；印刷比较淡的时候可以开高对比。
 |听|点朗读按钮，手机就会把看到的文字读出来。
 |很适合用来看药盒、餐厅菜单、帐单、标价和说明书上的小字。
@@ -71,7 +71,7 @@ g('ja', '使い方ガイド',
 |システム設定の変更を許可|Androidからの確認は一度だけです。スイッチをオンにしてアプリに戻ります。
 |サイズを選ぶ|30秒の視力チェックを受けるか、リストからサイズを選びます。プレビューで文字の見え方を確認できます。
 |「適用」をタップ|メッセージ、連絡先、設定など、すべてのアプリの文字がすぐに大きくなります。
-|サイズが大きすぎると、アプリによっては文字が切れることがあります。その場合は「アプリごとの文字サイズ」で小さめのサイズを指定するか、ワンタップで100%に戻せます。
+|「アプリごとの文字サイズ」を使えばアプリごとに別のサイズを設定でき、ワンタップで100%に戻すこともできます。
 |Androidの文字サイズの上限は？|Androidの設定では、Android 14以降は200%、それ以前のバージョンは約130%です。BigFont なら最大500%まで大きくできます。
 |root化は必要ですか？|いいえ。BigFont に必要なのはシステム設定を変更する権限だけで、スイッチひとつで許可できます。''',
 '''親のスマホ設定ガイド：4ステップで文字を大きく、読みやすく
@@ -85,10 +85,10 @@ g('ja', '使い方ガイド',
 |シニアにはどのくらいの文字サイズがよいですか？|決まった正解はなく、視力や画面によって変わります。まず BigFont の視力チェックを試し、まだ目を細めるようならもう一段階大きくしてください。
 |親のスマホが手元になくても設定できますか？|はい。BigFont からリンクやQRコードを送ってください。相手がアプリをインストールして開くと、選んだサイズが用意されています。''',
 '''スマホを拡大鏡（虫めがね）代わりに使う方法：小さな文字を拡大して読み上げ
-|Androidスマホを拡大鏡に。薬のラベル、メニュー、請求書を最大8倍に拡大し、ライトやコントラストを調整して、文字を読み上げることもできます。
-|Androidスマホのカメラは拡大鏡として使えます。無料アプリ BigFont の拡大鏡は、最大8倍のズーム、ライト、画像の静止、文字の読み上げに対応しています。
+|Androidスマホを拡大鏡に。薬のラベル、メニュー、請求書を最大10倍に拡大し、ライトやコントラストを調整して、文字を読み上げることもできます。
+|Androidスマホのカメラは拡大鏡として使えます。無料アプリ BigFont の拡大鏡は、最大10倍のズーム、ライト、画像の静止、文字の読み上げに対応しています。
 |拡大鏡を開く|Google Play から BigFont をインストールして開き、拡大鏡をタップします。Androidに確認されたらカメラへのアクセスを許可します。
-|かざしてズーム|スマホを文字の上にかざし、最大8倍まで拡大します。暗い場所ではライトをオンにします。
+|かざしてズーム|スマホを文字の上にかざし、最大10倍まで拡大します。暗い場所ではライトをオンにします。
 |画像を静止|画像を静止させれば、スマホをじっと持っていなくても読めます。印刷が薄い場合はコントラストを上げます。
 |文字を聞く|読み上げボタンをタップすると、映っている文字をスマホが読み上げます。
 |薬のラベル、レストランのメニュー、請求書、値札、小さな文字の説明書を読むときに便利です。
@@ -103,7 +103,7 @@ g('ko', '사용 가이드',
 |시스템 설정 변경 허용|Android가 한 번만 물어봅니다. 스위치를 켜고 앱으로 돌아옵니다.
 |크기 선택|30초 시력 검사를 하거나 목록에서 크기를 고릅니다. 미리보기로 글자가 어떻게 보일지 확인할 수 있습니다.
 |적용 누르기|메시지, 연락처, 설정을 비롯한 모든 앱에서 글자가 바로 커집니다.
-|글자가 너무 크면 일부 앱에서 글자가 잘릴 수 있습니다. '앱별 글자 크기'로 해당 앱에만 더 작은 크기를 지정하거나, 한 번의 터치로 100%로 되돌리세요.
+|‘앱별 글자 크기’로 앱마다 다른 크기를 지정할 수 있고, 한 번의 탭으로 100%로 돌아갈 수도 있습니다.
 |안드로이드 글자 크기는 최대 얼마까지 되나요?|휴대폰 설정에서는 안드로이드 14 이상이 200%, 이전 버전은 약 130%입니다. BigFont를 사용하면 최대 500%까지 키울 수 있습니다.
 |휴대폰을 루팅해야 하나요?|아니요. BigFont는 시스템 설정을 변경하는 권한만 필요하며, 스위치 하나로 허용할 수 있습니다.''',
 '''부모님 스마트폰 설정 방법: 4단계로 글씨 크게, 보기 편하게
@@ -117,10 +117,10 @@ g('ko', '사용 가이드',
 |어르신에게는 글자 크기가 얼마나 커야 좋을까요?|정해진 크기는 없으며 시력과 화면에 따라 다릅니다. BigFont의 시력 검사로 시작한 뒤, 여전히 눈을 찡그리신다면 한 단계 더 키우세요.
 |부모님 휴대폰이 내 손에 없어도 설정할 수 있나요?|네. BigFont에서 링크나 QR 코드를 보내세요. 부모님이 앱을 설치하고 열면 내가 고른 크기가 준비되어 있습니다.''',
 '''휴대폰을 돋보기로 쓰는 방법: 작은 글씨 확대하고 소리로 듣기
-|안드로이드 휴대폰을 돋보기로 써 보세요. 약 봉투, 메뉴판, 고지서를 최대 8배로 확대하고, 조명과 대비를 더하고, 글자를 소리로 들을 수 있습니다.
-|안드로이드 휴대폰의 카메라를 돋보기로 쓸 수 있습니다. 무료 앱 BigFont의 돋보기는 최대 8배까지 확대하고, 조명을 켜고, 화면을 고정하고, 글자를 소리 내어 읽어 줍니다.
+|안드로이드 휴대폰을 돋보기로 써 보세요. 약 봉투, 메뉴판, 고지서를 최대 10배로 확대하고, 조명과 대비를 더하고, 글자를 소리로 들을 수 있습니다.
+|안드로이드 휴대폰의 카메라를 돋보기로 쓸 수 있습니다. 무료 앱 BigFont의 돋보기는 최대 10배까지 확대하고, 조명을 켜고, 화면을 고정하고, 글자를 소리 내어 읽어 줍니다.
 |돋보기 열기|Google Play에서 BigFont를 설치하고 열어 돋보기를 누릅니다. Android가 물으면 카메라 접근을 허용합니다.
-|비추고 확대하기|휴대폰을 글자 위에 대고 최대 8배까지 확대합니다. 어두운 곳에서는 손전등을 켭니다.
+|비추고 확대하기|휴대폰을 글자 위에 대고 최대 10배까지 확대합니다. 어두운 곳에서는 손전등을 켭니다.
 |화면 고정|화면을 고정하면 휴대폰을 가만히 들고 있지 않아도 읽을 수 있습니다. 인쇄가 흐리면 대비를 높입니다.
 |글자 듣기|소리 내어 읽기 버튼을 누르면 휴대폰이 보이는 글자를 읽어 줍니다.
 |약 봉투, 식당 메뉴판, 고지서, 가격표, 글씨가 작은 설명서를 볼 때 유용합니다.
@@ -135,7 +135,7 @@ g('th', 'คู่มือ',
 |อนุญาตให้แก้ไขการตั้งค่าระบบ|Android จะถามเพียงครั้งเดียว เปิดสวิตช์แล้วกลับมาที่แอป
 |เลือกขนาด|ตรวจสายตา 30 วินาที หรือเลือกขนาดจากรายการ แล้วดูตัวอย่างว่าตัวหนังสือจะออกมาเป็นอย่างไร
 |แตะ "นำไปใช้"|ตัวหนังสือจะใหญ่ขึ้นทันทีทั้งในข้อความ รายชื่อติดต่อ การตั้งค่า และแอปอื่นทั้งหมด
-|ถ้าตั้งตัวใหญ่มาก บางแอปอาจแสดงข้อความไม่ครบ ให้ตั้งขนาดที่เล็กลงเฉพาะแอปนั้นด้วย "ขนาดเฉพาะแอป" หรือแตะครั้งเดียวเพื่อกลับไปที่ 100%
+|ใช้ "ขนาดเฉพาะแอป" ตั้งขนาดให้แต่ละแอปแยกกันได้ และแตะครั้งเดียวก็กลับไปที่ 100% ได้
 |Android ปรับขนาดตัวอักษรได้สูงสุดเท่าไร|ในการตั้งค่าของเครื่องได้สูงสุด 200% บน Android 14 ขึ้นไป และราว 130% ในเวอร์ชันเก่า ส่วน BigFont ขยายได้ถึง 500%
 |ต้องรูทเครื่องไหม|ไม่ต้อง BigFont ต้องการเพียงสิทธิ์แก้ไขการตั้งค่าระบบ ซึ่งคุณอนุญาตได้ด้วยสวิตช์เดียว''',
 '''ตั้งค่ามือถือให้ผู้สูงอายุ: 4 ขั้นตอนให้พ่อแม่อ่านง่าย ตัวหนังสือใหญ่
@@ -149,10 +149,10 @@ g('th', 'คู่มือ',
 |ผู้สูงอายุควรใช้ตัวอักษรขนาดเท่าไร|ไม่มีขนาดเดียวที่เหมาะกับทุกคน ขึ้นอยู่กับสายตาและขนาดหน้าจอ เริ่มจาก "ตรวจสายตา" ใน BigFont แล้วเพิ่มอีกหนึ่งระดับถ้าท่านยังต้องหรี่ตาอ่าน
 |ทำได้ไหมถ้าไม่มีโทรศัพท์ของท่านอยู่ในมือ|ได้ ส่งลิงก์หรือคิวอาร์โค้ดจาก BigFont ให้ท่าน เมื่อท่านติดตั้งและเปิดแอป ขนาดที่คุณเลือกไว้จะพร้อมใช้งาน''',
 '''ใช้มือถือเป็นแว่นขยาย: ส่องตัวหนังสือเล็ก แล้วให้อ่านออกเสียงให้ฟัง
-|เปลี่ยนมือถือ Android ให้เป็นแว่นขยาย: ซูมฉลากยา เมนู และบิลได้ถึง 8 เท่า เปิดไฟฉาย ปรับให้ตัวหนังสือคมชัด และให้อ่านออกเสียงให้ฟังได้
-|คุณใช้กล้องของโทรศัพท์ Android เป็นแว่นขยายได้ แว่นขยายในแอปฟรี BigFont ซูมได้ถึง 8 เท่า ส่องสว่างด้วยไฟฉาย หยุดภาพค้างไว้ และอ่านข้อความออกเสียง
+|เปลี่ยนมือถือ Android ให้เป็นแว่นขยาย: ซูมฉลากยา เมนู และบิลได้ถึง 10 เท่า เปิดไฟฉาย ปรับให้ตัวหนังสือคมชัด และให้อ่านออกเสียงให้ฟังได้
+|คุณใช้กล้องของโทรศัพท์ Android เป็นแว่นขยายได้ แว่นขยายในแอปฟรี BigFont ซูมได้ถึง 10 เท่า ส่องสว่างด้วยไฟฉาย หยุดภาพค้างไว้ และอ่านข้อความออกเสียง
 |เปิดแว่นขยาย|ติดตั้ง BigFont จาก Google Play เปิดแอปแล้วแตะแว่นขยาย อนุญาตให้ใช้กล้องเมื่อ Android ถาม
-|ส่องและซูม|ถือโทรศัพท์เหนือข้อความแล้วซูมได้ถึง 8 เท่า เปิดไฟฉายเมื่อแสงน้อย
+|ส่องและซูม|ถือโทรศัพท์เหนือข้อความแล้วซูมได้ถึง 10 เท่า เปิดไฟฉายเมื่อแสงน้อย
 |หยุดภาพนิ่ง|หยุดภาพค้างไว้ จะได้อ่านสบาย ๆ โดยไม่ต้องถือโทรศัพท์ให้นิ่ง ถ้าตัวพิมพ์จางให้เปิดความคมชัดเพิ่ม
 |ฟังข้อความ|แตะปุ่มอ่านออกเสียง แล้วโทรศัพท์จะอ่านข้อความที่มองเห็น
 |เหมาะกับฉลากยา ซองยา เมนูร้านอาหาร บิลค่าน้ำค่าไฟ ป้ายราคา และคู่มือที่พิมพ์ตัวเล็ก
@@ -167,7 +167,7 @@ g('id', 'Panduan',
 |Izinkan mengubah setelan sistem|Android hanya bertanya sekali. Aktifkan tombolnya lalu kembali ke aplikasi.
 |Pilih ukuran|Ikuti tes mata 30 detik atau pilih ukuran dari daftar. Pratinjau menunjukkan tampilan teksnya nanti.
 |Ketuk Terapkan|Teks yang lebih besar langsung muncul di pesan, kontak, setelan, dan semua aplikasi lain.
-|Ukuran yang sangat besar bisa membuat teks terpotong di beberapa aplikasi. Beri aplikasi tersebut ukuran yang lebih kecil lewat Ukuran per aplikasi, atau kembali ke 100% dengan sekali ketuk.
+|Dengan “Ukuran per aplikasi”, tiap aplikasi bisa punya ukurannya sendiri, dan sekali ketuk mengembalikan ke 100%.
 |Berapa ukuran font maksimum di Android?|Di setelan Android, 200% pada Android 14 ke atas dan sekitar 130% pada versi lama. Dengan BigFont, Anda bisa mencapai 500%.
 |Apakah HP perlu di-root?|Tidak. BigFont hanya memerlukan izin mengubah setelan sistem, yang Anda berikan dengan satu tombol.''',
 '''Cara mengatur HP untuk orang tua dan lansia: 4 langkah agar tulisan besar dan mudah dibaca
@@ -181,10 +181,10 @@ g('id', 'Panduan',
 |Berapa ukuran huruf yang pas untuk lansia?|Tidak ada satu ukuran untuk semua: tergantung penglihatan dan layar. Mulailah dengan tes mata di BigFont, lalu naikkan satu tingkat jika mereka masih harus menyipitkan mata.
 |Bisakah saya melakukannya tanpa memegang HP mereka?|Bisa. Kirim tautan atau kode QR dari BigFont. Saat mereka memasang dan membuka aplikasi, ukuran yang Anda pilih sudah siap.''',
 '''Cara memakai HP sebagai kaca pembesar: perbesar tulisan kecil dan dengarkan dibacakan
-|Ubah HP Android menjadi kaca pembesar: zoom hingga 8x pada label obat, menu, dan tagihan, tambah cahaya dan kontras, dan dengarkan teksnya dibacakan.
-|Anda bisa memakai kamera HP Android sebagai kaca pembesar. Kaca pembesar di BigFont, aplikasi gratis, memperbesar hingga 8x, menerangi halaman dengan lampu, membekukan gambar, dan membacakan teks.
+|Ubah HP Android menjadi kaca pembesar: zoom hingga 10x pada label obat, menu, dan tagihan, tambah cahaya dan kontras, dan dengarkan teksnya dibacakan.
+|Anda bisa memakai kamera HP Android sebagai kaca pembesar. Kaca pembesar di BigFont, aplikasi gratis, memperbesar hingga 10x, menerangi halaman dengan lampu, membekukan gambar, dan membacakan teks.
 |Buka kaca pembesar|Pasang BigFont dari Google Play, buka, lalu ketuk kaca pembesar. Izinkan akses kamera saat Android bertanya.
-|Arahkan dan perbesar|Pegang HP di atas teks dan perbesar hingga 8x. Nyalakan senter saat cahaya redup.
+|Arahkan dan perbesar|Pegang HP di atas teks dan perbesar hingga 10x. Nyalakan senter saat cahaya redup.
 |Bekukan gambar|Bekukan gambar agar bisa membaca tanpa harus menahan HP tetap diam, dan aktifkan kontras tinggi jika cetakannya pudar.
 |Dengarkan teksnya|Ketuk tombol baca nyaring dan HP akan mengucapkan teks yang dilihatnya.
 |Praktis untuk label obat, menu restoran, tagihan, label harga, dan petunjuk dengan tulisan kecil.
@@ -199,7 +199,7 @@ g('ms', 'Panduan',
 |Benarkan pengubahan tetapan sistem|Android hanya bertanya sekali. Hidupkan suis dan kembali ke aplikasi.
 |Pilih saiz|Buat ujian mata 30 saat atau pilih saiz daripada senarai. Pratonton menunjukkan rupa teks nanti.
 |Ketik Mohon|Teks yang lebih besar terus muncul dalam mesej, kenalan, tetapan dan semua aplikasi lain.
-|Saiz yang sangat besar boleh menyebabkan teks terpotong dalam sesetengah aplikasi. Beri aplikasi itu saiz yang lebih kecil melalui Saiz mengikut aplikasi, atau kembali ke 100% dengan satu ketikan.
+|Dengan “Saiz mengikut aplikasi”, setiap aplikasi boleh ada saiznya sendiri, dan sekali ketik mengembalikan ke 100%.
 |Berapakah saiz fon maksimum pada Android?|Dalam tetapan Android, 200% pada Android 14 dan ke atas dan kira-kira 130% pada versi lama. Dengan BigFont, anda boleh mencapai 500%.
 |Perlukah telefon di-root?|Tidak. BigFont hanya memerlukan kebenaran mengubah tetapan sistem, yang anda berikan dengan satu suis.''',
 '''Cara sediakan telefon untuk ibu bapa dan warga emas: 4 langkah supaya tulisan besar dan mudah dibaca
@@ -213,10 +213,10 @@ g('ms', 'Panduan',
 |Apakah saiz fon terbaik untuk warga emas?|Tiada satu saiz untuk semua: ia bergantung pada penglihatan dan skrin. Mulakan dengan ujian mata dalam BigFont, kemudian naik satu tahap jika mereka masih perlu mengecilkan mata untuk membaca.
 |Bolehkah saya melakukannya tanpa memegang telefon mereka?|Boleh. Hantar pautan atau kod QR daripada BigFont. Apabila mereka memasang dan membuka aplikasi, saiz yang anda pilih sudah sedia.''',
 '''Cara guna telefon sebagai kanta pembesar: besarkan tulisan kecil dan dengar ia dibacakan
-|Jadikan telefon Android sebagai kanta pembesar: zum hingga 8x pada label ubat, menu dan bil, tambah cahaya dan kontras, dan dengar teks dibacakan.
-|Anda boleh menggunakan kamera telefon Android sebagai kanta pembesar. Kanta pembesar dalam BigFont, aplikasi percuma, mengezum hingga 8x, menerangi halaman dengan lampu, memegunkan gambar dan membaca teks dengan kuat.
+|Jadikan telefon Android sebagai kanta pembesar: zum hingga 10x pada label ubat, menu dan bil, tambah cahaya dan kontras, dan dengar teks dibacakan.
+|Anda boleh menggunakan kamera telefon Android sebagai kanta pembesar. Kanta pembesar dalam BigFont, aplikasi percuma, mengezum hingga 10x, menerangi halaman dengan lampu, memegunkan gambar dan membaca teks dengan kuat.
 |Buka kanta pembesar|Pasang BigFont dari Google Play, buka dan ketik kanta pembesar. Benarkan akses kamera apabila Android bertanya.
-|Hala dan zum|Pegang telefon di atas teks dan zum hingga 8x. Hidupkan lampu suluh dalam cahaya malap.
+|Hala dan zum|Pegang telefon di atas teks dan zum hingga 10x. Hidupkan lampu suluh dalam cahaya malap.
 |Pegunkan gambar|Pegunkan gambar supaya anda boleh membaca tanpa perlu memegang telefon dengan kaku, dan hidupkan kontras tinggi jika cetakan pudar.
 |Dengar teks|Ketik butang baca kuat dan telefon akan menyebut teks yang dilihatnya.
 |Berguna untuk label ubat, menu restoran, bil, tanda harga dan arahan bertulisan kecil.

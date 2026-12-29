@@ -142,7 +142,7 @@ P: Trợ lý Google có thể gọi điện, gửi tin nhắn, đặt báo thứ
 H: 10. Màn hình chính đơn giản hơn
 P: Gỡ các ứng dụng không dùng, chỉ giữ một trang với biểu tượng lớn và đặt những liên hệ quan trọng nhất ra màn hình chính. Bớt rối thì bớt phải tìm.
 H: Vượt qua giới hạn với BigFont
-P: Với nhiều người thị lực kém, cỡ chữ lớn nhất của Android vẫn quá nhỏ. BigFont đặt cỡ chữ ở mức từ 50% đến 500% trong mọi ứng dụng, miễn phí và không cần root. Kính lúp của ứng dụng dùng camera để phóng to thư từ, nhãn mác và hóa đơn tới 8 lần, có đèn pin, nút giữ hình và tương phản cao, và có thể đọc to chữ in.
+P: Với nhiều người thị lực kém, cỡ chữ lớn nhất của Android vẫn quá nhỏ. BigFont đặt cỡ chữ ở mức từ 50% đến 500% trong mọi ứng dụng, miễn phí và không cần root. Kính lúp của ứng dụng dùng camera để phóng to thư từ, nhãn mác và hóa đơn tới 10 lần, có đèn pin, nút giữ hình và tương phản cao, và có thể đọc to chữ in.
 S: Cài BigFont :: Tải miễn phí từ Google Play. Người thân cũng có thể cài đặt giúp bạn.
 S: Chọn cỡ chữ :: Kiểm tra mắt 30 giây hoặc chỉnh trong mục Tùy chỉnh kích thước, rồi xem phần xem trước.
 S: Chạm Áp dụng :: Cho phép thay đổi cài đặt hệ thống một lần. Mọi ứng dụng sẽ dùng cỡ chữ mới.

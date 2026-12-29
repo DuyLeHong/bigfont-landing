@@ -142,7 +142,7 @@ P: Google Assistant po telefonar, trametter messadis, metter il svegliarin ed av
 H: 10. In visur da partenza pli simpel
 P: Allontanescha las apps che ti na dovras betg, tegna ina suletta pagina cun iconas grondas e metta ils contacts ils pli impurtants sin il visur da partenza. Main dischurden vul dir main tschertgar.
 H: Surpassa la limita cun BigFont
-P: Per bleras persunas cun vesida flaivla è la scrittira la pli gronda dad Android anc adina pitschna. BigFont la fixescha sin mintga valur tranter 100% e 1000% en tut las apps, gratuitamain e senza root. Sia lupa dovra la camera per engrondir brevs, etichettas e quints fin 8 giadas, ha ina lampa, in buttun per franar il maletg e contrast aut e po leger ad auta vusch text stampà.
+P: Per bleras persunas cun vesida flaivla è la scrittira la pli gronda dad Android anc adina pitschna. BigFont la fixescha sin mintga valur tranter 100% e 1000% en tut las apps, gratuitamain e senza root. Sia lupa dovra la camera per engrondir brevs, etichettas e quints fin 10 giadas, ha ina lampa, in buttun per franar il maletg e contrast aut e po leger ad auta vusch text stampà.
 S: Installar BigFont :: Telechargia l'app gratuitamain da Google Play. In commember da la famiglia la po endrizzar per tai.
 S: Tscherner ina grondezza :: Fa il test da la vesida da 30 secundas u scriva ina procentuala e guarda la prevista.
 S: Tutgar Applitgar :: Permetta ina giada da midar ils parameters dal sistem. Tut las apps dovran la nova grondezza.

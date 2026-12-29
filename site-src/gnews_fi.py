@@ -15,7 +15,7 @@ H: Selkeämpi näyttö ja suuret painikkeet
 P: BigFontissa on nyt vain kaksi välilehteä. Tekstin koko näyttää nykyisen kokosi ja luettelon valmiita kokoja, joissa jokaisessa on esimerkkirivi, joten näet tekstin suuruuden ennen kuin napautat Käytä. Työkalut sisältää kaiken muun. Painikkeet ovat suuria, sanat lyhyitä, ja sovellusta on helppo käyttää silloinkin, kun puhelimen teksti on hyvin suurta.
 H: Mikä tahansa koko väliltä 50–500 % ja kumoaminen yhdellä napautuksella
 P: Mukautettu koko -näytössä siirrät liukusäädintä tai napautat plussaa ja miinusta, ja esimerkkikeskustelu näyttää tuloksen heti. Android itse pysähtyy uusissa puhelimissa 200 %:iin ja vanhemmissa noin 130 %:iin. BigFont yltää 500 %:iin kaikissa sovelluksissa, jotka noudattavat järjestelmän tekstikokoa, eikä se vaadi roottausta.
-P: Kun olet ottanut koon käyttöön, BigFont kertoo uuden koon ja näyttää Kumoa-painikkeen. Jos teksti on liian suurta tai liian pientä, yksi napautus palauttaa aiemman koon. Yli 200 %:n koolla jotkin sovellukset voivat katkaista sanoja, joten sovellus varoittaa ensin, ja voit aina palata normaaliin kokoon.
+P: Kun olet ottanut koon käyttöön, BigFont kertoo uuden koon ja näyttää Kumoa-painikkeen. Jos teksti on liian suurta tai liian pientä, yksi napautus palauttaa aiemman koon.
 H: Lue paperit: kirjeet, laskut ja lääkepakkaukset ääneen
 P: Paperin pientä tekstiä on usein vaikeampi lukea kuin puhelinta. Avaa Lue paperit, osoita kameralla kirjettä, laskua tai lääkepakkausta ja ota kuva. BigFont löytää sanat, näyttää ne suurella tekstillä ja lukee ne ääneen. Voit myös valita kuvan, joka on jo puhelimessa.
 H: Lue näyttö: pyöreä painike, joka lukee minkä tahansa näytön ääneen

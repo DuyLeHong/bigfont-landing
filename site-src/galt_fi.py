@@ -31,7 +31,7 @@ P: Voit pitää molemmat sovellukset, mutta vain yhden kannattaa muuttaa järjes
 H: Usein kysytyt kysymykset
 Q: Onko BigFont todella ilmainen myös 300, 400 ja 500 %:n koossa? :: Kyllä. Jokainen koko 50 %:sta 500 %:iin on BigFontissa ilmainen.
 Q: Toimiiko BigFont Samsungin, Motorolan, OnePlusin ja Google Pixelin puhelimissa? :: Kyllä. BigFont toimii kaikkien suurten merkkien puhelimissa, tableteissa ja taittuvissa puhelimissa, joissa on Android 7.0 tai uudempi, eikä se vaadi roottausta.
-Q: Näyttävätkö sovellukset rikkinäisiltä hyvin suurella tekstillä? :: Yli 200 %:n koossa jotkin sovellukset voivat katkaista sanoja, joten BigFont varoittaa ensin. Kokeile ensin 150 % tai 200 % ja käytä Kumoa-painiketta, jos koko on liian suuri.
+Q: Mistä koosta kannattaa aloittaa? :: Kokeile ensin 150 % tai 200 % ja käytä Kumoa-painiketta, jos koko on liian suuri.
 Q: Voinko käyttää BigFontia ja Big Font (change font size) -sovellusta yhdessä? :: Voit asentaa molemmat, mutta anna vain toisen asettaa tekstikoko. Muuten kumpikin voi muuttaa toisen asettamaa kokoa.
 ''', '''
 T: Parempi suurennuslasisovellus pienelle tekstille: BigFont lukee sen ääneen

@@ -31,7 +31,7 @@ P: Bạn có thể giữ cả hai ứng dụng, nhưng chỉ nên để một �
 H: Câu hỏi thường gặp
 Q: BigFont có thật sự miễn phí ở 300%, 400% và 500% không? :: Có. Mọi cỡ từ 50% đến 500% đều miễn phí trong BigFont.
 Q: BigFont có chạy trên Samsung, OPPO, Xiaomi và vivo không? :: Có. BigFont chạy trên Android 7.0 trở lên, trên điện thoại, máy tính bảng và điện thoại gập của mọi hãng lớn, và không cần root.
-Q: Chữ quá to có làm ứng dụng bị vỡ giao diện không? :: Trên 200%, một số ứng dụng có thể bị cắt chữ, nên BigFont báo trước cho bạn. Hãy thử 150% hoặc 200% trước, và dùng Hoàn tác nếu cỡ quá to.
+Q: Nên thử cỡ nào trước? :: Hãy thử 150% hoặc 200% trước, và dùng Hoàn tác nếu cỡ quá to.
 Q: Có dùng chung BigFont và Big Font (change font size) được không? :: Bạn có thể cài cả hai, nhưng chỉ để một ứng dụng chỉnh cỡ chữ. Nếu không, mỗi ứng dụng có thể đổi lại cỡ mà ứng dụng kia vừa đặt.
 ''', '''
 T: Ứng dụng kính lúp tốt hơn cho chữ nhỏ: BigFont đọc to giúp bạn

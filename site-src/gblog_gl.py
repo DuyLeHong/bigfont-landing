@@ -142,7 +142,7 @@ P: O Asistente de Google pode chamar, enviar mensaxes, poñer alarmas e abrir ap
 H: 10. Unha pantalla de inicio máis sinxela
 P: Quita as aplicacións que non usas, deixa unha soa páxina con iconas grandes e pon os contactos máis importantes na pantalla de inicio. Con menos desorde, atopas todo máis rápido.
 H: Máis alá dos límites con BigFont
-P: Para moitas persoas con baixa visión, a letra máis grande de Android aínda é pequena de máis. BigFont pona en calquera valor entre o 100% e o 1000% en todas as aplicacións, gratis e sen root. A súa lupa usa a cámara para ampliar cartas, etiquetas e facturas ata 8 veces, ten lanterna, botón de conxelar e alto contraste, e pode ler o texto impreso en voz alta.
+P: Para moitas persoas con baixa visión, a letra máis grande de Android aínda é pequena de máis. BigFont pona en calquera valor entre o 100% e o 1000% en todas as aplicacións, gratis e sen root. A súa lupa usa a cámara para ampliar cartas, etiquetas e facturas ata 10 veces, ten lanterna, botón de conxelar e alto contraste, e pode ler o texto impreso en voz alta.
 S: Instala BigFont :: Descárgaa gratis de Google Play. Un familiar pode configurala por ti.
 S: Escolle un tamaño :: Fai a proba de vista de 30 segundos ou escribe unha porcentaxe e mira a vista previa.
 S: Toca Aplicar :: Permite unha vez a modificación da configuración do sistema. Todas as aplicacións usarán o novo tamaño.

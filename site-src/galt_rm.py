@@ -31,7 +31,7 @@ P: Ti pos tegnair omaduas apps, ma lascha midar la grondezza da la scrittira dal
 H: Dumondas frequentas
 Q: È BigFont propi gratuit tar 300%, 400% e 500%? :: Gea. Mintga grondezza da 50% fin 500% è gratuita en BigFont.
 Q: Funcziuna BigFont sin telefonins da Samsung, Xiaomi, Google Pixel e Motorola? :: Gea. BigFont funcziuna sin Android 7.0 e pli nov, sin telefonins, tablets e telefonins plegabels da tut las grondas marcas, senza root.
-Q: Paran las apps nauschas cun in text fitg grond? :: Sur 200% pon intginas apps tagliar pleds, perquai avertescha BigFont ordavant. Emprova l'emprim 150% u 200% e dovra Revocar sch'igl è memia.
+Q: Cun tge grondezza duai jau cumenzar? :: Emprova l'emprim 150% u 200% e dovra Revocar sch'igl è memia.
 Q: Poss jau duvrar BigFont ensemen cun Big Font (change font size)? :: Ti pos installar omaduas, ma lascha fixar la grondezza dal text mo ina. Uschiglio po ina app midar la grondezza che l'autra ha fixà.
 ''', '''
 T: Ina meglra app da lupa per scrittira pitschna: BigFont la legia ad auta vusch

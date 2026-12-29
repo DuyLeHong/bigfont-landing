@@ -27,7 +27,7 @@ S: BigFont installieren :: Laden Sie die App kostenlos bei Google Play herunter 
 S: Ändern der Systemeinstellungen erlauben :: Android fragt nur einmal danach. Aktivieren Sie den Schalter und kehren Sie zur App zurück.
 S: Größe wählen :: Machen Sie den Sehtest, wählen Sie eine Stufe aus der Liste oder geben Sie einen eigenen Prozentwert ein, und sehen Sie sich die Vorschau an.
 S: Auf Anwenden tippen :: Die neue Größe erscheint sofort in allen Apps, die die Systemschriftgröße beachten.
-P: Beginnen Sie mit einem moderaten Wert wie 150 % oder 200 % und nutzen Sie ihn einen Tag lang. Sehr große Werte können Text in manchen Apps abschneiden; erhöhen Sie daher schrittweise und legen Sie nur für diese Apps eine kleinere Größe fest.
+P: Beginnen Sie mit einem moderaten Wert wie 150 % oder 200 % und nutzen Sie ihn einen Tag lang.
 H: Häufig gestellte Fragen
 Q: Ist die Schriftgröße dasselbe wie die Anzeigegröße? :: Nein. Die Schriftgröße skaliert nur den Text. Die Anzeigegröße skaliert die gesamte Oberfläche einschließlich Symbolen und Schaltflächen.
 Q: Warum ignorieren manche Apps meine Schriftgröße? :: Einige Apps, vor allem Spiele und Apps mit eigenem Design, verwenden feste Textgrößen und folgen der Systemeinstellung nicht. Anzeigegröße oder Vergrößerung funktionieren dort trotzdem.
@@ -89,7 +89,7 @@ P: Aktivieren Sie die Vergrößerung in den Einstellungen unter Bedienungshilfen
 H: 8. Das Handy vorlesen lassen
 P: Wenn die Augen müde sind, ist Zuhören leichter als Lesen. Vorlesen in den Bedienungshilfen liest alles laut vor, was Sie auf dem Bildschirm antippen. TalkBack geht weiter und beschreibt alles auf dem Bildschirm; das hilft Menschen, die ihn kaum sehen können.
 H: 9. Die Kamera als Lupe für Papier nutzen
-P: Kleingedrucktes gibt es nicht nur auf dem Handy. Die Lupe in BigFont vergrößert mit der Kamera Medikamentenetiketten, Rechnungen und Speisekarten bis zu 8-fach, mit Taschenlampe, Standbild-Taste und hohem Kontrast, und kann gedruckten Text vorlesen.
+P: Kleingedrucktes gibt es nicht nur auf dem Handy. Die Lupe in BigFont vergrößert mit der Kamera Medikamentenetiketten, Rechnungen und Speisekarten bis zu 10-fach, mit Taschenlampe, Standbild-Taste und hohem Kontrast, und kann gedruckten Text vorlesen.
 H: Schnelleinrichtung in zwei Minuten
 S: Schriftgröße erhöhen :: Schieben Sie in den Einstellungen unter Anzeige den Schriftgrößenregler nach oben, oder nutzen Sie BigFont, wenn Sie mehr als das Maximum brauchen.
 S: Fetten Text einschalten :: Aktivieren Sie im selben Menü fetten Text und Text mit hohem Kontrast.

@@ -142,7 +142,7 @@ P: Google Assistant voi soittaa, lähettää viestejä, asettaa herätyksiä ja 
 H: 10. Yksinkertainen aloitusnäyttö
 P: Poista sovellukset, joita et käytä, pidä yksi sivu suuria kuvakkeita ja nosta tärkeimmät yhteystiedot aloitusnäytölle. Vähemmän sekamelskaa tarkoittaa vähemmän etsimistä.
 H: Ylitä rajat BigFontin avulla
-P: Monelle heikkonäköiselle Androidin suurin fontti on yhä liian pieni. BigFont asettaa sen mihin tahansa arvoon välillä 100–1000 % kaikissa sovelluksissa, ilmaiseksi ja ilman roottausta. Sen suurennuslasi suurentaa kameralla kirjeet, etiketit ja laskut jopa 8-kertaisiksi, siinä on taskulamppu, pysäytyspainike ja suuri kontrasti, ja se osaa lukea painetun tekstin ääneen.
+P: Monelle heikkonäköiselle Androidin suurin fontti on yhä liian pieni. BigFont asettaa sen mihin tahansa arvoon välillä 100–1000 % kaikissa sovelluksissa, ilmaiseksi ja ilman roottausta. Sen suurennuslasi suurentaa kameralla kirjeet, etiketit ja laskut jopa 10-kertaisiksi, siinä on taskulamppu, pysäytyspainike ja suuri kontrasti, ja se osaa lukea painetun tekstin ääneen.
 S: Asenna BigFont :: Lataa se ilmaiseksi Google Playsta. Myös läheinen voi ottaa sen käyttöön puolestasi.
 S: Valitse koko :: Tee 30 sekunnin näkötesti tai kirjoita prosenttiluku ja katso sitten esikatselu.
 S: Napauta Käytä :: Salli kerran järjestelmäasetusten muokkaus. Kaikki sovellukset käyttävät uutta kokoa.

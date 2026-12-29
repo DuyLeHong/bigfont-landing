@@ -27,7 +27,7 @@ S: Instalatu BigFont :: Deskargatu doan Google Play-tik eta ireki.
 S: Baimendu sistemaren ezarpenak aldatzea :: Androidek behin bakarrik eskatzen du. Aktibatu etengailua eta itzuli aplikaziora.
 S: Aukeratu tamaina bat :: Egin ikusmen-proba, hautatu maila bat zerrendatik edo idatzi zure ehunekoa, eta begiratu aurrebista.
 S: Sakatu Aplikatu :: Tamaina berria berehala agertzen da sistemaren letra-tamaina errespetatzen duen aplikazio orotan.
-P: Hasi balio moderatu batekin, % 150 edo % 200 adibidez, eta erabili egun batez. Tamaina oso handiek testua moztu dezakete aplikazio batzuetan, beraz handitu pixkanaka eta ezarri tamaina txikiagoa aplikazio horietarako bakarrik.
+P: Hasi balio moderatu batekin, % 150 edo % 200 adibidez, eta erabili egun batez.
 H: Ohiko galderak
 Q: Letra-tamaina eta pantailaren tamaina gauza bera dira? :: Ez. Letra-tamainak testua bakarrik aldatzen du. Pantailaren tamainak interfaze osoa aldatzen du, ikonoak eta botoiak barne.
 Q: Zergatik ez diote kasurik egiten aplikazio batzuek nire letra-tamainari? :: Aplikazio gutxi batzuek, batez ere jokoek eta diseinu propioa dutenek, testu-tamaina finkoak erabiltzen dituzte eta ez diote sistemaren ezarpenari jarraitzen. Pantailaren tamainak edo handitzeak funtzionatzen jarraitzen dute horietan.
@@ -89,7 +89,7 @@ P: Aktibatu Handitzea Ezarpenak atalean, Erabilerraztasuna azpian. Lasterbide ba
 H: 8. Utzi telefonoari zuri irakurtzen
 P: Begiak nekatuta daudenean, entzutea errazagoa da irakurtzea baino. Hautatu eta entzun eginbideak, Erabilerraztasuna azpian, pantailan sakatzen duzun edozer irakurtzen du ozen. TalkBack harago doa eta dena deskribatzen du, pantaila ia ikusten ez duten pertsonei lagunduz.
 H: 9. Erabili kamera paperarentzako lupa gisa
-P: Letra txikia ez dago telefonoan bakarrik. BigFonten lupak kamera erabiltzen du botiken etiketak, fakturak eta menuak 8 aldiz arte handitzeko, linterna, irudia izozteko botoia eta kontraste handia ditu, eta inprimatutako testua ozen irakur dezake.
+P: Letra txikia ez dago telefonoan bakarrik. BigFonten lupak kamera erabiltzen du botiken etiketak, fakturak eta menuak 10 aldiz arte handitzeko, linterna, irudia izozteko botoia eta kontraste handia ditu, eta inprimatutako testua ozen irakur dezake.
 H: Konfigurazio azkarra bi minututan
 S: Handitu letra-tamaina :: Ezarpenak atalean, Pantaila azpian, igo letra-tamainaren graduatzailea, edo erabili BigFont gehienekoa baino gehiago behar baduzu.
 S: Aktibatu testu lodia :: Menu berean, aktibatu testu lodia eta kontraste handiko testua.

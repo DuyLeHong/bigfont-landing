@@ -27,7 +27,7 @@ S: Pasang BigFont :: Muat turun secara percuma dari Google Play dan bukanya.
 S: Benarkan pengubahsuaian tetapan sistem :: Android hanya bertanya sekali. Hidupkan suis dan kembali ke aplikasi.
 S: Pilih saiz :: Buat ujian mata atau pilih saiz daripada senarai, kemudian lihat pratonton.
 S: Ketik Mohon :: Saiz baharu muncul serta-merta dalam semua aplikasi yang mematuhi saiz fon sistem.
-P: Mulakan dengan nilai sederhana seperti 150% atau 200% dan gunakannya selama sehari. Saiz yang sangat besar boleh memotong teks dalam sesetengah aplikasi, jadi naikkan sedikit demi sedikit dan tetapkan saiz lebih kecil untuk aplikasi itu sahaja.
+P: Mulakan dengan nilai sederhana seperti 150% atau 200% dan gunakannya selama sehari. Selepas itu naikkan sedikit demi sedikit, dan beri aplikasi tertentu saiznya sendiri jika perlu.
 H: Soalan lazim
 Q: Adakah saiz fon sama dengan saiz paparan? :: Tidak. Saiz fon hanya mengubah skala teks. Saiz paparan mengubah skala seluruh antara muka, termasuk ikon dan butang.
 Q: Mengapa sesetengah aplikasi mengabaikan saiz fon saya? :: Beberapa aplikasi, kebanyakannya permainan dan aplikasi dengan reka bentuk sendiri, menggunakan saiz teks tetap dan tidak mengikut tetapan sistem. Saiz paparan atau pembesaran masih berfungsi dalamnya.
@@ -89,7 +89,7 @@ P: Hidupkan Pembesaran dalam Tetapan, di bawah Kebolehaksesan. Pintasan atau tig
 H: 8. Biarkan telefon membacakan untuk anda
 P: Apabila mata penat, mendengar lebih mudah daripada membaca. Pilih untuk Bercakap, di bawah Kebolehaksesan, membaca dengan lantang apa sahaja yang anda ketik pada skrin. TalkBack pergi lebih jauh dan menerangkan semuanya, yang membantu orang yang hampir tidak dapat melihat skrin.
 H: 9. Gunakan kamera sebagai kanta pembesar untuk kertas
-P: Tulisan kecil bukan hanya pada telefon. Kanta pembesar dalam BigFont menggunakan kamera untuk membesarkan label ubat, bil dan menu sehingga 8 kali, dilengkapi lampu suluh, butang bekukan imej dan kontras tinggi, serta boleh membaca teks bercetak dengan lantang.
+P: Tulisan kecil bukan hanya pada telefon. Kanta pembesar dalam BigFont menggunakan kamera untuk membesarkan label ubat, bil dan menu sehingga 10 kali, dilengkapi lampu suluh, butang bekukan imej dan kontras tinggi, serta boleh membaca teks bercetak dengan lantang.
 H: Persediaan pantas dalam dua minit
 S: Naikkan saiz fon :: Dalam Tetapan, di bawah Paparan, naikkan peluncur saiz fon, atau gunakan BigFont jika anda memerlukan lebih daripada had maksimum.
 S: Hidupkan teks tebal :: Dalam menu yang sama, hidupkan teks tebal dan teks kontras tinggi.

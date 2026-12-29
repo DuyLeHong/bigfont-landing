@@ -96,31 +96,31 @@ g('ky', 'Колдонмолор',
 |Чоңойткуч акысызбы?|Ооба. Ал BigFont колдонмосунун бөлүгү, колдонмо акысыз жүктөлөт.''')
 
 g('mn', 'Зааврууд',
-'''Текстийг Android-ийн дээд хэмжээнээс хэрхэн томруулах вэ
-|Android-ийн фонтын хэмжээний гулсуулагч хэт эрт дуусдаг уу? Үнэгүй BigFont аппаар бүх апп дээр 500% хүртэл хэрхэн хүрэхийг энд тайлбарлалаа, root шаардлагагүй.
+'''Утасны үсгийг Android-ийн дээд хэмжээнээс том болгох арга
+|Android-ийн фонтын хэмжээний гулсуулагчийг дээд талд нь тавьсан ч үсэг жижиг хэвээр үү? Үнэгүй BigFont аппаар бүх апп дээр 500% хүртэл хэрхэн хүрэхийг энд тайлбарлалаа, root шаардлагагүй.
 |Android-ийн өөрийн тохиргоо тогтсон дээд хэмжээнд зогсдог: Android 14 болон түүнээс хойших хувилбарт 200%, хуучин утсанд түүнээс бага. Үүнээс цааш томруулахын тулд үнэгүй BigFont аппыг суулгаарай: энэ нь фонтын хэмжээг бүх апп дээр 500% хүртэл томруулна, root шаардлагагүй.
 |BigFont-ыг суулгах|Утас эсвэл таблет дээрээ Google Play-ээс үнэгүй татаж аваарай.
 |Системийн тохиргоог өөрчлөхийг зөвшөөрөх|Android ганцхан удаа асууна. Унтраалгыг асаагаад апп руу буцна уу.
-|Хэмжээ сонгох|30 секундын нүдний тест хийх эсвэл жагсаалтаас хэмжээ сонгоно уу. Урьдчилан харах хэсэг текст хэрхэн харагдахыг үзүүлнэ.
+|Хэмжээ сонгох|30 секундын хараа шалгах тест хийх эсвэл жагсаалтаас хэмжээ сонгоно уу. Урьдчилан харах хэсэг текст хэрхэн харагдахыг үзүүлнэ.
 |Хэрэглэх дээр товших|Том текст зурвас, харилцагчид, тохиргоо болон бусад бүх апп дээр шууд гарч ирнэ.
-|Хэт том хэмжээтэй үед зарим апп дээр текст тасарч магадгүй. Апп тус бүрийн тохиргоогоор тэдгээр аппад жижиг хэмжээ өгөх эсвэл нэг товшилтоор 100% руу буцаарай.
+|«Апп бүрийн хэмжээ»-гээр апп бүрт тусдаа хэмжээ өгч болно, мөн нэг товшилтоор 100% руу буцна.
 |Android дээр фонтын дээд хэмжээ хэд вэ?|Android-ийн тохиргоонд Android 14 болон түүнээс хойших хувилбарт 200%, хуучин хувилбарт ойролцоогоор 130% байдаг. BigFont-оор 500% хүртэл томруулж болно.
 |Утсаа root хийх шаардлагатай юу?|Үгүй. BigFont-д зөвхөн системийн тохиргоог өөрчлөх зөвшөөрөл хэрэгтэй бөгөөд та үүнийг нэг унтраалгаар олгоно.''',
 '''Настай эцэг эхдээ утсыг хэрхэн тохируулах вэ: том, уншихад хялбар текст
 |Эцэг эх, өвөө эмээгийн Android утсыг 4 алхмаар хялбар тохируулах: бүх апп дээр том текст, апп бүрд тохирсон хэмжээ, жижиг бичгийг томруулах шил.
 |Android утсыг эцэг эх, өвөө эмээд уншихад хялбар болгох хамгийн хурдан арга бол бүх апп дээр текстийг томруулах юм. Үнэгүй BigFont аппаар та үүнийг тэдний утсан дээр нэг минутад хийх эсвэл өөрийн утсан дээр хэмжээг сонгоод холбоос, QR кодоор илгээх боломжтой.
 |Тэдний утсанд BigFont суулгах|Энэ нь Google Play дээр үнэгүй бөгөөд Android 7.0 болон түүнээс хойших хувилбарт ажиллана.
-|Нүдэнд нь тохирох хэмжээг олох|Тэднээр 30 секундын нүдний тест хийлгээрэй: тухтай уншиж чадах хамгийн жижиг мөрөө товшиход апп хэмжээ санал болгоно.
-|Эсвэл алсаас тохируулах|Өөрийн утсан дээрх BigFont-оос ойр дотны хүндээ тохируулах сонголтыг сонгоод, хэмжээг сонгож, холбоос эсвэл QR кодыг илгээнэ үү. Тэд аппыг нээх мөчид хэмжээ бэлэн байна.
+|Нүдэнд нь тохирох хэмжээг олох|Тэднээр 30 секундын хараа шалгах тест хийлгээрэй: тухтай уншиж чадах хамгийн жижиг мөрөө товшиход апп хэмжээ санал болгоно.
+|Эсвэл алсаас тохируулах|Өөрийн утсан дээрх BigFont-оос «Гэр бүлийн гишүүнд тохируулах»-ыг сонгоод, хэмжээг сонгож, холбоос эсвэл QR кодыг илгээнэ үү. Тэд аппыг нээх мөчид хэмжээ бэлэн байна.
 |Хамгийн их ашигладаг аппуудыг нь тохируулах|Зурвасын апп эсвэл хөтчид тусдаа хэмжээ өгч, нэг товшилтоор хэмжээг солих боломжтой болгохын тулд нүүр дэлгэцэд виджет нэмээрэй.
 |Тэдэнд камерын томруулагчийг ч бас үзүүлээрэй: энэ нь эмийн шошго, төлбөрийн баримт, цэсийг томруулж, текстийг чангаар уншиж өгнө.
-|Ахмад настнуудад фонтын ямар хэмжээ хамгийн тохиромжтой вэ?|Бүгдэд тохирох нэг хэмжээ байхгүй: хараа болон дэлгэцээс хамаарна. BigFont-ын нүдний тестээс эхлээд, нүдээ онийлгосоор байвал нэг шатаар томруулаарай.
+|Ахмад настнуудад фонтын ямар хэмжээ хамгийн тохиромжтой вэ?|Бүгдэд тохирох нэг хэмжээ байхгүй: хараа болон дэлгэцээс хамаарна. BigFont-ын хараа шалгах тестээс эхлээд, нүдээ онийлгож уншсаар байвал нэг шатаар томруулаарай.
 |Утсыг нь гартаа барилгүйгээр хийж болох уу?|Болно. BigFont-оос холбоос эсвэл QR код илгээгээрэй. Тэд аппыг суулгаж нээхэд таны сонгосон хэмжээ бэлэн байна.''',
 '''Утсаа текстийг чангаар уншдаг томруулдаг шил болгон хэрхэн ашиглах вэ
-|Android утсаа томруулагч болгоорой: эмийн шошго, цэс, төлбөрийн баримтыг 8 дахин хүртэл томруулж, гэрэл болон тодосгогч нэмж, текстийг чангаар сонсоорой.
-|Android утасны камерыг томруулдаг шил болгон ашиглаж болно. Үнэгүй BigFont аппын томруулагч 8 дахин хүртэл томруулж, хуудсыг гар чийдэнгээр гэрэлтүүлж, зургийг зогсоож, текстийг чангаар уншина.
+|Android утсаа томруулагч болгоорой: эмийн шошго, цэс, төлбөрийн баримтыг 10 дахин хүртэл томруулж, гэрэл болон тодосгогч нэмж, текстийг чангаар сонсоорой.
+|Android утасны камерыг томруулдаг шил болгон ашиглаж болно. Үнэгүй BigFont аппын томруулагч 10 дахин хүртэл томруулж, хуудсыг гар чийдэнгээр гэрэлтүүлж, зургийг зогсоож, текстийг чангаар уншина.
 |Томруулагчийг нээх|BigFont-ыг Google Play-ээс суулгаж, нээгээд томруулагч дээр товшино уу. Android асуухад камерт хандахыг зөвшөөрнө үү.
-|Чиглүүлээд томруулах|Утсаа текстийн дээр бариад 8 дахин хүртэл томруулна уу. Гэрэл муутай үед гар чийдэнг асаана уу.
+|Чиглүүлээд томруулах|Утсаа текстийн дээр бариад 10 дахин хүртэл томруулна уу. Гэрэл муутай үед гар чийдэнг асаана уу.
 |Зургийг зогсоох|Утсаа хөдөлгөөнгүй барилгүйгээр уншихын тулд зургийг зогсоож, хэвлэл бүдэг байвал өндөр тодосгогчийг асаана уу.
 |Текстийг сонсох|Чангаар унших товчийг товшиход утас харж буй текстээ уншиж өгнө.
 |Эмийн шошго, рестораны цэс, төлбөрийн баримт, үнийн шошго болон жижиг бичигтэй зааврыг уншихад тохиромжтой.
@@ -213,10 +213,10 @@ g('is', 'Leiðbeiningar',
 |Hvaða leturstærð er best fyrir eldri borgara?|Það er engin ein stærð fyrir alla: hún fer eftir sjóninni og skjánum. Byrjaðu á sjónprófinu í BigFont og farðu einu þrepi ofar ef þau þurfa enn að píra augun.
 |Get ég gert þetta án þess að hafa símann þeirra í höndunum?|Já. Sendu þeim tengilinn eða QR-kóðann úr BigFont. Þegar þau setja upp og opna forritið er stærðin sem þú valdir tilbúin.''',
 '''Svona notar þú símann sem stækkunargler sem les texta upphátt
-|Breyttu Android-síma í stækkunargler: allt að 8x aðdráttur á lyfjamiða, matseðla og reikninga, með ljósi og birtuskilum, og textinn lesinn upphátt.
-|Þú getur notað myndavélina í Android-síma sem stækkunargler. Stækkunarglerið í ókeypis forritinu BigFont stækkar allt að 8x, lýsir upp síðuna með vasaljósinu, frystir myndina og les textann upphátt.
+|Breyttu Android-síma í stækkunargler: allt að 10x aðdráttur á lyfjamiða, matseðla og reikninga, með ljósi og birtuskilum, og textinn lesinn upphátt.
+|Þú getur notað myndavélina í Android-síma sem stækkunargler. Stækkunarglerið í ókeypis forritinu BigFont stækkar allt að 10x, lýsir upp síðuna með vasaljósinu, frystir myndina og les textann upphátt.
 |Opnaðu stækkunarglerið|Settu upp BigFont af Google Play, opnaðu það og ýttu á stækkunarglerið. Leyfðu aðgang að myndavélinni þegar Android spyr.
-|Beindu og stækkaðu|Haltu símanum yfir textanum og stækkaðu allt að 8x. Kveiktu á vasaljósinu í daufri birtu.
+|Beindu og stækkaðu|Haltu símanum yfir textanum og stækkaðu allt að 10x. Kveiktu á vasaljósinu í daufri birtu.
 |Frystu myndina|Frystu myndina svo þú getir lesið án þess að halda símanum kyrrum og kveiktu á miklum birtuskilum ef prentið er dauft.
 |Hlustaðu á textann|Ýttu á upplestrarhnappinn og síminn les upp textann sem hann sér.
 |Hentugt fyrir lyfjamiða, matseðla á veitingastöðum, reikninga, verðmiða og leiðbeiningar með smáu letri.
@@ -245,10 +245,10 @@ g('rm', 'Guidas',
 |Tge grondezza da scrittira è la meglra per seniors?|I na dat betg ina suletta grondezza: quai dependa da la vesida e dal visur. Cumenzai cun il test dals egls en BigFont ed engrondì per in stgalim, sch'els ston anc adina serrar mez ils egls.
 |Poss jau far quai senza avair lur telefonin en maun?|Gea. Tramettai ad els il link u il code QR da BigFont. Cur ch'els installeschan ed avran l'app, è la grondezza che Vus avais tschernì pronta.''',
 '''Co duvrar il telefonin sco marella che legia il text ad auta vusch
-|Faschai d'in telefonin Android ina marella: zoom fin a 8x sin etichettas da medicaments, cartas da menu e quints, cun glisch e contrast, ed il text vegn legì ad auta vusch.
-|Vus pudais duvrar la camera d'in telefonin Android sco marella. La marella en l'app gratuita BigFont engrondescha fin a 8x, sclerescha la pagina cun la lampa da giaglioffa, ferma il maletg e legia il text ad auta vusch.
+|Faschai d'in telefonin Android ina marella: zoom fin a 10x sin etichettas da medicaments, cartas da menu e quints, cun glisch e contrast, ed il text vegn legì ad auta vusch.
+|Vus pudais duvrar la camera d'in telefonin Android sco marella. La marella en l'app gratuita BigFont engrondescha fin a 10x, sclerescha la pagina cun la lampa da giaglioffa, ferma il maletg e legia il text ad auta vusch.
 |Avrir la marella|Installai BigFont da Google Play, avri l'app e tutgai la marella. Permettai l'access a la camera cur che Android dumonda.
-|Drizzar ed engrondir|Tegnai il telefonin sur il text ed engrondì fin a 8x. Envidai la lampa da giaglioffa sch'i ha pauca glisch.
+|Drizzar ed engrondir|Tegnai il telefonin sur il text ed engrondì fin a 10x. Envidai la lampa da giaglioffa sch'i ha pauca glisch.
 |Fermar il maletg|Fermai il maletg per pudair leger senza stuair tegnair airi il telefonin, ed activai il contrast aut sche la stampa è sblatga.
 |Tadlar il text|Tutgai il buttun per leger ad auta vusch ed il telefonin di il text ch'el vesa.
 |Pratic per etichettas da medicaments, cartas da menu, quints, etichettas da pretsch ed instrucziuns en scrittira pitschna.

@@ -167,7 +167,7 @@ g('fil', 'Mga Gabay',
 |Payagan itong baguhin ang mga setting ng system|Isang beses lang magtatanong ang Android. I-on ang switch at bumalik sa app.
 |Pumili ng laki|Gawin ang 30-segundong eye test o pumili ng laki mula sa listahan. Ipinapakita ng preview kung ano ang magiging hitsura ng text.
 |I-tap ang Ilapat|Agad lalabas ang mas malaking text sa mga mensahe, contact, setting at lahat ng iba pang app.
-|Sa sobrang laking size, maaaring maputol ang text sa ilang app. Bigyan ang mga app na iyon ng sarili nilang mas maliit na laki gamit ang “Laki bawat app”, o bumalik sa 100% sa isang tap.
+|Gamit ang “Laki bawat app”, puwedeng magkaroon ng sariling laki ang bawat app, at isang tap lang para bumalik sa 100%.
 |Ano ang maximum na laki ng font sa Android?|Sa mga setting ng Android, 200% ito sa Android 14 at mas bago at humigit-kumulang 130% sa mas lumang bersyon. Sa BigFont, maaari kang umabot sa 500%.
 |Kailangan ko bang i-root ang telepono?|Hindi. Ang kailangan lang ng BigFont ay pahintulot na baguhin ang mga setting ng system, na ibinibigay mo sa isang switch.''',
 '''Paano i-set up ang cellphone nina nanay, tatay, lolo at lola: malaking sulat na madaling basahin
@@ -181,10 +181,10 @@ g('fil', 'Mga Gabay',
 |Ano ang pinakamainam na laki ng font para sa mga senior?|Walang iisang laki para sa lahat: depende ito sa paningin nila at sa screen. Magsimula sa eye test sa BigFont, pagkatapos ay itaas ng isang antas kung kailangan pa rin nilang sumingkit.
 |Magagawa ko ba ito nang hindi hawak ang telepono nila?|Oo. Ipadala sa kanila ang link o QR code mula sa BigFont. Kapag na-install at binuksan nila ang app, handa na ang laking pinili mo.''',
 '''Paano gawing magnifying glass ang cellphone na nagbabasa pa ng text nang malakas
-|Gawing magnifier ang Android phone: mag-zoom hanggang 8x sa mga label ng gamot, menu at bill, magdagdag ng ilaw at contrast, at iparinig ang text nang malakas.
-|Magagamit mo ang camera ng Android phone bilang magnifying glass. Ang magnifier sa libreng BigFont app ay nagzu-zoom hanggang 8x, iniilawan ang pahina gamit ang flashlight, pini-freeze ang larawan at binabasa nang malakas ang text.
+|Gawing magnifier ang Android phone: mag-zoom hanggang 10x sa mga label ng gamot, menu at bill, magdagdag ng ilaw at contrast, at iparinig ang text nang malakas.
+|Magagamit mo ang camera ng Android phone bilang magnifying glass. Ang magnifier sa libreng BigFont app ay nagzu-zoom hanggang 10x, iniilawan ang pahina gamit ang flashlight, pini-freeze ang larawan at binabasa nang malakas ang text.
 |Buksan ang magnifier|I-install ang BigFont mula sa Google Play, buksan ito at i-tap ang magnifier. Payagan ang access sa camera kapag nagtanong ang Android.
-|Itutok at mag-zoom|Hawakan ang telepono sa ibabaw ng text at mag-zoom hanggang 8x. I-on ang flashlight kapag madilim.
+|Itutok at mag-zoom|Hawakan ang telepono sa ibabaw ng text at mag-zoom hanggang 10x. I-on ang flashlight kapag madilim.
 |I-freeze ang larawan|I-freeze ang larawan para makabasa nang hindi kailangang hawakan nang hindi gumagalaw ang telepono, at i-on ang high contrast kung malabo ang print.
 |Pakinggan ang text|I-tap ang button na basahin nang malakas at bibigkasin ng telepono ang text na nakikita nito.
 |Madaling gamitin para sa mga label ng gamot, menu ng restaurant, bill, price tag at mga tagubiling maliit ang letra.
@@ -277,10 +277,10 @@ g('eu', 'Gidak',
 |Zein da letra-tamainarik onena adinekoentzat?|Ez dago tamaina bakar bat: ikusmenaren eta pantailaren araberakoa da. Hasi BigFont aplikazioko ikusmen-probarekin, eta igo maila bat oraindik begiak estutu behar badituzte.
 |Egin dezaket haien telefonoa eskuetan izan gabe?|Bai. Bidali esteka edo QR kodea BigFont aplikaziotik. Aplikazioa instalatu eta irekitzen dutenean, aukeratu duzun tamaina prest egongo da.''',
 '''Nola erabili telefonoa testua ozen irakurtzen duen lupa gisa
-|Bihurtu Android telefonoa lupa: 8x arteko zooma botiken etiketetan, menuetan eta fakturetan, argia eta kontrastea, eta testuaren irakurketa ozena.
-|Android telefonoaren kamera lupa gisa erabil dezakezu. Doako BigFont aplikazioko lupak 8x arte handitzen du, orria linternarekin argitzen du, irudia izozten du eta testua ozen irakurtzen du.
+|Bihurtu Android telefonoa lupa: 10x arteko zooma botiken etiketetan, menuetan eta fakturetan, argia eta kontrastea, eta testuaren irakurketa ozena.
+|Android telefonoaren kamera lupa gisa erabil dezakezu. Doako BigFont aplikazioko lupak 10x arte handitzen du, orria linternarekin argitzen du, irudia izozten du eta testua ozen irakurtzen du.
 |Ireki lupa|Instalatu BigFont Google Playtik, ireki eta sakatu lupa. Eman kamera erabiltzeko baimena Androidek eskatzen duenean.
-|Apuntatu eta handitu|Eutsi telefonoa testuaren gainean eta handitu 8x arte. Piztu linterna argi gutxi dagoenean.
+|Apuntatu eta handitu|Eutsi telefonoa testuaren gainean eta handitu 10x arte. Piztu linterna argi gutxi dagoenean.
 |Izoztu irudia|Izoztu irudia telefonoa geldirik eduki beharrik gabe irakurtzeko, eta aktibatu kontraste handia inprimaketa ahula bada.
 |Entzun testua|Sakatu ozen irakurtzeko botoia eta telefonoak ikusten duen testua esango du.
 |Erabilgarria botiken etiketetarako, jatetxeetako menuetarako, fakturetarako, prezio-etiketetarako eta letra txikiko argibideetarako.

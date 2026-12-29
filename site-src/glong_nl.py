@@ -27,7 +27,7 @@ S: Installeer BigFont :: Download de app gratis via Google Play en open hem.
 S: Sta het wijzigen van systeeminstellingen toe :: Android vraagt dit maar één keer. Zet de schakelaar aan en ga terug naar de app.
 S: Kies een grootte :: Doe de oogtest, kies een niveau uit de lijst of typ je eigen percentage, en bekijk het voorbeeld.
 S: Tik op Toepassen :: De nieuwe grootte verschijnt meteen in alle apps die de lettergrootte van het systeem volgen.
-P: Begin met een gematigde waarde zoals 150% of 200% en gebruik die een dag. Heel grote waarden kunnen tekst in sommige apps afkappen, dus verhoog stap voor stap en stel alleen voor die apps een kleinere grootte in.
+P: Begin met een gematigde waarde zoals 150% of 200% en gebruik die een dag.
 H: Veelgestelde vragen
 Q: Is lettergrootte hetzelfde als weergavegrootte? :: Nee. Lettergrootte schaalt alleen tekst. Weergavegrootte schaalt de hele interface, inclusief pictogrammen en knoppen.
 Q: Waarom negeren sommige apps mijn lettergrootte? :: Enkele apps, vooral games en apps met een eigen ontwerp, gebruiken vaste tekstgroottes en volgen de systeeminstelling niet. Weergavegrootte of vergroting werkt daar nog wel.
@@ -89,7 +89,7 @@ P: Zet Vergroting aan in Instellingen onder Toegankelijkheid. Een snelkoppeling 
 H: 8. Laat de telefoon voorlezen
 P: Als je ogen moe zijn, is luisteren makkelijker dan lezen. Selecteer om uitgesproken te worden, onder Toegankelijkheid, leest alles voor wat je op het scherm aantikt. TalkBack gaat verder en beschrijft alles, wat mensen helpt die het scherm nauwelijks kunnen zien.
 H: 9. Gebruik de camera als vergrootglas voor papier
-P: Kleine lettertjes staan niet alleen op je telefoon. Het vergrootglas in BigFont gebruikt de camera om medicijnetiketten, rekeningen en menukaarten tot 8 keer te vergroten, met zaklamp, een knop om het beeld te bevriezen en hoog contrast, en kan gedrukte tekst voorlezen.
+P: Kleine lettertjes staan niet alleen op je telefoon. Het vergrootglas in BigFont gebruikt de camera om medicijnetiketten, rekeningen en menukaarten tot 10 keer te vergroten, met zaklamp, een knop om het beeld te bevriezen en hoog contrast, en kan gedrukte tekst voorlezen.
 H: Snel ingesteld in twee minuten
 S: Verhoog de lettergrootte :: Schuif in Instellingen onder Weergave de regelaar voor lettergrootte omhoog, of gebruik BigFont als je meer dan het maximum nodig hebt.
 S: Zet vetgedrukte tekst aan :: Zet in hetzelfde menu vetgedrukte tekst en tekst met hoog contrast aan.

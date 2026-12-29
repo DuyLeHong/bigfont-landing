@@ -27,7 +27,7 @@ S: Instal·la BigFont :: Baixa-la gratis de Google Play i obre-la.
 S: Permet modificar la configuració del sistema :: Android només ho demana una vegada. Activa l'interruptor i torna a l'aplicació.
 S: Tria una mida :: Fes la prova de visió, tria un nivell de la llista o escriu el teu percentatge i mira la previsualització.
 S: Toca Aplica :: La mida nova apareix de seguida a totes les aplicacions que respecten la mida de la lletra del sistema.
-P: Comença amb un valor moderat, com el 150 % o el 200 %, i fes-lo servir un dia. Les mides molt grans poden tallar el text en algunes aplicacions, així que augmenta a poc a poc i fixa una mida més petita només per a aquestes aplicacions.
+P: Comença amb un valor moderat, com el 150 % o el 200 %, i fes-lo servir un dia.
 H: Preguntes freqüents
 Q: La mida de la lletra és el mateix que la mida de visualització? :: No. La mida de la lletra només canvia el text. La mida de visualització canvia tota la interfície, incloses les icones i els botons.
 Q: Per què algunes aplicacions no fan cas de la meva mida de lletra? :: Unes quantes aplicacions, sobretot jocs i aplicacions amb disseny propi, fan servir mides de text fixes i no segueixen l'opció del sistema. La mida de visualització o l'ampliació hi continuen funcionant.
@@ -89,7 +89,7 @@ P: Activa l'Ampliació a Configuració, a l'apartat Accessibilitat. Una drecera 
 H: 8. Deixa que el mòbil et llegeixi
 P: Quan tens els ulls cansats, escoltar és més fàcil que llegir. Selecciona per parlar, a l'apartat Accessibilitat, llegeix en veu alta qualsevol cosa que toquis a la pantalla. TalkBack va més enllà i ho descriu tot, cosa que ajuda les persones que gairebé no veuen la pantalla.
 H: 9. Fes servir la càmera com a lupa per al paper
-P: La lletra petita no és només al mòbil. La lupa de BigFont fa servir la càmera per ampliar etiquetes de medicaments, factures i cartes de restaurant fins a 8 vegades, té llanterna, un botó per congelar la imatge i alt contrast, i pot llegir el text imprès en veu alta.
+P: La lletra petita no és només al mòbil. La lupa de BigFont fa servir la càmera per ampliar etiquetes de medicaments, factures i cartes de restaurant fins a 10 vegades, té llanterna, un botó per congelar la imatge i alt contrast, i pot llegir el text imprès en veu alta.
 H: Configuració ràpida en dos minuts
 S: Augmenta la mida de la lletra :: A Configuració, a l'apartat Pantalla, puja el control lliscant de la mida de la lletra, o fes servir BigFont si necessites més que el màxim.
 S: Activa el text en negreta :: Al mateix menú, activa el text en negreta i el text d'alt contrast.

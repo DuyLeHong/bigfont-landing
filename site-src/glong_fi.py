@@ -27,7 +27,7 @@ S: Asenna BigFont :: Lataa se ilmaiseksi Google Playsta ja avaa se.
 S: Salli järjestelmäasetusten muokkaus :: Android kysyy tätä vain kerran. Kytke valitsin päälle ja palaa sovellukseen.
 S: Valitse koko :: Tee näkötesti, valitse taso luettelosta tai kirjoita oma prosenttilukusi ja katso esikatselua.
 S: Napauta Käytä :: Uusi koko näkyy heti kaikissa sovelluksissa, jotka noudattavat järjestelmän fonttikokoa.
-P: Aloita maltillisella arvolla, kuten 150 % tai 200 %, ja käytä sitä päivän ajan. Hyvin suuret koot voivat katkaista tekstiä joissakin sovelluksissa, joten suurenna vähitellen ja aseta pienempi koko vain niille sovelluksille.
+P: Aloita maltillisella arvolla, kuten 150 % tai 200 %, ja käytä sitä päivän ajan.
 H: Usein kysytyt kysymykset
 Q: Onko fonttikoko sama asia kuin näyttökoko? :: Ei. Fonttikoko skaalaa vain tekstiä. Näyttökoko skaalaa koko käyttöliittymän, myös kuvakkeet ja painikkeet.
 Q: Miksi jotkin sovellukset eivät noudata fonttikokoani? :: Muutamat sovellukset, lähinnä pelit ja omaa ulkoasua käyttävät sovellukset, käyttävät kiinteitä tekstikokoja eivätkä noudata järjestelmän asetusta. Näyttökoko ja suurennus toimivat niissä silti.
@@ -89,7 +89,7 @@ P: Ota Suurennus käyttöön Asetuksista kohdasta Saavutettavuus. Pikakuvake tai
 H: 8. Anna puhelimen lukea sinulle
 P: Kun silmät ovat väsyneet, kuunteleminen on helpompaa kuin lukeminen. Saavutettavuus-kohdan Teksti puhuttuna lukee ääneen kaiken, mitä napautat näytöllä. TalkBack menee pidemmälle ja kuvailee kaiken, mikä auttaa niitä, jotka tuskin näkevät näyttöä.
 H: 9. Käytä kameraa suurennuslasina paperille
-P: Pientä tekstiä ei ole vain puhelimessa. BigFontin suurennuslasi suurentaa kameran avulla lääke-etikettejä, laskuja ja ruokalistoja jopa 8-kertaisiksi, siinä on taskulamppu, pysäytyspainike ja suuri kontrasti, ja se osaa lukea painetun tekstin ääneen.
+P: Pientä tekstiä ei ole vain puhelimessa. BigFontin suurennuslasi suurentaa kameran avulla lääke-etikettejä, laskuja ja ruokalistoja jopa 10-kertaisiksi, siinä on taskulamppu, pysäytyspainike ja suuri kontrasti, ja se osaa lukea painetun tekstin ääneen.
 H: Pikamääritys kahdessa minuutissa
 S: Suurenna fonttikokoa :: Nosta fonttikoon liukusäädintä Asetuksissa kohdassa Näyttö tai käytä BigFontia, jos tarvitset enimmäisarvoa suuremman koon.
 S: Ota lihavoitu teksti käyttöön :: Ota samassa valikossa käyttöön lihavoitu teksti ja suurikontrastinen teksti.

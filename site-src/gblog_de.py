@@ -142,7 +142,7 @@ P: Google Assistant kann per Stimme anrufen, Nachrichten senden, Wecker stellen 
 H: 10. Ein einfacherer Startbildschirm
 P: Entfernen Sie Apps, die Sie nicht nutzen, behalten Sie eine Seite mit großen Symbolen und legen Sie die wichtigsten Kontakte auf den Startbildschirm. Weniger Durcheinander bedeutet weniger Suchen.
 H: Mit BigFont über die Grenzen hinaus
-P: Für viele Menschen mit Sehbehinderung ist die größte Android-Schrift noch viel zu klein. BigFont stellt sie in allen Apps auf einen beliebigen Wert von 100% bis 1000% ein, kostenlos und ohne Root. Die Lupe vergrößert mit der Kamera Briefe, Etiketten und Rechnungen bis zu 8-fach, mit Taschenlampe, Standbild-Taste und hohem Kontrast, und kann gedruckten Text vorlesen.
+P: Für viele Menschen mit Sehbehinderung ist die größte Android-Schrift noch viel zu klein. BigFont stellt sie in allen Apps auf einen beliebigen Wert von 100% bis 1000% ein, kostenlos und ohne Root. Die Lupe vergrößert mit der Kamera Briefe, Etiketten und Rechnungen bis zu 10-fach, mit Taschenlampe, Standbild-Taste und hohem Kontrast, und kann gedruckten Text vorlesen.
 S: BigFont installieren :: Laden Sie die App kostenlos bei Google Play herunter. Auch ein Angehöriger kann sie für Sie einrichten.
 S: Eine Größe wählen :: Machen Sie den 30-Sekunden-Sehtest oder geben Sie einen Prozentwert ein und prüfen Sie die Vorschau.
 S: Auf Anwenden tippen :: Erlauben Sie einmal das Ändern der Systemeinstellungen. Alle Apps verwenden die neue Größe.

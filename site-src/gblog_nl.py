@@ -142,7 +142,7 @@ P: Google Assistent kan met je stem bellen, berichten sturen, wekkers zetten en 
 H: 10. Een eenvoudig startscherm
 P: Verwijder apps die je niet gebruikt, houd één pagina met grote pictogrammen over en zet de belangrijkste contacten op het startscherm. Minder rommel betekent minder zoeken.
 H: Verder dan het maximum met BigFont
-P: Voor veel slechtzienden is de grootste lettergrootte van Android nog te klein. BigFont stelt die in alle apps in op elke waarde tussen 100% en 1000%, gratis en zonder root. Het vergrootglas gebruikt de camera om brieven, etiketten en rekeningen tot 8x te vergroten, met zaklamp, bevriesknop en hoog contrast, en kan gedrukte tekst voorlezen.
+P: Voor veel slechtzienden is de grootste lettergrootte van Android nog te klein. BigFont stelt die in alle apps in op elke waarde tussen 100% en 1000%, gratis en zonder root. Het vergrootglas gebruikt de camera om brieven, etiketten en rekeningen tot 10x te vergroten, met zaklamp, bevriesknop en hoog contrast, en kan gedrukte tekst voorlezen.
 S: Installeer BigFont :: Download de app gratis via Google Play. Een familielid kan hem ook voor je instellen.
 S: Kies een grootte :: Doe de oogtest van 30 seconden of typ een percentage en bekijk het voorbeeld.
 S: Tik op Toepassen :: Geef één keer toestemming om systeeminstellingen te wijzigen. Alle apps gebruiken de nieuwe grootte.

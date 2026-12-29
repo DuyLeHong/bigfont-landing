@@ -27,7 +27,7 @@ S: Installez BigFont :: Téléchargez-la gratuitement sur Google Play et ouvrez-
 S: Autorisez la modification des paramètres système :: Android ne le demande qu'une fois. Activez l'interrupteur puis revenez à l'application.
 S: Choisissez une taille :: Faites le test de la vue, choisissez un niveau dans la liste ou saisissez votre propre pourcentage, puis regardez l'aperçu.
 S: Touchez Appliquer :: La nouvelle taille apparaît aussitôt dans toutes les applications qui respectent la taille de police du système.
-P: Commencez par une valeur modérée, comme 150 % ou 200 %, et utilisez-la une journée. Les très grandes tailles peuvent couper le texte dans certaines applications ; augmentez donc progressivement et définissez une taille plus petite uniquement pour ces applications.
+P: Commencez par une valeur modérée, comme 150 % ou 200 %, et utilisez-la une journée.
 H: Questions fréquentes
 Q: La taille de police est-elle la même chose que la taille d'affichage ? :: Non. La taille de police ne redimensionne que le texte. La taille d'affichage redimensionne toute l'interface, y compris les icônes et les boutons.
 Q: Pourquoi certaines applications ignorent-elles ma taille de police ? :: Quelques applications, surtout des jeux et des applications à l'interface très personnalisée, utilisent des tailles de texte fixes et ne suivent pas le réglage du système. La taille d'affichage ou l'agrandissement y fonctionnent tout de même.
@@ -89,7 +89,7 @@ P: Activez Agrandissement dans Paramètres, rubrique Accessibilité. Un raccourc
 H: 8. Laissez le téléphone vous faire la lecture
 P: Quand vos yeux sont fatigués, écouter est plus facile que lire. Sélectionner pour prononcer, dans Accessibilité, lit à voix haute tout ce que vous touchez à l'écran. TalkBack va plus loin et décrit tout, ce qui aide les personnes qui voient très peu l'écran.
 H: 9. Utilisez l'appareil photo comme loupe pour le papier
-P: Les petits caractères ne sont pas que sur le téléphone. La loupe de BigFont utilise l'appareil photo pour agrandir jusqu'à 8 fois les étiquettes de médicaments, les factures et les menus, avec lampe torche, bouton pour figer l'image et contraste élevé, et elle peut lire à voix haute le texte imprimé.
+P: Les petits caractères ne sont pas que sur le téléphone. La loupe de BigFont utilise l'appareil photo pour agrandir jusqu'à 10 fois les étiquettes de médicaments, les factures et les menus, avec lampe torche, bouton pour figer l'image et contraste élevé, et elle peut lire à voix haute le texte imprimé.
 H: Réglage rapide en deux minutes
 S: Augmentez la taille de police :: Dans Paramètres, rubrique Affichage, montez le curseur de taille de la police, ou utilisez BigFont s'il vous faut plus que le maximum.
 S: Activez le texte en gras :: Dans le même menu, activez le texte en gras et le texte à contraste élevé.
