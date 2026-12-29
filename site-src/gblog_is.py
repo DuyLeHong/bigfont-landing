@@ -3,7 +3,7 @@ gb('is',
 '''
 T: Af hverju er erfiðara að lesa texta í símanum eftir fertugt og hvað er til ráða
 D: Ertu komin(n) yfir fertugt og smár texti í símanum er allt í einu óskýr? Það er ellifjarsýni, eðlileg breyting á auganu. Sjáðu af hverju hún verður, hvernig þú þekkir hana og hvernig þú stillir Android-símann svo þú getir aftur lesið þægilega.
-A: Um fertugt missir augasteinninn smám saman sveigjanleika sinn og þá verður erfiðara að stilla sjónina á nálæga hluti eins og símaskjá. Þetta kallast ellifjarsýni og snertir nánast alla. Lesgleraugu leiðrétta hana og stærri og feitari texti í símanum tekur burt mest af daglegu álagi. Ef stærsta leturstærðin í Android er enn of lítil stækkar ókeypis appið Biggy hana upp í 1000%.
+A: Um fertugt missir augasteinninn smám saman sveigjanleika sinn og þá verður erfiðara að stilla sjónina á nálæga hluti eins og símaskjá. Þetta kallast ellifjarsýni og snertir nánast alla. Lesgleraugu leiðrétta hana og stærri og feitari texti í símanum tekur burt mest af daglegu álagi. Ef stærsta leturstærðin í Android er enn of lítil stækkar ókeypis appið BigFont hana upp í 1000%.
 H: Hvað breytist í augunum eftir fertugt
 P: Til að stilla á eitthvað nálægt gerir lítill vöðvi inni í auganu augasteininn kúptari. Í ungu auga er augasteinninn mjúkur og þetta gerist samstundis. Með aldrinum stífnar augasteinninn, hann getur ekki lengur bognað nóg og nálægasti punkturinn sem þú sérð skýrt færist fjær. Augnlæknar kalla þetta ellifjarsýni. Þetta er ekki sjúkdómur og símanotkun veldur þessu ekki.
 P: Flestir taka fyrst eftir þessu á aldrinum 40 til 45 ára. Þetta ágerist hægt fram til um 65 ára aldurs og stöðvast þá. Fólk sem hefur séð fullkomlega alla ævi verður oft mest hissa, því það hefur aldrei áður þurft gleraugu.
@@ -25,8 +25,8 @@ L: Auktu Skjástærðina ef erfitt er að hitta á hnappa og lykla.
 L: Hafðu næga birtu í kringum þig og forðastu bjartan skjá í dimmu herbergi.
 L: Haltu símanum aðeins fjær og blikkaðu oft.
 H: Þegar jafnvel stærsta leturstærðin dugar ekki
-P: Leturstærðarsleðinn í Android stöðvast við 200% í Android 14 og nýrri útgáfum og við um 130% í eldri útgáfum. Fyrir marga yfir fimmtugu er það enn of lítið, sérstaklega án gleraugna. Biggy er ókeypis Android-app sem stillir leturstærðina í öllum öppum á hvaða gildi sem er frá 100% upp í 1000%, án rótaraðgangs.
-S: Settu upp Biggy :: Sæktu það ókeypis á Google Play og opnaðu það.
+P: Leturstærðarsleðinn í Android stöðvast við 200% í Android 14 og nýrri útgáfum og við um 130% í eldri útgáfum. Fyrir marga yfir fimmtugu er það enn of lítið, sérstaklega án gleraugna. BigFont er ókeypis Android-app sem stillir leturstærðina í öllum öppum á hvaða gildi sem er frá 100% upp í 1000%, án rótaraðgangs.
+S: Settu upp BigFont :: Sæktu það ókeypis á Google Play og opnaðu það.
 S: Taktu 30 sekúndna sjónprófið :: Lestu sýnishornslínurnar í armslengd og appið stingur upp á stærð sem hentar augunum þínum.
 S: Skoðaðu forskoðunina :: Þú sérð hvernig skilaboð og valmyndir munu líta út áður en nokkuð breytist.
 S: Ýttu á Nota :: Leyfðu appinu einu sinni að breyta kerfisstillingum. Nýja stærðin tekur strax gildi í öllum öppum.
@@ -35,12 +35,12 @@ H: Algengar spurningar
 Q: Á hvaða aldri byrjar ellifjarsýni? :: Yfirleitt á aldrinum 40 til 45 ára. Hún ágerist hægt fram til um 65 ára aldurs.
 Q: Veldur símanotkun ellifjarsýni? :: Nei. Ellifjarsýni er eðlileg stífnun augasteinsins með aldrinum. Að horfa lengi á skjá getur þreytt augun en veldur henni ekki.
 Q: Veikir stærri texti augun mín? :: Nei. Stærri texti dregur aðeins úr áreynslunni við lestur. Hann breytir ekki augunum þínum.
-Q: Hvaða leturstærð hentar fólki yfir fimmtugu? :: Það fer eftir sjóninni þinni og skjánum. Mörgum finnst 130% til 200% þægilegt. Taktu sjónprófið í Biggy og bættu einu þrepi við ef lesturinn kostar enn áreynslu.
+Q: Hvaða leturstærð hentar fólki yfir fimmtugu? :: Það fer eftir sjóninni þinni og skjánum. Mörgum finnst 130% til 200% þægilegt. Taktu sjónprófið í BigFont og bættu einu þrepi við ef lesturinn kostar enn áreynslu.
 ''',
 '''
 T: Þreytir síminn augun? 20-20-20 reglan og 8 stillingar sem hjálpa
 D: Þurr, sviðandi eða þreytt augu eftir langan tíma í símanum eru merki um stafræna augnþreytu. Kynntu þér 20-20-20 regluna, venjur sem hlífa augunum og Android-stillingarnar sem gera lesturinn minna þreytandi.
-A: Stafræn augnþreyta er þreyta, þurrkur og óskýr sjón sem stafar af því að horfa lengi á skjá. Einfaldasta ráðið er 20-20-20 reglan: á 20 mínútna fresti skaltu horfa í 20 sekúndur á eitthvað sem er í 20 feta, það er um 6 metra, fjarlægð. Að blikka oftar, halda símanum fjær og stækka textann léttir álagið enn frekar. Ef stærsta letrið í Android-símanum þínum er enn of lítið stækkar ókeypis appið Biggy það upp í 1000%.
+A: Stafræn augnþreyta er þreyta, þurrkur og óskýr sjón sem stafar af því að horfa lengi á skjá. Einfaldasta ráðið er 20-20-20 reglan: á 20 mínútna fresti skaltu horfa í 20 sekúndur á eitthvað sem er í 20 feta, það er um 6 metra, fjarlægð. Að blikka oftar, halda símanum fjær og stækka textann léttir álagið enn frekar. Ef stærsta letrið í Android-símanum þínum er enn of lítið stækkar ókeypis appið BigFont það upp í 1000%.
 H: Hvað er stafræn augnþreyta
 P: Þegar þú lest í síma halda augun nærstillingu lengi og þú blikkar mun sjaldnar en venjulega, oft helmingi sjaldnar. Yfirborð augans þornar og vöðvarnir sem stilla sjónina þreytast. Læknar kalla þetta stafræna augnþreytu eða tölvusjónarheilkenni.
 P: Þetta er óþægilegt en hjá flestum tímabundið og lagast við hvíld. Ef óþægindin halda áfram eftir að augun hafa hvílst skaltu fara til augnlæknis, því raunveruleg orsök getur verið augnþurrkur, úreltur gleraugnastyrkur eða annað vandamál.
@@ -68,9 +68,9 @@ L: Aðlöguð birta: lagar skjáinn að birtunni í kringum þig.
 L: Dökkt þema: minni glampi á kvöldin.
 L: Næturljós eða Augnþægindi: hlýrri litir eftir sólsetur.
 L: Extra dimmt: lækkar birtuna niður fyrir venjulegt lágmark fyrir lestur í rúminu.
-H: Gerðu textann eins stóran og þú þarft með Biggy
-P: Ef þú hallar þér að skjánum jafnvel með stærstu leturstærðina er textinn of lítill fyrir þig. Biggy stillir leturstærð Android frá 100% upp í 1000% í öllum öppum, ókeypis og án rótaraðgangs, svo þú getir lesið með símann í þægilegri fjarlægð.
-S: Settu upp Biggy :: Fáðu það ókeypis á Google Play.
+H: Gerðu textann eins stóran og þú þarft með BigFont
+P: Ef þú hallar þér að skjánum jafnvel með stærstu leturstærðina er textinn of lítill fyrir þig. BigFont stillir leturstærð Android frá 100% upp í 1000% í öllum öppum, ókeypis og án rótaraðgangs, svo þú getir lesið með símann í þægilegri fjarlægð.
+S: Settu upp BigFont :: Fáðu það ókeypis á Google Play.
 S: Finndu þína stærð :: Taktu 30 sekúndna sjónprófið eða veldu stærð af listanum.
 S: Notaðu hana :: Leyfðu einu sinni að kerfisstillingum sé breytt og ýttu á Nota.
 S: Stilltu einstök öpp :: Gefðu lestraröppum stærri stærð og hafðu kort eða bankaöpp minni.
@@ -83,7 +83,7 @@ Q: Hjálpar stærra letur gegn augnþreytu? :: Já. Með stærri texta geturðu 
 '''
 T: Hvernig á að lesa á símaskjáinn í skæru sólskini
 D: Sérðu ekki á símaskjáinn úti? Hér eru stillingarnar og einföldu ráðin sem gera Android-skjá læsilegan í beinu sólarljósi: birta, birtuskil, ljóst þema, stærri og feitari texti og fleira.
-A: Til að lesa á símann í skæru sólskini skaltu setja birtuna í hámark eða hafa kveikt á aðlagaðri birtu, skipta yfir í ljóst þema, kveikja á feitletruðum texta og texta með miklum birtuskilum og stækka letrið. Snúðu svo skjánum frá sólinni, finndu skugga og þurrkaðu af glerinu. Stórir og þykkir stafir haldast læsilegir jafnvel þegar skjárinn virðist upplitaður og ókeypis appið Biggy stækkar Android-texta upp í 1000%.
+A: Til að lesa á símann í skæru sólskini skaltu setja birtuna í hámark eða hafa kveikt á aðlagaðri birtu, skipta yfir í ljóst þema, kveikja á feitletruðum texta og texta með miklum birtuskilum og stækka letrið. Snúðu svo skjánum frá sólinni, finndu skugga og þurrkaðu af glerinu. Stórir og þykkir stafir haldast læsilegir jafnvel þegar skjárinn virðist upplitaður og ókeypis appið BigFont stækkar Android-texta upp í 1000%.
 H: Af hverju skjárinn dofnar í sólinni
 P: Símaskjár býr til sitt eigið ljós og þarf úti að keppa við sólina. Beint sólarljós er margfalt sterkara en nokkur símaskjár og glerið speglar auk þess himininn eins og spegill. Hvort tveggja dregur úr birtuskilum milli stafa og bakgrunns og þess vegna hverfur þunnur og smár texti fyrst.
 H: Fljótleg ráð sem virka alls staðar
@@ -102,11 +102,11 @@ L: Leturstærð: stórir stafir þola glampa mun betur en litlir.
 L: Tímamörk skjás: lengri tími kemur í veg fyrir að skjárinn dofni á meðan þú lest.
 H: Af hverju stór og feitletraður texti skiptir mestu úti
 P: Glampi tekur burt birtuskil og augað þarf meiri birtuskil til að greina smáatriði. Þess vegna geturðu enn lesið fyrirsögn í sólinni en ekki smáa textann undir henni. Að stækka textann og feitletra hann er eina breytingin sem virkar í öllum símum, líka eldri gerðum með daufari skjá.
-P: Android stöðvast við 200% leturstærð frá útgáfu 14 og við um 130% í eldri útgáfum. Biggy nær 1000% í öllum öppum, svo þú getur haft stóra stærð tilbúna fyrir útiveru og farið aftur í venjulegu stærðina heima.
-S: Settu upp Biggy :: Sæktu það ókeypis á Google Play.
+P: Android stöðvast við 200% leturstærð frá útgáfu 14 og við um 130% í eldri útgáfum. BigFont nær 1000% í öllum öppum, svo þú getur haft stóra stærð tilbúna fyrir útiveru og farið aftur í venjulegu stærðina heima.
+S: Settu upp BigFont :: Sæktu það ókeypis á Google Play.
 S: Veldu stærð fyrir útiveru :: Prófaðu fyrst 150% til 200% og skoðaðu forskoðunina.
 S: Ýttu á Nota :: Leyfðu appinu einu sinni að breyta kerfisstillingum. Textinn stækkar í öllum öppum.
-S: Bættu við reit eða græju :: Hafðu flýtistillingareitinn eða Biggy-græjuna við höndina til að skipta um stærð með einni snertingu þegar þú ferð út.
+S: Bættu við reit eða græju :: Hafðu flýtistillingareitinn eða BigFont-græjuna við höndina til að skipta um stærð með einni snertingu þegar þú ferð út.
 H: Gættu að hita og rafhlöðu
 P: Full birta tæmir rafhlöðuna hratt og sími í sól hitnar fljótt. Þegar hann ofhitnar deyfir hann skjáinn sjálfur til að verja skjáinn og rafhlöðuna. Hafðu símann í skugga, lækkaðu birtuna aftur inni og skildu hann ekki eftir á mælaborði bíls.
 H: Algengar spurningar
@@ -118,7 +118,7 @@ Q: Hjálpar stærra letur úti? :: Já. Stórir og þykkir stafir haldast læsil
 '''
 T: Sjónskerðing og Android: 10 aðgengisstillingar sem gera símann nothæfan á ný
 D: Hagnýtur Android-leiðarvísir fyrir fólk með sjónskerðingu, ský á auga, augnbotnahrörnun eða gláku og fjölskyldur þeirra: stærri texti, stækkun, birtuskil, litavalkostir, upplestur og raddstýring.
-A: Android býður upp á öflug verkfæri fyrir sjónskerta: stærri og feitletraðan texta, mikil birtuskil, stækkun, litaleiðréttingu, Velja til að lesa upp, skjálesarann TalkBack og raddstýringu með Google hjálparanum. Byrjaðu á textastærð og birtuskilum og bættu svo við stækkun og upplestri. Þegar innbyggða hámarksletrið er of lítið hækkar ókeypis appið Biggy það upp í 1000% og bætir við stækkunargleri með myndavél sem les prentaðan texta upphátt.
+A: Android býður upp á öflug verkfæri fyrir sjónskerta: stærri og feitletraðan texta, mikil birtuskil, stækkun, litaleiðréttingu, Velja til að lesa upp, skjálesarann TalkBack og raddstýringu með Google hjálparanum. Byrjaðu á textastærð og birtuskilum og bættu svo við stækkun og upplestri. Þegar innbyggða hámarksletrið er of lítið hækkar ókeypis appið BigFont það upp í 1000% og bætir við stækkunargleri með myndavél sem les prentaðan texta upphátt.
 H: Hvað sjónskerðing þýðir
 P: Sjónskerðing er skert sjón sem gleraugu, snertilinsur eða aðgerð geta ekki leiðrétt að fullu. Algengar orsakir eru aldursbundin augnbotnahrörnun, ský á auga, gláka og augnsjúkdómur af völdum sykursýki. Sumir missa skerpu, aðrir miðju eða jaðra sjónsviðsins og margir eiga erfitt með glampa og lítil birtuskil. Þess vegna er engin ein stilling fyrir alla og það borgar sig að prófa hvern valkost hér að neðan.
 H: 1. Leturstærð
@@ -141,9 +141,9 @@ H: 9. Raddstýring
 P: Google hjálparinn getur hringt, sent skilaboð, stillt vekjara og opnað öpp með röddinni. Raddinnsláttur, það er hljóðnemalykillinn á lyklaborðinu, kemur í stað mestallrar ritunar.
 H: 10. Einfaldari heimaskjár
 P: Fjarlægðu öpp sem þú notar ekki, hafðu eina síðu með stórum táknum og settu mikilvægustu tengiliðina á heimaskjáinn. Minni óreiða þýðir minni leit.
-H: Út fyrir mörkin með Biggy
-P: Fyrir marga sjónskerta er stærsta letur Android enn of lítið. Biggy stillir það á hvaða gildi sem er frá 100% upp í 1000% í öllum öppum, ókeypis og án rótaraðgangs. Stækkunarglerið notar myndavélina til að stækka bréf, merkimiða og reikninga allt að 8-falt, er með vasaljós, frystihnapp og mikil birtuskil og getur lesið prentaðan texta upphátt.
-S: Settu upp Biggy :: Sæktu það ókeypis á Google Play. Fjölskyldumeðlimur getur sett það upp fyrir þig.
+H: Út fyrir mörkin með BigFont
+P: Fyrir marga sjónskerta er stærsta letur Android enn of lítið. BigFont stillir það á hvaða gildi sem er frá 100% upp í 1000% í öllum öppum, ókeypis og án rótaraðgangs. Stækkunarglerið notar myndavélina til að stækka bréf, merkimiða og reikninga allt að 8-falt, er með vasaljós, frystihnapp og mikil birtuskil og getur lesið prentaðan texta upphátt.
+S: Settu upp BigFont :: Sæktu það ókeypis á Google Play. Fjölskyldumeðlimur getur sett það upp fyrir þig.
 S: Veldu stærð :: Taktu 30 sekúndna sjónprófið eða sláðu inn prósentu og skoðaðu forskoðunina.
 S: Ýttu á Nota :: Leyfðu einu sinni að kerfisstillingum sé breytt. Öll öpp nota nýju stærðina.
 S: Opnaðu stækkunarglerið :: Beindu myndavélinni að prentuðum texta, dragðu nær, frystu myndina eða láttu appið lesa hana upphátt.
@@ -154,14 +154,14 @@ L: Bættu við aðgengisflýtileiðinni svo stækkun sé alltaf einni snertingu 
 L: Spyrðu augnlækninn um þjónustu fyrir sjónskerta. Þar er líka veitt ráðgjöf um hjálpartæki og lýsingu.
 H: Algengar spurningar
 Q: Hver er besta símastillingin fyrir sjónskerta? :: Byrjaðu á stærstu leturstærðinni, feitletruðum texta og miklum birtuskilum. Bættu svo við Stækkun og Velja til að lesa upp.
-Q: Getur síminn lesið texta upphátt fyrir mig? :: Já. Velja til að lesa upp les það sem þú ýtir á, TalkBack les allt og stækkunarglerið í Biggy les prentaðan texta í gegnum myndavélina.
-Q: Er til stærri leturstærð en hámark Android? :: Já. Biggy hækkar leturstærð kerfisins upp í 1000% í öllum öppum.
+Q: Getur síminn lesið texta upphátt fyrir mig? :: Já. Velja til að lesa upp les það sem þú ýtir á, TalkBack les allt og stækkunarglerið í BigFont les prentaðan texta í gegnum myndavélina.
+Q: Er til stærri leturstærð en hámark Android? :: Já. BigFont hækkar leturstærð kerfisins upp í 1000% í öllum öppum.
 Q: Virkar þetta í Samsung- og Xiaomi-símum? :: Já. Allir Android-framleiðendur bjóða þessa valkosti. Heiti valmynda eru örlítið mismunandi, svo leitaðu að heitinu í Stillingum.
 ''',
 '''
 T: Hvaða leturstærð er best til að lesa í síma?
 D: Hversu stór á textinn í símanum þínum að vera? Einfalt próf, ráðlagðar stærðir eftir aldri og sjón og hvernig þú stillir rétta leturstærð í Android, jafnvel yfir innbyggða hámarkið.
-A: Besta leturstærðin er sú minnsta sem þú lest auðveldlega með símann í þægilegri 35 til 40 sentimetra fjarlægð, án þess að píra augun eða færa símann nær. Fyrir flesta fullorðna undir fertugu er það sjálfgefna stærðin eða einu þrepi ofar. Mörgum yfir 45 ára finnst 130% til 200% þægilegt og sjónskertir geta þurft 300% eða meira. Android stöðvast við 200% og ókeypis appið Biggy nær 1000%.
+A: Besta leturstærðin er sú minnsta sem þú lest auðveldlega með símann í þægilegri 35 til 40 sentimetra fjarlægð, án þess að píra augun eða færa símann nær. Fyrir flesta fullorðna undir fertugu er það sjálfgefna stærðin eða einu þrepi ofar. Mörgum yfir 45 ára finnst 130% til 200% þægilegt og sjónskertir geta þurft 300% eða meira. Android stöðvast við 200% og ókeypis appið BigFont nær 1000%.
 H: Það er engin ein besta stærð
 P: Þægilegur texti ræðst af þrennu: sjóninni þinni, fjarlægðinni að skjánum og skjánum sjálfum. Stærð sem er fullkomin í stórum síma sem haldið er nálægt er of lítil í litlum síma í armslengd. Aldurinn skiptir mestu, því eftir fertugt á augað erfiðara með að stilla á nálægð og þarf meiri birtuskil og meira ljós.
 H: Einfalt próf sem þú getur gert núna
@@ -187,14 +187,14 @@ L: Fjarlægð: sími sem haldið er of nálægt þreytir augun jafnvel með stó
 H: Hvernig á að breyta leturstærð í Android
 P: Opnaðu Stillingar, farðu í Skjár og veldu Leturstærð, í Samsung-símum Leturstærð og stíll. Færðu sleðann og fylgstu með sýnishornstextanum. Innbyggða sviðið stöðvast við 200% í Android 14 og nýrri útgáfum og við um 130% í eldri útgáfum.
 H: Þegar þú þarft meira en hámarkið
-P: Biggy er ókeypis Android-app sem stillir leturstærð kerfisins frá 100% upp í 1000% í öllum öppum, án rótaraðgangs. Það stingur upp á stærð með 30 sekúndna sjónprófi og sýnir forskoðun áður en þú notar hana.
-S: Settu upp Biggy :: Sæktu það ókeypis á Google Play.
+P: BigFont er ókeypis Android-app sem stillir leturstærð kerfisins frá 100% upp í 1000% í öllum öppum, án rótaraðgangs. Það stingur upp á stærð með 30 sekúndna sjónprófi og sýnir forskoðun áður en þú notar hana.
+S: Settu upp BigFont :: Sæktu það ókeypis á Google Play.
 S: Taktu sjónprófið :: Haltu símanum í venjulegri lestrarfjarlægð og veldu minnstu línuna sem þú lest auðveldlega.
 S: Skoðaðu forskoðunina og notaðu :: Athugaðu forskoðunina, ýttu á Nota og leyfðu einu sinni að kerfisstillingum sé breytt.
 S: Stilltu stærðir fyrir hvert app :: Notaðu stærri stærð fyrir spjall og lestraröpp og minni fyrir kort og bankaviðskipti.
 H: Algengar spurningar
 Q: Hver er sjálfgefin leturstærð í Android? :: Sjálfgefið er 100%. Sleðinn í Stillingum nær 200% í Android 14 og nýrri útgáfum og um 130% í eldri útgáfum.
-Q: Hvaða leturstærð er best fyrir eldri borgara? :: Margir eldri borgarar lesa þægilega á bilinu 130% til 200% og sumir þurfa meira. Taktu einnar mínútu prófið eða sjónprófið í Biggy til að finna þína.
+Q: Hvaða leturstærð er best fyrir eldri borgara? :: Margir eldri borgarar lesa þægilega á bilinu 130% til 200% og sumir þurfa meira. Taktu einnar mínútu prófið eða sjónprófið í BigFont til að finna þína.
 Q: Er stærra letur slæmt fyrir augun? :: Nei. Stærri texti dregur úr áreynslu. Hann veikir ekki augun.
-Q: Get ég haft mismunandi stærðir í mismunandi öppum? :: Android er með eina stærð fyrir allan símann. Með eiginleika Biggy fyrir textastærð eftir öppum getur hvert app haft sína eigin.
+Q: Get ég haft mismunandi stærðir í mismunandi öppum? :: Android er með eina stærð fyrir allan símann. Með eiginleika BigFont fyrir textastærð eftir öppum getur hvert app haft sína eigin.
 ''')

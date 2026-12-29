@@ -3,7 +3,7 @@ gb('sw',
 '''
 T: Kwa nini maandishi ya simu ni magumu kusoma baada ya miaka 40, na ufanye nini
 D: Una zaidi ya miaka 40 na maandishi madogo kwenye simu yameanza kuonekana ukungu ghafla? Hiyo ni presbyopia, badiliko la kawaida la jicho. Jua kwa nini hutokea, jinsi ya kuitambua na jinsi ya kuweka simu yako ya Android ili usome tena kwa starehe.
-A: Karibu na umri wa miaka 40, lenzi iliyo ndani ya jicho hupoteza unyumbufu wake polepole, hivyo inakuwa vigumu kulenga vitu vya karibu kama skrini ya simu. Hali hii huitwa presbyopia na humpata karibu kila mtu. Miwani ya kusomea huirekebisha, na maandishi makubwa na mazito zaidi kwenye simu huondoa sehemu kubwa ya uchovu wa kila siku. Ikiwa ukubwa mkubwa zaidi wa fonti wa Android bado ni mdogo, programu ya bila malipo Biggy huukuza hadi 1000%.
+A: Karibu na umri wa miaka 40, lenzi iliyo ndani ya jicho hupoteza unyumbufu wake polepole, hivyo inakuwa vigumu kulenga vitu vya karibu kama skrini ya simu. Hali hii huitwa presbyopia na humpata karibu kila mtu. Miwani ya kusomea huirekebisha, na maandishi makubwa na mazito zaidi kwenye simu huondoa sehemu kubwa ya uchovu wa kila siku. Ikiwa ukubwa mkubwa zaidi wa fonti wa Android bado ni mdogo, programu ya bila malipo BigFont huukuza hadi 1000%.
 H: Nini hubadilika machoni baada ya miaka 40
 P: Ili kulenga kitu cha karibu, msuli mdogo ndani ya jicho huifanya lenzi iwe ya mviringo zaidi. Katika jicho changa lenzi ni laini na hili hutokea papo hapo. Kadiri umri unavyoongezeka lenzi hukakamaa, haiwezi tena kupinda vya kutosha, na sehemu ya karibu zaidi unayoweza kuiona vizuri husogea mbali. Madaktari wa macho huiita presbyopia. Si ugonjwa na haisababishwi na matumizi ya simu.
 P: Watu wengi huigundua kwa mara ya kwanza kati ya miaka 40 na 45. Huongezeka polepole hadi takriban miaka 65 kisha hutulia. Watu ambao wameona vizuri maisha yao yote mara nyingi ndio hushangaa zaidi, kwa sababu hawajawahi kuhitaji miwani.
@@ -25,8 +25,8 @@ L: Ongeza Ukubwa wa onyesho ikiwa vitufe na vibonye ni vigumu kubonyeza.
 L: Hakikisha kuna mwanga wa kutosha karibu nawe na epuka skrini angavu katika chumba chenye giza.
 L: Shika simu mbali kidogo na upepese macho mara kwa mara.
 H: Wakati hata ukubwa mkubwa zaidi wa fonti hautoshi
-P: Kitelezi cha ukubwa wa fonti cha Android husimama kwenye 200% katika Android 14 na matoleo mapya zaidi, na takriban 130% katika matoleo ya zamani. Kwa watu wengi wenye zaidi ya miaka 50 hiyo bado ni ndogo, hasa bila miwani. Biggy ni programu ya Android ya bila malipo inayoweka ukubwa wa fonti katika programu zote kwenye thamani yoyote kuanzia 100% hadi 1000%, bila root.
-S: Sakinisha Biggy :: Ipakue bila malipo kutoka Google Play kisha uifungue.
+P: Kitelezi cha ukubwa wa fonti cha Android husimama kwenye 200% katika Android 14 na matoleo mapya zaidi, na takriban 130% katika matoleo ya zamani. Kwa watu wengi wenye zaidi ya miaka 50 hiyo bado ni ndogo, hasa bila miwani. BigFont ni programu ya Android ya bila malipo inayoweka ukubwa wa fonti katika programu zote kwenye thamani yoyote kuanzia 100% hadi 1000%, bila root.
+S: Sakinisha BigFont :: Ipakue bila malipo kutoka Google Play kisha uifungue.
 S: Fanya kipimo cha macho cha sekunde 30 :: Soma mistari ya mfano kwa umbali wa mkono na programu itapendekeza ukubwa unaofaa macho yako.
 S: Tazama onyesho la kukagua :: Unaona jinsi ujumbe na menyu zitakavyoonekana kabla ya chochote kubadilika.
 S: Gusa Tumia :: Iruhusu programu mara moja kubadilisha mipangilio ya mfumo. Ukubwa mpya hutumika mara moja katika programu zote.
@@ -35,12 +35,12 @@ H: Maswali yanayoulizwa mara kwa mara
 Q: Presbyopia huanza katika umri gani? :: Kwa kawaida kati ya miaka 40 na 45. Huendelea polepole hadi takriban miaka 65.
 Q: Je, kutumia simu husababisha presbyopia? :: Hapana. Presbyopia ni kukakamaa kwa kawaida kwa lenzi kadiri umri unavyoongezeka. Kutazama skrini kwa muda mrefu kunaweza kuchosha macho, lakini hakuisababishi.
 Q: Je, maandishi makubwa yatadhoofisha macho yangu? :: Hapana. Maandishi makubwa hupunguza tu juhudi za kusoma. Hayabadilishi macho yako.
-Q: Ukubwa gani wa fonti unafaa kwa watu wenye zaidi ya miaka 50? :: Inategemea uwezo wako wa kuona na skrini yako. Watu wengi huona 130% hadi 200% inafaa. Fanya kipimo cha macho katika Biggy na uongeze hatua moja zaidi ikiwa kusoma bado kunahitaji juhudi.
+Q: Ukubwa gani wa fonti unafaa kwa watu wenye zaidi ya miaka 50? :: Inategemea uwezo wako wa kuona na skrini yako. Watu wengi huona 130% hadi 200% inafaa. Fanya kipimo cha macho katika BigFont na uongeze hatua moja zaidi ikiwa kusoma bado kunahitaji juhudi.
 ''',
 '''
 T: Simu inachosha macho yako? Kanuni ya 20-20-20 na mipangilio 8 inayosaidia
 D: Macho makavu, yanayowasha au yaliyochoka baada ya muda mrefu kwenye simu ni dalili za uchovu wa macho wa kidijitali. Jifunze kanuni ya 20-20-20, tabia zinazolinda macho na mipangilio ya Android inayofanya kusoma kusichoshe sana.
-A: Uchovu wa macho wa kidijitali ni uchovu, ukavu na kuona ukungu kunakotokana na kutazama skrini kwa muda mrefu. Msaada rahisi zaidi ni kanuni ya 20-20-20: kila baada ya dakika 20, tazama kwa sekunde 20 kitu kilicho umbali wa futi 20, yaani takriban mita 6. Kupepesa macho mara nyingi zaidi, kushika simu mbali zaidi na kukuza maandishi hupunguza mzigo zaidi. Ikiwa fonti kubwa zaidi kwenye simu yako ya Android bado ni ndogo, programu ya bila malipo Biggy huikuza hadi 1000%.
+A: Uchovu wa macho wa kidijitali ni uchovu, ukavu na kuona ukungu kunakotokana na kutazama skrini kwa muda mrefu. Msaada rahisi zaidi ni kanuni ya 20-20-20: kila baada ya dakika 20, tazama kwa sekunde 20 kitu kilicho umbali wa futi 20, yaani takriban mita 6. Kupepesa macho mara nyingi zaidi, kushika simu mbali zaidi na kukuza maandishi hupunguza mzigo zaidi. Ikiwa fonti kubwa zaidi kwenye simu yako ya Android bado ni ndogo, programu ya bila malipo BigFont huikuza hadi 1000%.
 H: Uchovu wa macho wa kidijitali ni nini
 P: Unaposoma kwenye simu, macho hushikilia ulengaji wa karibu kwa muda mrefu na unapepesa mara chache sana kuliko kawaida, mara nyingi nusu yake. Uso wa jicho hukauka na misuli inayolenga huchoka. Madaktari huiita uchovu wa macho wa kidijitali au ugonjwa wa kuona unaotokana na kompyuta.
 P: Haipendezi, lakini kwa watu wengi ni ya muda na hupotea baada ya kupumzika. Ikiwa matatizo yanaendelea hata baada ya macho kupumzika, mwone daktari wa macho, kwa sababu chanzo halisi kinaweza kuwa macho makavu, miwani iliyopitwa na wakati au tatizo jingine.
@@ -68,9 +68,9 @@ L: Mwangaza unaojirekebisha: hulinganisha skrini na mwanga ulio karibu nawe.
 L: Mandhari meusi: mng'ao mdogo zaidi jioni.
 L: Mwanga wa Usiku au Starehe ya macho: rangi zenye joto zaidi baada ya jua kutua.
 L: Kufifisha zaidi: hupunguza mwangaza chini ya kiwango cha chini cha kawaida kwa kusoma kitandani.
-H: Kuza maandishi kadiri unavyohitaji kwa Biggy
-P: Ikiwa hata kwa ukubwa mkubwa zaidi wa fonti bado unainamia skrini, maandishi ni madogo mno kwako. Biggy huweka ukubwa wa fonti wa Android kuanzia 100% hadi 1000% katika programu zote, bila malipo na bila root, ili usome ukiwa umeshika simu kwa umbali wa starehe.
-S: Sakinisha Biggy :: Ipate bila malipo kwenye Google Play.
+H: Kuza maandishi kadiri unavyohitaji kwa BigFont
+P: Ikiwa hata kwa ukubwa mkubwa zaidi wa fonti bado unainamia skrini, maandishi ni madogo mno kwako. BigFont huweka ukubwa wa fonti wa Android kuanzia 100% hadi 1000% katika programu zote, bila malipo na bila root, ili usome ukiwa umeshika simu kwa umbali wa starehe.
+S: Sakinisha BigFont :: Ipate bila malipo kwenye Google Play.
 S: Tafuta ukubwa wako :: Fanya kipimo cha macho cha sekunde 30 au chagua ukubwa kutoka kwenye orodha.
 S: Utumie :: Ruhusu mara moja kubadilisha mipangilio ya mfumo kisha uguse Tumia.
 S: Rekebisha programu mojamoja :: Zipe programu za kusoma ukubwa mkubwa zaidi na uache ramani au programu za benki zikiwa ndogo.
@@ -83,7 +83,7 @@ Q: Je, fonti kubwa husaidia dhidi ya uchovu wa macho? :: Ndiyo. Maandishi makubw
 '''
 T: Jinsi ya kusoma skrini ya simu kwenye jua kali
 D: Huoni skrini ya simu ukiwa nje? Hii ni mipangilio na mbinu rahisi zinazofanya skrini ya Android isomeke kwenye jua la moja kwa moja: mwangaza, utofautishaji, mandhari meupe, maandishi makubwa na mazito zaidi na mengine.
-A: Ili kusoma simu kwenye jua kali, ongeza mwangaza hadi juu kabisa au acha mwangaza unaojirekebisha ukiwa umewashwa, badili hadi mandhari meupe, washa maandishi mazito na maandishi yenye utofautishaji wa juu, na ukuze fonti. Kisha geuza skrini isielekee jua, tafuta kivuli na ufute kioo. Herufi kubwa na nene hubaki zikisomeka hata skrini inapoonekana imefifia, na programu ya bila malipo Biggy hukuza maandishi ya Android hadi 1000%.
+A: Ili kusoma simu kwenye jua kali, ongeza mwangaza hadi juu kabisa au acha mwangaza unaojirekebisha ukiwa umewashwa, badili hadi mandhari meupe, washa maandishi mazito na maandishi yenye utofautishaji wa juu, na ukuze fonti. Kisha geuza skrini isielekee jua, tafuta kivuli na ufute kioo. Herufi kubwa na nene hubaki zikisomeka hata skrini inapoonekana imefifia, na programu ya bila malipo BigFont hukuza maandishi ya Android hadi 1000%.
 H: Kwa nini skrini hufifia kwenye jua
 P: Skrini ya simu hutoa mwanga wake yenyewe, na nje hulazimika kushindana na jua. Mwanga wa jua wa moja kwa moja una nguvu mara nyingi zaidi kuliko skrini yoyote ya simu, na kioo pia huakisi anga kama kioo cha kujitazamia. Vyote viwili hupunguza utofautishaji kati ya herufi na mandharinyuma, ndiyo maana maandishi membamba na madogo hupotea kwanza.
 H: Suluhisho za haraka zinazofanya kazi popote
@@ -102,11 +102,11 @@ L: Ukubwa wa fonti: herufi kubwa hustahimili mng'ao vizuri zaidi kuliko ndogo.
 L: Muda wa skrini kuzimika: muda mrefu zaidi huzuia skrini kufifia unaposoma.
 H: Kwa nini maandishi makubwa na mazito ni muhimu zaidi nje
 P: Mng'ao huondoa utofautishaji, na jicho huhitaji utofautishaji zaidi ili kuona maelezo madogo. Ndiyo maana juani bado unaweza kusoma kichwa cha habari lakini si maandishi madogo yaliyo chini yake. Kukuza na kunenepesha maandishi ndilo badiliko pekee linalofanya kazi kwenye kila simu, zikiwemo modeli za zamani zenye skrini hafifu.
-P: Android husimama kwenye ukubwa wa fonti wa 200% kuanzia toleo la 14 na takriban 130% katika matoleo ya zamani. Biggy hufika 1000% katika programu zote, hivyo unaweza kuweka tayari ukubwa mkubwa wa nje na kurudi kwenye ukubwa wako wa kawaida ukiwa nyumbani.
-S: Sakinisha Biggy :: Ipakue bila malipo kutoka Google Play.
+P: Android husimama kwenye ukubwa wa fonti wa 200% kuanzia toleo la 14 na takriban 130% katika matoleo ya zamani. BigFont hufika 1000% katika programu zote, hivyo unaweza kuweka tayari ukubwa mkubwa wa nje na kurudi kwenye ukubwa wako wa kawaida ukiwa nyumbani.
+S: Sakinisha BigFont :: Ipakue bila malipo kutoka Google Play.
 S: Chagua ukubwa wa nje :: Jaribu kwanza 150% hadi 200% na utazame onyesho la kukagua.
 S: Gusa Tumia :: Iruhusu programu mara moja kubadilisha mipangilio ya mfumo. Maandishi hukua katika programu zote.
-S: Ongeza kigae au wijeti :: Weka tayari kigae cha Mipangilio ya Haraka au wijeti ya Biggy ili ubadilishe ukubwa kwa mguso mmoja unapotoka nje.
+S: Ongeza kigae au wijeti :: Weka tayari kigae cha Mipangilio ya Haraka au wijeti ya BigFont ili ubadilishe ukubwa kwa mguso mmoja unapotoka nje.
 H: Jihadhari na joto na betri
 P: Mwangaza kamili humaliza betri haraka, na simu iliyo juani hupata joto haraka. Inapopata joto kupita kiasi, hufifisha skrini yenyewe ili kulinda skrini na betri. Weka simu kivulini, punguza mwangaza tena ukiingia ndani na usiiache kwenye dashibodi ya gari.
 H: Maswali yanayoulizwa mara kwa mara
@@ -118,7 +118,7 @@ Q: Je, fonti kubwa husaidia nje? :: Ndiyo. Herufi kubwa na nene hubaki zikisomek
 '''
 T: Uoni hafifu na Android: mipangilio 10 ya ufikivu inayofanya simu itumike tena
 D: Mwongozo wa vitendo wa Android kwa watu wenye uoni hafifu, mtoto wa jicho, kuharibika kwa makula au glakoma na kwa familia zao: maandishi makubwa, ukuzaji, utofautishaji, chaguo za rangi, kusoma kwa sauti na kudhibiti kwa sauti.
-A: Android ina zana zenye nguvu kwa uoni hafifu: maandishi makubwa na mazito, utofautishaji wa juu, ukuzaji, urekebishaji wa rangi, Chagua ili Izungumze, kisoma skrini cha TalkBack na udhibiti wa sauti kupitia Mratibu wa Google. Anza na ukubwa wa maandishi na utofautishaji, kisha uongeze ukuzaji na kusoma kwa sauti. Wakati kiwango cha juu cha fonti kilichojengewa ndani ni kidogo mno, programu ya bila malipo Biggy hukipandisha hadi 1000% na kuongeza kikuzaji chenye kamera kinachosoma maandishi yaliyochapishwa kwa sauti.
+A: Android ina zana zenye nguvu kwa uoni hafifu: maandishi makubwa na mazito, utofautishaji wa juu, ukuzaji, urekebishaji wa rangi, Chagua ili Izungumze, kisoma skrini cha TalkBack na udhibiti wa sauti kupitia Mratibu wa Google. Anza na ukubwa wa maandishi na utofautishaji, kisha uongeze ukuzaji na kusoma kwa sauti. Wakati kiwango cha juu cha fonti kilichojengewa ndani ni kidogo mno, programu ya bila malipo BigFont hukipandisha hadi 1000% na kuongeza kikuzaji chenye kamera kinachosoma maandishi yaliyochapishwa kwa sauti.
 H: Uoni hafifu unamaanisha nini
 P: Uoni hafifu ni kupungua kwa uwezo wa kuona ambako miwani, lenzi za kubandika machoni au upasuaji haviwezi kurekebisha kikamilifu. Sababu za kawaida ni kuharibika kwa makula kunakohusiana na umri, mtoto wa jicho, glakoma na ugonjwa wa macho wa kisukari. Baadhi ya watu hupoteza ukali wa kuona, wengine hupoteza sehemu ya kati au pembezoni mwa uwanja wa kuona, na wengi husumbuliwa na mng'ao na utofautishaji hafifu. Ndiyo maana hakuna mpangilio mmoja unaomfaa kila mtu, na inafaa kujaribu kila chaguo hapa chini.
 H: 1. Ukubwa wa fonti
@@ -141,9 +141,9 @@ H: 9. Kudhibiti kwa sauti
 P: Mratibu wa Google anaweza kupiga simu, kutuma ujumbe, kuweka kengele na kufungua programu kwa sauti. Kuandika kwa kutamka, yaani kibonye cha maikrofoni kwenye kibodi, huchukua nafasi ya sehemu kubwa ya kuandika.
 H: 10. Skrini ya kwanza iliyo rahisi zaidi
 P: Ondoa programu usizotumia, baki na ukurasa mmoja wenye aikoni kubwa na uweke anwani muhimu zaidi kwenye skrini ya kwanza. Vitu vichache humaanisha kutafuta kidogo.
-H: Vuka mipaka kwa Biggy
-P: Kwa watu wengi wenye uoni hafifu, fonti kubwa zaidi ya Android bado ni ndogo mno. Biggy huiweka kwenye thamani yoyote kuanzia 100% hadi 1000% katika programu zote, bila malipo na bila root. Kikuzaji chake hutumia kamera kukuza barua, lebo na bili hadi mara 8, kina tochi, kitufe cha kugandisha picha na utofautishaji wa juu, na kinaweza kusoma maandishi yaliyochapishwa kwa sauti.
-S: Sakinisha Biggy :: Ipakue bila malipo kutoka Google Play. Mwanafamilia anaweza kukuwekea.
+H: Vuka mipaka kwa BigFont
+P: Kwa watu wengi wenye uoni hafifu, fonti kubwa zaidi ya Android bado ni ndogo mno. BigFont huiweka kwenye thamani yoyote kuanzia 100% hadi 1000% katika programu zote, bila malipo na bila root. Kikuzaji chake hutumia kamera kukuza barua, lebo na bili hadi mara 8, kina tochi, kitufe cha kugandisha picha na utofautishaji wa juu, na kinaweza kusoma maandishi yaliyochapishwa kwa sauti.
+S: Sakinisha BigFont :: Ipakue bila malipo kutoka Google Play. Mwanafamilia anaweza kukuwekea.
 S: Chagua ukubwa :: Fanya kipimo cha macho cha sekunde 30 au andika asilimia na utazame onyesho la kukagua.
 S: Gusa Tumia :: Ruhusu mara moja kubadilisha mipangilio ya mfumo. Programu zote zitatumia ukubwa mpya.
 S: Fungua kikuzaji :: Elekeza kamera kwenye maandishi yaliyochapishwa, kuza, gandisha picha au acha programu iyasome kwa sauti.
@@ -154,14 +154,14 @@ L: Ongeza njia ya mkato ya ufikivu ili ukuzaji uwe mguso mmoja tu kila wakati.
 L: Muulize daktari wa macho kuhusu huduma za uoni hafifu. Hutoa pia ushauri kuhusu vifaa saidizi na mwanga.
 H: Maswali yanayoulizwa mara kwa mara
 Q: Mpangilio gani wa simu ni bora kwa uoni hafifu? :: Anza na ukubwa mkubwa zaidi wa fonti, maandishi mazito na utofautishaji wa juu. Kisha ongeza Ukuzaji na Chagua ili Izungumze.
-Q: Je, simu inaweza kunisomea maandishi kwa sauti? :: Ndiyo. Chagua ili Izungumze husoma unachogusa, TalkBack husoma kila kitu, na kikuzaji katika Biggy husoma maandishi yaliyochapishwa kupitia kamera.
-Q: Je, kuna ukubwa wa fonti mkubwa kuliko kiwango cha juu cha Android? :: Ndiyo. Biggy hupandisha ukubwa wa fonti wa mfumo hadi 1000% katika programu zote.
+Q: Je, simu inaweza kunisomea maandishi kwa sauti? :: Ndiyo. Chagua ili Izungumze husoma unachogusa, TalkBack husoma kila kitu, na kikuzaji katika BigFont husoma maandishi yaliyochapishwa kupitia kamera.
+Q: Je, kuna ukubwa wa fonti mkubwa kuliko kiwango cha juu cha Android? :: Ndiyo. BigFont hupandisha ukubwa wa fonti wa mfumo hadi 1000% katika programu zote.
 Q: Je, hii inafanya kazi kwenye simu za Samsung na Xiaomi? :: Ndiyo. Chapa zote za Android zina chaguo hizi. Majina ya menyu hutofautiana kidogo, kwa hivyo tafuta jina kwenye Mipangilio.
 ''',
 '''
 T: Ukubwa gani wa fonti ni bora kwa kusoma kwenye simu?
 D: Maandishi kwenye simu yako yanapaswa kuwa makubwa kiasi gani? Jaribio rahisi, ukubwa unaopendekezwa kulingana na umri na uwezo wa kuona, na jinsi ya kuweka ukubwa sahihi wa fonti kwenye Android, hata juu ya kiwango cha juu kilichojengewa ndani.
-A: Ukubwa bora wa fonti ni ule mdogo zaidi unaoweza kuusoma kwa urahisi simu ikiwa kwenye umbali wa starehe wa sentimita 35 hadi 40, bila kukodoa macho wala kusogeza simu karibu. Kwa watu wazima wengi walio chini ya miaka 40, huo ni ukubwa chaguomsingi au hatua moja juu. Watu wengi wenye zaidi ya miaka 45 huona 130% hadi 200% inafaa, na wenye uoni hafifu wanaweza kuhitaji 300% au zaidi. Android husimama kwenye 200% na programu ya bila malipo Biggy hufika 1000%.
+A: Ukubwa bora wa fonti ni ule mdogo zaidi unaoweza kuusoma kwa urahisi simu ikiwa kwenye umbali wa starehe wa sentimita 35 hadi 40, bila kukodoa macho wala kusogeza simu karibu. Kwa watu wazima wengi walio chini ya miaka 40, huo ni ukubwa chaguomsingi au hatua moja juu. Watu wengi wenye zaidi ya miaka 45 huona 130% hadi 200% inafaa, na wenye uoni hafifu wanaweza kuhitaji 300% au zaidi. Android husimama kwenye 200% na programu ya bila malipo BigFont hufika 1000%.
 H: Hakuna ukubwa mmoja ulio bora
 P: Maandishi ya starehe hutegemea mambo matatu: uwezo wako wa kuona, umbali kutoka kwenye skrini na skrini yenyewe. Ukubwa unaofaa kabisa kwenye simu kubwa iliyoshikwa karibu ni mdogo mno kwenye simu ndogo iliyo umbali wa mkono. Umri ndio wenye uzito zaidi, kwa sababu baada ya miaka 40 jicho hulenga karibu kwa shida zaidi na huhitaji utofautishaji na mwanga zaidi.
 H: Jaribio rahisi unaloweza kufanya sasa
@@ -187,14 +187,14 @@ L: Umbali: simu iliyoshikwa karibu mno huchosha macho hata ikiwa na maandishi ma
 H: Jinsi ya kubadilisha ukubwa wa fonti kwenye Android
 P: Fungua Mipangilio, nenda kwenye Onyesho na uchague Ukubwa wa fonti, kwenye simu za Samsung Ukubwa na mtindo wa fonti. Sogeza kitelezi na utazame maandishi ya mfano. Masafa yaliyojengewa ndani husimama kwenye 200% katika Android 14 na matoleo mapya zaidi na takriban 130% katika matoleo ya zamani.
 H: Unapohitaji zaidi ya kiwango cha juu
-P: Biggy ni programu ya Android ya bila malipo inayoweka ukubwa wa fonti wa mfumo kuanzia 100% hadi 1000% katika programu zote, bila root. Hupendekeza ukubwa kwa kipimo cha macho cha sekunde 30 na huonyesha onyesho la kukagua kabla hujautumia.
-S: Sakinisha Biggy :: Ipakue bila malipo kutoka Google Play.
+P: BigFont ni programu ya Android ya bila malipo inayoweka ukubwa wa fonti wa mfumo kuanzia 100% hadi 1000% katika programu zote, bila root. Hupendekeza ukubwa kwa kipimo cha macho cha sekunde 30 na huonyesha onyesho la kukagua kabla hujautumia.
+S: Sakinisha BigFont :: Ipakue bila malipo kutoka Google Play.
 S: Fanya kipimo cha macho :: Shika simu kwenye umbali wako wa kawaida wa kusoma na uchague mstari mdogo zaidi unaousoma kwa urahisi.
 S: Kagua onyesho na utumie :: Tazama onyesho la kukagua, gusa Tumia na uruhusu mara moja kubadilisha mipangilio ya mfumo.
 S: Weka ukubwa kwa kila programu :: Tumia ukubwa mkubwa zaidi kwa gumzo na programu za kusoma, na mdogo kwa ramani na benki.
 H: Maswali yanayoulizwa mara kwa mara
 Q: Ukubwa chaguomsingi wa fonti kwenye Android ni upi? :: Chaguomsingi ni 100%. Kitelezi kwenye Mipangilio hufika 200% katika Android 14 na matoleo mapya zaidi na takriban 130% katika matoleo ya zamani.
-Q: Ukubwa gani wa fonti ni bora kwa wazee? :: Wazee wengi husoma kwa starehe kati ya 130% na 200%, na wengine huhitaji zaidi. Fanya jaribio la dakika moja au kipimo cha macho katika Biggy ili kupata wako.
+Q: Ukubwa gani wa fonti ni bora kwa wazee? :: Wazee wengi husoma kwa starehe kati ya 130% na 200%, na wengine huhitaji zaidi. Fanya jaribio la dakika moja au kipimo cha macho katika BigFont ili kupata wako.
 Q: Je, fonti kubwa ni mbaya kwa macho? :: Hapana. Maandishi makubwa hupunguza juhudi. Hayadhoofishi macho.
-Q: Je, ninaweza kuwa na ukubwa tofauti katika programu tofauti? :: Android ina ukubwa mmoja kwa simu nzima. Kwa kipengele cha Biggy cha ukubwa wa maandishi kwa kila programu, kila programu inaweza kuwa na wake.
+Q: Je, ninaweza kuwa na ukubwa tofauti katika programu tofauti? :: Android ina ukubwa mmoja kwa simu nzima. Kwa kipengele cha BigFont cha ukubwa wa maandishi kwa kila programu, kila programu inaweza kuwa na wake.
 ''')

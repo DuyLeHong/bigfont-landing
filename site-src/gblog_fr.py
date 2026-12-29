@@ -3,7 +3,7 @@ gb('fr',
 '''
 T: Pourquoi le texte du téléphone devient plus difficile à lire après 40 ans, et que faire
 D: Les petits caractères de votre téléphone deviennent flous à la quarantaine ? C'est la presbytie, une évolution normale de l'œil. Voici pourquoi elle apparaît, comment la reconnaître et comment régler un téléphone Android pour relire confortablement.
-A: À partir de 40 ans environ, le cristallin de l'œil perd peu à peu sa souplesse et la mise au point sur les objets proches, comme l'écran d'un téléphone, devient plus difficile. C'est la presbytie, et elle touche presque tout le monde. Des lunettes de lecture la corrigent, et une police plus grande et plus grasse sur le téléphone supprime l'essentiel de l'effort quotidien. Si la plus grande taille de police d'Android reste trop petite, l'application gratuite Biggy la porte jusqu'à 1000%.
+A: À partir de 40 ans environ, le cristallin de l'œil perd peu à peu sa souplesse et la mise au point sur les objets proches, comme l'écran d'un téléphone, devient plus difficile. C'est la presbytie, et elle touche presque tout le monde. Des lunettes de lecture la corrigent, et une police plus grande et plus grasse sur le téléphone supprime l'essentiel de l'effort quotidien. Si la plus grande taille de police d'Android reste trop petite, l'application gratuite BigFont la porte jusqu'à 1000%.
 H: Ce qui change dans vos yeux après 40 ans
 P: Pour faire la mise au point sur un objet proche, un petit muscle de l'œil bombe le cristallin. Dans un œil jeune, le cristallin est souple et cela se fait instantanément. Avec l'âge, il se rigidifie, ne se bombe plus assez, et le point le plus proche que vous voyez nettement s'éloigne. Les ophtalmologistes appellent cela la presbytie. Ce n'est pas une maladie et elle n'est pas causée par l'usage du téléphone.
 P: La plupart des gens la remarquent pour la première fois entre 40 et 45 ans. Elle progresse lentement jusqu'à 65 ans environ, puis se stabilise. Ceux qui ont eu une vue parfaite toute leur vie sont souvent les plus surpris, car ils n'ont jamais eu besoin de lunettes.
@@ -25,8 +25,8 @@ L: Augmentez la taille d'affichage si les boutons et les touches sont difficiles
 L: Ayez assez de lumière autour de vous et évitez un écran lumineux dans une pièce sombre.
 L: Tenez le téléphone un peu plus loin et clignez souvent des yeux.
 H: Quand la plus grande taille de police ne suffit pas
-P: Le curseur de taille de police d'Android s'arrête à 200% sur Android 14 et versions ultérieures, et à environ 130% sur les versions plus anciennes. Pour beaucoup de personnes de plus de 50 ans, c'est encore trop petit, surtout sans lunettes. Biggy est une application Android gratuite qui règle la taille de la police de 100% à 1000% dans toutes les applications, sans root.
-S: Installez Biggy :: Téléchargez-la gratuitement sur Google Play et ouvrez-la.
+P: Le curseur de taille de police d'Android s'arrête à 200% sur Android 14 et versions ultérieures, et à environ 130% sur les versions plus anciennes. Pour beaucoup de personnes de plus de 50 ans, c'est encore trop petit, surtout sans lunettes. BigFont est une application Android gratuite qui règle la taille de la police de 100% à 1000% dans toutes les applications, sans root.
+S: Installez BigFont :: Téléchargez-la gratuitement sur Google Play et ouvrez-la.
 S: Faites le test de vue de 30 secondes :: Lisez les lignes d'exemple à bout de bras et l'application suggère une taille adaptée à vos yeux.
 S: Vérifiez l'aperçu :: Voyez à quoi ressembleront les messages et les menus avant de changer quoi que ce soit.
 S: Appuyez sur Appliquer :: Autorisez une fois l'application à modifier les paramètres système. La nouvelle taille apparaît aussitôt dans toutes les applications.
@@ -35,12 +35,12 @@ H: Questions fréquentes
 Q: À quel âge la presbytie commence-t-elle ? :: En général entre 40 et 45 ans. Elle progresse lentement jusqu'à 65 ans environ.
 Q: L'usage du téléphone cause-t-il la presbytie ? :: Non. C'est un durcissement naturel du cristallin avec l'âge. Un long temps d'écran peut fatiguer les yeux, mais ne cause pas la presbytie.
 Q: Une police plus grande affaiblit-elle les yeux ? :: Non. Une police plus grande réduit seulement l'effort de lecture. Elle ne change pas vos yeux.
-Q: Quelle taille de police convient après 50 ans ? :: Cela dépend de votre vue et de votre écran. Beaucoup de gens sont à l'aise entre 130% et 200%. Faites le test de vue dans Biggy et passez au cran supérieur si la lecture demande encore un effort.
+Q: Quelle taille de police convient après 50 ans ? :: Cela dépend de votre vue et de votre écran. Beaucoup de gens sont à l'aise entre 130% et 200%. Faites le test de vue dans BigFont et passez au cran supérieur si la lecture demande encore un effort.
 ''',
 '''
 T: Yeux fatigués par le téléphone ? La règle 20-20-20 et 8 réglages qui aident
 D: Des yeux secs, qui brûlent ou fatigués après un long moment sur le téléphone sont des signes de fatigue oculaire numérique. Découvrez la règle 20-20-20, les habitudes qui protègent vos yeux et les réglages Android qui rendent la lecture moins fatigante.
-A: La fatigue oculaire numérique, c'est la fatigue, la sécheresse et la vision floue qui apparaissent quand on regarde un écran longtemps. Le remède le plus simple est la règle 20-20-20 : toutes les 20 minutes, regardez quelque chose situé à 20 pieds (environ 6 mètres) pendant 20 secondes. Cligner davantage des yeux, tenir le téléphone plus loin et agrandir le texte réduisent encore la fatigue. Si la plus grande police de votre téléphone Android est encore petite, l'application gratuite Biggy la porte jusqu'à 1000%.
+A: La fatigue oculaire numérique, c'est la fatigue, la sécheresse et la vision floue qui apparaissent quand on regarde un écran longtemps. Le remède le plus simple est la règle 20-20-20 : toutes les 20 minutes, regardez quelque chose situé à 20 pieds (environ 6 mètres) pendant 20 secondes. Cligner davantage des yeux, tenir le téléphone plus loin et agrandir le texte réduisent encore la fatigue. Si la plus grande police de votre téléphone Android est encore petite, l'application gratuite BigFont la porte jusqu'à 1000%.
 H: Qu'est-ce que la fatigue oculaire numérique
 P: Quand vous lisez sur un téléphone, vos yeux maintiennent longtemps une mise au point rapprochée et vous clignez beaucoup moins que d'habitude, souvent moitié moins. La surface de l'œil se dessèche et les muscles de la mise au point se fatiguent. Les médecins parlent de fatigue oculaire numérique ou de syndrome de vision sur ordinateur.
 P: C'est inconfortable, mais chez la plupart des gens c'est passager et cela disparaît avec le repos. Si les symptômes persistent après avoir reposé vos yeux, consultez un ophtalmologiste, car la vraie cause peut être une sécheresse oculaire, une correction de lunettes dépassée ou un autre problème.
@@ -68,9 +68,9 @@ L: Luminosité adaptative : accorde l'écran à la lumière ambiante.
 L: Thème sombre : moins d'éblouissement le soir.
 L: Éclairage nocturne ou confort visuel : des couleurs plus chaudes après le coucher du soleil.
 L: Encore moins lumineux : abaisse la luminosité sous le minimum habituel pour lire au lit.
-H: Un texte aussi grand que nécessaire avec Biggy
-P: Si vous vous penchez encore vers l'écran avec la plus grande taille de police, le texte est trop petit pour vous. Biggy règle la taille de la police Android de 100% à 1000% dans toutes les applications, gratuitement et sans root, pour lire en tenant le téléphone à une distance détendue.
-S: Installez Biggy :: Obtenez-la gratuitement sur Google Play.
+H: Un texte aussi grand que nécessaire avec BigFont
+P: Si vous vous penchez encore vers l'écran avec la plus grande taille de police, le texte est trop petit pour vous. BigFont règle la taille de la police Android de 100% à 1000% dans toutes les applications, gratuitement et sans root, pour lire en tenant le téléphone à une distance détendue.
+S: Installez BigFont :: Obtenez-la gratuitement sur Google Play.
 S: Trouvez votre taille :: Faites le test de vue de 30 secondes ou choisissez une taille dans la liste.
 S: Appliquez :: Autorisez une fois la modification des paramètres système et appuyez sur Appliquer.
 S: Affinez chaque application :: Donnez une taille plus grande aux applications de lecture et gardez les cartes ou la banque plus petites.
@@ -83,7 +83,7 @@ Q: Une police plus grande aide-t-elle contre la fatigue oculaire ? :: Oui. Un te
 '''
 T: Comment lire l'écran de son téléphone en plein soleil
 D: Impossible de voir votre téléphone dehors ? Voici les réglages et astuces simples qui rendent un écran Android lisible en plein soleil : luminosité, contraste, thème clair, texte plus grand et plus gras, et plus encore.
-A: Pour lire un téléphone en plein soleil, poussez la luminosité au maximum ou laissez la luminosité adaptative activée, passez au thème clair, activez le texte en gras et à contraste élevé et agrandissez la police. Puis détournez l'écran du soleil, cherchez de l'ombre et nettoyez la vitre. Des lettres grandes et épaisses restent lisibles même quand l'écran paraît délavé, et l'application gratuite Biggy agrandit le texte d'Android jusqu'à 1000%.
+A: Pour lire un téléphone en plein soleil, poussez la luminosité au maximum ou laissez la luminosité adaptative activée, passez au thème clair, activez le texte en gras et à contraste élevé et agrandissez la police. Puis détournez l'écran du soleil, cherchez de l'ombre et nettoyez la vitre. Des lettres grandes et épaisses restent lisibles même quand l'écran paraît délavé, et l'application gratuite BigFont agrandit le texte d'Android jusqu'à 1000%.
 H: Pourquoi l'écran s'efface au soleil
 P: L'écran d'un téléphone produit sa propre lumière et, dehors, il doit rivaliser avec le soleil. La lumière directe du soleil est bien plus intense que n'importe quel écran, et la vitre reflète aussi le ciel comme un miroir. Les deux effets réduisent le contraste entre les lettres et le fond, si bien que le texte fin et petit disparaît en premier.
 H: Des solutions rapides qui marchent partout
@@ -102,11 +102,11 @@ L: Taille de la police : les grandes lettres résistent bien mieux aux reflets q
 L: Mise en veille de l'écran : un délai plus long évite que l'écran s'assombrisse pendant la lecture.
 H: Pourquoi un texte grand et gras compte le plus à l'extérieur
 P: Les reflets enlèvent du contraste, et l'œil a besoin de plus de contraste pour reconnaître les petits détails. C'est pourquoi, au soleil, vous lisez encore un titre mais pas les petits caractères en dessous. Agrandir et épaissir le texte est le seul changement qui fonctionne sur tous les téléphones, y compris les anciens modèles à l'écran moins lumineux.
-P: Android s'arrête à 200% de taille de police sur la version 14 et ultérieures, et à environ 130% sur les versions plus anciennes. Biggy monte à 1000% dans toutes les applications : vous pouvez préparer une grande taille pour l'extérieur et revenir à votre taille normale à la maison.
-S: Installez Biggy :: Téléchargez-la gratuitement sur Google Play.
+P: Android s'arrête à 200% de taille de police sur la version 14 et ultérieures, et à environ 130% sur les versions plus anciennes. BigFont monte à 1000% dans toutes les applications : vous pouvez préparer une grande taille pour l'extérieur et revenir à votre taille normale à la maison.
+S: Installez BigFont :: Téléchargez-la gratuitement sur Google Play.
 S: Choisissez une taille pour l'extérieur :: Essayez d'abord 150% à 200% et vérifiez l'aperçu.
 S: Appuyez sur Appliquer :: Autorisez une fois l'application à modifier les paramètres système. Le texte grandit dans toutes les applications.
-S: Ajoutez la tuile ou le widget :: Placez la tuile Réglages rapides ou le widget Biggy à portée de main pour changer de taille d'un geste en sortant.
+S: Ajoutez la tuile ou le widget :: Placez la tuile Réglages rapides ou le widget BigFont à portée de main pour changer de taille d'un geste en sortant.
 H: Attention à la chaleur et à la batterie
 P: La luminosité maximale consomme beaucoup plus de batterie, et un téléphone au soleil chauffe vite. Quand il devient trop chaud, il baisse de lui-même la luminosité pour protéger l'écran et la batterie. Gardez le téléphone à l'ombre, rebaissez la luminosité à l'intérieur et ne le laissez pas sur le tableau de bord d'une voiture.
 H: Questions fréquentes
@@ -118,7 +118,7 @@ Q: Une police plus grande aide-t-elle dehors ? :: Oui. Des lettres grandes et gr
 '''
 T: Basse vision et Android : 10 réglages d'accessibilité qui rendent le téléphone à nouveau utilisable
 D: Un guide pratique d'Android pour les personnes malvoyantes, atteintes de cataracte, de dégénérescence maculaire ou de glaucome, et pour leurs proches : grand texte, agrandissement, contraste, options de couleur, lecture à voix haute et commande vocale.
-A: Android offre de solides outils pour la basse vision : texte grand et gras, contraste élevé, agrandissement, correction des couleurs, Sélectionner pour prononcer, le lecteur d'écran TalkBack et la commande vocale avec l'Assistant Google. Commencez par la taille du texte et le contraste, puis ajoutez l'agrandissement et la lecture à voix haute. Quand la police maximale intégrée est trop petite, l'application gratuite Biggy la porte jusqu'à 1000% et ajoute une loupe par caméra qui lit à voix haute le texte imprimé.
+A: Android offre de solides outils pour la basse vision : texte grand et gras, contraste élevé, agrandissement, correction des couleurs, Sélectionner pour prononcer, le lecteur d'écran TalkBack et la commande vocale avec l'Assistant Google. Commencez par la taille du texte et le contraste, puis ajoutez l'agrandissement et la lecture à voix haute. Quand la police maximale intégrée est trop petite, l'application gratuite BigFont la porte jusqu'à 1000% et ajoute une loupe par caméra qui lit à voix haute le texte imprimé.
 H: Ce que signifie la basse vision
 P: La basse vision est une baisse de la vue que les lunettes, les lentilles ou la chirurgie ne peuvent pas corriger complètement. Les causes fréquentes sont la dégénérescence maculaire liée à l'âge, la cataracte, le glaucome et la maladie oculaire diabétique. Certaines personnes perdent en netteté, d'autres perdent le centre ou le bord de leur champ de vision, et beaucoup sont gênées par l'éblouissement et le manque de contraste. C'est pourquoi aucun réglage ne convient à tout le monde, et chaque option ci-dessous mérite d'être essayée.
 H: 1. Taille de la police
@@ -141,9 +141,9 @@ H: 9. Commande vocale
 P: L'Assistant Google peut appeler, envoyer des messages, régler des alarmes et ouvrir des applications à la voix. La saisie vocale, la touche micro du clavier, remplace l'essentiel de la frappe.
 H: 10. Un écran d'accueil plus simple
 P: Retirez les applications que vous n'utilisez pas, gardez une seule page de grandes icônes et placez les contacts les plus importants sur l'écran d'accueil. Moins d'encombrement, c'est moins de recherche.
-H: Dépassez les limites avec Biggy
-P: Pour beaucoup de personnes malvoyantes, la plus grande police d'Android reste bien trop petite. Biggy la règle de 100% à 1000% dans toutes les applications, gratuitement et sans root. Sa loupe utilise la caméra pour agrandir lettres, étiquettes et factures jusqu'à 8x, avec lampe torche, bouton de gel de l'image et contraste élevé, et elle peut lire à voix haute le texte imprimé.
-S: Installez Biggy :: Téléchargez-la gratuitement sur Google Play. Un proche peut aussi la configurer pour vous.
+H: Dépassez les limites avec BigFont
+P: Pour beaucoup de personnes malvoyantes, la plus grande police d'Android reste bien trop petite. BigFont la règle de 100% à 1000% dans toutes les applications, gratuitement et sans root. Sa loupe utilise la caméra pour agrandir lettres, étiquettes et factures jusqu'à 8x, avec lampe torche, bouton de gel de l'image et contraste élevé, et elle peut lire à voix haute le texte imprimé.
+S: Installez BigFont :: Téléchargez-la gratuitement sur Google Play. Un proche peut aussi la configurer pour vous.
 S: Choisissez une taille :: Faites le test de vue de 30 secondes ou saisissez un pourcentage, puis vérifiez l'aperçu.
 S: Appuyez sur Appliquer :: Autorisez une fois la modification des paramètres système. Toutes les applications utilisent la nouvelle taille.
 S: Ouvrez la loupe :: Pointez la caméra sur un texte imprimé, zoomez, figez l'image ou laissez l'application le lire à voix haute.
@@ -154,14 +154,14 @@ L: Ajoutez le raccourci d'accessibilité pour que l'agrandissement soit toujours
 L: Demandez à l'ophtalmologiste où trouver un service de basse vision. On y conseille aussi sur les appareils et l'éclairage.
 H: Questions fréquentes
 Q: Quel est le meilleur réglage de téléphone pour la basse vision ? :: Commencez par la plus grande taille de police, le texte en gras et le contraste élevé. Ajoutez ensuite l'agrandissement et Sélectionner pour prononcer.
-Q: Un téléphone peut-il me lire un texte à voix haute ? :: Oui. Sélectionner pour prononcer lit ce que vous touchez, TalkBack lit tout, et la loupe de Biggy lit le texte imprimé grâce à la caméra.
-Q: Existe-t-il une taille de police supérieure au maximum d'Android ? :: Oui. Biggy porte la taille de police du système jusqu'à 1000% dans toutes les applications.
+Q: Un téléphone peut-il me lire un texte à voix haute ? :: Oui. Sélectionner pour prononcer lit ce que vous touchez, TalkBack lit tout, et la loupe de BigFont lit le texte imprimé grâce à la caméra.
+Q: Existe-t-il une taille de police supérieure au maximum d'Android ? :: Oui. BigFont porte la taille de police du système jusqu'à 1000% dans toutes les applications.
 Q: Cela fonctionne-t-il sur les téléphones Samsung et Xiaomi ? :: Oui. Toutes les marques Android proposent ces options. Les noms des menus diffèrent un peu, alors cherchez le nom dans Paramètres.
 ''',
 '''
 T: Quelle est la meilleure taille de police pour lire sur un téléphone ?
 D: Quelle taille doit avoir le texte de votre téléphone ? Un test simple, des tailles recommandées selon l'âge et la vue, et comment régler la bonne taille de police sur Android, même au-delà du maximum intégré.
-A: La meilleure taille de police est la plus petite que vous lisez facilement en tenant le téléphone à une distance détendue de 35 à 40 centimètres, sans plisser les yeux et sans le rapprocher. Pour la plupart des adultes de moins de 40 ans, c'est la taille par défaut ou un cran au-dessus. Beaucoup de personnes de plus de 45 ans sont à l'aise entre 130% et 200%, et les personnes malvoyantes peuvent avoir besoin de 300% ou plus. Android s'arrête à 200%, et l'application gratuite Biggy monte à 1000%.
+A: La meilleure taille de police est la plus petite que vous lisez facilement en tenant le téléphone à une distance détendue de 35 à 40 centimètres, sans plisser les yeux et sans le rapprocher. Pour la plupart des adultes de moins de 40 ans, c'est la taille par défaut ou un cran au-dessus. Beaucoup de personnes de plus de 45 ans sont à l'aise entre 130% et 200%, et les personnes malvoyantes peuvent avoir besoin de 300% ou plus. Android s'arrête à 200%, et l'application gratuite BigFont monte à 1000%.
 H: Il n'existe pas de taille idéale unique
 P: Un texte confortable dépend de trois choses : votre vue, la distance à l'écran et l'écran lui-même. Une taille parfaite sur un grand téléphone tenu près est trop petite sur un téléphone compact tenu à bout de bras. L'âge compte le plus, car après 40 ans l'œil fait moins bien la mise au point de près et a besoin de plus de contraste et de lumière.
 H: Un test simple à faire tout de suite
@@ -187,14 +187,14 @@ L: Distance : un téléphone tenu trop près fatigue les yeux même avec un gran
 H: Comment changer la taille de la police sur Android
 P: Ouvrez Paramètres, allez dans Affichage et choisissez Taille de la police, ou Taille et style de police sur les téléphones Samsung. Déplacez le curseur et observez le texte d'exemple. La plage intégrée s'arrête à 200% sur Android 14 et versions ultérieures, et à environ 130% sur les versions plus anciennes.
 H: Quand il vous faut plus que le maximum
-P: Biggy est une application Android gratuite qui règle la taille de police du système de 100% à 1000% dans toutes les applications, sans root. Elle suggère une taille grâce à un test de vue de 30 secondes et affiche un aperçu avant d'appliquer.
-S: Installez Biggy :: Téléchargez-la gratuitement sur Google Play.
+P: BigFont est une application Android gratuite qui règle la taille de police du système de 100% à 1000% dans toutes les applications, sans root. Elle suggère une taille grâce à un test de vue de 30 secondes et affiche un aperçu avant d'appliquer.
+S: Installez BigFont :: Téléchargez-la gratuitement sur Google Play.
 S: Faites le test de vue :: Tenez le téléphone à votre distance de lecture habituelle et choisissez la plus petite ligne que vous lisez facilement.
 S: Aperçu et application :: Vérifiez l'aperçu, appuyez sur Appliquer et autorisez une fois la modification des paramètres système.
 S: Réglez des tailles par application :: Utilisez une taille plus grande pour la messagerie et la lecture, et une plus petite pour les cartes et la banque.
 H: Questions fréquentes
 Q: Quelle est la taille de police par défaut sur Android ? :: La valeur par défaut est 100%. Le curseur des Paramètres va jusqu'à 200% sur Android 14 et versions ultérieures, et jusqu'à environ 130% sur les versions plus anciennes.
-Q: Quelle taille de police convient le mieux aux seniors ? :: Beaucoup de seniors lisent confortablement entre 130% et 200%, et certains ont besoin de plus. Utilisez le test d'une minute ou le test de vue de Biggy pour trouver votre taille.
+Q: Quelle taille de police convient le mieux aux seniors ? :: Beaucoup de seniors lisent confortablement entre 130% et 200%, et certains ont besoin de plus. Utilisez le test d'une minute ou le test de vue de BigFont pour trouver votre taille.
 Q: Une grande police est-elle mauvaise pour les yeux ? :: Non. Un texte plus grand réduit l'effort. Il n'affaiblit pas les yeux.
-Q: Puis-je utiliser des tailles différentes selon les applications ? :: Android n'a qu'une seule taille pour tout le téléphone. Avec la taille de texte par application de Biggy, chaque application peut avoir la sienne.
+Q: Puis-je utiliser des tailles différentes selon les applications ? :: Android n'a qu'une seule taille pour tout le téléphone. Avec la taille de texte par application de BigFont, chaque application peut avoir la sienne.
 ''')

@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Localized phone screenshots for the 6 multilingual guides (3 short + 3 long), one set per site language.
 Picture n matches store screenshot n, so the existing localized shot_alts work as captions:
- 0 before/after chat, 1 Biggy font size screen, 2 eye check, 3 per-app sizes, 4 camera magnifier, 5 contacts for parents.
+ 0 before/after chat, 1 BigFont font size screen, 2 eye check, 3 per-app sizes, 4 camera magnifier, 5 contacts for parents.
 Strings: aso-screens-v2/_generator/i18n.json + i18n23.json (store screenshot strings) and i18n_fold_a/b.py (the rest).
 python3 -I shots_guides.py > guides.json ; node gen.js guides.json <out> ; python3 -I webp.py <out> <phone-shots dir>"""
 import json, os, sys
@@ -56,7 +56,7 @@ def specs(k):
         dict(base, file=p + 'chat-a', theme='pixel', screen=chat(16)),
         dict(base, file=p + 'chat-b', theme='pixel', screen=chat(32)),
         dict(base, file=p + '0', compose=dict(imgs=[p + 'chat-a', p + 'chat-b'], labels=[s['before'], s['after']])),
-        dict(base, file=p + '1', theme='app', screen=dict(type='app', app='Biggy', title=s['size'], preview=s['prevtxt'], pvSize=40,
+        dict(base, file=p + '1', theme='app', screen=dict(type='app', app='Big Font', title=s['size'], preview=s['prevtxt'], pvSize=40,
              val=.22, chips=pct, sel=pct[3], tapApply=True, apply=s['apply'])),
         dict(base, file=p + '2', theme='app', screen=dict(type='eye', title=s['eye'], q=s['eyeq'], line=s['eyeline'], pick=4, result=n(s['result']))),
         # 9 replaced 3 on 22/12/2026: per-app sizes go from 100% to 200%

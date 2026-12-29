@@ -3,7 +3,7 @@ gb('sq',
 '''
 T: Pse teksti në telefon lexohet më vështirë pas moshës 40 vjeç dhe çfarë të bëni
 D: Jeni mbi 40 vjeç dhe teksti i vogël në telefon papritur duket i turbullt? Kjo është presbiopia, një ndryshim normal i syrit. Mësoni pse ndodh, si ta dalloni dhe si ta konfiguroni telefonin Android që të lexoni sërish rehat.
-A: Rreth moshës 40 vjeç, thjerrëza brenda syrit e humbet gradualisht elasticitetin, prandaj bëhet më e vështirë të fokusohen gjërat e afërta, si ekrani i telefonit. Kjo quhet presbiopi dhe prek pothuajse të gjithë. Syzet e leximit e korrigjojnë, ndërsa teksti më i madh dhe më i trashë në telefon heq pjesën më të madhe të lodhjes së përditshme. Nëse madhësia më e madhe e shkronjave në Android është ende e vogël, aplikacioni falas Biggy e rrit deri në 1000%.
+A: Rreth moshës 40 vjeç, thjerrëza brenda syrit e humbet gradualisht elasticitetin, prandaj bëhet më e vështirë të fokusohen gjërat e afërta, si ekrani i telefonit. Kjo quhet presbiopi dhe prek pothuajse të gjithë. Syzet e leximit e korrigjojnë, ndërsa teksti më i madh dhe më i trashë në telefon heq pjesën më të madhe të lodhjes së përditshme. Nëse madhësia më e madhe e shkronjave në Android është ende e vogël, aplikacioni falas BigFont e rrit deri në 1000%.
 H: Çfarë ndryshon në sy pas të 40-ave
 P: Për të fokusuar diçka afër, një muskul i vogël brenda syrit e bën thjerrëzën më të fryrë. Në syrin e ri thjerrëza është e butë dhe kjo ndodh menjëherë. Me moshën thjerrëza ngurtësohet, nuk përkulet më mjaftueshëm dhe pika më e afërt që shihni qartë largohet. Mjekët e syve e quajnë presbiopi. Nuk është sëmundje dhe nuk shkaktohet nga përdorimi i telefonit.
 P: Shumica e njerëzve e vënë re për herë të parë midis moshës 40 dhe 45 vjeç. Përkeqësohet ngadalë deri rreth moshës 65 vjeç dhe pastaj stabilizohet. Njerëzit që kanë parë shkëlqyeshëm gjithë jetën shpesh habiten më shumë, sepse nuk kanë pasur kurrë nevojë për syze.
@@ -25,8 +25,8 @@ L: Rritni Madhësinë e shfaqjes nëse e keni të vështirë të prekni butonat 
 L: Kini mjaft dritë përreth dhe shmangni ekranin e ndritshëm në dhomë të errët.
 L: Mbajeni telefonin pak më larg dhe pulitni sytë shpesh.
 H: Kur as madhësia më e madhe e shkronjave nuk mjafton
-P: Rrëshqitësi i madhësisë së shkronjave në Android ndalet në 200% në Android 14 e më të ri dhe rreth 130% në versionet më të vjetra. Për shumë njerëz mbi 50 vjeç kjo është ende e vogël, sidomos pa syze. Biggy është një aplikacion falas për Android që e vendos madhësinë e shkronjave në të gjitha aplikacionet në çdo vlerë nga 100% deri në 1000%, pa root.
-S: Instaloni Biggy :: Shkarkojeni falas nga Google Play dhe hapeni.
+P: Rrëshqitësi i madhësisë së shkronjave në Android ndalet në 200% në Android 14 e më të ri dhe rreth 130% në versionet më të vjetra. Për shumë njerëz mbi 50 vjeç kjo është ende e vogël, sidomos pa syze. BigFont është një aplikacion falas për Android që e vendos madhësinë e shkronjave në të gjitha aplikacionet në çdo vlerë nga 100% deri në 1000%, pa root.
+S: Instaloni BigFont :: Shkarkojeni falas nga Google Play dhe hapeni.
 S: Bëni testin e syve 30 sekonda :: Lexoni rreshtat shembull në largësinë e krahut dhe aplikacioni sugjeron një madhësi që u përshtatet syve tuaj.
 S: Shihni pamjen paraprake :: Shihni si do të duken mesazhet dhe menytë përpara se të ndryshojë diçka.
 S: Prekni Zbato :: Lejojeni një herë aplikacionin të ndryshojë cilësimet e sistemit. Madhësia e re zbatohet menjëherë në të gjitha aplikacionet.
@@ -35,12 +35,12 @@ H: Pyetje të shpeshta
 Q: Në çfarë moshe fillon presbiopia? :: Zakonisht midis 40 dhe 45 vjeç. Përparon ngadalë deri rreth moshës 65 vjeç.
 Q: A e shkakton përdorimi i telefonit presbiopinë? :: Jo. Presbiopia është ngurtësimi natyror i thjerrëzës me moshën. Shikimi i gjatë i ekranit mund t'i lodhë sytë, por nuk e shkakton atë.
 Q: A do t'i dobësojë sytë e mi teksti më i madh? :: Jo. Teksti më i madh vetëm ul mundimin gjatë leximit. Nuk i ndryshon sytë tuaj.
-Q: Cila madhësi shkronjash është e mirë për mbi 50 vjeç? :: Varet nga shikimi dhe ekrani juaj. Shumë njerëz e gjejnë të rehatshme 130% deri në 200%. Bëni testin e syve në Biggy dhe shtoni edhe një hap nëse leximi kërkon ende mundim.
+Q: Cila madhësi shkronjash është e mirë për mbi 50 vjeç? :: Varet nga shikimi dhe ekrani juaj. Shumë njerëz e gjejnë të rehatshme 130% deri në 200%. Bëni testin e syve në BigFont dhe shtoni edhe një hap nëse leximi kërkon ende mundim.
 ''',
 '''
 T: Telefoni ju lodh sytë? Rregulli 20-20-20 dhe 8 cilësime që ndihmojnë
 D: Sytë e thatë, që djegin ose të lodhur pas shumë kohe në telefon janë shenja të lodhjes dixhitale të syve. Mësoni rregullin 20-20-20, zakonet që mbrojnë sytë dhe cilësimet e Android-it që e bëjnë leximin më pak të lodhshëm.
-A: Lodhja dixhitale e syve është lodhja, tharja dhe shikimi i turbullt që vijnë nga shikimi i gjatë i ekranit. Ndihma më e thjeshtë është rregulli 20-20-20: çdo 20 minuta, shikoni për 20 sekonda diçka 20 këmbë larg, pra rreth 6 metra. Pulitja më e shpeshtë, mbajtja e telefonit më larg dhe teksti më i madh e ulin ngarkesën edhe më shumë. Nëse shkronjat më të mëdha në telefonin tuaj Android janë ende të vogla, aplikacioni falas Biggy i rrit deri në 1000%.
+A: Lodhja dixhitale e syve është lodhja, tharja dhe shikimi i turbullt që vijnë nga shikimi i gjatë i ekranit. Ndihma më e thjeshtë është rregulli 20-20-20: çdo 20 minuta, shikoni për 20 sekonda diçka 20 këmbë larg, pra rreth 6 metra. Pulitja më e shpeshtë, mbajtja e telefonit më larg dhe teksti më i madh e ulin ngarkesën edhe më shumë. Nëse shkronjat më të mëdha në telefonin tuaj Android janë ende të vogla, aplikacioni falas BigFont i rrit deri në 1000%.
 H: Çfarë është lodhja dixhitale e syve
 P: Kur lexoni në telefon, sytë mbajnë fokusin afër për një kohë të gjatë dhe ju pulitni shumë më rrallë se zakonisht, shpesh sa gjysma. Sipërfaqja e syrit thahet dhe muskujt që fokusojnë lodhen. Mjekët e quajnë lodhje dixhitale e syve ose sindroma e shikimit kompjuterik.
 P: Është e pakëndshme, por te shumica e njerëzve është e përkohshme dhe kalon me pushim. Nëse shqetësimet vazhdojnë edhe pasi sytë janë çlodhur, shkoni te mjeku i syve, sepse shkaku i vërtetë mund të jetë syri i thatë, një recetë e vjetër syzesh ose një problem tjetër.
@@ -68,9 +68,9 @@ L: Ndriçimi përshtatës: e përshtat ekranin me dritën përreth.
 L: Tema e errët: më pak verbim në mbrëmje.
 L: Drita e natës ose Rehatia e syve: ngjyra më të ngrohta pas perëndimit të diellit.
 L: Zbehje shtesë: e ul ndriçimin nën minimumin e zakonshëm për lexim në shtrat.
-H: Bëjeni tekstin aq të madh sa ju duhet me Biggy
-P: Nëse edhe me madhësinë më të madhe të shkronjave përkuleni drejt ekranit, teksti është tepër i vogël për ju. Biggy e vendos madhësinë e shkronjave të Android-it nga 100% deri në 1000% në të gjitha aplikacionet, falas dhe pa root, që të lexoni me telefonin në largësi të rehatshme.
-S: Instaloni Biggy :: Merreni falas në Google Play.
+H: Bëjeni tekstin aq të madh sa ju duhet me BigFont
+P: Nëse edhe me madhësinë më të madhe të shkronjave përkuleni drejt ekranit, teksti është tepër i vogël për ju. BigFont e vendos madhësinë e shkronjave të Android-it nga 100% deri në 1000% në të gjitha aplikacionet, falas dhe pa root, që të lexoni me telefonin në largësi të rehatshme.
+S: Instaloni BigFont :: Merreni falas në Google Play.
 S: Gjeni madhësinë tuaj :: Bëni testin e syve 30 sekonda ose zgjidhni një madhësi nga lista.
 S: Zbatojeni :: Lejoni një herë ndryshimin e cilësimeve të sistemit dhe prekni Zbato.
 S: Rregulloni aplikacionet një nga një :: Jepuni aplikacioneve të leximit madhësi më të madhe dhe lërini hartat ose aplikacionet bankare më të vogla.
@@ -83,7 +83,7 @@ Q: A ndihmojnë shkronjat më të mëdha kundër lodhjes së syve? :: Po. Teksti
 '''
 T: Si ta lexoni ekranin e telefonit në diell të fortë
 D: Nuk e shihni ekranin e telefonit jashtë? Ja cilësimet dhe truket e thjeshta që e bëjnë ekranin e Android-it të lexueshëm në diell të drejtpërdrejtë: ndriçimi, kontrasti, tema e çelët, tekst më i madh e më i trashë dhe të tjera.
-A: Për ta lexuar telefonin në diell të fortë, ngrijeni ndriçimin në maksimum ose lëreni të aktivizuar ndriçimin përshtatës, kaloni në temën e çelët, aktivizoni tekstin e trashë dhe tekstin me kontrast të lartë dhe rritni shkronjat. Pastaj kthejeni ekranin nga ana tjetër e diellit, gjeni hije dhe fshijeni xhamin. Shkronjat e mëdha e të trasha mbeten të lexueshme edhe kur ekrani duket i zbehtë, dhe aplikacioni falas Biggy e rrit tekstin e Android-it deri në 1000%.
+A: Për ta lexuar telefonin në diell të fortë, ngrijeni ndriçimin në maksimum ose lëreni të aktivizuar ndriçimin përshtatës, kaloni në temën e çelët, aktivizoni tekstin e trashë dhe tekstin me kontrast të lartë dhe rritni shkronjat. Pastaj kthejeni ekranin nga ana tjetër e diellit, gjeni hije dhe fshijeni xhamin. Shkronjat e mëdha e të trasha mbeten të lexueshme edhe kur ekrani duket i zbehtë, dhe aplikacioni falas BigFont e rrit tekstin e Android-it deri në 1000%.
 H: Pse ekrani zbehet në diell
 P: Ekrani i telefonit prodhon dritën e vet dhe jashtë duhet të konkurrojë me diellin. Drita e drejtpërdrejtë e diellit është shumë herë më e fortë se çdo ekran telefoni, dhe xhami gjithashtu e pasqyron qiellin si pasqyrë. Të dyja e ulin kontrastin midis shkronjave dhe sfondit, prandaj teksti i hollë dhe i vogël zhduket i pari.
 H: Zgjidhje të shpejta që funksionojnë kudo
@@ -102,11 +102,11 @@ L: Madhësia e shkronjave: shkronjat e mëdha i përballojnë reflektimet shumë
 L: Koha e fikjes së ekranit: një kohë më e gjatë nuk e lë ekranin të zbehet ndërsa lexoni.
 H: Pse jashtë ka më shumë rëndësi teksti i madh e i trashë
 P: Reflektimi e heq kontrastin, dhe syri ka nevojë për më shumë kontrast që të dallojë hollësitë e vogla. Prandaj në diell ende mund të lexoni një titull, por jo tekstin e vogël poshtë tij. Zmadhimi dhe trashja e tekstit është i vetmi ndryshim që funksionon në çdo telefon, përfshirë modelet e vjetra me ekran më të dobët.
-P: Android ndalet në 200% madhësi shkronjash nga versioni 14 dhe rreth 130% në versionet më të vjetra. Biggy arrin 1000% në të gjitha aplikacionet, kështu që mund të mbani gati një madhësi të madhe për jashtë dhe të ktheheni te e zakonshmja në shtëpi.
-S: Instaloni Biggy :: Shkarkojeni falas nga Google Play.
+P: Android ndalet në 200% madhësi shkronjash nga versioni 14 dhe rreth 130% në versionet më të vjetra. BigFont arrin 1000% në të gjitha aplikacionet, kështu që mund të mbani gati një madhësi të madhe për jashtë dhe të ktheheni te e zakonshmja në shtëpi.
+S: Instaloni BigFont :: Shkarkojeni falas nga Google Play.
 S: Zgjidhni një madhësi për jashtë :: Provoni fillimisht 150% deri në 200% dhe shihni pamjen paraprake.
 S: Prekni Zbato :: Lejojeni një herë aplikacionin të ndryshojë cilësimet e sistemit. Teksti zmadhohet në të gjitha aplikacionet.
-S: Shtoni pllakëzën ose miniaplikacionin :: Mbani gati pllakëzën e Cilësimeve të shpejta ose miniaplikacionin e Biggy për ta ndryshuar madhësinë me një prekje kur dilni jashtë.
+S: Shtoni pllakëzën ose miniaplikacionin :: Mbani gati pllakëzën e Cilësimeve të shpejta ose miniaplikacionin e BigFont për ta ndryshuar madhësinë me një prekje kur dilni jashtë.
 H: Kujdes nga nxehtësia dhe bateria
 P: Ndriçimi i plotë e shkarkon shpejt baterinë, dhe telefoni në diell nxehet shpejt. Kur mbinxehet, e zbeh vetë ekranin për të mbrojtur ekranin dhe baterinë. Mbajeni telefonin në hije, uleni sërish ndriçimin kur hyni brenda dhe mos e lini mbi panelin e makinës.
 H: Pyetje të shpeshta
@@ -118,7 +118,7 @@ Q: A ndihmojnë shkronjat më të mëdha jashtë? :: Po. Shkronjat e mëdha e t�
 '''
 T: Shikimi i dobët dhe Android: 10 cilësime aksesueshmërie që e bëjnë telefonin sërish të përdorshëm
 D: Udhëzues praktik i Android-it për njerëzit me shikim të dobët, katarakt, degjenerim makular ose glaukomë dhe për familjet e tyre: tekst më i madh, zmadhim, kontrast, opsione ngjyrash, lexim me zë dhe kontroll me zë.
-A: Android ka mjete të fuqishme për shikimin e dobët: tekst më të madh dhe të trashë, kontrast të lartë, zmadhim, korrigjim ngjyrash, “Zgjidh për të folur”, lexuesin e ekranit TalkBack dhe kontroll me zë përmes Asistentit të Google. Filloni me madhësinë e tekstit dhe kontrastin, pastaj shtoni zmadhimin dhe leximin me zë. Kur maksimumi i integruar i shkronjave është tepër i vogël, aplikacioni falas Biggy e ngre deri në 1000% dhe shton një zmadhues me kamerë që e lexon me zë tekstin e shtypur.
+A: Android ka mjete të fuqishme për shikimin e dobët: tekst më të madh dhe të trashë, kontrast të lartë, zmadhim, korrigjim ngjyrash, “Zgjidh për të folur”, lexuesin e ekranit TalkBack dhe kontroll me zë përmes Asistentit të Google. Filloni me madhësinë e tekstit dhe kontrastin, pastaj shtoni zmadhimin dhe leximin me zë. Kur maksimumi i integruar i shkronjave është tepër i vogël, aplikacioni falas BigFont e ngre deri në 1000% dhe shton një zmadhues me kamerë që e lexon me zë tekstin e shtypur.
 H: Çfarë do të thotë shikim i dobët
 P: Shikimi i dobët është shikim i ulur që syzet, lentet e kontaktit ose operacioni nuk mund ta korrigjojnë plotësisht. Shkaqe të zakonshme janë degjenerimi makular i lidhur me moshën, katarakti, glaukoma dhe sëmundja diabetike e syrit. Disa njerëz humbin mprehtësinë, disa humbin qendrën ose skajet e fushës së shikimit, dhe shumëkush shqetësohet nga verbimi e kontrasti i dobët. Prandaj nuk ka një cilësim të vetëm për të gjithë dhe ia vlen të provoni secilin nga opsionet më poshtë.
 H: 1. Madhësia e shkronjave
@@ -141,9 +141,9 @@ H: 9. Kontrolli me zë
 P: Asistenti i Google mund të telefonojë, të dërgojë mesazhe, të vendosë alarme dhe të hapë aplikacione me zë. Shkrimi me zë, pra tasti i mikrofonit në tastierë, zëvendëson pjesën më të madhe të shkrimit.
 H: 10. Ekran bazë më i thjeshtë
 P: Hiqni aplikacionet që nuk i përdorni, lini një faqe me ikona të mëdha dhe vendosni kontaktet më të rëndësishme në ekranin bazë. Më pak rrëmujë do të thotë më pak kërkim.
-H: Përtej kufijve me Biggy
-P: Për shumë njerëz me shikim të dobët, shkronjat më të mëdha të Android-it janë ende tepër të vogla. Biggy i vendos në çdo vlerë nga 100% deri në 1000% në të gjitha aplikacionet, falas dhe pa root. Zmadhuesi i tij përdor kamerën për të zmadhuar letra, etiketa dhe fatura deri në 8 herë, ka elektrik dore, buton ngrirjeje dhe kontrast të lartë, si dhe mund ta lexojë me zë tekstin e shtypur.
-S: Instaloni Biggy :: Shkarkojeni falas nga Google Play. Mund t'jua konfigurojë edhe një familjar.
+H: Përtej kufijve me BigFont
+P: Për shumë njerëz me shikim të dobët, shkronjat më të mëdha të Android-it janë ende tepër të vogla. BigFont i vendos në çdo vlerë nga 100% deri në 1000% në të gjitha aplikacionet, falas dhe pa root. Zmadhuesi i tij përdor kamerën për të zmadhuar letra, etiketa dhe fatura deri në 8 herë, ka elektrik dore, buton ngrirjeje dhe kontrast të lartë, si dhe mund ta lexojë me zë tekstin e shtypur.
+S: Instaloni BigFont :: Shkarkojeni falas nga Google Play. Mund t'jua konfigurojë edhe një familjar.
 S: Zgjidhni një madhësi :: Bëni testin e syve 30 sekonda ose shkruani një përqindje dhe shihni pamjen paraprake.
 S: Prekni Zbato :: Lejoni një herë ndryshimin e cilësimeve të sistemit. Të gjitha aplikacionet do të përdorin madhësinë e re.
 S: Hapni zmadhuesin :: Drejtojeni kamerën nga teksti i shtypur, zmadhoni, ngrini pamjen ose lëreni aplikacionin ta lexojë me zë.
@@ -154,14 +154,14 @@ L: Shtoni shkurtoren e aksesueshmërisë që zmadhimi të jetë gjithmonë një 
 L: Pyesni mjekun e syve për shërbimet për shikimin e dobët. Ata këshillojnë edhe për mjete ndihmëse dhe ndriçimin.
 H: Pyetje të shpeshta
 Q: Cili është cilësimi më i mirë i telefonit për shikimin e dobët? :: Filloni me madhësinë më të madhe të shkronjave, tekstin e trashë dhe kontrastin e lartë. Pastaj shtoni Zmadhimin dhe “Zgjidh për të folur”.
-Q: A mund të ma lexojë telefoni tekstin me zë? :: Po. “Zgjidh për të folur” lexon atë që prekni, TalkBack lexon gjithçka, dhe zmadhuesi në Biggy e lexon tekstin e shtypur përmes kamerës.
-Q: A ka madhësi shkronjash më të madhe se maksimumi i Android-it? :: Po. Biggy e ngre madhësinë e shkronjave të sistemit deri në 1000% në të gjitha aplikacionet.
+Q: A mund të ma lexojë telefoni tekstin me zë? :: Po. “Zgjidh për të folur” lexon atë që prekni, TalkBack lexon gjithçka, dhe zmadhuesi në BigFont e lexon tekstin e shtypur përmes kamerës.
+Q: A ka madhësi shkronjash më të madhe se maksimumi i Android-it? :: Po. BigFont e ngre madhësinë e shkronjave të sistemit deri në 1000% në të gjitha aplikacionet.
 Q: A funksionon kjo në telefonat Samsung dhe Xiaomi? :: Po. Të gjitha markat Android i kanë këto opsione. Emrat e menyve ndryshojnë pak, prandaj kërkojeni emrin te Cilësimet.
 ''',
 '''
 T: Cila është madhësia më e mirë e shkronjave për të lexuar në telefon?
 D: Sa i madh duhet të jetë teksti në telefonin tuaj? Një test i thjeshtë, madhësitë e rekomanduara sipas moshës dhe shikimit, dhe si të vendosni madhësinë e duhur të shkronjave në Android, edhe mbi maksimumin e integruar.
-A: Madhësia më e mirë e shkronjave është më e vogla që e lexoni lehtë me telefonin në largësi të rehatshme prej 35 deri në 40 centimetrash, pa picërruar sytë dhe pa e afruar telefonin. Për shumicën e të rriturve nën 40 vjeç, kjo është madhësia e parazgjedhur ose një hap më lart. Shumë njerëz mbi 45 vjeç e gjejnë të rehatshme 130% deri në 200%, dhe njerëzit me shikim të dobët mund të kenë nevojë për 300% ose më shumë. Android ndalet në 200%, ndërsa aplikacioni falas Biggy arrin 1000%.
+A: Madhësia më e mirë e shkronjave është më e vogla që e lexoni lehtë me telefonin në largësi të rehatshme prej 35 deri në 40 centimetrash, pa picërruar sytë dhe pa e afruar telefonin. Për shumicën e të rriturve nën 40 vjeç, kjo është madhësia e parazgjedhur ose një hap më lart. Shumë njerëz mbi 45 vjeç e gjejnë të rehatshme 130% deri në 200%, dhe njerëzit me shikim të dobët mund të kenë nevojë për 300% ose më shumë. Android ndalet në 200%, ndërsa aplikacioni falas BigFont arrin 1000%.
 H: Nuk ka një madhësi të vetme më të mirë
 P: Teksti i rehatshëm varet nga tri gjëra: shikimi juaj, largësia nga ekrani dhe vetë ekrani. Një madhësi e përsosur në një telefon të madh të mbajtur afër është tepër e vogël në një telefon të vogël në largësinë e krahut. Mosha ka më shumë rëndësi, sepse pas të 40-ave syri e ka më të vështirë të fokusojë afër dhe ka nevojë për më shumë kontrast e dritë.
 H: Një test i thjeshtë që mund ta bëni tani
@@ -187,14 +187,14 @@ L: Largësia: telefoni i mbajtur tepër afër i lodh sytë edhe me tekst të mad
 H: Si ta ndryshoni madhësinë e shkronjave në Android
 P: Hapni Cilësimet, shkoni te Ekrani dhe zgjidhni Madhësia e shkronjave, në telefonat Samsung Madhësia dhe stili i shkronjave. Lëvizeni rrëshqitësin dhe shikoni tekstin shembull. Gama e integruar ndalet në 200% në Android 14 e më të ri dhe rreth 130% në versionet më të vjetra.
 H: Kur ju duhet më shumë se maksimumi
-P: Biggy është një aplikacion falas për Android që e vendos madhësinë e shkronjave të sistemit nga 100% deri në 1000% në të gjitha aplikacionet, pa root. Sugjeron një madhësi me një test sysh 30 sekonda dhe shfaq pamjen paraprake përpara se ta zbatoni.
-S: Instaloni Biggy :: Shkarkojeni falas nga Google Play.
+P: BigFont është një aplikacion falas për Android që e vendos madhësinë e shkronjave të sistemit nga 100% deri në 1000% në të gjitha aplikacionet, pa root. Sugjeron një madhësi me një test sysh 30 sekonda dhe shfaq pamjen paraprake përpara se ta zbatoni.
+S: Instaloni BigFont :: Shkarkojeni falas nga Google Play.
 S: Bëni testin e syve :: Mbajeni telefonin në largësinë tuaj të zakonshme të leximit dhe zgjidhni rreshtin më të vogël që e lexoni lehtë.
 S: Kontrolloni pamjen paraprake dhe zbatoni :: Shihni pamjen paraprake, prekni Zbato dhe lejoni një herë ndryshimin e cilësimeve të sistemit.
 S: Vendosni madhësi për çdo aplikacion :: Përdorni madhësi më të madhe për bisedat dhe aplikacionet e leximit, dhe më të vogël për hartat dhe bankën.
 H: Pyetje të shpeshta
 Q: Cila është madhësia e parazgjedhur e shkronjave në Android? :: E parazgjedhura është 100%. Rrëshqitësi te Cilësimet arrin 200% në Android 14 e më të ri dhe rreth 130% në versionet më të vjetra.
-Q: Cila madhësi shkronjash është më e mira për të moshuarit? :: Shumë të moshuar lexojnë rehat midis 130% dhe 200%, dhe disave u duhet më shumë. Bëni testin njëminutësh ose testin e syve në Biggy për të gjetur tuajën.
+Q: Cila madhësi shkronjash është më e mira për të moshuarit? :: Shumë të moshuar lexojnë rehat midis 130% dhe 200%, dhe disave u duhet më shumë. Bëni testin njëminutësh ose testin e syve në BigFont për të gjetur tuajën.
 Q: A janë shkronjat më të mëdha të dëmshme për sytë? :: Jo. Teksti më i madh e ul mundimin. Nuk i dobëson sytë.
-Q: A mund të kem madhësi të ndryshme në aplikacione të ndryshme? :: Android ka një madhësi për gjithë telefonin. Me veçorinë e Biggy për madhësinë e tekstit sipas aplikacionit, çdo aplikacion mund të ketë të vetën.
+Q: A mund të kem madhësi të ndryshme në aplikacione të ndryshme? :: Android ka një madhësi për gjithë telefonin. Me veçorinë e BigFont për madhësinë e tekstit sipas aplikacionit, çdo aplikacion mund të ketë të vetën.
 ''')

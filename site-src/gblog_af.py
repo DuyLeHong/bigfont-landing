@@ -3,7 +3,7 @@ gb('af',
 '''
 T: Hoekom foonteks ná 40 moeiliker lees en wat jy kan doen
 D: Is jy ouer as 40 en lyk klein teks op jou foon skielik vaag? Dit is presbiopie, 'n normale verandering in die oog. Kyk hoekom dit gebeur, hoe om dit te herken en hoe om jou Android-foon op te stel sodat jy weer gemaklik kan lees.
-A: Rondom ouderdom 40 verloor die lens in die oog geleidelik sy buigsaamheid, sodat dit moeiliker word om op nabye dinge soos 'n foonskerm te fokus. Dit word presbiopie of ouderdomsversiendheid genoem en raak byna almal. 'n Leesbril korrigeer dit, en groter, vetter teks op jou foon neem die meeste van die daaglikse inspanning weg. As Android se grootste lettergrootte nog te klein is, vergroot die gratis app Biggy dit tot 1000%.
+A: Rondom ouderdom 40 verloor die lens in die oog geleidelik sy buigsaamheid, sodat dit moeiliker word om op nabye dinge soos 'n foonskerm te fokus. Dit word presbiopie of ouderdomsversiendheid genoem en raak byna almal. 'n Leesbril korrigeer dit, en groter, vetter teks op jou foon neem die meeste van die daaglikse inspanning weg. As Android se grootste lettergrootte nog te klein is, vergroot die gratis app BigFont dit tot 1000%.
 H: Wat ná 40 in jou oë verander
 P: Om op iets naby te fokus, laat 'n klein spiertjie binne die oog die lens ronder word. In 'n jong oog is die lens sag en dit gebeur onmiddellik. Met ouderdom word die lens stywer, dit kan nie meer genoeg buig nie en die naaste punt wat jy skerp sien, skuif verder weg. Oogkundiges noem dit presbiopie. Dit is nie 'n siekte nie en dit word nie deur foongebruik veroorsaak nie.
 P: Die meeste mense merk dit die eerste keer tussen 40 en 45 op. Dit vererger stadig tot ongeveer 65 en stabiliseer dan. Mense wat hul hele lewe lank perfek gesien het, is dikwels die verbaasste, want hulle het nog nooit 'n bril nodig gehad nie.
@@ -25,8 +25,8 @@ L: Verhoog die Vertoongrootte as knoppies en sleutels moeilik is om raak te druk
 L: Sorg vir genoeg lig rondom jou en vermy 'n helder skerm in 'n donker kamer.
 L: Hou die foon 'n bietjie verder weg en knip jou oë gereeld.
 H: Wanneer selfs die grootste lettergrootte nie genoeg is nie
-P: Android se lettergrootte-skuifbalk stop by 200% in Android 14 en nuwer en by ongeveer 130% in ouer weergawes. Vir baie mense ouer as 50 is dit steeds te klein, veral sonder 'n bril. Biggy is 'n gratis Android-app wat die lettergrootte in alle apps op enige waarde van 100% tot 1000% stel, sonder root.
-S: Installeer Biggy :: Laai dit gratis van Google Play af en maak dit oop.
+P: Android se lettergrootte-skuifbalk stop by 200% in Android 14 en nuwer en by ongeveer 130% in ouer weergawes. Vir baie mense ouer as 50 is dit steeds te klein, veral sonder 'n bril. BigFont is 'n gratis Android-app wat die lettergrootte in alle apps op enige waarde van 100% tot 1000% stel, sonder root.
+S: Installeer BigFont :: Laai dit gratis van Google Play af en maak dit oop.
 S: Doen die oogtoets van 30 sekondes :: Lees die voorbeeldreëls op armlengte en die app stel 'n grootte voor wat by jou oë pas.
 S: Kyk na die voorskou :: Jy sien hoe boodskappe en kieslyste gaan lyk voordat enigiets verander.
 S: Tik op Pas toe :: Laat die app een keer toe om stelselinstellings te verander. Die nuwe grootte word dadelik in alle apps toegepas.
@@ -35,12 +35,12 @@ H: Gereelde vrae
 Q: Op watter ouderdom begin presbiopie? :: Gewoonlik tussen 40 en 45. Dit vorder stadig tot ongeveer 65.
 Q: Veroorsaak foongebruik presbiopie? :: Nee. Presbiopie is die natuurlike verstywing van die lens met ouderdom. Om lank na 'n skerm te kyk kan jou oë moeg maak, maar dit veroorsaak dit nie.
 Q: Sal groter teks my oë swakker maak? :: Nee. Groter teks verminder net die inspanning van lees. Dit verander nie jou oë nie.
-Q: Watter lettergrootte is goed vir mense ouer as 50? :: Dit hang af van jou sig en jou skerm. Baie mense vind 130% tot 200% gemaklik. Doen die oogtoets in Biggy en voeg nog een stap by as lees steeds moeite kos.
+Q: Watter lettergrootte is goed vir mense ouer as 50? :: Dit hang af van jou sig en jou skerm. Baie mense vind 130% tot 200% gemaklik. Doen die oogtoets in BigFont en voeg nog een stap by as lees steeds moeite kos.
 ''',
 '''
 T: Maak jou foon jou oë moeg? Die 20-20-20-reël en 8 instellings wat help
 D: Droë, brandende of moeë oë ná 'n lang tyd op jou foon is tekens van digitale oogspanning. Leer die 20-20-20-reël, gewoontes wat jou oë beskerm en die Android-instellings wat lees minder vermoeiend maak.
-A: Digitale oogspanning is die moegheid, droogheid en vae sig wat ontstaan wanneer jy lank na 'n skerm kyk. Die eenvoudigste hulp is die 20-20-20-reël: kyk elke 20 minute vir 20 sekondes na iets wat 20 voet, dus ongeveer 6 meter, ver is. Om meer gereeld te knip, die foon verder te hou en teks groter te maak, verminder die las nog meer. As die grootste lettertipe op jou Android-foon nog te klein is, vergroot die gratis app Biggy dit tot 1000%.
+A: Digitale oogspanning is die moegheid, droogheid en vae sig wat ontstaan wanneer jy lank na 'n skerm kyk. Die eenvoudigste hulp is die 20-20-20-reël: kyk elke 20 minute vir 20 sekondes na iets wat 20 voet, dus ongeveer 6 meter, ver is. Om meer gereeld te knip, die foon verder te hou en teks groter te maak, verminder die las nog meer. As die grootste lettertipe op jou Android-foon nog te klein is, vergroot die gratis app BigFont dit tot 1000%.
 H: Wat digitale oogspanning is
 P: Wanneer jy op 'n foon lees, hou jou oë lank fokus op naby en knip jy baie minder as gewoonlik, dikwels net die helfte. Die oppervlak van die oog droog uit en die spiere wat fokus, word moeg. Dokters noem dit digitale oogspanning of rekenaarsigsindroom.
 P: Dit is ongemaklik, maar by die meeste mense tydelik en dit verdwyn met rus. As die klagtes voortduur nadat jou oë gerus het, gaan na 'n oogkundige, want die werklike oorsaak kan droë oë, 'n verouderde brilvoorskrif of 'n ander probleem wees.
@@ -68,9 +68,9 @@ L: Aanpasbare helderheid: pas die skerm by die lig rondom jou aan.
 L: Donker tema: minder skittering in die aand.
 L: Naglig of Oogtroos: warmer kleure ná sononder.
 L: Ekstra dof: verlaag die helderheid tot onder die gewone minimum vir lees in die bed.
-H: Maak teks so groot soos jy nodig het met Biggy
-P: As jy selfs by die grootste lettergrootte na die skerm toe leun, is die teks te klein vir jou. Biggy stel Android se lettergrootte van 100% tot 1000% in alle apps, gratis en sonder root, sodat jy kan lees met die foon op 'n gemaklike afstand.
-S: Installeer Biggy :: Kry dit gratis op Google Play.
+H: Maak teks so groot soos jy nodig het met BigFont
+P: As jy selfs by die grootste lettergrootte na die skerm toe leun, is die teks te klein vir jou. BigFont stel Android se lettergrootte van 100% tot 1000% in alle apps, gratis en sonder root, sodat jy kan lees met die foon op 'n gemaklike afstand.
+S: Installeer BigFont :: Kry dit gratis op Google Play.
 S: Vind jou grootte :: Doen die oogtoets van 30 sekondes of kies 'n grootte uit die lys.
 S: Pas dit toe :: Laat een keer toe dat stelselinstellings verander word en tik op Pas toe.
 S: Verstel individuele apps :: Gee lees-apps 'n groter grootte en hou kaarte of bank-apps kleiner.
@@ -83,7 +83,7 @@ Q: Help 'n groter lettertipe teen oogspanning? :: Ja. Met groter teks kan jy die
 '''
 T: Hoe om jou foonskerm in helder sonlig te lees
 D: Kan jy nie jou foonskerm buite sien nie? Hier is die instellings en eenvoudige truuks wat 'n Android-skerm in direkte sonlig leesbaar maak: helderheid, kontras, ligte tema, groter en vetter teks en meer.
-A: Om jou foon in helder sonlig te lees, stel die helderheid op maksimum of laat aanpasbare helderheid aan, skakel oor na die ligte tema, skakel vet teks en hoëkontrasteks aan en maak die lettertipe groter. Draai dan die skerm weg van die son, soek skaduwee en vee die glas af. Groot, dik letters bly leesbaar selfs wanneer die skerm verbleik lyk, en die gratis app Biggy vergroot Android-teks tot 1000%.
+A: Om jou foon in helder sonlig te lees, stel die helderheid op maksimum of laat aanpasbare helderheid aan, skakel oor na die ligte tema, skakel vet teks en hoëkontrasteks aan en maak die lettertipe groter. Draai dan die skerm weg van die son, soek skaduwee en vee die glas af. Groot, dik letters bly leesbaar selfs wanneer die skerm verbleik lyk, en die gratis app BigFont vergroot Android-teks tot 1000%.
 H: Hoekom die skerm in sonlig verbleik
 P: 'n Foonskerm maak sy eie lig en moet buite met die son meeding. Direkte sonlig is baie keer sterker as enige foonskerm, en die glas weerkaats boonop die lug soos 'n spieël. Albei verlaag die kontras tussen letters en agtergrond, en daarom verdwyn dun, klein teks eerste.
 H: Vinnige oplossings wat oral werk
@@ -102,11 +102,11 @@ L: Lettergrootte: groot letters oorleef skittering baie beter as klein letters.
 L: Skermuittelling: 'n langer tyd keer dat die skerm verdof terwyl jy lees.
 H: Hoekom groot vet teks buite die belangrikste is
 P: Skittering neem kontras weg, en die oog het meer kontras nodig om fyn besonderhede te sien. Daarom kan jy in die son nog 'n opskrif lees, maar nie die klein teks daaronder nie. Om teks groter en vetter te maak is die een verandering wat op elke foon werk, ook op ouer modelle met 'n swakker skerm.
-P: Android stop by 200% lettergrootte vanaf weergawe 14 en by ongeveer 130% in ouer weergawes. Biggy gaan tot 1000% in alle apps, sodat jy 'n groot grootte vir buite gereed kan hou en tuis na jou gewone grootte kan terugkeer.
-S: Installeer Biggy :: Laai dit gratis van Google Play af.
+P: Android stop by 200% lettergrootte vanaf weergawe 14 en by ongeveer 130% in ouer weergawes. BigFont gaan tot 1000% in alle apps, sodat jy 'n groot grootte vir buite gereed kan hou en tuis na jou gewone grootte kan terugkeer.
+S: Installeer BigFont :: Laai dit gratis van Google Play af.
 S: Kies 'n grootte vir buite :: Probeer eers 150% tot 200% en kyk na die voorskou.
 S: Tik op Pas toe :: Laat die app een keer toe om stelselinstellings te verander. Teks word in alle apps groter.
-S: Voeg die teël of legstuk by :: Hou die Kitsinstellings-teël of die Biggy-legstuk byderhand om die grootte met een tik te verander wanneer jy uitgaan.
+S: Voeg die teël of legstuk by :: Hou die Kitsinstellings-teël of die BigFont-legstuk byderhand om die grootte met een tik te verander wanneer jy uitgaan.
 H: Pas op vir hitte en die battery
 P: Volle helderheid tap die battery vinnig, en 'n foon in die son word vinnig warm. Wanneer dit oorverhit, verdof dit self die skerm om die skerm en battery te beskerm. Hou die foon in die skaduwee, verlaag die helderheid weer binnenshuis en moenie dit op 'n motor se paneelbord los nie.
 H: Gereelde vrae
@@ -118,7 +118,7 @@ Q: Help 'n groter lettertipe buite? :: Ja. Groot, dik letters bly leesbaar by ba
 '''
 T: Swak sig en Android: 10 toeganklikheidsinstellings wat die foon weer bruikbaar maak
 D: 'n Praktiese Android-gids vir mense met swak sig, katarakte, makulêre degenerasie of gloukoom en vir hul families: groter teks, vergroting, kontras, kleuropsies, hardop voorlees en stembeheer.
-A: Android het kragtige hulpmiddels vir swak sig: groter en vet teks, hoë kontras, vergroting, kleurkorreksie, Kies om te praat, die skermleser TalkBack en stembeheer met Google Assistent. Begin met teksgrootte en kontras, en voeg dan vergroting en hardop voorlees by. Wanneer die ingeboude maksimum lettergrootte te klein is, lig die gratis app Biggy dit tot 1000% en voeg 'n vergrootglas met die kamera by wat gedrukte teks hardop voorlees.
+A: Android het kragtige hulpmiddels vir swak sig: groter en vet teks, hoë kontras, vergroting, kleurkorreksie, Kies om te praat, die skermleser TalkBack en stembeheer met Google Assistent. Begin met teksgrootte en kontras, en voeg dan vergroting en hardop voorlees by. Wanneer die ingeboude maksimum lettergrootte te klein is, lig die gratis app BigFont dit tot 1000% en voeg 'n vergrootglas met die kamera by wat gedrukte teks hardop voorlees.
 H: Wat swak sig beteken
 P: Swak sig is verminderde sig wat 'n bril, kontaklense of 'n operasie nie heeltemal kan korrigeer nie. Algemene oorsake is ouderdomsverwante makulêre degenerasie, katarakte, gloukoom en diabetiese oogsiekte. Sommige mense verloor skerpte, ander verloor die middel of die rande van hul gesigsveld, en baie sukkel met skittering en swak kontras. Daarom is daar nie een instelling vir almal nie en is dit die moeite werd om elke opsie hieronder te probeer.
 H: 1. Lettergrootte
@@ -141,9 +141,9 @@ H: 9. Stembeheer
 P: Google Assistent kan met jou stem bel, boodskappe stuur, wekkers stel en apps oopmaak. Stemtik, dit wil sê die mikrofoonsleutel op die sleutelbord, vervang die meeste tikwerk.
 H: 10. 'n Eenvoudiger tuisskerm
 P: Verwyder apps wat jy nie gebruik nie, hou een bladsy met groot ikone en sit die belangrikste kontakte op die tuisskerm. Minder rommel beteken minder soek.
-H: Verby die perke met Biggy
-P: Vir baie mense met swak sig is Android se grootste lettertipe steeds te klein. Biggy stel dit op enige waarde van 100% tot 1000% in alle apps, gratis en sonder root. Die vergrootglas gebruik die kamera om briewe, etikette en rekeninge tot 8 keer te vergroot, het 'n flitslig, 'n vriesknoppie en hoë kontras, en kan gedrukte teks hardop voorlees.
-S: Installeer Biggy :: Laai dit gratis van Google Play af. 'n Familielid kan dit vir jou opstel.
+H: Verby die perke met BigFont
+P: Vir baie mense met swak sig is Android se grootste lettertipe steeds te klein. BigFont stel dit op enige waarde van 100% tot 1000% in alle apps, gratis en sonder root. Die vergrootglas gebruik die kamera om briewe, etikette en rekeninge tot 8 keer te vergroot, het 'n flitslig, 'n vriesknoppie en hoë kontras, en kan gedrukte teks hardop voorlees.
+S: Installeer BigFont :: Laai dit gratis van Google Play af. 'n Familielid kan dit vir jou opstel.
 S: Kies 'n grootte :: Doen die oogtoets van 30 sekondes of tik 'n persentasie in en kyk na die voorskou.
 S: Tik op Pas toe :: Laat een keer toe dat stelselinstellings verander word. Alle apps sal die nuwe grootte gebruik.
 S: Maak die vergrootglas oop :: Rig die kamera op gedrukte teks, zoem in, vries die beeld of laat die app dit hardop voorlees.
@@ -154,14 +154,14 @@ L: Voeg die toeganklikheidskortpad by sodat vergroting altyd een tik ver is.
 L: Vra die oogkundige oor dienste vir swak sig. Hulle gee ook raad oor hulpmiddels en beligting.
 H: Gereelde vrae
 Q: Wat is die beste fooninstelling vir swak sig? :: Begin met die grootste lettergrootte, vet teks en hoë kontras. Voeg dan Vergroting en Kies om te praat by.
-Q: Kan my foon teks hardop vir my voorlees? :: Ja. Kies om te praat lees wat jy tik, TalkBack lees alles en die vergrootglas in Biggy lees gedrukte teks deur die kamera.
-Q: Is daar 'n lettergrootte groter as Android se maksimum? :: Ja. Biggy lig die stelsel se lettergrootte tot 1000% in alle apps.
+Q: Kan my foon teks hardop vir my voorlees? :: Ja. Kies om te praat lees wat jy tik, TalkBack lees alles en die vergrootglas in BigFont lees gedrukte teks deur die kamera.
+Q: Is daar 'n lettergrootte groter as Android se maksimum? :: Ja. BigFont lig die stelsel se lettergrootte tot 1000% in alle apps.
 Q: Werk dit op Samsung- en Xiaomi-fone? :: Ja. Alle Android-handelsmerke het hierdie opsies. Die name van die kieslyste verskil effens, so soek die naam in Instellings.
 ''',
 '''
 T: Wat is die beste lettergrootte om op 'n foon te lees?
 D: Hoe groot moet die teks op jou foon wees? 'n Eenvoudige toets, aanbevole groottes volgens ouderdom en sig, en hoe om die regte lettergrootte op Android te stel, selfs bo die ingeboude maksimum.
-A: Die beste lettergrootte is die kleinste een wat jy maklik lees met die foon op 'n gemaklike afstand van 35 tot 40 sentimeter, sonder om jou oë op skrefies te trek of die foon nader te bring. Vir die meeste volwassenes onder 40 is dit die verstekgrootte of een stap hoër. Baie mense ouer as 45 vind 130% tot 200% gemaklik, en mense met swak sig het dalk 300% of meer nodig. Android stop by 200% en die gratis app Biggy gaan tot 1000%.
+A: Die beste lettergrootte is die kleinste een wat jy maklik lees met die foon op 'n gemaklike afstand van 35 tot 40 sentimeter, sonder om jou oë op skrefies te trek of die foon nader te bring. Vir die meeste volwassenes onder 40 is dit die verstekgrootte of een stap hoër. Baie mense ouer as 45 vind 130% tot 200% gemaklik, en mense met swak sig het dalk 300% of meer nodig. Android stop by 200% en die gratis app BigFont gaan tot 1000%.
 H: Daar is nie een beste grootte nie
 P: Gemaklike teks hang van drie dinge af: jou sig, die afstand na die skerm en die skerm self. 'n Grootte wat perfek is op 'n groot foon wat jy naby hou, is te klein op 'n klein foon op armlengte. Ouderdom tel die meeste, want ná 40 fokus die oog moeiliker op naby en het dit meer kontras en meer lig nodig.
 H: 'n Eenvoudige toets wat jy nou kan doen
@@ -187,14 +187,14 @@ L: Afstand: 'n foon wat te naby gehou word, maak die oë moeg selfs met groot te
 H: Hoe om die lettergrootte op Android te verander
 P: Maak Instellings oop, gaan na Skerm en kies Lettergrootte, op Samsung-fone Lettergrootte en -styl. Skuif die balk en kyk na die voorbeeldteks. Die ingeboude reeks stop by 200% in Android 14 en nuwer en by ongeveer 130% in ouer weergawes.
 H: Wanneer jy meer as die maksimum nodig het
-P: Biggy is 'n gratis Android-app wat die stelsel se lettergrootte van 100% tot 1000% in alle apps stel, sonder root. Dit stel 'n grootte voor met 'n oogtoets van 30 sekondes en wys 'n voorskou voordat jy dit toepas.
-S: Installeer Biggy :: Laai dit gratis van Google Play af.
+P: BigFont is 'n gratis Android-app wat die stelsel se lettergrootte van 100% tot 1000% in alle apps stel, sonder root. Dit stel 'n grootte voor met 'n oogtoets van 30 sekondes en wys 'n voorskou voordat jy dit toepas.
+S: Installeer BigFont :: Laai dit gratis van Google Play af.
 S: Doen die oogtoets :: Hou die foon op jou gewone leesafstand en kies die kleinste reël wat jy maklik lees.
 S: Kyk na die voorskou en pas toe :: Gaan die voorskou na, tik op Pas toe en laat een keer toe dat stelselinstellings verander word.
 S: Stel groottes per app :: Gebruik 'n groter grootte vir klets- en lees-apps en 'n kleiner een vir kaarte en bankdienste.
 H: Gereelde vrae
 Q: Wat is die verstek-lettergrootte op Android? :: Die verstek is 100%. Die skuifbalk in Instellings gaan tot 200% in Android 14 en nuwer en tot ongeveer 130% in ouer weergawes.
-Q: Watter lettergrootte is die beste vir senior burgers? :: Baie senior burgers lees gemaklik tussen 130% en 200%, en sommige het meer nodig. Doen die toets van een minuut of die oogtoets in Biggy om joune te vind.
+Q: Watter lettergrootte is die beste vir senior burgers? :: Baie senior burgers lees gemaklik tussen 130% en 200%, en sommige het meer nodig. Doen die toets van een minuut of die oogtoets in BigFont om joune te vind.
 Q: Is 'n groter lettertipe sleg vir jou oë? :: Nee. Groter teks verminder inspanning. Dit maak die oë nie swakker nie.
-Q: Kan ek verskillende groottes in verskillende apps hê? :: Android het een grootte vir die hele foon. Met Biggy se teksgrootte-per-app-funksie kan elke app sy eie hê.
+Q: Kan ek verskillende groottes in verskillende apps hê? :: Android het een grootte vir die hele foon. Met BigFont se teksgrootte-per-app-funksie kan elke app sy eie hê.
 ''')

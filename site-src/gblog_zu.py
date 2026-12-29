@@ -3,7 +3,7 @@ gb('zu',
 '''
 T: Kungani umbhalo wefoni uba nzima ukuwufunda ngemva kweminyaka engu-40 nokuthi yini ongayenza
 D: Ingabe umbhalo omncane efonini yakho usuvele wafiphala ngemva kweminyaka engu-40? Lokhu yi-presbyopia, ushintsho lwemvelo lwamehlo oluhambisana nokukhula. Funda ukuthi kungani lwenzeka, ungalubona kanjani nokuthi ungayilungisa kanjani ifoni ye-Android ukuze uphinde ufunde kahle.
-A: Cishe eminyakeni engu-40 ilensi yeso ilahlekelwa kancane kancane ukuthamba kwayo, ngakho kuba nzima ukugxila ezintweni eziseduze njengesikrini sefoni. Lokhu kubizwa ngokuthi yi-presbyopia futhi kwenzeka cishe kubo bonke abantu. Izibuko zokufunda ziyakulungisa, kanti umbhalo omkhulu nogqamile efonini ususa ingxenye enkulu yokukhathala kwansuku zonke. Uma nosayizi wefonti omkhulu kunayo yonke ye-Android usabonakala umncane, uhlelo lokusebenza lwamahhala i-Biggy luwukhulisa uze ufike ku-1000%.
+A: Cishe eminyakeni engu-40 ilensi yeso ilahlekelwa kancane kancane ukuthamba kwayo, ngakho kuba nzima ukugxila ezintweni eziseduze njengesikrini sefoni. Lokhu kubizwa ngokuthi yi-presbyopia futhi kwenzeka cishe kubo bonke abantu. Izibuko zokufunda ziyakulungisa, kanti umbhalo omkhulu nogqamile efonini ususa ingxenye enkulu yokukhathala kwansuku zonke. Uma nosayizi wefonti omkhulu kunayo yonke ye-Android usabonakala umncane, uhlelo lokusebenza lwamahhala i-BigFont luwukhulisa uze ufike ku-1000%.
 H: Okushintshayo emehlweni ngemva kweminyaka engu-40
 P: Ukuze ligxile entweni eseduze, umsipha omncane ongaphakathi kweso wenza ilensi ibe yindilinga kakhudlwana. Esweni elisha ilensi ithambile futhi lokhu kwenzeka ngokushesha. Njengoba umuntu ekhula, ilensi iba lukhuni, ayisakwazi ukugoba ngokwanele, futhi indawo eseduze kakhulu ongayibona kahle iya kude. Odokotela bamehlo bakubiza ngokuthi yi-presbyopia. Akusona isifo futhi akubangelwa wukusebenzisa ifoni.
 P: Abantu abaningi bakuqaphela okokuqala phakathi kweminyaka engu-40 nengu-45. Kuyakhula kancane kuze kube cishe iminyaka engu-65, bese kuzinza. Abantu ababebona kahle impilo yabo yonke bavame ukumangala kakhulu, ngoba abakaze badinge izibuko ngaphambili.
@@ -25,8 +25,8 @@ L: Yandisa usayizi wesibonisi uma kunzima ukucindezela izinkinobho nokhiye.
 L: Qiniseka ukuthi kunokukhanya okwanele eduze kwakho futhi ugweme isikrini esikhanyayo ekamelweni elimnyama.
 L: Bamba ifoni kude kancane futhi ucwayize njalo.
 H: Uma nosayizi wefonti omkhulu kunayo yonke unganele
-P: Isilayida sosayizi wefonti se-Android sima ku-200% ku-Android 14 nezinguqulo ezintsha, cishe ku-130% ezinguqulweni ezindala. Kubantu abaningi abangaphezu kweminyaka engu-50, ikakhulukazi ngaphandle kwezibuko, lokhu kusencane. I-Biggy wuhlelo lokusebenza lwe-Android lwamahhala olusetha usayizi wefonti kuzo zonke izinhlelo zokusebenza kunoma yiliphi inani elisuka ku-100% liye ku-1000%, ngaphandle kwe-root.
-S: Faka i-Biggy :: Yilande mahhala ku-Google Play bese uyayivula.
+P: Isilayida sosayizi wefonti se-Android sima ku-200% ku-Android 14 nezinguqulo ezintsha, cishe ku-130% ezinguqulweni ezindala. Kubantu abaningi abangaphezu kweminyaka engu-50, ikakhulukazi ngaphandle kwezibuko, lokhu kusencane. I-BigFont wuhlelo lokusebenza lwe-Android lwamahhala olusetha usayizi wefonti kuzo zonke izinhlelo zokusebenza kunoma yiliphi inani elisuka ku-100% liye ku-1000%, ngaphandle kwe-root.
+S: Faka i-BigFont :: Yilande mahhala ku-Google Play bese uyayivula.
 S: Yenza ukuhlolwa kwamehlo kwemizuzwana engu-30 :: Funda imigqa yesampula uyibambe ebangeni lengalo eyeluliwe, bese uhlelo luphakamisa usayizi ofanele amehlo akho.
 S: Buka ukubuka kuqala :: Uzobona ukuthi imilayezo namamenyu kuzobukeka kanjani ngaphambi kokuba kushintshe lutho.
 S: Thepha okuthi Sebenzisa :: Vumela uhlelo kanye ukuthi lushintshe izilungiselelo zesistimu. Usayizi omusha uqala ukusebenza ngokushesha kuzo zonke izinhlelo zokusebenza.
@@ -35,12 +35,12 @@ H: Imibuzo evame ukubuzwa
 Q: I-presbyopia iqala eminyakeni emingaki? :: Ngokuvamile phakathi kweminyaka engu-40 nengu-45. Iyakhula kancane kuze kube cishe iminyaka engu-65.
 Q: Ingabe ukusebenzisa ifoni kubangela i-presbyopia? :: Cha. I-presbyopia wukuqina kwemvelo kwelensi njengoba umuntu ekhula. Ukubuka isikrini isikhathi eside kungakhathaza amehlo, kodwa akuyona imbangela yayo.
 Q: Ingabe umbhalo omkhulu uzokwenza amehlo ami abe buthaka? :: Cha. Umbhalo omkhulu unciphisa umzamo wokufunda kuphela. Awuwashintshi amehlo akho.
-Q: Yimuphi usayizi wefonti olungele abantu abangaphezu kweminyaka engu-50? :: Kuya ngokubona kwakho nesikrini sakho. Abantu abaningi bakhululeka ku-130% kuya ku-200%. Yenza ukuhlolwa kwamehlo ku-Biggy bese wenyuka izinga elilodwa uma ukufunda kusadinga umzamo.
+Q: Yimuphi usayizi wefonti olungele abantu abangaphezu kweminyaka engu-50? :: Kuya ngokubona kwakho nesikrini sakho. Abantu abaningi bakhululeka ku-130% kuya ku-200%. Yenza ukuhlolwa kwamehlo ku-BigFont bese wenyuka izinga elilodwa uma ukufunda kusadinga umzamo.
 ''',
 '''
 T: Ingabe ifoni ikhathaza amehlo akho? Umthetho ka-20-20-20 nezilungiselelo ezingu-8 ezisizayo
 D: Amehlo omile, ashisayo noma akhathele ngemva kwesikhathi eside efonini yizimpawu zokukhathala kwamehlo okubangelwa yizikrini. Funda umthetho ka-20-20-20, imikhuba evikela amehlo nezilungiselelo ze-Android ezenza ukufunda kube lula.
-A: Ukukhathala kwamehlo okubangelwa yizikrini wukukhathala, ukoma nokubona okufiphele okuvela ngokubuka isikrini isikhathi eside kakhulu. Isixazululo esilula kunazo zonke wumthetho ka-20-20-20: njalo ngemizuzu engu-20 buka into ekude ngamafidi angu-20, okungukuthi cishe amamitha angu-6, imizuzwana engu-20. Ukucwayiza kaningi, ukubamba ifoni kude nokukhulisa umbhalo kunciphisa umzamo nakakhulu. Uma nefonti enkulu kunazo zonke yefoni yakho ye-Android isabonakala incane, uhlelo lokusebenza lwamahhala i-Biggy luyikhulisa ize ifike ku-1000%.
+A: Ukukhathala kwamehlo okubangelwa yizikrini wukukhathala, ukoma nokubona okufiphele okuvela ngokubuka isikrini isikhathi eside kakhulu. Isixazululo esilula kunazo zonke wumthetho ka-20-20-20: njalo ngemizuzu engu-20 buka into ekude ngamafidi angu-20, okungukuthi cishe amamitha angu-6, imizuzwana engu-20. Ukucwayiza kaningi, ukubamba ifoni kude nokukhulisa umbhalo kunciphisa umzamo nakakhulu. Uma nefonti enkulu kunazo zonke yefoni yakho ye-Android isabonakala incane, uhlelo lokusebenza lwamahhala i-BigFont luyikhulisa ize ifike ku-1000%.
 H: Kuyini ukukhathala kwamehlo okubangelwa yizikrini
 P: Uma ufunda efonini, amehlo akho ahlala egxile ebangeni elifanayo eliseduze isikhathi eside, futhi ucwayiza kancane kakhulu kunokujwayelekile, ngokuvamile ingxenye kuphela. Ingaphezulu leso liyoma futhi imisipha elungisa ukubona iyakhathala. Odokotela bakubiza ngokuthi wukukhathala kwamehlo kwedijithali noma i-computer vision syndrome.
 P: Akukhululekile, kodwa kubantu abaningi kungokwesikhashana futhi kuyaphela ngemva kokuphumula. Uma izinkinga ziqhubeka nangemva kokuphumuza amehlo, bona udokotela wamehlo, ngoba imbangela yangempela kungaba ngamehlo omile, amandla ezibuko asephelelwe yisikhathi noma enye inkinga.
@@ -68,9 +68,9 @@ L: Ukukhanya okuzivumelanisayo: kuvumelanisa isikrini nokukhanya okuseduze.
 L: Itimu emnyama: ukubenyezela okuncane ebusuku.
 L: Ukukhanya kwasebusuku noma ukunethezeka kwamehlo: imibala efudumele ngemva kokushona kwelanga.
 L: Ukufiphala okwengeziwe: kwehlisa ukukhanya kube ngaphansi kwezinga eliphansi elijwayelekile ukuze ufunde embhedeni.
-H: Khulisa umbhalo ngendlela oyidingayo nge-Biggy
-P: Uma usagobela esikrinini noma usebenzisa usayizi wefonti omkhulu kunayo yonke, umbhalo mncane kakhulu kuwe. I-Biggy isetha usayizi wefonti ye-Android kusuka ku-100% kuya ku-1000% kuzo zonke izinhlelo zokusebenza, mahhala futhi ngaphandle kwe-root, ngakho ungabamba ifoni ebangeni elikhululekile ufunde.
-S: Faka i-Biggy :: Yilande mahhala ku-Google Play.
+H: Khulisa umbhalo ngendlela oyidingayo nge-BigFont
+P: Uma usagobela esikrinini noma usebenzisa usayizi wefonti omkhulu kunayo yonke, umbhalo mncane kakhulu kuwe. I-BigFont isetha usayizi wefonti ye-Android kusuka ku-100% kuya ku-1000% kuzo zonke izinhlelo zokusebenza, mahhala futhi ngaphandle kwe-root, ngakho ungabamba ifoni ebangeni elikhululekile ufunde.
+S: Faka i-BigFont :: Yilande mahhala ku-Google Play.
 S: Thola usayizi wakho :: Yenza ukuhlolwa kwamehlo kwemizuzwana engu-30 noma ukhethe usayizi ohlwini.
 S: Sebenzisa :: Vumela kanye ukushintsha izilungiselelo zesistimu bese uthepha okuthi Sebenzisa.
 S: Lungisa izinhlelo ngazinye :: Nika izinhlelo zokufunda usayizi omkhulu bese ugcina amamephu noma izinhlelo zebhange zincane.
@@ -83,7 +83,7 @@ Q: Ingabe ifonti enkulu iyasiza ekukhathaleni kwamehlo? :: Yebo. Umbhalo omkhulu
 '''
 T: Indlela yokufunda isikrini sefoni elangeni elikhanya kakhulu
 D: Awusiboni isikrini sefoni yakho ngaphandle? Nazi izilungiselelo namasu alula enza isikrini se-Android sifundeke elangeni eliqondile: ukukhanya, ukugqama, itimu ekhanyayo, umbhalo omkhulu nogqamile nokunye.
-A: Ukuze ufunde ifoni elangeni elikhanya kakhulu, beka ukukhanya ezingeni eliphezulu noma ushiye ukukhanya okuzivumelanisayo kuvuliwe, shintshela kutimu ekhanyayo, vula umbhalo ogqamile nombhalo onokugqama okuphezulu bese ukhulisa ifonti. Ngemva kwalokho phendula isikrini sisuke elangeni, thola umthunzi bese usula ingilazi. Izinhlamvu ezinkulu nezigqamile zihlala zifundeka noma isikrini sibonakala siphaphathekile, kanti uhlelo lokusebenza lwamahhala i-Biggy lukhulisa umbhalo we-Android uze ufike ku-1000%.
+A: Ukuze ufunde ifoni elangeni elikhanya kakhulu, beka ukukhanya ezingeni eliphezulu noma ushiye ukukhanya okuzivumelanisayo kuvuliwe, shintshela kutimu ekhanyayo, vula umbhalo ogqamile nombhalo onokugqama okuphezulu bese ukhulisa ifonti. Ngemva kwalokho phendula isikrini sisuke elangeni, thola umthunzi bese usula ingilazi. Izinhlamvu ezinkulu nezigqamile zihlala zifundeka noma isikrini sibonakala siphaphathekile, kanti uhlelo lokusebenza lwamahhala i-BigFont lukhulisa umbhalo we-Android uze ufike ku-1000%.
 H: Kungani isikrini siphaphatheka elangeni
 P: Isikrini sefoni sikhiqiza ukukhanya kwaso, futhi ngaphandle kufanele sincintisane nelanga. Ukukhanya kwelanga okuqondile kunamandla izikhathi eziningi kunanoma yisiphi isikrini sefoni, futhi ingilazi ibonisa isibhakabhaka njengesibuko. Kokubili kunciphisa ukugqama phakathi kwezinhlamvu nengemuva, ngakho umbhalo ozacile nomncane unyamalala kuqala.
 H: Amasu asheshayo asebenza noma kuphi
@@ -102,11 +102,11 @@ L: Usayizi wefonti: izinhlamvu ezinkulu zimelana nokubenyezela kangcono kakhulu 
 L: Isikhathi sokucima isikrini: setha isikhathi eside ukuze isikrini singafiphali ngenkathi ufunda.
 H: Kungani umbhalo omkhulu nogqamile ubaluleke kakhulu ngaphandle
 P: Ukubenyezela kususa ukugqama, futhi iso lidinga ukugqama okwengeziwe ukuze lihlukanise imininingwane emincane. Yingakho isihloko sisafundeka elangeni, kodwa umbhalo omncane ongaphansi kwaso ungasafundeki. Ukwenza umbhalo ube mkhulu futhi ugqame yilona shintsho olulodwa olusebenza kuwo wonke amafoni, ngisho nasezinhlotsheni ezindala ezinezikrini ezifiphele.
-P: I-Android ikhawulela usayizi wefonti ku-200% kusukela enguqulweni 14, cishe ku-130% ezinguqulweni ezindala. I-Biggy ifinyelela ku-1000% kuzo zonke izinhlelo zokusebenza, ngakho ungagcina usayizi omkhulu ulungele ngaphandle bese ubuyela kusayizi wakho ojwayelekile ekhaya.
-S: Faka i-Biggy :: Yilande mahhala ku-Google Play.
+P: I-Android ikhawulela usayizi wefonti ku-200% kusukela enguqulweni 14, cishe ku-130% ezinguqulweni ezindala. I-BigFont ifinyelela ku-1000% kuzo zonke izinhlelo zokusebenza, ngakho ungagcina usayizi omkhulu ulungele ngaphandle bese ubuyela kusayizi wakho ojwayelekile ekhaya.
+S: Faka i-BigFont :: Yilande mahhala ku-Google Play.
 S: Khetha usayizi wangaphandle :: Qala ngokuzama u-150% kuya ku-200% bese ubuka ukubuka kuqala.
 S: Thepha okuthi Sebenzisa :: Vumela uhlelo kanye ukuthi lushintshe izilungiselelo zesistimu. Umbhalo uyakhula kuzo zonke izinhlelo zokusebenza.
-S: Engeza ithayela noma iwijethi :: Gcina ithayela lezilungiselelo ezisheshayo noma iwijethi ye-Biggy eduze ukuze ushintshe usayizi ngokuthepha kanye lapho uphumela ngaphandle.
+S: Engeza ithayela noma iwijethi :: Gcina ithayela lezilungiselelo ezisheshayo noma iwijethi ye-BigFont eduze ukuze ushintshe usayizi ngokuthepha kanye lapho uphumela ngaphandle.
 H: Qaphela ukushisa nebhethri
 P: Ukukhanya okugcwele kuqeda ibhethri ngokushesha, futhi elangeni ifoni ishisa ngokushesha. Uma ishisa kakhulu, izehlisela yona ukukhanya kwesikrini ukuze ivikele isibonisi nebhethri. Gcina ifoni emthunzini, wehlise ukukhanya futhi uma usungaphakathi, futhi ungayishiyi phezu kwedeshibhodi yemoto.
 H: Imibuzo evame ukubuzwa
@@ -118,7 +118,7 @@ Q: Ingabe ifonti enkulu iyasiza ngaphandle? :: Yebo. Izinhlamvu ezinkulu nezigqa
 '''
 T: Ukubona okubuthaka ne-Android: izilungiselelo zokufinyeleleka ezingu-10 ezenza ifoni iphinde isebenziseke
 D: Umhlahlandlela osebenzayo we-Android wabantu abanokubona okubuthaka, ungwengwezi, ukuwohloka kwe-macula noma i-glaucoma, nemindeni yabo: umbhalo omkhulu, ukukhulisa, ukugqama, izinketho zemibala, ukufundelwa ngokuzwakalayo nokulawula ngezwi.
-A: I-Android inamathuluzi anamandla okubona okubuthaka: umbhalo omkhulu nogqamile, ukugqama okuphezulu, ukukhulisa, ukulungiswa kwemibala, Khetha ukuze ulalele, isifundi sesikrini i-TalkBack nokulawula ngezwi nge-Google Assistant. Qala ngosayizi wombhalo nokugqama, bese wengeza ukukhulisa nokufundelwa ngokuzwakalayo. Uma ifonti enkulu kunazo zonke eyakhelwe ngaphakathi incane kakhulu, uhlelo lokusebenza lwamahhala i-Biggy luyikhulisa ize ifike ku-1000% futhi lwengeza isibuko sokukhulisa sekhamera esifunda umbhalo ophrintiwe ngokuzwakalayo.
+A: I-Android inamathuluzi anamandla okubona okubuthaka: umbhalo omkhulu nogqamile, ukugqama okuphezulu, ukukhulisa, ukulungiswa kwemibala, Khetha ukuze ulalele, isifundi sesikrini i-TalkBack nokulawula ngezwi nge-Google Assistant. Qala ngosayizi wombhalo nokugqama, bese wengeza ukukhulisa nokufundelwa ngokuzwakalayo. Uma ifonti enkulu kunazo zonke eyakhelwe ngaphakathi incane kakhulu, uhlelo lokusebenza lwamahhala i-BigFont luyikhulisa ize ifike ku-1000% futhi lwengeza isibuko sokukhulisa sekhamera esifunda umbhalo ophrintiwe ngokuzwakalayo.
 H: Kuyini ukubona okubuthaka
 P: Ukubona okubuthaka wukulahlekelwa wukubona okungenakulungiswa ngokuphelele yizibuko, amalensi okuthintana noma ukuhlinzwa. Izimbangela ezijwayelekile wukuwohloka kwe-macula okuhambisana nokukhula, ungwengwezi, i-glaucoma nesifo samehlo esibangelwa yisifo sikashukela. Abanye balahlekelwa wukucaca, abanye yingxenye ephakathi noma amaphethelo endawo yokubona, kanti abaningi bahlushwa wukubenyezela nokugqama okuphansi. Yingakho kungekho silungiselelo esisodwa esilungele wonke umuntu, futhi kufanele uzame inketho ngayinye engezansi.
 H: 1. Usayizi wefonti
@@ -141,9 +141,9 @@ H: 9. Ukulawula ngezwi
 P: I-Google Assistant ingashaya ucingo, ithumele imilayezo, isethe ama-alamu futhi ivule izinhlelo zokusebenza ngezwi. Ukuthayipha ngezwi, okungukuthi ukhiye wemakrofoni kukhibhodi, kuthatha indawo yokuthayipha okuningi.
 H: 10. Isikrini sasekhaya esilula
 P: Susa izinhlelo zokusebenza ongazisebenzisi, ugcine ikhasi elilodwa elinezithonjana ezinkulu, bese ubeka othintana nabo ababaluleke kakhulu esikrinini sasekhaya. Ukuminyana okuncane kusho ukufuna okuncane.
-H: Dlula umkhawulo nge-Biggy
-P: Kubantu abaningi abanokubona okubuthaka, ifonti enkulu kunazo zonke ye-Android isencane. I-Biggy iyisetha kunoma yiliphi inani elisuka ku-100% liye ku-1000% kuzo zonke izinhlelo zokusebenza, mahhala futhi ngaphandle kwe-root. Isibuko sayo sokukhulisa sisebenzisa ikhamera ukukhulisa izincwadi, amalebula nama-akhawunti kuze kube izikhathi ezingu-8, sinethoshi, inkinobho yokumisa isithombe nokugqama okuphezulu, futhi singafunda umbhalo ophrintiwe ngokuzwakalayo.
-S: Faka i-Biggy :: Yilande mahhala ku-Google Play. Ilungu lomndeni lingakusethela yona.
+H: Dlula umkhawulo nge-BigFont
+P: Kubantu abaningi abanokubona okubuthaka, ifonti enkulu kunazo zonke ye-Android isencane. I-BigFont iyisetha kunoma yiliphi inani elisuka ku-100% liye ku-1000% kuzo zonke izinhlelo zokusebenza, mahhala futhi ngaphandle kwe-root. Isibuko sayo sokukhulisa sisebenzisa ikhamera ukukhulisa izincwadi, amalebula nama-akhawunti kuze kube izikhathi ezingu-8, sinethoshi, inkinobho yokumisa isithombe nokugqama okuphezulu, futhi singafunda umbhalo ophrintiwe ngokuzwakalayo.
+S: Faka i-BigFont :: Yilande mahhala ku-Google Play. Ilungu lomndeni lingakusethela yona.
 S: Khetha usayizi :: Yenza ukuhlolwa kwamehlo kwemizuzwana engu-30 noma uthayiphe iphesenti bese ubuka ukubuka kuqala.
 S: Thepha okuthi Sebenzisa :: Vumela kanye ukushintsha izilungiselelo zesistimu. Zonke izinhlelo zokusebenza zisebenzisa usayizi omusha.
 S: Vula isibuko sokukhulisa :: Khomba ikhamera embhalweni ophrintiwe, khulisa, misa isithombe noma uvumele uhlelo lukufunde ngokuzwakalayo.
@@ -154,14 +154,14 @@ L: Engeza isinqamuleli sokufinyeleleka ukuze ukukhulisa kuhlale kutholakala ngok
 L: Buza udokotela wamehlo ngezinsiza zabantu abanokubona okubuthaka. Lapho banikeza nezeluleko ngamathuluzi okusiza nangokukhanyisa.
 H: Imibuzo evame ukubuzwa
 Q: Yisiphi isilungiselelo sefoni esingcono kakhulu sokubona okubuthaka? :: Qala ngosayizi wefonti omkhulu kunayo yonke, umbhalo ogqamile nokugqama okuphezulu. Bese wengeza ukukhulisa nokuthi Khetha ukuze ulalele.
-Q: Ingabe ifoni ingangifundela umbhalo ngokuzwakalayo? :: Yebo. Okuthi Khetha ukuze ulalele kufunda lokho okuthephayo, i-TalkBack ifunda konke, kanti isibuko sokukhulisa se-Biggy sifunda umbhalo ophrintiwe ngekhamera.
-Q: Ingabe ukhona usayizi wefonti omkhulu kunezinga eliphezulu le-Android? :: Yebo. I-Biggy ikhulisa usayizi wefonti yesistimu uze ufike ku-1000% kuzo zonke izinhlelo zokusebenza.
+Q: Ingabe ifoni ingangifundela umbhalo ngokuzwakalayo? :: Yebo. Okuthi Khetha ukuze ulalele kufunda lokho okuthephayo, i-TalkBack ifunda konke, kanti isibuko sokukhulisa se-BigFont sifunda umbhalo ophrintiwe ngekhamera.
+Q: Ingabe ukhona usayizi wefonti omkhulu kunezinga eliphezulu le-Android? :: Yebo. I-BigFont ikhulisa usayizi wefonti yesistimu uze ufike ku-1000% kuzo zonke izinhlelo zokusebenza.
 Q: Ingabe lokhu kuyasebenza emafonini akwa-Samsung nakwa-Xiaomi? :: Yebo. Bonke abakhiqizi be-Android banalezi zinketho. Amagama amamenyu ahluka kancane, ngakho sesha igama kuzilungiselelo.
 ''',
 '''
 T: Yimuphi usayizi wefonti ongcono kakhulu wokufunda efonini?
 D: Umbhalo wefoni yakho kufanele ube mkhulu kangakanani? Ukuhlola okulula, osayizi abanconywayo ngokweminyaka nangokubona, nendlela yokusetha usayizi wefonti ofanele ku-Android, ngisho nangaphezu kwezinga eliphezulu elakhelwe ngaphakathi.
-A: Usayizi wefonti ongcono kakhulu yilowo omncane kunayo yonke ongawufunda kalula ubambe ifoni ebangeni elikhululekile lamasentimitha angu-35 kuya kwangu-40, ngaphandle kokufifiyela noma kokusondeza ifoni. Kubantu abadala abaningi abangaphansi kweminyaka engu-40 lokho wusayizi ozenzakalelayo noma izinga elilodwa ngaphezu kwawo. Abantu abaningi abangaphezu kweminyaka engu-45 bakhululeka ku-130% kuya ku-200%, kanti abanokubona okubuthaka bangadinga u-300% noma ngaphezulu. I-Android ima ku-200%, kanti uhlelo lokusebenza lwamahhala i-Biggy lufinyelela ku-1000%.
+A: Usayizi wefonti ongcono kakhulu yilowo omncane kunayo yonke ongawufunda kalula ubambe ifoni ebangeni elikhululekile lamasentimitha angu-35 kuya kwangu-40, ngaphandle kokufifiyela noma kokusondeza ifoni. Kubantu abadala abaningi abangaphansi kweminyaka engu-40 lokho wusayizi ozenzakalelayo noma izinga elilodwa ngaphezu kwawo. Abantu abaningi abangaphezu kweminyaka engu-45 bakhululeka ku-130% kuya ku-200%, kanti abanokubona okubuthaka bangadinga u-300% noma ngaphezulu. I-Android ima ku-200%, kanti uhlelo lokusebenza lwamahhala i-BigFont lufinyelela ku-1000%.
 H: Awukho usayizi owodwa ongcono kunayo yonke
 P: Umbhalo okhululekile uncike ezintweni ezintathu: ukubona kwakho, ibanga eliya esikrinini nesikrini uqobo. Usayizi olungile efonini enkulu ebanjwe eduze uba mncane kakhulu efonini encane ebanjwe ebangeni lengalo eyeluliwe. Iminyaka inomthelela omkhulu kunakho konke, ngoba ngemva kweminyaka engu-40 iso lithola kunzima ukugxila eduze futhi lidinga ukugqama nokukhanya okwengeziwe.
 H: Ukuhlola okulula ongakwenza manje
@@ -187,14 +187,14 @@ L: Ibanga: ifoni ebanjwe eduze kakhulu ikhathaza amehlo noma umbhalo umkhulu.
 H: Indlela yokushintsha usayizi wefonti ku-Android
 P: Vula izilungiselelo, uye kokuthi Isibonisi bese ukhetha okuthi Usayizi wefonti, emafonini akwa-Samsung okuthi Usayizi nesitayela sefonti. Hambisa isilayida bese ubuka umbhalo wesampula. Ububanzi obakhelwe ngaphakathi bugcina ku-200% ku-Android 14 nezinguqulo ezintsha, cishe ku-130% ezinguqulweni ezindala.
 H: Uma udinga okungaphezu kwezinga eliphezulu
-P: I-Biggy wuhlelo lokusebenza lwe-Android lwamahhala olusetha usayizi wefonti yesistimu kusuka ku-100% kuya ku-1000% kuzo zonke izinhlelo zokusebenza, ngaphandle kwe-root. Luphakamisa usayizi ngokuhlolwa kwamehlo kwemizuzwana engu-30 futhi lukhombisa ukubuka kuqala ngaphambi kokusebenzisa.
-S: Faka i-Biggy :: Yilande mahhala ku-Google Play.
+P: I-BigFont wuhlelo lokusebenza lwe-Android lwamahhala olusetha usayizi wefonti yesistimu kusuka ku-100% kuya ku-1000% kuzo zonke izinhlelo zokusebenza, ngaphandle kwe-root. Luphakamisa usayizi ngokuhlolwa kwamehlo kwemizuzwana engu-30 futhi lukhombisa ukubuka kuqala ngaphambi kokusebenzisa.
+S: Faka i-BigFont :: Yilande mahhala ku-Google Play.
 S: Yenza ukuhlolwa kwamehlo :: Bamba ifoni ebangeni lakho elijwayelekile lokufunda bese ukhetha umugqa omncane kunayo yonke owufunda kalula.
 S: Buka kuqala bese usebenzisa :: Hlola ukubuka kuqala, thepha okuthi Sebenzisa bese uvumela kanye ukushintsha izilungiselelo zesistimu.
 S: Setha osayizi ngohlelo lokusebenza :: Sebenzisa usayizi omkhulu ezingxoxweni nasezinhlelweni zokufunda, nosayizi omncane kumamephu nasebhange.
 H: Imibuzo evame ukubuzwa
 Q: Uyini usayizi wefonti ozenzakalelayo ku-Android? :: Ozenzakalelayo ngu-100%. Isilayida esikuzilungiselelo sifinyelela ku-200% ku-Android 14 nezinguqulo ezintsha, cishe ku-130% ezinguqulweni ezindala.
-Q: Yimuphi usayizi wefonti ongcono kakhulu wabantu abadala? :: Abantu abadala abaningi bafunda kahle phakathi kuka-130% no-200%, kanti abanye badinga okungaphezulu. Yenza ukuhlola komzuzu owodwa noma ukuhlolwa kwamehlo ku-Biggy ukuze uthole owakho.
+Q: Yimuphi usayizi wefonti ongcono kakhulu wabantu abadala? :: Abantu abadala abaningi bafunda kahle phakathi kuka-130% no-200%, kanti abanye badinga okungaphezulu. Yenza ukuhlola komzuzu owodwa noma ukuhlolwa kwamehlo ku-BigFont ukuze uthole owakho.
 Q: Ingabe ifonti enkulu imbi emehlweni? :: Cha. Umbhalo omkhulu unciphisa umzamo. Awuwenzi amehlo abe buthaka.
-Q: Ngingaba nosayizi abahlukene ezinhlelweni ezihlukene? :: I-Android inosayizi owodwa wefoni yonke. Ngesici se-Biggy esithi Usayizi wombhalo ngohlelo lokusebenza, uhlelo ngalunye lungaba nosayizi walo.
+Q: Ngingaba nosayizi abahlukene ezinhlelweni ezihlukene? :: I-Android inosayizi owodwa wefoni yonke. Ngesici se-BigFont esithi Usayizi wombhalo ngohlelo lokusebenza, uhlelo ngalunye lungaba nosayizi walo.
 ''')

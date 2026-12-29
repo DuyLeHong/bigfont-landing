@@ -3,7 +3,7 @@ gb('da',
 '''
 T: Hvorfor tekst på telefonen bliver sværere at læse efter 40, og hvad du kan gøre
 D: Er lille tekst på telefonen pludselig blevet sløret, efter du er fyldt fyrre? Det er alderssyn, en normal forandring i øjet. Læs, hvorfor det sker, hvordan du genkender det, og hvordan du indstiller din Android-telefon, så du kan læse behageligt igen.
-A: Fra omkring 40-årsalderen mister øjets linse gradvist sin elasticitet, så det bliver sværere at fokusere på ting tæt på, som telefonens skærm. Det kaldes alderssyn eller presbyopi og rammer næsten alle. Læsebriller retter op på det, og større og federe tekst på telefonen fjerner det meste af den daglige anstrengelse. Hvis Androids største skriftstørrelse stadig er for lille, forstørrer gratisappen Biggy den op til 1000 %.
+A: Fra omkring 40-årsalderen mister øjets linse gradvist sin elasticitet, så det bliver sværere at fokusere på ting tæt på, som telefonens skærm. Det kaldes alderssyn eller presbyopi og rammer næsten alle. Læsebriller retter op på det, og større og federe tekst på telefonen fjerner det meste af den daglige anstrengelse. Hvis Androids største skriftstørrelse stadig er for lille, forstørrer gratisappen BigFont den op til 1000 %.
 H: Hvad der ændrer sig i øjnene efter 40
 P: For at fokusere på noget tæt på gør en lille muskel inde i øjet linsen mere rund. I et ungt øje er linsen blød, og det sker med det samme. Med alderen bliver linsen stivere, den kan ikke bøje nok, og det nærmeste punkt, du kan se skarpt, flytter sig længere væk. Øjenlæger kalder det presbyopi. Det er ikke en sygdom, og det skyldes ikke brug af telefonen.
 P: De fleste lægger først mærke til det mellem 40 og 45 år. Det tager langsomt til indtil omkring 65-årsalderen og stabiliserer sig derefter. Folk, der har set perfekt hele livet, bliver ofte mest overraskede, fordi de aldrig før har haft brug for briller.
@@ -25,8 +25,8 @@ L: Øg Visningsstørrelse, hvis knapper og taster er svære at ramme.
 L: Sørg for nok lys omkring dig, og undgå en lys skærm i et mørkt rum.
 L: Hold telefonen lidt længere væk, og blink ofte.
 H: Når selv den største skriftstørrelse ikke er nok
-P: Androids skyder til skriftstørrelse stopper ved 200 % på Android 14 og nyere og ved cirka 130 % på ældre versioner. For mange over 50 er det stadig for småt, især uden briller. Biggy er en gratis Android-app, der indstiller skriftstørrelsen i alle apps til en hvilken som helst værdi mellem 100 % og 1000 %, uden root.
-S: Installer Biggy :: Download den gratis fra Google Play, og åbn den.
+P: Androids skyder til skriftstørrelse stopper ved 200 % på Android 14 og nyere og ved cirka 130 % på ældre versioner. For mange over 50 er det stadig for småt, især uden briller. BigFont er en gratis Android-app, der indstiller skriftstørrelsen i alle apps til en hvilken som helst værdi mellem 100 % og 1000 %, uden root.
+S: Installer BigFont :: Download den gratis fra Google Play, og åbn den.
 S: Tag synstesten på 30 sekunder :: Læs eksempellinjerne i en arms længde, så foreslår appen en størrelse, der passer til dine øjne.
 S: Se forhåndsvisningen :: Se, hvordan beskeder og menuer kommer til at se ud, før noget ændres.
 S: Tryk på Anvend :: Giv én gang appen lov til at ændre systemindstillinger. Den nye størrelse vises med det samme i alle apps.
@@ -35,12 +35,12 @@ H: Ofte stillede spørgsmål
 Q: Hvornår begynder alderssyn? :: Som regel mellem 40 og 45 år. Det tager langsomt til indtil omkring 65.
 Q: Giver brug af telefonen alderssyn? :: Nej. Alderssyn er linsens naturlige afstivning med alderen. Lang tids skærmbrug kan trætte øjnene, men giver ikke alderssyn.
 Q: Svækker større tekst mine øjne? :: Nej. Større tekst mindsker kun anstrengelsen ved at læse. Den ændrer ikke dine øjne.
-Q: Hvilken skriftstørrelse er god til personer over 50? :: Det afhænger af dit syn og skærmen. Mange har det godt med 130 % til 200 %. Tag synstesten i Biggy, og gå et trin op, hvis det stadig kræver anstrengelse at læse.
+Q: Hvilken skriftstørrelse er god til personer over 50? :: Det afhænger af dit syn og skærmen. Mange har det godt med 130 % til 200 %. Tag synstesten i BigFont, og gå et trin op, hvis det stadig kræver anstrengelse at læse.
 ''',
 '''
 T: Trætte øjne af telefonen? 20-20-20-reglen og 8 indstillinger, der hjælper
 D: Tørre, sviende eller trætte øjne efter lang tid med telefonen er tegn på digital øjentræthed. Læs om 20-20-20-reglen, vaner, der beskytter øjnene, og de Android-indstillinger, der gør læsning mindre trættende.
-A: Digital øjentræthed er den træthed, tørhed og det slørede syn, der kommer af at se længe på en skærm. Den enkleste løsning er 20-20-20-reglen: Se hvert 20. minut i 20 sekunder på noget 20 fod væk, altså omkring 6 meter. At blinke mere, holde telefonen længere væk og gøre teksten større mindsker belastningen yderligere. Hvis den største skrift på din Android-telefon stadig er lille, forstørrer gratisappen Biggy den op til 1000 %.
+A: Digital øjentræthed er den træthed, tørhed og det slørede syn, der kommer af at se længe på en skærm. Den enkleste løsning er 20-20-20-reglen: Se hvert 20. minut i 20 sekunder på noget 20 fod væk, altså omkring 6 meter. At blinke mere, holde telefonen længere væk og gøre teksten større mindsker belastningen yderligere. Hvis den største skrift på din Android-telefon stadig er lille, forstørrer gratisappen BigFont den op til 1000 %.
 H: Hvad digital øjentræthed er
 P: Når du læser på telefonen, holder øjnene fokus tæt på i lang tid, og du blinker meget mindre end normalt, ofte omkring halvt så meget. Øjets overflade tørrer ud, og de muskler, der fokuserer, bliver trætte. Læger kalder det digital øjentræthed eller computer vision syndrome.
 P: Det er ubehageligt, men hos de fleste midlertidigt, og det går over med hvile. Hvis generne bliver ved, også efter at du har hvilet øjnene, så gå til optiker eller øjenlæge, for den egentlige årsag kan være tørre øjne, forældet brillestyrke eller noget andet.
@@ -68,9 +68,9 @@ L: Automatisk lysstyrke: Tilpasser skærmen til lyset omkring dig.
 L: Mørkt tema: Mindre blænding om aftenen.
 L: Nattelys eller Øjenkomfort: Varmere farver efter solnedgang.
 L: Ekstra dæmpet: Sænker lysstyrken under det normale minimum til læsning i sengen.
-H: Gør teksten så stor, som du har brug for, med Biggy
-P: Hvis du læner dig ind mod skærmen selv ved den største skriftstørrelse, er teksten for lille til dig. Biggy indstiller Androids skriftstørrelse fra 100 % til 1000 % i alle apps, gratis og uden root, så du kan læse med telefonen i en behagelig afstand.
-S: Installer Biggy :: Hent den gratis på Google Play.
+H: Gør teksten så stor, som du har brug for, med BigFont
+P: Hvis du læner dig ind mod skærmen selv ved den største skriftstørrelse, er teksten for lille til dig. BigFont indstiller Androids skriftstørrelse fra 100 % til 1000 % i alle apps, gratis og uden root, så du kan læse med telefonen i en behagelig afstand.
+S: Installer BigFont :: Hent den gratis på Google Play.
 S: Find din størrelse :: Tag synstesten på 30 sekunder, eller vælg en størrelse på listen.
 S: Anvend den :: Giv én gang lov til at ændre systemindstillinger, og tryk på Anvend.
 S: Tilpas hver app :: Giv læseapps en større størrelse, og lad kort eller bankapps være mindre.
@@ -83,7 +83,7 @@ Q: Hjælper større skrift mod øjentræthed? :: Ja. Med større tekst kan du ho
 '''
 T: Sådan læser du telefonens skærm i skarpt sollys
 D: Kan du ikke se telefonens skærm udenfor? Her er indstillingerne og de enkle tricks, der gør en Android-skærm læselig i direkte sollys: lysstyrke, kontrast, lyst tema, større og federe tekst og mere.
-A: For at læse telefonen i skarpt sollys skruer du lysstyrken helt op eller lader automatisk lysstyrke være slået til, skifter til lyst tema, slår fed tekst og tekst med høj kontrast til og gør skriften større. Vend derefter skærmen væk fra solen, find skygge, og tør glasset af. Store, fede bogstaver kan læses, selv når skærmen ser udvasket ud, og gratisappen Biggy forstørrer Android-tekst op til 1000 %.
+A: For at læse telefonen i skarpt sollys skruer du lysstyrken helt op eller lader automatisk lysstyrke være slået til, skifter til lyst tema, slår fed tekst og tekst med høj kontrast til og gør skriften større. Vend derefter skærmen væk fra solen, find skygge, og tør glasset af. Store, fede bogstaver kan læses, selv når skærmen ser udvasket ud, og gratisappen BigFont forstørrer Android-tekst op til 1000 %.
 H: Hvorfor skærmen falmer i solen
 P: En telefonskærm laver sit eget lys, og udenfor skal den konkurrere med solen. Direkte sollys er mange gange stærkere end nogen telefonskærm, og glasset spejler desuden himlen. Begge dele sænker kontrasten mellem bogstaver og baggrund, og derfor forsvinder tynd og lille tekst først.
 H: Hurtige løsninger, der virker overalt
@@ -102,11 +102,11 @@ L: Skriftstørrelse: Store bogstaver klarer blænding meget bedre end små.
 L: Skærmtimeout: En længere tid forhindrer, at skærmen dæmpes, mens du læser.
 H: Hvorfor stor og fed tekst betyder mest udenfor
 P: Blænding fjerner kontrast, og øjet har brug for mere kontrast for at skelne små detaljer. Derfor kan du stadig læse en overskrift i solen, men ikke den lille tekst nedenunder. At gøre teksten større og tykkere er den eneste ændring, der virker på alle telefoner, også ældre modeller med svagere skærm.
-P: Android stopper ved 200 % skriftstørrelse fra version 14 og ved cirka 130 % på ældre versioner. Biggy går op til 1000 % i alle apps, så du kan have en stor størrelse klar til udendørs brug og gå tilbage til din sædvanlige derhjemme.
-S: Installer Biggy :: Download den gratis fra Google Play.
+P: Android stopper ved 200 % skriftstørrelse fra version 14 og ved cirka 130 % på ældre versioner. BigFont går op til 1000 % i alle apps, så du kan have en stor størrelse klar til udendørs brug og gå tilbage til din sædvanlige derhjemme.
+S: Installer BigFont :: Download den gratis fra Google Play.
 S: Vælg en størrelse til udendørs brug :: Prøv først 150 % til 200 %, og se forhåndsvisningen.
 S: Tryk på Anvend :: Giv én gang appen lov til at ændre systemindstillinger. Teksten bliver større i alle apps.
-S: Tilføj feltet eller widgetten :: Hav Biggys felt i Hurtige indstillinger eller widgetten lige ved hånden, så du skifter størrelse med ét tryk, når du går ud.
+S: Tilføj feltet eller widgetten :: Hav BigFonts felt i Hurtige indstillinger eller widgetten lige ved hånden, så du skifter størrelse med ét tryk, når du går ud.
 H: Hold øje med varme og batteri
 P: Fuld lysstyrke bruger meget batteri, og en telefon i solen bliver hurtigt varm. Når den bliver for varm, dæmper den selv skærmen for at beskytte skærm og batteri. Hold telefonen i skygge, skru ned for lysstyrken igen, når du går ind, og lad den ikke ligge på bilens instrumentbræt.
 H: Ofte stillede spørgsmål
@@ -118,7 +118,7 @@ Q: Hjælper større skrift udenfor? :: Ja. Store, fede bogstaver kan læses ved 
 '''
 T: Nedsat syn og Android: 10 hjælpefunktioner, der gør telefonen brugbar igen
 D: En praktisk Android-guide til personer med nedsat syn, grå stær, makuladegeneration eller grøn stær og til deres pårørende: større tekst, forstørrelse, kontrast, farvemuligheder, oplæsning og stemmestyring.
-A: Android har stærke værktøjer til nedsat syn: større og fed tekst, høj kontrast, forstørrelse, farvekorrigering, Tekstoplæsning, skærmlæseren TalkBack og stemmestyring med Google Assistent. Begynd med tekststørrelse og kontrast, og tilføj derefter forstørrelse og oplæsning. Når den indbyggede største skrift er for lille, hæver gratisappen Biggy den op til 1000 % og tilføjer en kameralup, der læser trykt tekst højt.
+A: Android har stærke værktøjer til nedsat syn: større og fed tekst, høj kontrast, forstørrelse, farvekorrigering, Tekstoplæsning, skærmlæseren TalkBack og stemmestyring med Google Assistent. Begynd med tekststørrelse og kontrast, og tilføj derefter forstørrelse og oplæsning. Når den indbyggede største skrift er for lille, hæver gratisappen BigFont den op til 1000 % og tilføjer en kameralup, der læser trykt tekst højt.
 H: Hvad nedsat syn betyder
 P: Nedsat syn er svækket syn, som briller, kontaktlinser eller operation ikke kan rette helt. Almindelige årsager er aldersrelateret makuladegeneration, grå stær, grøn stær og diabetisk øjensygdom. Nogle mister skarphed, andre mister midten eller kanterne af synsfeltet, og mange har svært ved blænding og svag kontrast. Derfor findes der ikke én indstilling, der passer til alle, og det kan betale sig at prøve hver mulighed nedenfor.
 H: 1. Skriftstørrelse
@@ -141,9 +141,9 @@ H: 9. Stemmestyring
 P: Google Assistent kan ringe op, sende beskeder, sætte alarmer og åbne apps med stemmen. Indtaling, altså mikrofontasten på tastaturet, erstatter det meste skrivning.
 H: 10. En enkel startskærm
 P: Fjern apps, du ikke bruger, behold én side med store ikoner, og læg de vigtigste kontakter på startskærmen. Mindre rod betyder mindre søgen.
-H: Gå ud over grænserne med Biggy
-P: For mange med nedsat syn er Androids største skrift stadig for lille. Biggy indstiller den til en hvilken som helst værdi mellem 100 % og 1000 % i alle apps, gratis og uden root. Luppen bruger kameraet til at forstørre breve, etiketter og regninger op til 8x, med lommelygte, frys-knap og høj kontrast, og den kan læse trykt tekst højt.
-S: Installer Biggy :: Download den gratis fra Google Play. En pårørende kan også sætte den op for dig.
+H: Gå ud over grænserne med BigFont
+P: For mange med nedsat syn er Androids største skrift stadig for lille. BigFont indstiller den til en hvilken som helst værdi mellem 100 % og 1000 % i alle apps, gratis og uden root. Luppen bruger kameraet til at forstørre breve, etiketter og regninger op til 8x, med lommelygte, frys-knap og høj kontrast, og den kan læse trykt tekst højt.
+S: Installer BigFont :: Download den gratis fra Google Play. En pårørende kan også sætte den op for dig.
 S: Vælg en størrelse :: Tag synstesten på 30 sekunder, eller skriv en procent, og se derefter forhåndsvisningen.
 S: Tryk på Anvend :: Giv én gang lov til at ændre systemindstillinger. Alle apps bruger den nye størrelse.
 S: Åbn luppen :: Ret kameraet mod trykt tekst, zoom ind, frys billedet, eller lad appen læse det højt.
@@ -154,14 +154,14 @@ L: Tilføj genvejen til hjælpefunktioner, så forstørrelse altid er ét tryk v
 L: Spørg øjenlægen om hjælp til svagsynede. Der får man også råd om hjælpemidler og belysning.
 H: Ofte stillede spørgsmål
 Q: Hvad er den bedste telefonindstilling til nedsat syn? :: Begynd med den største skriftstørrelse, fed tekst og høj kontrast. Tilføj derefter Forstørrelse og Tekstoplæsning.
-Q: Kan telefonen læse tekst højt for mig? :: Ja. Tekstoplæsning læser det, du trykker på, TalkBack læser alt, og Biggys lup læser trykt tekst via kameraet.
-Q: Findes der en skriftstørrelse, der er større end Androids maksimum? :: Ja. Biggy hæver systemets skriftstørrelse op til 1000 % i alle apps.
+Q: Kan telefonen læse tekst højt for mig? :: Ja. Tekstoplæsning læser det, du trykker på, TalkBack læser alt, og BigFonts lup læser trykt tekst via kameraet.
+Q: Findes der en skriftstørrelse, der er større end Androids maksimum? :: Ja. BigFont hæver systemets skriftstørrelse op til 1000 % i alle apps.
 Q: Virker det på telefoner fra Samsung og Xiaomi? :: Ja. Alle Android-mærker har disse muligheder. Menunavnene varierer lidt, så søg efter navnet i Indstillinger.
 ''',
 '''
 T: Hvilken skriftstørrelse er bedst til at læse på telefonen?
 D: Hvor stor bør teksten på din telefon være? En enkel test, anbefalede størrelser efter alder og syn, og hvordan du indstiller den rigtige skriftstørrelse på Android, også over det indbyggede maksimum.
-A: Den bedste skriftstørrelse er den mindste, du læser uden besvær, mens du holder telefonen i en behagelig afstand på 35 til 40 centimeter, uden at knibe øjnene sammen eller tage telefonen tættere på. For de fleste voksne under 40 er det standardstørrelsen eller et trin over. Mange over 45 har det godt med 130 % til 200 %, og personer med nedsat syn kan have brug for 300 % eller mere. Android stopper ved 200 %, og gratisappen Biggy går op til 1000 %.
+A: Den bedste skriftstørrelse er den mindste, du læser uden besvær, mens du holder telefonen i en behagelig afstand på 35 til 40 centimeter, uden at knibe øjnene sammen eller tage telefonen tættere på. For de fleste voksne under 40 er det standardstørrelsen eller et trin over. Mange over 45 har det godt med 130 % til 200 %, og personer med nedsat syn kan have brug for 300 % eller mere. Android stopper ved 200 %, og gratisappen BigFont går op til 1000 %.
 H: Der findes ikke én bedste størrelse
 P: Behagelig tekst afhænger af tre ting: dit syn, afstanden til skærmen og selve skærmen. En størrelse, der er perfekt på en stor telefon, som holdes tæt på, er for lille på en lille telefon i en arms længde. Alderen betyder mest, fordi øjet efter 40 har sværere ved at fokusere tæt på og har brug for mere kontrast og mere lys.
 H: En enkel test, du kan tage nu
@@ -187,14 +187,14 @@ L: Afstand: En telefon, der holdes for tæt på, trætter øjnene selv med stor 
 H: Sådan ændrer du skriftstørrelsen på Android
 P: Åbn Indstillinger, gå til Skærm, og vælg Skriftstørrelse, eller Skriftstørrelse og typografi på Samsung-telefoner. Flyt skyderen, og se på eksempelteksten. Det indbyggede interval slutter ved 200 % på Android 14 og nyere og ved cirka 130 % på ældre versioner.
 H: Når du har brug for mere end maksimum
-P: Biggy er en gratis Android-app, der indstiller systemets skriftstørrelse fra 100 % til 1000 % i alle apps, uden root. Den foreslår en størrelse med en synstest på 30 sekunder og viser en forhåndsvisning, før du anvender den.
-S: Installer Biggy :: Download den gratis fra Google Play.
+P: BigFont er en gratis Android-app, der indstiller systemets skriftstørrelse fra 100 % til 1000 % i alle apps, uden root. Den foreslår en størrelse med en synstest på 30 sekunder og viser en forhåndsvisning, før du anvender den.
+S: Installer BigFont :: Download den gratis fra Google Play.
 S: Tag synstesten :: Hold telefonen i din sædvanlige læseafstand, og vælg den mindste linje, du læser uden besvær.
 S: Se forhåndsvisning, og anvend :: Tjek forhåndsvisningen, tryk på Anvend, og giv én gang lov til at ændre systemindstillinger.
 S: Indstil størrelser pr. app :: Brug en større størrelse til chat- og læseapps og en mindre til kort og netbank.
 H: Ofte stillede spørgsmål
 Q: Hvad er standardskriftstørrelsen på Android? :: Standard er 100 %. Skyderen i Indstillinger går til 200 % på Android 14 og nyere og til cirka 130 % på ældre versioner.
-Q: Hvilken skriftstørrelse er bedst til ældre? :: Mange ældre læser behageligt ved 130 % til 200 %, og nogle har brug for mere. Tag testen på et minut eller synstesten i Biggy for at finde din.
+Q: Hvilken skriftstørrelse er bedst til ældre? :: Mange ældre læser behageligt ved 130 % til 200 %, og nogle har brug for mere. Tag testen på et minut eller synstesten i BigFont for at finde din.
 Q: Er større skrift dårligt for øjnene? :: Nej. Større tekst mindsker anstrengelsen. Den svækker ikke øjnene.
-Q: Kan jeg have forskellige størrelser i forskellige apps? :: Android har én størrelse til hele telefonen. Med Biggys tekststørrelse pr. app kan hver app have sin egen.
+Q: Kan jeg have forskellige størrelser i forskellige apps? :: Android har én størrelse til hele telefonen. Med BigFonts tekststørrelse pr. app kan hver app have sin egen.
 ''')

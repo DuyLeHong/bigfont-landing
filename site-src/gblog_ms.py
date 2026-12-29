@@ -3,7 +3,7 @@ gb('ms',
 '''
 T: Mengapa teks telefon lebih sukar dibaca selepas umur 40 dan apa yang boleh dilakukan
 D: Selepas umur empat puluh, tulisan kecil pada telefon tiba-tiba nampak kabur? Itu presbiopia, perubahan biasa pada mata. Ketahui sebabnya, cara mengenalinya dan cara menetapkan telefon Android supaya anda boleh membaca dengan selesa semula.
-A: Bermula sekitar umur 40 tahun, kanta di dalam mata semakin kurang anjal, jadi lebih sukar untuk memfokus pada benda dekat seperti skrin telefon. Ini dipanggil presbiopia atau rabun tua, dan hampir semua orang mengalaminya. Cermin mata membaca membetulkannya, dan teks yang lebih besar serta lebih tebal pada telefon menghilangkan sebahagian besar kepayahan harian. Jika saiz fon terbesar Android masih terlalu kecil, aplikasi percuma Biggy membesarkannya sehingga 1000%.
+A: Bermula sekitar umur 40 tahun, kanta di dalam mata semakin kurang anjal, jadi lebih sukar untuk memfokus pada benda dekat seperti skrin telefon. Ini dipanggil presbiopia atau rabun tua, dan hampir semua orang mengalaminya. Cermin mata membaca membetulkannya, dan teks yang lebih besar serta lebih tebal pada telefon menghilangkan sebahagian besar kepayahan harian. Jika saiz fon terbesar Android masih terlalu kecil, aplikasi percuma BigFont membesarkannya sehingga 1000%.
 H: Apa yang berubah pada mata selepas 40
 P: Untuk memfokus pada sesuatu yang dekat, satu otot kecil di dalam mata menjadikan kanta lebih cembung. Pada mata yang muda, kanta itu lembut dan ini berlaku serta-merta. Apabila usia meningkat, kanta menjadi keras, tidak dapat melentur secukupnya, dan titik paling dekat yang anda nampak jelas semakin jauh. Doktor mata memanggilnya presbiopia. Ia bukan penyakit dan bukan disebabkan oleh penggunaan telefon.
 P: Kebanyakan orang mula menyedarinya antara umur 40 hingga 45 tahun. Ia bertambah perlahan-lahan sehingga sekitar umur 65 tahun, kemudian stabil. Orang yang penglihatannya sempurna sepanjang hayat sering paling terkejut, kerana mereka tidak pernah memerlukan cermin mata sebelum ini.
@@ -25,8 +25,8 @@ L: Besarkan Saiz paparan jika butang dan kekunci sukar ditekan.
 L: Pastikan cahaya di sekeliling mencukupi dan elakkan skrin terang di dalam bilik gelap.
 L: Pegang telefon jauh sedikit dan kerap berkelip.
 H: Apabila saiz fon terbesar pun tidak mencukupi
-P: Peluncur saiz fon Android berhenti pada 200% pada Android 14 dan lebih baharu, dan pada kira-kira 130% pada versi lama. Bagi ramai orang berumur lebih 50 tahun, itu masih terlalu kecil, terutamanya tanpa cermin mata. Biggy ialah aplikasi Android percuma yang menetapkan saiz fon dalam semua aplikasi pada sebarang nilai antara 100% hingga 1000%, tanpa root.
-S: Pasang Biggy :: Muat turun secara percuma dari Google Play dan buka.
+P: Peluncur saiz fon Android berhenti pada 200% pada Android 14 dan lebih baharu, dan pada kira-kira 130% pada versi lama. Bagi ramai orang berumur lebih 50 tahun, itu masih terlalu kecil, terutamanya tanpa cermin mata. BigFont ialah aplikasi Android percuma yang menetapkan saiz fon dalam semua aplikasi pada sebarang nilai antara 100% hingga 1000%, tanpa root.
+S: Pasang BigFont :: Muat turun secara percuma dari Google Play dan buka.
 S: Buat ujian mata 30 saat :: Baca baris contoh pada jarak sepanjang lengan, dan aplikasi akan mencadangkan saiz yang sesuai dengan mata anda.
 S: Lihat pratonton :: Lihat rupa mesej dan menu sebelum apa-apa berubah.
 S: Ketik Guna :: Benarkan aplikasi mengubah suai tetapan sistem sekali sahaja. Saiz baharu terus muncul dalam semua aplikasi.
@@ -35,12 +35,12 @@ H: Soalan lazim
 Q: Pada umur berapakah presbiopia bermula? :: Biasanya antara 40 hingga 45 tahun. Ia bertambah perlahan-lahan sehingga sekitar umur 65.
 Q: Adakah penggunaan telefon menyebabkan presbiopia? :: Tidak. Presbiopia ialah pengerasan semula jadi kanta mata mengikut usia. Menatap skrin terlalu lama boleh meletihkan mata tetapi tidak menyebabkan presbiopia.
 Q: Adakah fon yang lebih besar melemahkan mata saya? :: Tidak. Fon yang lebih besar hanya mengurangkan usaha untuk membaca. Ia tidak mengubah mata anda.
-Q: Saiz fon berapa yang sesuai untuk orang berumur lebih 50 tahun? :: Bergantung pada penglihatan dan skrin anda. Ramai orang selesa antara 130% hingga 200%. Buat ujian mata dalam Biggy dan naikkan satu tahap lagi jika membaca masih terasa payah.
+Q: Saiz fon berapa yang sesuai untuk orang berumur lebih 50 tahun? :: Bergantung pada penglihatan dan skrin anda. Ramai orang selesa antara 130% hingga 200%. Buat ujian mata dalam BigFont dan naikkan satu tahap lagi jika membaca masih terasa payah.
 ''',
 '''
 T: Mata letih kerana telefon? Peraturan 20-20-20 dan 8 tetapan yang membantu
 D: Mata kering, pedih atau letih selepas lama menggunakan telefon ialah tanda keletihan mata digital. Ketahui peraturan 20-20-20, tabiat yang melindungi mata dan tetapan Android yang menjadikan pembacaan kurang meletihkan.
-A: Keletihan mata digital ialah rasa letih, kering dan penglihatan kabur akibat menatap skrin terlalu lama. Cara paling mudah ialah peraturan 20-20-20: setiap 20 minit, pandang sesuatu sejauh 20 kaki (kira-kira 6 meter) selama 20 saat. Lebih kerap berkelip, memegang telefon lebih jauh dan membesarkan teks mengurangkan lagi bebanan. Jika fon terbesar pada telefon Android anda masih kecil, aplikasi percuma Biggy membesarkannya sehingga 1000%.
+A: Keletihan mata digital ialah rasa letih, kering dan penglihatan kabur akibat menatap skrin terlalu lama. Cara paling mudah ialah peraturan 20-20-20: setiap 20 minit, pandang sesuatu sejauh 20 kaki (kira-kira 6 meter) selama 20 saat. Lebih kerap berkelip, memegang telefon lebih jauh dan membesarkan teks mengurangkan lagi bebanan. Jika fon terbesar pada telefon Android anda masih kecil, aplikasi percuma BigFont membesarkannya sehingga 1000%.
 H: Apa itu keletihan mata digital
 P: Apabila anda membaca pada telefon, mata mengekalkan fokus dekat untuk masa yang lama dan anda berkelip jauh lebih jarang daripada biasa, selalunya kira-kira separuh. Permukaan mata menjadi kering dan otot yang memfokus menjadi letih. Doktor memanggilnya keletihan mata digital atau sindrom penglihatan komputer.
 P: Ia tidak selesa, tetapi bagi kebanyakan orang ia sementara dan pulih dengan rehat. Jika gejala berterusan walaupun selepas merehatkan mata, jumpa doktor mata, kerana punca sebenar mungkin mata kering, cermin mata yang sudah tidak sesuai atau masalah lain.
@@ -68,9 +68,9 @@ L: Kecerahan boleh suai: menyesuaikan skrin dengan cahaya di sekeliling.
 L: Tema gelap: kurang silau pada waktu malam.
 L: Cahaya malam atau Keselesaan mata: warna lebih hangat selepas matahari terbenam.
 L: Lebih malap: menurunkan kecerahan di bawah minimum biasa untuk membaca di atas katil.
-H: Besarkan teks mengikut keperluan anda dengan Biggy
-P: Jika pada saiz fon terbesar pun anda masih mendekatkan muka ke skrin, teks itu terlalu kecil untuk anda. Biggy menetapkan saiz fon Android daripada 100% hingga 1000% dalam semua aplikasi, percuma dan tanpa root, supaya anda boleh membaca sambil memegang telefon pada jarak yang selesa.
-S: Pasang Biggy :: Dapatkannya secara percuma dari Google Play.
+H: Besarkan teks mengikut keperluan anda dengan BigFont
+P: Jika pada saiz fon terbesar pun anda masih mendekatkan muka ke skrin, teks itu terlalu kecil untuk anda. BigFont menetapkan saiz fon Android daripada 100% hingga 1000% dalam semua aplikasi, percuma dan tanpa root, supaya anda boleh membaca sambil memegang telefon pada jarak yang selesa.
+S: Pasang BigFont :: Dapatkannya secara percuma dari Google Play.
 S: Cari saiz anda :: Buat ujian mata 30 saat atau pilih saiz daripada senarai.
 S: Gunakan :: Benarkan pengubahsuaian tetapan sistem sekali sahaja dan ketik Guna.
 S: Laraskan setiap aplikasi :: Beri saiz lebih besar kepada aplikasi membaca dan kekalkan saiz lebih kecil untuk peta atau aplikasi bank.
@@ -83,7 +83,7 @@ Q: Adakah fon lebih besar membantu keletihan mata? :: Ya. Teks lebih besar membo
 '''
 T: Cara membaca skrin telefon di bawah cahaya matahari terik
 D: Tidak nampak skrin telefon di luar rumah? Inilah tetapan dan cara mudah yang menjadikan skrin Android boleh dibaca di bawah cahaya matahari terus: kecerahan, kontras, tema cerah, teks lebih besar dan tebal, dan banyak lagi.
-A: Untuk membaca telefon di bawah matahari terik, naikkan kecerahan ke tahap maksimum atau biarkan kecerahan boleh suai hidup, tukar kepada tema cerah, hidupkan teks tebal dan kontras tinggi, dan besarkan fon. Kemudian palingkan skrin daripada matahari, cari tempat teduh dan lap kacanya. Huruf yang besar dan tebal masih boleh dibaca walaupun skrin nampak pudar, dan aplikasi percuma Biggy membesarkan teks Android sehingga 1000%.
+A: Untuk membaca telefon di bawah matahari terik, naikkan kecerahan ke tahap maksimum atau biarkan kecerahan boleh suai hidup, tukar kepada tema cerah, hidupkan teks tebal dan kontras tinggi, dan besarkan fon. Kemudian palingkan skrin daripada matahari, cari tempat teduh dan lap kacanya. Huruf yang besar dan tebal masih boleh dibaca walaupun skrin nampak pudar, dan aplikasi percuma BigFont membesarkan teks Android sehingga 1000%.
 H: Mengapa skrin menjadi pudar di bawah matahari
 P: Skrin telefon menghasilkan cahayanya sendiri, dan di luar rumah ia perlu bersaing dengan matahari. Cahaya matahari terus berkali-kali ganda lebih terang daripada mana-mana paparan telefon, dan kaca pula memantulkan langit seperti cermin. Kedua-duanya mengurangkan kontras antara huruf dan latar, sebab itu teks nipis dan kecil hilang dahulu.
 H: Penyelesaian pantas yang berkesan di mana-mana
@@ -102,11 +102,11 @@ L: Saiz fon: huruf besar jauh lebih tahan silau berbanding huruf kecil.
 L: Tamat masa skrin: masa yang lebih panjang mengelakkan skrin malap ketika anda membaca.
 H: Mengapa teks besar dan tebal paling penting di luar
 P: Silau menghilangkan kontras, dan mata memerlukan lebih banyak kontras untuk mengecam butiran kecil. Sebab itu di bawah matahari anda masih boleh membaca tajuk tetapi tidak tulisan kecil di bawahnya. Menjadikan teks lebih besar dan lebih tebal ialah satu-satunya perubahan yang berkesan pada setiap telefon, termasuk model lama dengan paparan yang lebih lemah.
-P: Android berhenti pada saiz fon 200% pada versi 14 dan lebih baharu, dan pada kira-kira 130% pada versi lama. Biggy mencapai 1000% dalam semua aplikasi, jadi anda boleh menyediakan saiz besar untuk di luar dan kembali kepada saiz biasa di rumah.
-S: Pasang Biggy :: Muat turun secara percuma dari Google Play.
+P: Android berhenti pada saiz fon 200% pada versi 14 dan lebih baharu, dan pada kira-kira 130% pada versi lama. BigFont mencapai 1000% dalam semua aplikasi, jadi anda boleh menyediakan saiz besar untuk di luar dan kembali kepada saiz biasa di rumah.
+S: Pasang BigFont :: Muat turun secara percuma dari Google Play.
 S: Pilih saiz untuk di luar :: Cuba 150% hingga 200% dahulu dan lihat pratonton.
 S: Ketik Guna :: Benarkan aplikasi mengubah suai tetapan sistem sekali sahaja. Teks membesar dalam semua aplikasi.
-S: Tambah jubin atau widget :: Letakkan jubin Tetapan Pantas atau widget Biggy di tempat yang mudah dicapai untuk menukar saiz dengan satu ketikan apabila anda keluar.
+S: Tambah jubin atau widget :: Letakkan jubin Tetapan Pantas atau widget BigFont di tempat yang mudah dicapai untuk menukar saiz dengan satu ketikan apabila anda keluar.
 H: Awasi haba dan bateri
 P: Kecerahan penuh menggunakan lebih banyak bateri, dan telefon di bawah matahari cepat panas. Apabila terlalu panas, ia memalapkan skrin sendiri untuk melindungi paparan dan bateri. Simpan telefon di tempat teduh, turunkan semula kecerahan apabila masuk ke dalam, dan jangan tinggalkannya di atas papan pemuka kereta.
 H: Soalan lazim
@@ -118,7 +118,7 @@ Q: Adakah fon lebih besar membantu di luar? :: Ya. Huruf besar dan tebal masih b
 '''
 T: Penglihatan terhad dan Android: 10 tetapan kebolehaksesan yang menjadikan telefon boleh digunakan semula
 D: Panduan Android yang praktikal untuk orang yang mempunyai penglihatan terhad, katarak, degenerasi makula atau glaukoma, serta keluarga mereka: teks lebih besar, pembesaran, kontras, pilihan warna, bacaan lantang dan kawalan suara.
-A: Android mempunyai alat yang berkesan untuk penglihatan terhad: teks lebih besar dan tebal, kontras tinggi, pembesaran, pembetulan warna, Pilih untuk Bercakap, pembaca skrin TalkBack dan kawalan suara dengan Google Assistant. Mulakan dengan saiz teks dan kontras, kemudian tambah pembesaran dan bacaan lantang. Apabila fon maksimum terbina dalam terlalu kecil, aplikasi percuma Biggy menaikkannya sehingga 1000% dan menambah kanta pembesar kamera yang membaca teks bercetak dengan lantang.
+A: Android mempunyai alat yang berkesan untuk penglihatan terhad: teks lebih besar dan tebal, kontras tinggi, pembesaran, pembetulan warna, Pilih untuk Bercakap, pembaca skrin TalkBack dan kawalan suara dengan Google Assistant. Mulakan dengan saiz teks dan kontras, kemudian tambah pembesaran dan bacaan lantang. Apabila fon maksimum terbina dalam terlalu kecil, aplikasi percuma BigFont menaikkannya sehingga 1000% dan menambah kanta pembesar kamera yang membaca teks bercetak dengan lantang.
 H: Apa maksud penglihatan terhad
 P: Penglihatan terhad ialah penglihatan berkurang yang tidak dapat dibetulkan sepenuhnya dengan cermin mata, kanta lekap atau pembedahan. Punca biasa ialah degenerasi makula berkaitan usia, katarak, glaukoma dan penyakit mata diabetes. Sesetengah orang hilang ketajaman, yang lain hilang bahagian tengah atau tepi medan penglihatan, dan ramai yang bermasalah dengan silau serta kontras rendah. Sebab itu tiada satu tetapan yang sesuai untuk semua orang, dan setiap pilihan di bawah wajar dicuba.
 H: 1. Saiz fon
@@ -141,9 +141,9 @@ H: 9. Kawalan suara
 P: Google Assistant boleh membuat panggilan, menghantar mesej, menetapkan penggera dan membuka aplikasi dengan suara. Penaipan suara, iaitu kekunci mikrofon pada papan kekunci, menggantikan kebanyakan penaipan.
 H: 10. Skrin utama yang ringkas
 P: Alih keluar aplikasi yang tidak digunakan, kekalkan satu halaman dengan ikon besar, dan letakkan kenalan paling penting pada skrin utama. Kurang serabut bermakna kurang mencari.
-H: Melangkaui had dengan Biggy
-P: Bagi ramai orang berpenglihatan terhad, fon terbesar Android masih terlalu kecil. Biggy menetapkannya pada sebarang nilai antara 100% hingga 1000% dalam semua aplikasi, percuma dan tanpa root. Kanta pembesarnya menggunakan kamera untuk membesarkan surat, label dan bil sehingga 8x, dengan lampu suluh, butang bekukan dan kontras tinggi, serta boleh membaca teks bercetak dengan lantang.
-S: Pasang Biggy :: Muat turun secara percuma dari Google Play. Ahli keluarga juga boleh menyediakannya untuk anda.
+H: Melangkaui had dengan BigFont
+P: Bagi ramai orang berpenglihatan terhad, fon terbesar Android masih terlalu kecil. BigFont menetapkannya pada sebarang nilai antara 100% hingga 1000% dalam semua aplikasi, percuma dan tanpa root. Kanta pembesarnya menggunakan kamera untuk membesarkan surat, label dan bil sehingga 8x, dengan lampu suluh, butang bekukan dan kontras tinggi, serta boleh membaca teks bercetak dengan lantang.
+S: Pasang BigFont :: Muat turun secara percuma dari Google Play. Ahli keluarga juga boleh menyediakannya untuk anda.
 S: Pilih saiz :: Buat ujian mata 30 saat atau taip peratusan, kemudian lihat pratonton.
 S: Ketik Guna :: Benarkan pengubahsuaian tetapan sistem sekali sahaja. Semua aplikasi menggunakan saiz baharu.
 S: Buka kanta pembesar :: Halakan kamera pada teks bercetak, zum masuk, bekukan imej atau biarkan aplikasi membacanya dengan lantang.
@@ -154,14 +154,14 @@ L: Tambah pintasan kebolehaksesan supaya pembesaran sentiasa hanya satu ketikan.
 L: Tanya doktor mata tentang perkhidmatan penglihatan terhad. Mereka juga memberi nasihat tentang alat bantu dan pencahayaan.
 H: Soalan lazim
 Q: Apakah tetapan telefon terbaik untuk penglihatan terhad? :: Mulakan dengan saiz fon terbesar, teks tebal dan kontras tinggi. Kemudian tambah Pembesaran dan Pilih untuk Bercakap.
-Q: Bolehkah telefon membacakan teks kepada saya? :: Ya. Pilih untuk Bercakap membaca apa yang anda ketik, TalkBack membaca semuanya, dan kanta pembesar Biggy membaca teks bercetak melalui kamera.
-Q: Adakah saiz fon yang lebih besar daripada maksimum Android? :: Ada. Biggy menaikkan saiz fon sistem sehingga 1000% dalam semua aplikasi.
+Q: Bolehkah telefon membacakan teks kepada saya? :: Ya. Pilih untuk Bercakap membaca apa yang anda ketik, TalkBack membaca semuanya, dan kanta pembesar BigFont membaca teks bercetak melalui kamera.
+Q: Adakah saiz fon yang lebih besar daripada maksimum Android? :: Ada. BigFont menaikkan saiz fon sistem sehingga 1000% dalam semua aplikasi.
 Q: Adakah ini berfungsi pada telefon Samsung dan Xiaomi? :: Ya. Semua jenama Android mempunyai pilihan ini. Nama menunya berbeza sedikit, jadi cari namanya dalam Tetapan.
 ''',
 '''
 T: Apakah saiz fon terbaik untuk membaca pada telefon?
 D: Berapa besar sepatutnya teks pada telefon anda? Ujian mudah, saiz yang disyorkan mengikut umur dan penglihatan, serta cara menetapkan saiz fon yang betul pada Android, malah melebihi maksimum terbina dalam.
-A: Saiz fon terbaik ialah saiz paling kecil yang anda boleh baca dengan mudah sambil memegang telefon pada jarak selesa 35 hingga 40 sentimeter, tanpa mengecilkan mata atau mendekatkan telefon. Bagi kebanyakan orang dewasa di bawah 40 tahun, itu ialah saiz lalai atau satu tahap di atasnya. Ramai orang berumur lebih 45 tahun selesa pada 130% hingga 200%, dan orang berpenglihatan terhad mungkin memerlukan 300% atau lebih. Android berhenti pada 200%, dan aplikasi percuma Biggy mencapai 1000%.
+A: Saiz fon terbaik ialah saiz paling kecil yang anda boleh baca dengan mudah sambil memegang telefon pada jarak selesa 35 hingga 40 sentimeter, tanpa mengecilkan mata atau mendekatkan telefon. Bagi kebanyakan orang dewasa di bawah 40 tahun, itu ialah saiz lalai atau satu tahap di atasnya. Ramai orang berumur lebih 45 tahun selesa pada 130% hingga 200%, dan orang berpenglihatan terhad mungkin memerlukan 300% atau lebih. Android berhenti pada 200%, dan aplikasi percuma BigFont mencapai 1000%.
 H: Tiada satu saiz terbaik untuk semua
 P: Teks yang selesa bergantung pada tiga perkara: penglihatan anda, jarak dari skrin dan skrin itu sendiri. Saiz yang sempurna pada telefon besar yang dipegang dekat menjadi terlalu kecil pada telefon kecil yang dipegang sejauh lengan. Umur paling penting, kerana selepas 40 tahun mata lebih sukar memfokus pada jarak dekat dan memerlukan lebih kontras serta lebih cahaya.
 H: Ujian mudah yang boleh dibuat sekarang
@@ -187,14 +187,14 @@ L: Jarak: telefon yang dipegang terlalu dekat meletihkan mata walaupun teksnya b
 H: Cara menukar saiz fon pada Android
 P: Buka Tetapan, pergi ke Paparan dan pilih Saiz fon, atau Saiz dan gaya fon pada telefon Samsung. Gerakkan peluncur dan lihat teks contoh. Julat terbina dalam berakhir pada 200% pada Android 14 dan lebih baharu, dan pada kira-kira 130% pada versi lama.
 H: Apabila anda memerlukan lebih daripada maksimum
-P: Biggy ialah aplikasi Android percuma yang menetapkan saiz fon sistem daripada 100% hingga 1000% dalam semua aplikasi, tanpa root. Ia mencadangkan saiz melalui ujian mata 30 saat dan menunjukkan pratonton sebelum digunakan.
-S: Pasang Biggy :: Muat turun secara percuma dari Google Play.
+P: BigFont ialah aplikasi Android percuma yang menetapkan saiz fon sistem daripada 100% hingga 1000% dalam semua aplikasi, tanpa root. Ia mencadangkan saiz melalui ujian mata 30 saat dan menunjukkan pratonton sebelum digunakan.
+S: Pasang BigFont :: Muat turun secara percuma dari Google Play.
 S: Buat ujian mata :: Pegang telefon pada jarak membaca biasa anda dan pilih baris paling kecil yang anda boleh baca dengan mudah.
 S: Pratonton dan gunakan :: Semak pratonton, ketik Guna dan benarkan pengubahsuaian tetapan sistem sekali sahaja.
 S: Tetapkan saiz setiap aplikasi :: Gunakan saiz lebih besar untuk aplikasi sembang dan membaca, dan saiz lebih kecil untuk peta dan perbankan.
 H: Soalan lazim
 Q: Apakah saiz fon lalai pada Android? :: Lalainya ialah 100%. Peluncur dalam Tetapan mencapai 200% pada Android 14 dan lebih baharu, dan kira-kira 130% pada versi lama.
-Q: Saiz fon manakah yang terbaik untuk warga emas? :: Ramai warga emas membaca dengan selesa pada 130% hingga 200%, dan ada yang memerlukan lebih. Buat ujian seminit atau ujian mata dalam Biggy untuk mencari saiz anda.
+Q: Saiz fon manakah yang terbaik untuk warga emas? :: Ramai warga emas membaca dengan selesa pada 130% hingga 200%, dan ada yang memerlukan lebih. Buat ujian seminit atau ujian mata dalam BigFont untuk mencari saiz anda.
 Q: Adakah fon lebih besar tidak baik untuk mata? :: Tidak. Teks lebih besar mengurangkan usaha. Ia tidak melemahkan mata.
-Q: Bolehkah saya menggunakan saiz berbeza dalam aplikasi berbeza? :: Android mempunyai satu saiz untuk seluruh telefon. Dengan ciri saiz teks setiap aplikasi dalam Biggy, setiap aplikasi boleh mempunyai saiznya sendiri.
+Q: Bolehkah saya menggunakan saiz berbeza dalam aplikasi berbeza? :: Android mempunyai satu saiz untuk seluruh telefon. Dengan ciri saiz teks setiap aplikasi dalam BigFont, setiap aplikasi boleh mempunyai saiznya sendiri.
 ''')

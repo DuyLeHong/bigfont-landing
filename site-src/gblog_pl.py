@@ -3,7 +3,7 @@ gb('pl',
 '''
 T: Dlaczego po 40. roku życia tekst na telefonie czyta się trudniej i co z tym zrobić
 D: Po czterdziestce małe litery na telefonie nagle wydają się rozmazane? To prezbiopia, normalna zmiana w oku. Dowiedz się, skąd się bierze, jak ją rozpoznać i jak ustawić telefon z Androidem, żeby znów czytać wygodnie.
-A: Mniej więcej od 40. roku życia soczewka w oku stopniowo traci elastyczność, więc trudniej ustawić ostrość na bliskich przedmiotach, takich jak ekran telefonu. To prezbiopia, czyli starczowzroczność, i dotyczy prawie każdego. Koryguje ją okulary do czytania, a większy i grubszy tekst na telefonie usuwa większość codziennego wysiłku. Jeśli największy rozmiar czcionki w Androidzie jest nadal za mały, bezpłatna aplikacja Biggy powiększa go do 1000%.
+A: Mniej więcej od 40. roku życia soczewka w oku stopniowo traci elastyczność, więc trudniej ustawić ostrość na bliskich przedmiotach, takich jak ekran telefonu. To prezbiopia, czyli starczowzroczność, i dotyczy prawie każdego. Koryguje ją okulary do czytania, a większy i grubszy tekst na telefonie usuwa większość codziennego wysiłku. Jeśli największy rozmiar czcionki w Androidzie jest nadal za mały, bezpłatna aplikacja BigFont powiększa go do 1000%.
 H: Co zmienia się w oczach po 40. roku życia
 P: Aby ustawić ostrość na czymś bliskim, mały mięsień wewnątrz oka sprawia, że soczewka staje się bardziej wypukła. W młodym oku soczewka jest miękka i dzieje się to natychmiast. Z wiekiem soczewka sztywnieje, nie może się już wystarczająco wygiąć, a najbliższy punkt, który widzisz ostro, oddala się. Okuliści nazywają to prezbiopią. To nie choroba i nie powoduje jej korzystanie z telefonu.
 P: Większość osób zauważa to po raz pierwszy między 40. a 45. rokiem życia. Wada powoli się pogłębia do około 65. roku życia, a potem się stabilizuje. Osoby, które całe życie widziały doskonale, są często najbardziej zaskoczone, bo nigdy wcześniej nie potrzebowały okularów.
@@ -25,8 +25,8 @@ L: Zwiększ Rozmiar wyświetlanych elementów, jeśli trudno trafić w przyciski
 L: Zadbaj o wystarczająco dużo światła wokół siebie i unikaj jasnego ekranu w ciemnym pokoju.
 L: Trzymaj telefon trochę dalej i często mrugaj.
 H: Gdy nawet największy rozmiar czcionki nie wystarcza
-P: Suwak rozmiaru czcionki w Androidzie kończy się na 200% w Androidzie 14 i nowszych oraz na około 130% w starszych wersjach. Dla wielu osób po pięćdziesiątce to nadal za mało, zwłaszcza bez okularów. Biggy to bezpłatna aplikacja na Androida, która ustawia rozmiar czcionki we wszystkich aplikacjach na dowolną wartość od 100% do 1000%, bez roota.
-S: Zainstaluj Biggy :: Pobierz ją bezpłatnie z Google Play i otwórz.
+P: Suwak rozmiaru czcionki w Androidzie kończy się na 200% w Androidzie 14 i nowszych oraz na około 130% w starszych wersjach. Dla wielu osób po pięćdziesiątce to nadal za mało, zwłaszcza bez okularów. BigFont to bezpłatna aplikacja na Androida, która ustawia rozmiar czcionki we wszystkich aplikacjach na dowolną wartość od 100% do 1000%, bez roota.
+S: Zainstaluj BigFont :: Pobierz ją bezpłatnie z Google Play i otwórz.
 S: Zrób 30-sekundowy test wzroku :: Przeczytaj przykładowe wiersze z odległości wyciągniętej ręki, a aplikacja zaproponuje rozmiar dopasowany do twoich oczu.
 S: Obejrzyj podgląd :: Zobacz, jak będą wyglądać wiadomości i menu, zanim cokolwiek się zmieni.
 S: Dotknij Zastosuj :: Jeden raz zezwól aplikacji na modyfikowanie ustawień systemu. Nowy rozmiar od razu pojawia się we wszystkich aplikacjach.
@@ -35,12 +35,12 @@ H: Najczęstsze pytania
 Q: W jakim wieku zaczyna się prezbiopia? :: Zwykle między 40. a 45. rokiem życia. Powoli postępuje do około 65. roku życia.
 Q: Czy korzystanie z telefonu powoduje prezbiopię? :: Nie. Prezbiopia to naturalne sztywnienie soczewki z wiekiem. Długie patrzenie w ekran może męczyć oczy, ale nie wywołuje prezbiopii.
 Q: Czy większy tekst osłabi mój wzrok? :: Nie. Większy tekst tylko zmniejsza wysiłek przy czytaniu. Nie zmienia twoich oczu.
-Q: Jaki rozmiar czcionki jest dobry dla osób po pięćdziesiątce? :: To zależy od wzroku i ekranu. Wielu osobom odpowiada 130% do 200%. Zrób test wzroku w Biggy i zwiększ o jeden stopień, jeśli czytanie nadal wymaga wysiłku.
+Q: Jaki rozmiar czcionki jest dobry dla osób po pięćdziesiątce? :: To zależy od wzroku i ekranu. Wielu osobom odpowiada 130% do 200%. Zrób test wzroku w BigFont i zwiększ o jeden stopień, jeśli czytanie nadal wymaga wysiłku.
 ''',
 '''
 T: Telefon męczy oczy? Zasada 20-20-20 i 8 ustawień, które pomagają
 D: Suche, piekące lub zmęczone oczy po długim korzystaniu z telefonu to oznaki cyfrowego zmęczenia wzroku. Poznaj zasadę 20-20-20, nawyki chroniące oczy oraz ustawienia Androida, dzięki którym czytanie mniej męczy.
-A: Cyfrowe zmęczenie wzroku to zmęczenie, suchość i niewyraźne widzenie spowodowane długim patrzeniem w ekran. Najprostszym sposobem jest zasada 20-20-20: co 20 minut przez 20 sekund patrz na coś oddalonego o 20 stóp, czyli około 6 metrów. Częstsze mruganie, trzymanie telefonu dalej i powiększenie tekstu jeszcze bardziej zmniejszają obciążenie. Jeśli największa czcionka w twoim telefonie z Androidem jest nadal mała, bezpłatna aplikacja Biggy powiększa ją do 1000%.
+A: Cyfrowe zmęczenie wzroku to zmęczenie, suchość i niewyraźne widzenie spowodowane długim patrzeniem w ekran. Najprostszym sposobem jest zasada 20-20-20: co 20 minut przez 20 sekund patrz na coś oddalonego o 20 stóp, czyli około 6 metrów. Częstsze mruganie, trzymanie telefonu dalej i powiększenie tekstu jeszcze bardziej zmniejszają obciążenie. Jeśli największa czcionka w twoim telefonie z Androidem jest nadal mała, bezpłatna aplikacja BigFont powiększa ją do 1000%.
 H: Czym jest cyfrowe zmęczenie wzroku
 P: Gdy czytasz na telefonie, oczy długo utrzymują ostrość z bliska, a mrugasz znacznie rzadziej niż zwykle, często o połowę. Powierzchnia oka wysycha, a mięśnie odpowiedzialne za ostrość się męczą. Lekarze nazywają to cyfrowym zmęczeniem wzroku albo zespołem widzenia komputerowego.
 P: Jest to nieprzyjemne, ale u większości osób przejściowe i mija po odpoczynku. Jeśli objawy utrzymują się także po odpoczynku dla oczu, idź do okulisty, bo prawdziwą przyczyną może być suche oko, nieaktualne okulary albo inny problem.
@@ -68,9 +68,9 @@ L: Automatyczna jasność: dopasowuje ekran do światła wokół ciebie.
 L: Ciemny motyw: mniej olśnienia wieczorem.
 L: Podświetlenie nocne lub Ochrona wzroku: cieplejsze kolory po zachodzie słońca.
 L: Dodatkowe przyciemnienie: obniża jasność poniżej zwykłego minimum do czytania w łóżku.
-H: Powiększ tekst tak, jak potrzebujesz, z Biggy
-P: Jeśli nawet przy największym rozmiarze czcionki pochylasz się w stronę ekranu, tekst jest dla ciebie za mały. Biggy ustawia rozmiar czcionki Androida od 100% do 1000% we wszystkich aplikacjach, bezpłatnie i bez roota, dzięki czemu możesz czytać, trzymając telefon w wygodnej odległości.
-S: Zainstaluj Biggy :: Pobierz ją bezpłatnie z Google Play.
+H: Powiększ tekst tak, jak potrzebujesz, z BigFont
+P: Jeśli nawet przy największym rozmiarze czcionki pochylasz się w stronę ekranu, tekst jest dla ciebie za mały. BigFont ustawia rozmiar czcionki Androida od 100% do 1000% we wszystkich aplikacjach, bezpłatnie i bez roota, dzięki czemu możesz czytać, trzymając telefon w wygodnej odległości.
+S: Zainstaluj BigFont :: Pobierz ją bezpłatnie z Google Play.
 S: Znajdź swój rozmiar :: Zrób 30-sekundowy test wzroku albo wybierz rozmiar z listy.
 S: Zastosuj :: Jeden raz zezwól na modyfikowanie ustawień systemu i dotknij Zastosuj.
 S: Dopasuj każdą aplikację :: Aplikacjom do czytania nadaj większy rozmiar, a mapom lub aplikacjom bankowym zostaw mniejszy.
@@ -83,7 +83,7 @@ Q: Czy większe czcionki pomagają na zmęczenie oczu? :: Tak. Większy tekst po
 '''
 T: Jak czytać ekran telefonu w ostrym słońcu
 D: Na dworze nie widzisz ekranu telefonu? Oto ustawienia i proste sposoby, dzięki którym ekran Androida jest czytelny w pełnym słońcu: jasność, kontrast, jasny motyw, większy i pogrubiony tekst i nie tylko.
-A: Aby czytać telefon w ostrym słońcu, ustaw jasność na maksimum albo zostaw włączoną automatyczną jasność, przełącz się na jasny motyw, włącz pogrubiony tekst i tekst o wysokim kontraście oraz powiększ czcionkę. Potem odwróć ekran od słońca, poszukaj cienia i wyczyść szkło. Duże, grube litery pozostają czytelne nawet wtedy, gdy ekran wygląda blado, a bezpłatna aplikacja Biggy powiększa tekst w Androidzie do 1000%.
+A: Aby czytać telefon w ostrym słońcu, ustaw jasność na maksimum albo zostaw włączoną automatyczną jasność, przełącz się na jasny motyw, włącz pogrubiony tekst i tekst o wysokim kontraście oraz powiększ czcionkę. Potem odwróć ekran od słońca, poszukaj cienia i wyczyść szkło. Duże, grube litery pozostają czytelne nawet wtedy, gdy ekran wygląda blado, a bezpłatna aplikacja BigFont powiększa tekst w Androidzie do 1000%.
 H: Dlaczego ekran blaknie w słońcu
 P: Ekran telefonu sam wytwarza światło, a na zewnątrz musi konkurować ze słońcem. Bezpośrednie światło słoneczne jest wielokrotnie jaśniejsze niż jakikolwiek wyświetlacz telefonu, a szkło dodatkowo odbija niebo jak lustro. Jedno i drugie obniża kontrast między literami a tłem, dlatego cienki, mały tekst znika jako pierwszy.
 H: Szybkie sposoby, które działają wszędzie
@@ -102,11 +102,11 @@ L: Rozmiar czcionki: duże litery znoszą odblaski znacznie lepiej niż małe.
 L: Wygaszanie ekranu: dłuższy czas zapobiega przyciemnianiu ekranu podczas czytania.
 H: Dlaczego na zewnątrz najważniejszy jest duży, gruby tekst
 P: Odblask zabiera kontrast, a oko potrzebuje więcej kontrastu, żeby rozpoznać drobne szczegóły. Dlatego w słońcu nadal przeczytasz nagłówek, ale już nie mały druk pod nim. Powiększenie i pogrubienie tekstu to jedyna zmiana, która działa na każdym telefonie, także na starszych modelach ze słabszym wyświetlaczem.
-P: Android kończy na 200% rozmiaru czcionki od wersji 14 oraz na około 130% w starszych wersjach. Biggy dochodzi do 1000% we wszystkich aplikacjach, więc możesz mieć przygotowany duży rozmiar na zewnątrz i wracać do zwykłego w domu.
-S: Zainstaluj Biggy :: Pobierz ją bezpłatnie z Google Play.
+P: Android kończy na 200% rozmiaru czcionki od wersji 14 oraz na około 130% w starszych wersjach. BigFont dochodzi do 1000% we wszystkich aplikacjach, więc możesz mieć przygotowany duży rozmiar na zewnątrz i wracać do zwykłego w domu.
+S: Zainstaluj BigFont :: Pobierz ją bezpłatnie z Google Play.
 S: Wybierz rozmiar na zewnątrz :: Najpierw wypróbuj 150% do 200% i sprawdź podgląd.
 S: Dotknij Zastosuj :: Jeden raz zezwól aplikacji na modyfikowanie ustawień systemu. Tekst powiększy się we wszystkich aplikacjach.
-S: Dodaj kafelek lub widżet :: Trzymaj pod ręką kafelek Szybkich ustawień albo widżet Biggy, żeby jednym dotknięciem zmieniać rozmiar, gdy wychodzisz na dwór.
+S: Dodaj kafelek lub widżet :: Trzymaj pod ręką kafelek Szybkich ustawień albo widżet BigFont, żeby jednym dotknięciem zmieniać rozmiar, gdy wychodzisz na dwór.
 H: Uważaj na temperaturę i baterię
 P: Pełna jasność zużywa dużo baterii, a telefon w słońcu szybko się nagrzewa. Gdy się przegrzeje, sam przyciemnia ekran, żeby chronić wyświetlacz i baterię. Trzymaj telefon w cieniu, po wejściu do środka zmniejsz jasność i nie zostawiaj go na desce rozdzielczej samochodu.
 H: Najczęstsze pytania
@@ -118,7 +118,7 @@ Q: Czy większa czcionka pomaga na zewnątrz? :: Tak. Duże, grube litery pozost
 '''
 T: Słabowzroczność i Android: 10 ustawień ułatwień dostępu, które przywracają wygodę korzystania z telefonu
 D: Praktyczny przewodnik po Androidzie dla osób słabowidzących, z zaćmą, zwyrodnieniem plamki żółtej lub jaskrą oraz dla ich rodzin: większy tekst, powiększenie, kontrast, opcje kolorów, czytanie na głos i sterowanie głosem.
-A: Android ma skuteczne narzędzia dla osób słabowidzących: większy i pogrubiony tekst, wysoki kontrast, powiększenie, korekcję kolorów, funkcję Przeczytaj na głos, czytnik ekranu TalkBack i sterowanie głosem przez Asystenta Google. Zacznij od rozmiaru tekstu i kontrastu, a potem dodaj powiększenie i czytanie na głos. Gdy wbudowane maksimum czcionki jest za małe, bezpłatna aplikacja Biggy powiększa ją do 1000% i dodaje lupę z aparatem, która czyta na głos tekst drukowany.
+A: Android ma skuteczne narzędzia dla osób słabowidzących: większy i pogrubiony tekst, wysoki kontrast, powiększenie, korekcję kolorów, funkcję Przeczytaj na głos, czytnik ekranu TalkBack i sterowanie głosem przez Asystenta Google. Zacznij od rozmiaru tekstu i kontrastu, a potem dodaj powiększenie i czytanie na głos. Gdy wbudowane maksimum czcionki jest za małe, bezpłatna aplikacja BigFont powiększa ją do 1000% i dodaje lupę z aparatem, która czyta na głos tekst drukowany.
 H: Co oznacza słabowzroczność
 P: Słabowzroczność to obniżone widzenie, którego okulary, soczewki kontaktowe ani operacja nie mogą w pełni skorygować. Częste przyczyny to zwyrodnienie plamki żółtej związane z wiekiem, zaćma, jaskra i cukrzycowa choroba oczu. Niektóre osoby tracą ostrość, inne tracą środek lub brzegi pola widzenia, a wielu przeszkadzają odblaski i słaby kontrast. Dlatego nie ma jednego ustawienia dobrego dla wszystkich i warto wypróbować każdą z poniższych opcji.
 H: 1. Rozmiar czcionki
@@ -141,9 +141,9 @@ H: 9. Sterowanie głosem
 P: Asystent Google potrafi głosem zadzwonić, wysłać wiadomość, ustawić budzik i otworzyć aplikację. Pisanie głosowe, czyli klawisz mikrofonu na klawiaturze, zastępuje większość pisania.
 H: 10. Prosty ekran główny
 P: Usuń aplikacje, których nie używasz, zostaw jedną stronę z dużymi ikonami i umieść najważniejsze kontakty na ekranie głównym. Mniej bałaganu to mniej szukania.
-H: Wyjdź poza ograniczenia z Biggy
-P: Dla wielu osób słabowidzących największa czcionka Androida jest nadal za mała. Biggy ustawia ją na dowolną wartość od 100% do 1000% we wszystkich aplikacjach, bezpłatnie i bez roota. Jej lupa używa aparatu do powiększania listów, etykiet i rachunków do 8x, ma latarkę, przycisk zamrożenia obrazu i wysoki kontrast, a także potrafi czytać na głos tekst drukowany.
-S: Zainstaluj Biggy :: Pobierz ją bezpłatnie z Google Play. Może ją dla ciebie skonfigurować także ktoś z rodziny.
+H: Wyjdź poza ograniczenia z BigFont
+P: Dla wielu osób słabowidzących największa czcionka Androida jest nadal za mała. BigFont ustawia ją na dowolną wartość od 100% do 1000% we wszystkich aplikacjach, bezpłatnie i bez roota. Jej lupa używa aparatu do powiększania listów, etykiet i rachunków do 8x, ma latarkę, przycisk zamrożenia obrazu i wysoki kontrast, a także potrafi czytać na głos tekst drukowany.
+S: Zainstaluj BigFont :: Pobierz ją bezpłatnie z Google Play. Może ją dla ciebie skonfigurować także ktoś z rodziny.
 S: Wybierz rozmiar :: Zrób 30-sekundowy test wzroku albo wpisz wartość procentową, a potem sprawdź podgląd.
 S: Dotknij Zastosuj :: Jeden raz zezwól na modyfikowanie ustawień systemu. Wszystkie aplikacje będą używać nowego rozmiaru.
 S: Otwórz lupę :: Skieruj aparat na tekst drukowany, przybliż, zamroź obraz albo pozwól aplikacji przeczytać go na głos.
@@ -154,14 +154,14 @@ L: Dodaj skrót ułatwień dostępu, żeby powiększenie było zawsze o jedno do
 L: Zapytaj okulistę o pomoc dla osób słabowidzących. Doradzą też w sprawie pomocy optycznych i oświetlenia.
 H: Najczęstsze pytania
 Q: Jakie ustawienie telefonu jest najlepsze dla osób słabowidzących? :: Zacznij od największego rozmiaru czcionki, pogrubionego tekstu i wysokiego kontrastu. Potem dodaj Powiększenie i Przeczytaj na głos.
-Q: Czy telefon może czytać mi tekst na głos? :: Tak. Przeczytaj na głos czyta to, czego dotkniesz, TalkBack czyta wszystko, a lupa w Biggy czyta tekst drukowany przez aparat.
-Q: Czy istnieje rozmiar czcionki większy niż maksimum Androida? :: Tak. Biggy zwiększa systemowy rozmiar czcionki do 1000% we wszystkich aplikacjach.
+Q: Czy telefon może czytać mi tekst na głos? :: Tak. Przeczytaj na głos czyta to, czego dotkniesz, TalkBack czyta wszystko, a lupa w BigFont czyta tekst drukowany przez aparat.
+Q: Czy istnieje rozmiar czcionki większy niż maksimum Androida? :: Tak. BigFont zwiększa systemowy rozmiar czcionki do 1000% we wszystkich aplikacjach.
 Q: Czy to działa na telefonach Samsung i Xiaomi? :: Tak. Wszystkie marki z Androidem mają te opcje. Nazwy menu trochę się różnią, więc wyszukaj nazwę w Ustawieniach.
 ''',
 '''
 T: Jaki rozmiar czcionki jest najlepszy do czytania na telefonie?
 D: Jak duży powinien być tekst na telefonie? Prosty test, zalecane rozmiary według wieku i wzroku oraz sposób ustawienia właściwego rozmiaru czcionki w Androidzie, także powyżej wbudowanego maksimum.
-A: Najlepszy rozmiar czcionki to najmniejszy, który czytasz bez trudu, trzymając telefon w wygodnej odległości 35 do 40 centymetrów, bez mrużenia oczu i przysuwania telefonu. Dla większości dorosłych przed czterdziestką to rozmiar domyślny albo o stopień większy. Wielu osobom po 45. roku życia odpowiada 130% do 200%, a osoby słabowidzące mogą potrzebować 300% lub więcej. Android kończy na 200%, a bezpłatna aplikacja Biggy dochodzi do 1000%.
+A: Najlepszy rozmiar czcionki to najmniejszy, który czytasz bez trudu, trzymając telefon w wygodnej odległości 35 do 40 centymetrów, bez mrużenia oczu i przysuwania telefonu. Dla większości dorosłych przed czterdziestką to rozmiar domyślny albo o stopień większy. Wielu osobom po 45. roku życia odpowiada 130% do 200%, a osoby słabowidzące mogą potrzebować 300% lub więcej. Android kończy na 200%, a bezpłatna aplikacja BigFont dochodzi do 1000%.
 H: Nie ma jednego najlepszego rozmiaru
 P: Wygodny tekst zależy od trzech rzeczy: twojego wzroku, odległości od ekranu i samego ekranu. Rozmiar idealny na dużym telefonie trzymanym blisko jest za mały na małym telefonie trzymanym na wyciągnięcie ręki. Najwięcej znaczy wiek, bo po 40. roku życia oko trudniej ustawia ostrość z bliska i potrzebuje więcej kontrastu oraz więcej światła.
 H: Prosty test, który możesz zrobić od razu
@@ -187,14 +187,14 @@ L: Odległość: telefon trzymany zbyt blisko męczy oczy nawet przy dużym tek�
 H: Jak zmienić rozmiar czcionki w Androidzie
 P: Otwórz Ustawienia, przejdź do sekcji Wyświetlacz i wybierz Rozmiar czcionki, a w telefonach Samsung Rozmiar i styl czcionki. Przesuń suwak i obserwuj przykładowy tekst. Wbudowany zakres kończy się na 200% w Androidzie 14 i nowszych oraz na około 130% w starszych wersjach.
 H: Gdy potrzebujesz więcej niż maksimum
-P: Biggy to bezpłatna aplikacja na Androida, która ustawia systemowy rozmiar czcionki od 100% do 1000% we wszystkich aplikacjach, bez roota. Proponuje rozmiar na podstawie 30-sekundowego testu wzroku i pokazuje podgląd przed zastosowaniem.
-S: Zainstaluj Biggy :: Pobierz ją bezpłatnie z Google Play.
+P: BigFont to bezpłatna aplikacja na Androida, która ustawia systemowy rozmiar czcionki od 100% do 1000% we wszystkich aplikacjach, bez roota. Proponuje rozmiar na podstawie 30-sekundowego testu wzroku i pokazuje podgląd przed zastosowaniem.
+S: Zainstaluj BigFont :: Pobierz ją bezpłatnie z Google Play.
 S: Zrób test wzroku :: Trzymaj telefon w zwykłej odległości do czytania i wybierz najmniejszy wiersz, który czytasz bez trudu.
 S: Sprawdź podgląd i zastosuj :: Obejrzyj podgląd, dotknij Zastosuj i jeden raz zezwól na modyfikowanie ustawień systemu.
 S: Ustaw rozmiary dla aplikacji :: Używaj większego rozmiaru w czatach i aplikacjach do czytania, a mniejszego w mapach i bankowości.
 H: Najczęstsze pytania
 Q: Jaki jest domyślny rozmiar czcionki w Androidzie? :: Domyślny to 100%. Suwak w Ustawieniach dochodzi do 200% w Androidzie 14 i nowszych oraz do około 130% w starszych wersjach.
-Q: Jaki rozmiar czcionki jest najlepszy dla seniorów? :: Wielu seniorów czyta wygodnie przy 130% do 200%, a niektórzy potrzebują więcej. Zrób minutowy test albo test wzroku w Biggy, żeby znaleźć swój rozmiar.
+Q: Jaki rozmiar czcionki jest najlepszy dla seniorów? :: Wielu seniorów czyta wygodnie przy 130% do 200%, a niektórzy potrzebują więcej. Zrób minutowy test albo test wzroku w BigFont, żeby znaleźć swój rozmiar.
 Q: Czy większa czcionka szkodzi oczom? :: Nie. Większy tekst zmniejsza wysiłek. Nie osłabia oczu.
-Q: Czy mogę mieć różne rozmiary w różnych aplikacjach? :: Android ma jeden rozmiar dla całego telefonu. Dzięki funkcji rozmiaru tekstu dla aplikacji w Biggy każda aplikacja może mieć własny.
+Q: Czy mogę mieć różne rozmiary w różnych aplikacjach? :: Android ma jeden rozmiar dla całego telefonu. Dzięki funkcji rozmiaru tekstu dla aplikacji w BigFont każda aplikacja może mieć własny.
 ''')

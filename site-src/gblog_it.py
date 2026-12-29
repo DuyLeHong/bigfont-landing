@@ -3,7 +3,7 @@ gb('it',
 '''
 T: Perché dopo i 40 anni il testo del telefono è più difficile da leggere e cosa fare
 D: Dopo i quarant'anni le scritte piccole del telefono sembrano all'improvviso sfocate? È la presbiopia, un normale cambiamento dell'occhio. Scopri perché succede, come riconoscerla e come impostare il telefono Android per tornare a leggere comodamente.
-A: A partire dai 40 anni circa il cristallino, la lente interna dell'occhio, perde poco a poco elasticità, quindi diventa più difficile mettere a fuoco gli oggetti vicini come lo schermo del telefono. Si chiama presbiopia e riguarda quasi tutti. Gli occhiali da lettura la correggono e un testo più grande e più marcato sul telefono elimina gran parte della fatica quotidiana. Se la dimensione massima dei caratteri di Android è ancora troppo piccola, l'app gratuita Biggy la porta fino al 1000%.
+A: A partire dai 40 anni circa il cristallino, la lente interna dell'occhio, perde poco a poco elasticità, quindi diventa più difficile mettere a fuoco gli oggetti vicini come lo schermo del telefono. Si chiama presbiopia e riguarda quasi tutti. Gli occhiali da lettura la correggono e un testo più grande e più marcato sul telefono elimina gran parte della fatica quotidiana. Se la dimensione massima dei caratteri di Android è ancora troppo piccola, l'app gratuita BigFont la porta fino al 1000%.
 H: Cosa cambia negli occhi dopo i 40 anni
 P: Per mettere a fuoco qualcosa di vicino, un piccolo muscolo all'interno dell'occhio rende il cristallino più curvo. In un occhio giovane il cristallino è morbido e questo avviene all'istante. Con l'età il cristallino si irrigidisce, non riesce più a curvarsi abbastanza e il punto più vicino che riesci a vedere nitido si allontana. Gli oculisti la chiamano presbiopia. Non è una malattia e non è causata dall'uso del telefono.
 P: La maggior parte delle persone se ne accorge per la prima volta tra i 40 e i 45 anni. Peggiora lentamente fino ai 65 anni circa e poi si stabilizza. Chi ha visto bene per tutta la vita è spesso il più sorpreso, perché non ha mai avuto bisogno di occhiali.
@@ -25,8 +25,8 @@ L: Aumenta le Dimensioni di visualizzazione se pulsanti e tasti sono difficili d
 L: Tieni abbastanza luce intorno a te ed evita lo schermo luminoso in una stanza buia.
 L: Tieni il telefono un po' più lontano e sbatti spesso le palpebre.
 H: Quando nemmeno la dimensione massima basta
-P: Il cursore della dimensione dei caratteri di Android si ferma al 200% su Android 14 e successivi e a circa il 130% sulle versioni precedenti. Per molte persone sopra i 50 anni è ancora troppo poco, soprattutto senza occhiali. Biggy è un'app Android gratuita che imposta la dimensione dei caratteri in tutte le app su qualsiasi valore dal 100% al 1000%, senza root.
-S: Installa Biggy :: Scaricala gratis da Google Play e aprila.
+P: Il cursore della dimensione dei caratteri di Android si ferma al 200% su Android 14 e successivi e a circa il 130% sulle versioni precedenti. Per molte persone sopra i 50 anni è ancora troppo poco, soprattutto senza occhiali. BigFont è un'app Android gratuita che imposta la dimensione dei caratteri in tutte le app su qualsiasi valore dal 100% al 1000%, senza root.
+S: Installa BigFont :: Scaricala gratis da Google Play e aprila.
 S: Fai il test della vista di 30 secondi :: Leggi le righe di esempio alla distanza del braccio e l'app ti suggerisce la dimensione adatta ai tuoi occhi.
 S: Guarda l'anteprima :: Vedi come appariranno messaggi e menu prima che cambi qualcosa.
 S: Tocca Applica :: Consenti una sola volta all'app di modificare le impostazioni di sistema. La nuova dimensione appare subito in tutte le app.
@@ -35,12 +35,12 @@ H: Domande frequenti
 Q: A che età inizia la presbiopia? :: Di solito tra i 40 e i 45 anni. Progredisce lentamente fino ai 65 anni circa.
 Q: Usare il telefono causa la presbiopia? :: No. La presbiopia è il naturale irrigidimento del cristallino con l'età. Guardare a lungo uno schermo può stancare gli occhi ma non causa la presbiopia.
 Q: Un testo più grande indebolisce gli occhi? :: No. Un testo più grande riduce solo lo sforzo di lettura. Non cambia i tuoi occhi.
-Q: Quale dimensione dei caratteri va bene sopra i 50 anni? :: Dipende dalla vista e dallo schermo. Molte persone si trovano bene tra il 130% e il 200%. Fai il test della vista in Biggy e sali di un livello se leggere richiede ancora sforzo.
+Q: Quale dimensione dei caratteri va bene sopra i 50 anni? :: Dipende dalla vista e dallo schermo. Molte persone si trovano bene tra il 130% e il 200%. Fai il test della vista in BigFont e sali di un livello se leggere richiede ancora sforzo.
 ''',
 '''
 T: Il telefono ti affatica gli occhi? La regola 20-20-20 e 8 impostazioni che aiutano
 D: Occhi secchi, che bruciano o stanchi dopo tanto tempo al telefono sono segni di affaticamento visivo digitale. Scopri la regola 20-20-20, le abitudini che proteggono gli occhi e le impostazioni Android che rendono la lettura meno faticosa.
-A: L'affaticamento visivo digitale è la stanchezza, la secchezza e la vista offuscata che derivano dal guardare a lungo uno schermo. Il rimedio più semplice è la regola 20-20-20: ogni 20 minuti guarda per 20 secondi qualcosa a 20 piedi di distanza, circa 6 metri. Sbattere di più le palpebre, tenere il telefono più lontano e ingrandire il testo riducono ancora lo sforzo. Se il carattere più grande del tuo telefono Android è ancora piccolo, l'app gratuita Biggy lo porta fino al 1000%.
+A: L'affaticamento visivo digitale è la stanchezza, la secchezza e la vista offuscata che derivano dal guardare a lungo uno schermo. Il rimedio più semplice è la regola 20-20-20: ogni 20 minuti guarda per 20 secondi qualcosa a 20 piedi di distanza, circa 6 metri. Sbattere di più le palpebre, tenere il telefono più lontano e ingrandire il testo riducono ancora lo sforzo. Se il carattere più grande del tuo telefono Android è ancora piccolo, l'app gratuita BigFont lo porta fino al 1000%.
 H: Che cos'è l'affaticamento visivo digitale
 P: Quando leggi sul telefono, gli occhi mantengono a lungo la messa a fuoco da vicino e sbatti le palpebre molto meno del normale, spesso circa la metà. La superficie dell'occhio si asciuga e i muscoli della messa a fuoco si stancano. I medici lo chiamano affaticamento visivo digitale o sindrome da visione al computer.
 P: È fastidioso, ma nella maggior parte delle persone è temporaneo e passa con il riposo. Se i sintomi restano anche dopo aver riposato gli occhi, vai da un oculista, perché la vera causa può essere l'occhio secco, occhiali non più adatti o un altro problema.
@@ -68,9 +68,9 @@ L: Luminosità adattiva: adatta lo schermo alla luce intorno a te.
 L: Tema scuro: meno abbagliamento la sera.
 L: Luce notturna o Protezione occhi: colori più caldi dopo il tramonto.
 L: Attenuazione extra: abbassa la luminosità sotto il minimo normale per leggere a letto.
-H: Ingrandisci il testo quanto ti serve con Biggy
-P: Se anche alla dimensione massima ti avvicini allo schermo, il testo è troppo piccolo per te. Biggy imposta la dimensione dei caratteri di Android dal 100% al 1000% in tutte le app, gratis e senza root, così puoi leggere tenendo il telefono a una distanza comoda.
-S: Installa Biggy :: Scaricala gratis da Google Play.
+H: Ingrandisci il testo quanto ti serve con BigFont
+P: Se anche alla dimensione massima ti avvicini allo schermo, il testo è troppo piccolo per te. BigFont imposta la dimensione dei caratteri di Android dal 100% al 1000% in tutte le app, gratis e senza root, così puoi leggere tenendo il telefono a una distanza comoda.
+S: Installa BigFont :: Scaricala gratis da Google Play.
 S: Trova la tua dimensione :: Fai il test della vista di 30 secondi o scegli una dimensione dall'elenco.
 S: Applica :: Consenti una sola volta di modificare le impostazioni di sistema e tocca Applica.
 S: Regola ogni app :: Dai alle app di lettura una dimensione più grande e lascia più piccole le mappe o le app della banca.
@@ -83,7 +83,7 @@ Q: I caratteri più grandi aiutano contro l'affaticamento? :: Sì. Un testo più
 '''
 T: Come leggere lo schermo del telefono in pieno sole
 D: All'aperto non vedi lo schermo del telefono? Ecco le impostazioni e i semplici trucchi che rendono leggibile uno schermo Android sotto il sole diretto: luminosità, contrasto, tema chiaro, testo più grande e in grassetto e altro ancora.
-A: Per leggere il telefono in pieno sole porta la luminosità al massimo o lascia attiva la luminosità adattiva, passa al tema chiaro, attiva il testo in grassetto e ad alto contrasto e ingrandisci i caratteri. Poi gira lo schermo lontano dal sole, cerca l'ombra e pulisci il vetro. Lettere grandi e spesse restano leggibili anche quando lo schermo sembra sbiadito, e l'app gratuita Biggy ingrandisce il testo di Android fino al 1000%.
+A: Per leggere il telefono in pieno sole porta la luminosità al massimo o lascia attiva la luminosità adattiva, passa al tema chiaro, attiva il testo in grassetto e ad alto contrasto e ingrandisci i caratteri. Poi gira lo schermo lontano dal sole, cerca l'ombra e pulisci il vetro. Lettere grandi e spesse restano leggibili anche quando lo schermo sembra sbiadito, e l'app gratuita BigFont ingrandisce il testo di Android fino al 1000%.
 H: Perché lo schermo sbiadisce al sole
 P: Lo schermo del telefono produce la propria luce e all'aperto deve competere con il sole. La luce solare diretta è molte volte più intensa di qualsiasi display, e il vetro riflette anche il cielo come uno specchio. Entrambe le cose riducono il contrasto tra lettere e sfondo, quindi il testo sottile e piccolo è il primo a sparire.
 H: Rimedi rapidi che funzionano ovunque
@@ -102,11 +102,11 @@ L: Dimensione carattere: le lettere grandi resistono all'abbagliamento molto meg
 L: Spegnimento schermo: un tempo più lungo evita che lo schermo si attenui mentre leggi.
 H: Perché all'aperto il testo grande e in grassetto conta di più
 P: L'abbagliamento toglie contrasto e l'occhio ha bisogno di più contrasto per riconoscere i dettagli piccoli. Per questo al sole riesci ancora a leggere un titolo ma non le scritte piccole sotto. Ingrandire e ispessire il testo è l'unica modifica che funziona su ogni telefono, anche sui modelli più vecchi con display deboli.
-P: Android si ferma al 200% di dimensione carattere dalla versione 14 in poi e a circa il 130% sulle versioni precedenti. Biggy arriva al 1000% in tutte le app, così puoi tenere pronta una dimensione grande per l'esterno e tornare a quella abituale a casa.
-S: Installa Biggy :: Scaricala gratis da Google Play.
+P: Android si ferma al 200% di dimensione carattere dalla versione 14 in poi e a circa il 130% sulle versioni precedenti. BigFont arriva al 1000% in tutte le app, così puoi tenere pronta una dimensione grande per l'esterno e tornare a quella abituale a casa.
+S: Installa BigFont :: Scaricala gratis da Google Play.
 S: Scegli una dimensione per l'esterno :: Prova prima dal 150% al 200% e guarda l'anteprima.
 S: Tocca Applica :: Consenti una sola volta all'app di modificare le impostazioni di sistema. Il testo si ingrandisce in tutte le app.
-S: Aggiungi il riquadro o il widget :: Tieni a portata di mano il riquadro delle Impostazioni rapide o il widget di Biggy per cambiare dimensione con un tocco quando esci.
+S: Aggiungi il riquadro o il widget :: Tieni a portata di mano il riquadro delle Impostazioni rapide o il widget di BigFont per cambiare dimensione con un tocco quando esci.
 H: Attenzione a calore e batteria
 P: La luminosità massima consuma molta batteria e un telefono al sole si scalda in fretta. Quando si surriscalda abbassa da solo la luminosità per proteggere schermo e batteria. Tieni il telefono all'ombra, riabbassa la luminosità quando rientri e non lasciarlo sul cruscotto dell'auto.
 H: Domande frequenti
@@ -118,7 +118,7 @@ Q: Un carattere più grande aiuta all'aperto? :: Sì. Le lettere grandi e spesse
 '''
 T: Ipovisione e Android: 10 impostazioni di accessibilità che rendono di nuovo utilizzabile il telefono
 D: Una guida pratica ad Android per chi ha ipovisione, cataratta, degenerazione maculare o glaucoma e per i familiari: testo più grande, ingrandimento, contrasto, opzioni per i colori, lettura ad alta voce e controllo vocale.
-A: Android ha strumenti efficaci per l'ipovisione: testo più grande e in grassetto, alto contrasto, ingrandimento, correzione del colore, Seleziona per ascoltare, lo screen reader TalkBack e il controllo vocale con l'Assistente Google. Inizia da dimensione del testo e contrasto, poi aggiungi l'ingrandimento e la lettura ad alta voce. Quando il carattere massimo integrato è troppo piccolo, l'app gratuita Biggy lo porta fino al 1000% e aggiunge una lente d'ingrandimento con fotocamera che legge ad alta voce il testo stampato.
+A: Android ha strumenti efficaci per l'ipovisione: testo più grande e in grassetto, alto contrasto, ingrandimento, correzione del colore, Seleziona per ascoltare, lo screen reader TalkBack e il controllo vocale con l'Assistente Google. Inizia da dimensione del testo e contrasto, poi aggiungi l'ingrandimento e la lettura ad alta voce. Quando il carattere massimo integrato è troppo piccolo, l'app gratuita BigFont lo porta fino al 1000% e aggiunge una lente d'ingrandimento con fotocamera che legge ad alta voce il testo stampato.
 H: Che cosa significa ipovisione
 P: L'ipovisione è una vista ridotta che occhiali, lenti a contatto o interventi non possono correggere del tutto. Le cause più comuni sono la degenerazione maculare legata all'età, la cataratta, il glaucoma e la malattia oculare diabetica. Alcune persone perdono nitidezza, altre perdono la parte centrale o laterale del campo visivo, e molte soffrono per l'abbagliamento e lo scarso contrasto. Per questo non esiste un'unica impostazione adatta a tutti e vale la pena provare ciascuna delle opzioni qui sotto.
 H: 1. Dimensione carattere
@@ -141,9 +141,9 @@ H: 9. Controllo vocale
 P: L'Assistente Google può chiamare, inviare messaggi, impostare sveglie e aprire app con la voce. La digitazione vocale, cioè il tasto del microfono sulla tastiera, sostituisce gran parte della scrittura.
 H: 10. Una schermata Home semplice
 P: Rimuovi le app che non usi, tieni una sola pagina con icone grandi e metti i contatti più importanti nella schermata Home. Meno confusione significa meno ricerche.
-H: Vai oltre i limiti con Biggy
-P: Per molte persone con ipovisione il carattere più grande di Android è ancora troppo piccolo. Biggy lo imposta su qualsiasi valore dal 100% al 1000% in tutte le app, gratis e senza root. La sua lente d'ingrandimento usa la fotocamera per ingrandire lettere, etichette e bollette fino a 8x, con torcia, pulsante di fermo immagine e alto contrasto, e può leggere ad alta voce il testo stampato.
-S: Installa Biggy :: Scaricala gratis da Google Play. Può configurarla per te anche un familiare.
+H: Vai oltre i limiti con BigFont
+P: Per molte persone con ipovisione il carattere più grande di Android è ancora troppo piccolo. BigFont lo imposta su qualsiasi valore dal 100% al 1000% in tutte le app, gratis e senza root. La sua lente d'ingrandimento usa la fotocamera per ingrandire lettere, etichette e bollette fino a 8x, con torcia, pulsante di fermo immagine e alto contrasto, e può leggere ad alta voce il testo stampato.
+S: Installa BigFont :: Scaricala gratis da Google Play. Può configurarla per te anche un familiare.
 S: Scegli una dimensione :: Fai il test della vista di 30 secondi o digita una percentuale, poi guarda l'anteprima.
 S: Tocca Applica :: Consenti una sola volta di modificare le impostazioni di sistema. Tutte le app usano la nuova dimensione.
 S: Apri la lente d'ingrandimento :: Punta la fotocamera sul testo stampato, ingrandisci, blocca l'immagine o lascia che l'app la legga ad alta voce.
@@ -154,14 +154,14 @@ L: Aggiungi la scorciatoia di accessibilità, così l'ingrandimento è sempre a 
 L: Chiedi all'oculista dei servizi per l'ipovisione. Danno consigli anche su ausili e illuminazione.
 H: Domande frequenti
 Q: Qual è la migliore impostazione del telefono per l'ipovisione? :: Inizia con la dimensione massima dei caratteri, il testo in grassetto e l'alto contrasto. Poi aggiungi Ingrandimento e Seleziona per ascoltare.
-Q: Il telefono può leggermi il testo ad alta voce? :: Sì. Seleziona per ascoltare legge ciò che tocchi, TalkBack legge tutto e la lente di Biggy legge il testo stampato con la fotocamera.
-Q: Esiste una dimensione dei caratteri più grande del massimo di Android? :: Sì. Biggy porta la dimensione dei caratteri di sistema fino al 1000% in tutte le app.
+Q: Il telefono può leggermi il testo ad alta voce? :: Sì. Seleziona per ascoltare legge ciò che tocchi, TalkBack legge tutto e la lente di BigFont legge il testo stampato con la fotocamera.
+Q: Esiste una dimensione dei caratteri più grande del massimo di Android? :: Sì. BigFont porta la dimensione dei caratteri di sistema fino al 1000% in tutte le app.
 Q: Funziona sui telefoni Samsung e Xiaomi? :: Sì. Tutte le marche Android hanno queste opzioni. I nomi dei menu sono un po' diversi, quindi cerca il nome in Impostazioni.
 ''',
 '''
 T: Qual è la dimensione dei caratteri migliore per leggere sul telefono?
 D: Quanto dovrebbe essere grande il testo sul telefono? Un test semplice, le dimensioni consigliate per età e vista e come impostare la dimensione giusta su Android, anche oltre il massimo integrato.
-A: La dimensione migliore è la più piccola che riesci a leggere con facilità tenendo il telefono a una distanza comoda di 35 o 40 centimetri, senza strizzare gli occhi e senza avvicinarlo. Per la maggior parte degli adulti sotto i 40 anni è quella predefinita o un livello sopra. Molte persone sopra i 45 anni si trovano bene tra il 130% e il 200%, e chi ha ipovisione può aver bisogno del 300% o più. Android si ferma al 200% e l'app gratuita Biggy arriva al 1000%.
+A: La dimensione migliore è la più piccola che riesci a leggere con facilità tenendo il telefono a una distanza comoda di 35 o 40 centimetri, senza strizzare gli occhi e senza avvicinarlo. Per la maggior parte degli adulti sotto i 40 anni è quella predefinita o un livello sopra. Molte persone sopra i 45 anni si trovano bene tra il 130% e il 200%, e chi ha ipovisione può aver bisogno del 300% o più. Android si ferma al 200% e l'app gratuita BigFont arriva al 1000%.
 H: Non esiste un'unica dimensione migliore
 P: Un testo comodo dipende da tre cose: la tua vista, la distanza dallo schermo e lo schermo stesso. Una dimensione perfetta su un telefono grande tenuto vicino è troppo piccola su un telefono piccolo tenuto alla distanza del braccio. L'età conta più di tutto, perché dopo i 40 anni l'occhio mette a fuoco con più fatica da vicino e ha bisogno di più contrasto e più luce.
 H: Un test semplice che puoi fare subito
@@ -187,14 +187,14 @@ L: Distanza: un telefono tenuto troppo vicino stanca gli occhi anche con il test
 H: Come cambiare la dimensione dei caratteri su Android
 P: Apri Impostazioni, vai su Schermo e scegli Dimensione carattere, oppure Dimensioni e stile carattere sui telefoni Samsung. Sposta il cursore e guarda il testo di esempio. L'intervallo integrato finisce al 200% su Android 14 e successivi e a circa il 130% sulle versioni precedenti.
 H: Quando ti serve più del massimo
-P: Biggy è un'app Android gratuita che imposta la dimensione dei caratteri di sistema dal 100% al 1000% in tutte le app, senza root. Suggerisce una dimensione con un test della vista di 30 secondi e mostra un'anteprima prima di applicare.
-S: Installa Biggy :: Scaricala gratis da Google Play.
+P: BigFont è un'app Android gratuita che imposta la dimensione dei caratteri di sistema dal 100% al 1000% in tutte le app, senza root. Suggerisce una dimensione con un test della vista di 30 secondi e mostra un'anteprima prima di applicare.
+S: Installa BigFont :: Scaricala gratis da Google Play.
 S: Fai il test della vista :: Tieni il telefono alla tua solita distanza di lettura e scegli la riga più piccola che leggi con facilità.
 S: Guarda l'anteprima e applica :: Controlla l'anteprima, tocca Applica e consenti una sola volta di modificare le impostazioni di sistema.
 S: Imposta le dimensioni per app :: Usa una dimensione più grande per chat e app di lettura e una più piccola per mappe e banca.
 H: Domande frequenti
 Q: Qual è la dimensione predefinita dei caratteri su Android? :: Il valore predefinito è 100%. Il cursore in Impostazioni arriva al 200% su Android 14 e successivi e a circa il 130% sulle versioni precedenti.
-Q: Quale dimensione dei caratteri è migliore per gli anziani? :: Molti anziani leggono comodamente tra il 130% e il 200%, e alcuni hanno bisogno di più. Fai il test di un minuto o il test della vista in Biggy per trovare la tua.
+Q: Quale dimensione dei caratteri è migliore per gli anziani? :: Molti anziani leggono comodamente tra il 130% e il 200%, e alcuni hanno bisogno di più. Fai il test di un minuto o il test della vista in BigFont per trovare la tua.
 Q: Un carattere più grande fa male agli occhi? :: No. Un testo più grande riduce lo sforzo. Non indebolisce gli occhi.
-Q: Posso usare dimensioni diverse in app diverse? :: Android ha un'unica dimensione per tutto il telefono. Con la funzione di Biggy per la dimensione del testo per app, ogni app può avere la sua.
+Q: Posso usare dimensioni diverse in app diverse? :: Android ha un'unica dimensione per tutto il telefono. Con la funzione di BigFont per la dimensione del testo per app, ogni app può avere la sua.
 ''')

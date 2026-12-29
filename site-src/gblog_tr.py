@@ -3,7 +3,7 @@ gb('tr',
 '''
 T: 40 yaşından sonra telefondaki yazıları okumak neden zorlaşır ve ne yapılabilir
 D: Kırk yaşından sonra telefondaki küçük yazılar birden bulanık mı görünüyor? Bu presbiyopi, yani gözün normal bir değişimi. Neden olduğunu, nasıl anlaşıldığını ve Android telefonunuzu yeniden rahat okuyacak şekilde nasıl ayarlayacağınızı öğrenin.
-A: Yaklaşık 40 yaşından itibaren gözün içindeki mercek giderek esnekliğini kaybeder, bu yüzden telefon ekranı gibi yakın nesnelere odaklanmak zorlaşır. Buna presbiyopi denir ve neredeyse herkeste görülür. Okuma gözlüğü bunu düzeltir, telefonda daha büyük ve daha kalın yazı ise günlük zorlanmanın çoğunu ortadan kaldırır. Android'in en büyük yazı boyutu hâlâ küçük geliyorsa, ücretsiz Biggy uygulaması onu %1000'e kadar çıkarır.
+A: Yaklaşık 40 yaşından itibaren gözün içindeki mercek giderek esnekliğini kaybeder, bu yüzden telefon ekranı gibi yakın nesnelere odaklanmak zorlaşır. Buna presbiyopi denir ve neredeyse herkeste görülür. Okuma gözlüğü bunu düzeltir, telefonda daha büyük ve daha kalın yazı ise günlük zorlanmanın çoğunu ortadan kaldırır. Android'in en büyük yazı boyutu hâlâ küçük geliyorsa, ücretsiz BigFont uygulaması onu %1000'e kadar çıkarır.
 H: 40 yaşından sonra gözlerde ne değişir
 P: Yakındaki bir şeye odaklanmak için gözün içindeki küçük bir kas merceği daha yuvarlak hâle getirir. Genç gözde mercek yumuşaktır ve bu anında olur. Yaş ilerledikçe mercek sertleşir, yeterince bükülemez ve net görebildiğiniz en yakın nokta uzaklaşır. Göz hekimleri buna presbiyopi der. Bu bir hastalık değildir ve telefon kullanmaktan kaynaklanmaz.
 P: Çoğu insan bunu ilk kez 40 ile 45 yaş arasında fark eder. Yaklaşık 65 yaşına kadar yavaş yavaş ilerler, sonra sabitlenir. Hayatı boyunca kusursuz gören kişiler çoğu zaman en çok şaşıranlardır, çünkü daha önce hiç gözlüğe ihtiyaç duymamışlardır.
@@ -25,8 +25,8 @@ L: Düğmelere ve tuşlara basmak zor geliyorsa Ekran boyutunu büyütün.
 L: Çevrenizde yeterli ışık olsun, karanlık odada parlak ekrandan kaçının.
 L: Telefonu biraz daha uzakta tutun ve sık sık göz kırpın.
 H: En büyük yazı boyutu bile yetmediğinde
-P: Android'in yazı boyutu kaydırıcısı Android 14 ve sonrasında %200'de, eski sürümlerde yaklaşık %130'da durur. 50 yaşın üzerindeki birçok kişi için bu hâlâ küçüktür, özellikle gözlüksüzken. Biggy, yazı boyutunu tüm uygulamalarda %100 ile %1000 arasında dilediğiniz değere ayarlayan, root gerektirmeyen ücretsiz bir Android uygulamasıdır.
-S: Biggy'yi yükleyin :: Google Play'den ücretsiz indirin ve açın.
+P: Android'in yazı boyutu kaydırıcısı Android 14 ve sonrasında %200'de, eski sürümlerde yaklaşık %130'da durur. 50 yaşın üzerindeki birçok kişi için bu hâlâ küçüktür, özellikle gözlüksüzken. BigFont, yazı boyutunu tüm uygulamalarda %100 ile %1000 arasında dilediğiniz değere ayarlayan, root gerektirmeyen ücretsiz bir Android uygulamasıdır.
+S: BigFont'u yükleyin :: Google Play'den ücretsiz indirin ve açın.
 S: 30 saniyelik göz testini yapın :: Örnek satırları kol mesafesinden okuyun, uygulama gözlerinize uygun boyutu önersin.
 S: Önizlemeye bakın :: Hiçbir şey değişmeden önce mesajların ve menülerin nasıl görüneceğini görün.
 S: Uygula'ya dokunun :: Uygulamaya bir kez sistem ayarlarını değiştirme izni verin. Yeni boyut hemen tüm uygulamalarda görünür.
@@ -35,12 +35,12 @@ H: Sık sorulan sorular
 Q: Presbiyopi kaç yaşında başlar? :: Genellikle 40 ile 45 yaş arasında. Yaklaşık 65 yaşına kadar yavaşça ilerler.
 Q: Telefon kullanmak presbiyopiye yol açar mı? :: Hayır. Presbiyopi merceğin yaşla birlikte doğal olarak sertleşmesidir. Uzun süre ekrana bakmak gözleri yorabilir ama presbiyopiye neden olmaz.
 Q: Büyük yazı gözlerimi zayıflatır mı? :: Hayır. Büyük yazı yalnızca okuma çabasını azaltır. Gözlerinizi değiştirmez.
-Q: 50 yaş üstü için hangi yazı boyutu iyidir? :: Bu, görmenize ve ekrana bağlıdır. Birçok kişi %130 ile %200 arasında rahat eder. Biggy'deki göz testini yapın ve okumak hâlâ zorlanma gerektiriyorsa bir kademe daha büyütün.
+Q: 50 yaş üstü için hangi yazı boyutu iyidir? :: Bu, görmenize ve ekrana bağlıdır. Birçok kişi %130 ile %200 arasında rahat eder. BigFont'taki göz testini yapın ve okumak hâlâ zorlanma gerektiriyorsa bir kademe daha büyütün.
 ''',
 '''
 T: Telefon gözlerinizi mi yoruyor? 20-20-20 kuralı ve işe yarayan 8 ayar
 D: Telefonda uzun süre kaldıktan sonra kuruyan, yanan ya da yorulan gözler dijital göz yorgunluğunun işaretidir. 20-20-20 kuralını, gözleri koruyan alışkanlıkları ve okumayı daha az yorucu yapan Android ayarlarını öğrenin.
-A: Dijital göz yorgunluğu, ekrana uzun süre bakmaktan kaynaklanan yorgunluk, kuruluk ve bulanık görmedir. En basit çözüm 20-20-20 kuralıdır: her 20 dakikada bir, 20 fit (yaklaşık 6 metre) uzaktaki bir şeye 20 saniye bakın. Daha sık göz kırpmak, telefonu daha uzakta tutmak ve yazıyı büyütmek yükü daha da azaltır. Android telefonunuzdaki en büyük yazı hâlâ küçükse, ücretsiz Biggy uygulaması onu %1000'e kadar çıkarır.
+A: Dijital göz yorgunluğu, ekrana uzun süre bakmaktan kaynaklanan yorgunluk, kuruluk ve bulanık görmedir. En basit çözüm 20-20-20 kuralıdır: her 20 dakikada bir, 20 fit (yaklaşık 6 metre) uzaktaki bir şeye 20 saniye bakın. Daha sık göz kırpmak, telefonu daha uzakta tutmak ve yazıyı büyütmek yükü daha da azaltır. Android telefonunuzdaki en büyük yazı hâlâ küçükse, ücretsiz BigFont uygulaması onu %1000'e kadar çıkarır.
 H: Dijital göz yorgunluğu nedir
 P: Telefonda okurken gözleriniz uzun süre yakın odakta kalır ve normalden çok daha az, çoğu zaman yarı yarıya az göz kırparsınız. Gözün yüzeyi kurur ve odaklanmayı sağlayan kaslar yorulur. Doktorlar buna dijital göz yorgunluğu ya da bilgisayar görme sendromu der.
 P: Rahatsız edicidir ama çoğu insanda geçicidir ve dinlenince düzelir. Gözlerinizi dinlendirdikten sonra da belirtiler sürüyorsa bir göz doktoruna görünün, çünkü asıl neden göz kuruluğu, eskimiş gözlük numarası ya da başka bir sorun olabilir.
@@ -68,9 +68,9 @@ L: Uyarlanabilir parlaklık: ekranı çevredeki ışığa göre ayarlar.
 L: Koyu tema: akşamları daha az parlama.
 L: Gece ışığı ya da Göz rahatlığı: gün batımından sonra daha sıcak renkler.
 L: Ekstra loş: yatakta okumak için parlaklığı normal en düşük değerin de altına indirir.
-H: Biggy ile yazıyı ihtiyacınız kadar büyütün
-P: En büyük yazı boyutunda bile ekrana doğru eğiliyorsanız yazı sizin için çok küçüktür. Biggy, Android yazı boyutunu tüm uygulamalarda %100 ile %1000 arasında ayarlar, ücretsizdir ve root gerektirmez, böylece telefonu rahat bir mesafede tutarak okuyabilirsiniz.
-S: Biggy'yi yükleyin :: Google Play'den ücretsiz edinin.
+H: BigFont ile yazıyı ihtiyacınız kadar büyütün
+P: En büyük yazı boyutunda bile ekrana doğru eğiliyorsanız yazı sizin için çok küçüktür. BigFont, Android yazı boyutunu tüm uygulamalarda %100 ile %1000 arasında ayarlar, ücretsizdir ve root gerektirmez, böylece telefonu rahat bir mesafede tutarak okuyabilirsiniz.
+S: BigFont'u yükleyin :: Google Play'den ücretsiz edinin.
 S: Boyutunuzu bulun :: 30 saniyelik göz testini yapın ya da listeden bir boyut seçin.
 S: Uygulayın :: Bir kez sistem ayarlarını değiştirme izni verin ve Uygula'ya dokunun.
 S: Her uygulamayı ayarlayın :: Okuma uygulamalarına daha büyük, harita ya da banka uygulamalarına daha küçük boyut verin.
@@ -83,7 +83,7 @@ Q: Büyük yazılar göz yorgunluğuna iyi gelir mi? :: Evet. Büyük yazı tele
 '''
 T: Parlak güneş altında telefon ekranı nasıl okunur
 D: Dışarıda telefon ekranını göremiyor musunuz? İşte doğrudan güneş ışığında Android ekranını okunur kılan ayarlar ve basit yöntemler: parlaklık, kontrast, açık tema, daha büyük ve kalın yazı ve daha fazlası.
-A: Parlak güneşte telefonu okumak için parlaklığı en yükseğe getirin ya da uyarlanabilir parlaklığı açık bırakın, açık temaya geçin, kalın ve yüksek kontrastlı metni açın ve yazıyı büyütün. Sonra ekranı güneşten çevirin, gölge bulun ve camı temizleyin. Büyük, kalın harfler ekran soluk göründüğünde bile okunur ve ücretsiz Biggy uygulaması Android yazısını %1000'e kadar büyütür.
+A: Parlak güneşte telefonu okumak için parlaklığı en yükseğe getirin ya da uyarlanabilir parlaklığı açık bırakın, açık temaya geçin, kalın ve yüksek kontrastlı metni açın ve yazıyı büyütün. Sonra ekranı güneşten çevirin, gölge bulun ve camı temizleyin. Büyük, kalın harfler ekran soluk göründüğünde bile okunur ve ücretsiz BigFont uygulaması Android yazısını %1000'e kadar büyütür.
 H: Ekran güneşte neden soluklaşır
 P: Telefon ekranı kendi ışığını üretir ve dışarıda güneşle yarışmak zorundadır. Doğrudan güneş ışığı her telefon ekranından kat kat parlaktır, cam da gökyüzünü ayna gibi yansıtır. İkisi birlikte harflerle zemin arasındaki kontrastı düşürür, bu yüzden önce ince ve küçük yazılar kaybolur.
 H: Her yerde işe yarayan hızlı çözümler
@@ -102,11 +102,11 @@ L: Yazı tipi boyutu: büyük harfler parlamaya küçük harflerden çok daha iy
 L: Ekran zaman aşımı: daha uzun süre, okurken ekranın kararmasını önler.
 H: Dışarıda büyük ve kalın yazı neden en önemlisi
 P: Parlama kontrastı alıp götürür ve göz, küçük ayrıntıları seçmek için daha fazla kontrasta ihtiyaç duyar. Bu yüzden güneşte başlığı okuyabilirsiniz ama altındaki küçük yazıyı okuyamazsınız. Yazıyı büyütmek ve kalınlaştırmak, zayıf ekranlı eski modeller dahil her telefonda işe yarayan tek değişikliktir.
-P: Android, 14 ve sonraki sürümlerde %200, eski sürümlerde yaklaşık %130 yazı boyutunda durur. Biggy tüm uygulamalarda %1000'e kadar çıkar, böylece dışarısı için büyük bir boyutu hazır tutup evde her zamanki boyutunuza dönebilirsiniz.
-S: Biggy'yi yükleyin :: Google Play'den ücretsiz indirin.
+P: Android, 14 ve sonraki sürümlerde %200, eski sürümlerde yaklaşık %130 yazı boyutunda durur. BigFont tüm uygulamalarda %1000'e kadar çıkar, böylece dışarısı için büyük bir boyutu hazır tutup evde her zamanki boyutunuza dönebilirsiniz.
+S: BigFont'u yükleyin :: Google Play'den ücretsiz indirin.
 S: Dışarısı için bir boyut seçin :: Önce %150 ile %200 arasını deneyin ve önizlemeye bakın.
 S: Uygula'ya dokunun :: Uygulamaya bir kez sistem ayarlarını değiştirme izni verin. Yazı tüm uygulamalarda büyür.
-S: Kutucuk ya da widget ekleyin :: Biggy'nin Hızlı Ayarlar kutucuğunu ya da widget'ını elinizin altında tutun, dışarı çıkarken tek dokunuşla boyut değiştirin.
+S: Kutucuk ya da widget ekleyin :: BigFont'un Hızlı Ayarlar kutucuğunu ya da widget'ını elinizin altında tutun, dışarı çıkarken tek dokunuşla boyut değiştirin.
 H: Isıya ve pile dikkat edin
 P: Tam parlaklık çok pil harcar ve güneşte duran telefon çabuk ısınır. Aşırı ısındığında ekranı ve pili korumak için parlaklığı kendiliğinden düşürür. Telefonu gölgede tutun, içeri girince parlaklığı yeniden düşürün ve arabanın ön paneline bırakmayın.
 H: Sık sorulan sorular
@@ -118,7 +118,7 @@ Q: Büyük yazı dışarıda işe yarar mı? :: Evet. Büyük, kalın harfler k�
 '''
 T: Az görme ve Android: telefonu yeniden kullanılır kılan 10 erişilebilirlik ayarı
 D: Az gören, kataraktı, makula dejenerasyonu ya da glokomu olan kişiler ve aileleri için pratik bir Android rehberi: daha büyük yazı, büyütme, kontrast, renk seçenekleri, sesli okuma ve sesle kontrol.
-A: Android'de az görme için güçlü araçlar vardır: büyük ve kalın yazı, yüksek kontrast, büyütme, renk düzeltme, Seç ve Dinle, TalkBack ekran okuyucu ve Google Asistan ile sesle kontrol. Yazı boyutu ve kontrastla başlayın, sonra büyütmeyi ve sesli okumayı ekleyin. Yerleşik en büyük yazı çok küçük kaldığında, ücretsiz Biggy uygulaması onu %1000'e kadar çıkarır ve basılı metni sesli okuyan bir kamera büyüteci ekler.
+A: Android'de az görme için güçlü araçlar vardır: büyük ve kalın yazı, yüksek kontrast, büyütme, renk düzeltme, Seç ve Dinle, TalkBack ekran okuyucu ve Google Asistan ile sesle kontrol. Yazı boyutu ve kontrastla başlayın, sonra büyütmeyi ve sesli okumayı ekleyin. Yerleşik en büyük yazı çok küçük kaldığında, ücretsiz BigFont uygulaması onu %1000'e kadar çıkarır ve basılı metni sesli okuyan bir kamera büyüteci ekler.
 H: Az görme ne demektir
 P: Az görme; gözlük, kontakt lens ya da ameliyatla tümüyle düzeltilemeyen azalmış görmedir. Sık görülen nedenler yaşa bağlı makula dejenerasyonu, katarakt, glokom ve diyabete bağlı göz hastalığıdır. Bazı kişilerde keskinlik azalır, bazıları görme alanının ortasını ya da kenarlarını yitirir, birçoğu da parlamadan ve zayıf kontrasttan rahatsız olur. Bu yüzden herkese uyan tek bir ayar yoktur ve aşağıdaki her seçeneği denemeye değer.
 H: 1. Yazı tipi boyutu
@@ -141,9 +141,9 @@ H: 9. Sesle kontrol
 P: Google Asistan sesle arama yapabilir, mesaj gönderebilir, alarm kurabilir ve uygulama açabilir. Sesle yazma, yani klavyedeki mikrofon tuşu, yazmanın çoğunun yerini alır.
 H: 10. Sade bir ana ekran
 P: Kullanmadığınız uygulamaları kaldırın, büyük simgeli tek bir sayfa bırakın ve en önemli kişileri ana ekrana koyun. Daha az kalabalık, daha az arama demektir.
-H: Biggy ile sınırların ötesine geçin
-P: Az gören birçok kişi için Android'in en büyük yazısı hâlâ çok küçüktür. Biggy onu tüm uygulamalarda %100 ile %1000 arasında dilediğiniz değere ayarlar, ücretsizdir ve root gerektirmez. Büyüteci, mektupları, etiketleri ve faturaları kamerayla 8 kata kadar büyütür; feneri, dondurma düğmesi ve yüksek kontrastı vardır, basılı metni sesli okuyabilir.
-S: Biggy'yi yükleyin :: Google Play'den ücretsiz indirin. Bir aile üyesi de sizin için kurabilir.
+H: BigFont ile sınırların ötesine geçin
+P: Az gören birçok kişi için Android'in en büyük yazısı hâlâ çok küçüktür. BigFont onu tüm uygulamalarda %100 ile %1000 arasında dilediğiniz değere ayarlar, ücretsizdir ve root gerektirmez. Büyüteci, mektupları, etiketleri ve faturaları kamerayla 8 kata kadar büyütür; feneri, dondurma düğmesi ve yüksek kontrastı vardır, basılı metni sesli okuyabilir.
+S: BigFont'u yükleyin :: Google Play'den ücretsiz indirin. Bir aile üyesi de sizin için kurabilir.
 S: Bir boyut seçin :: 30 saniyelik göz testini yapın ya da bir yüzde yazın, sonra önizlemeye bakın.
 S: Uygula'ya dokunun :: Bir kez sistem ayarlarını değiştirme izni verin. Tüm uygulamalar yeni boyutu kullanır.
 S: Büyüteci açın :: Kamerayı basılı metne tutun, yakınlaştırın, görüntüyü dondurun ya da uygulamanın sesli okumasına izin verin.
@@ -154,14 +154,14 @@ L: Büyütme her zaman tek dokunuş uzakta olsun diye erişilebilirlik kısayolu
 L: Göz doktoruna az görme hizmetlerini sorun. Yardımcı araçlar ve aydınlatma konusunda da öneride bulunurlar.
 H: Sık sorulan sorular
 Q: Az görme için en iyi telefon ayarı nedir? :: En büyük yazı boyutu, kalın metin ve yüksek kontrastla başlayın. Sonra Büyütme'yi ve Seç ve Dinle'yi ekleyin.
-Q: Telefon bana metni sesli okuyabilir mi? :: Evet. Seç ve Dinle dokunduğunuz şeyi okur, TalkBack her şeyi okur, Biggy'nin büyüteci de basılı metni kamerayla okur.
-Q: Android'in en büyüğünden daha büyük bir yazı boyutu var mı? :: Evet. Biggy sistem yazı boyutunu tüm uygulamalarda %1000'e kadar çıkarır.
+Q: Telefon bana metni sesli okuyabilir mi? :: Evet. Seç ve Dinle dokunduğunuz şeyi okur, TalkBack her şeyi okur, BigFont'un büyüteci de basılı metni kamerayla okur.
+Q: Android'in en büyüğünden daha büyük bir yazı boyutu var mı? :: Evet. BigFont sistem yazı boyutunu tüm uygulamalarda %1000'e kadar çıkarır.
 Q: Samsung ve Xiaomi telefonlarda çalışır mı? :: Evet. Tüm Android markalarında bu seçenekler vardır. Menü adları biraz farklıdır, bu yüzden Ayarlar'da adını aratın.
 ''',
 '''
 T: Telefonda okumak için en iyi yazı boyutu nedir?
 D: Telefonunuzdaki yazı ne kadar büyük olmalı? Basit bir test, yaşa ve görmeye göre önerilen boyutlar ve Android'de doğru yazı boyutunu, yerleşik sınırın üzerinde bile, ayarlamanın yolu.
-A: En iyi yazı boyutu, telefonu 35 ile 40 santimetrelik rahat bir mesafede tutarken gözlerinizi kısmadan ve telefonu yaklaştırmadan kolayca okuyabildiğiniz en küçük boyuttur. 40 yaşın altındaki çoğu yetişkin için bu varsayılan ya da bir kademe üstüdür. 45 yaşın üzerindeki birçok kişi %130 ile %200 arasında rahat eder, az gören kişilerin ise %300 ya da daha fazlasına ihtiyacı olabilir. Android %200'de durur, ücretsiz Biggy uygulaması %1000'e kadar çıkar.
+A: En iyi yazı boyutu, telefonu 35 ile 40 santimetrelik rahat bir mesafede tutarken gözlerinizi kısmadan ve telefonu yaklaştırmadan kolayca okuyabildiğiniz en küçük boyuttur. 40 yaşın altındaki çoğu yetişkin için bu varsayılan ya da bir kademe üstüdür. 45 yaşın üzerindeki birçok kişi %130 ile %200 arasında rahat eder, az gören kişilerin ise %300 ya da daha fazlasına ihtiyacı olabilir. Android %200'de durur, ücretsiz BigFont uygulaması %1000'e kadar çıkar.
 H: Tek bir en iyi boyut yoktur
 P: Rahat yazı üç şeye bağlıdır: görmeniz, ekrana uzaklığınız ve ekranın kendisi. Yakından tutulan büyük bir telefonda mükemmel olan boyut, kol mesafesinde tutulan küçük bir telefonda çok küçük kalır. En çok yaş önemlidir, çünkü 40 yaşından sonra göz yakın mesafeye daha zor odaklanır ve daha fazla kontrasta ve ışığa ihtiyaç duyar.
 H: Hemen yapabileceğiniz basit bir test
@@ -187,14 +187,14 @@ L: Mesafe: çok yakın tutulan telefon, yazı büyük olsa bile gözleri yorar.
 H: Android'de yazı boyutu nasıl değiştirilir
 P: Ayarlar'ı açın, Ekran'a gidin ve Yazı tipi boyutu'nu, Samsung telefonlarda Yazı tipi boyutu ve stili'ni seçin. Kaydırıcıyı hareket ettirin ve örnek metne bakın. Yerleşik aralık Android 14 ve sonrasında %200'de, eski sürümlerde yaklaşık %130'da biter.
 H: En büyüğünden fazlasına ihtiyacınız olduğunda
-P: Biggy, sistem yazı boyutunu tüm uygulamalarda %100 ile %1000 arasında ayarlayan, root gerektirmeyen ücretsiz bir Android uygulamasıdır. 30 saniyelik bir göz testiyle boyut önerir ve uygulamadan önce önizleme gösterir.
-S: Biggy'yi yükleyin :: Google Play'den ücretsiz indirin.
+P: BigFont, sistem yazı boyutunu tüm uygulamalarda %100 ile %1000 arasında ayarlayan, root gerektirmeyen ücretsiz bir Android uygulamasıdır. 30 saniyelik bir göz testiyle boyut önerir ve uygulamadan önce önizleme gösterir.
+S: BigFont'u yükleyin :: Google Play'den ücretsiz indirin.
 S: Göz testini yapın :: Telefonu her zamanki okuma mesafenizde tutun ve kolayca okuyabildiğiniz en küçük satırı seçin.
 S: Önizleyin ve uygulayın :: Önizlemeye bakın, Uygula'ya dokunun ve bir kez sistem ayarlarını değiştirme izni verin.
 S: Uygulamaya özel boyut ayarlayın :: Sohbet ve okuma uygulamaları için daha büyük, harita ve bankacılık için daha küçük boyut kullanın.
 H: Sık sorulan sorular
 Q: Android'de varsayılan yazı boyutu nedir? :: Varsayılan %100'dür. Ayarlar'daki kaydırıcı Android 14 ve sonrasında %200'e, eski sürümlerde yaklaşık %130'a kadar çıkar.
-Q: Yaşlılar için en iyi yazı boyutu hangisidir? :: Birçok yaşlı %130 ile %200 arasında rahat okur, bazılarının daha fazlasına ihtiyacı olur. Kendi boyutunuzu bulmak için bir dakikalık testi ya da Biggy'deki göz testini yapın.
+Q: Yaşlılar için en iyi yazı boyutu hangisidir? :: Birçok yaşlı %130 ile %200 arasında rahat okur, bazılarının daha fazlasına ihtiyacı olur. Kendi boyutunuzu bulmak için bir dakikalık testi ya da BigFont'taki göz testini yapın.
 Q: Büyük yazı gözlere zararlı mı? :: Hayır. Büyük yazı çabayı azaltır. Gözleri zayıflatmaz.
-Q: Farklı uygulamalarda farklı boyut kullanabilir miyim? :: Android'de tüm telefon için tek bir boyut vardır. Biggy'nin uygulamaya özel yazı boyutu özelliğiyle her uygulamanın kendi boyutu olabilir.
+Q: Farklı uygulamalarda farklı boyut kullanabilir miyim? :: Android'de tüm telefon için tek bir boyut vardır. BigFont'un uygulamaya özel yazı boyutu özelliğiyle her uygulamanın kendi boyutu olabilir.
 ''')

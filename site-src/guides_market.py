@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# Articles for the markets we want Biggy to rank in on Google Play (Duy, 28/12/2026): Egypt and the Arab countries,
+# Articles for the markets we want BigFont to rank in on Google Play (Duy, 28/12/2026): Egypt and the Arab countries,
 # Brazil, Taiwan and Hong Kong. They are written for the phrases people type there ("تكبير الخط في الهاتف",
 # "letra grande para celular", "aumentar letra do celular", "字體放大"), so they exist only in these languages and
 # there is no English version (no x-default link). Texts: gmarket_<lang>.py, gm('<lang>', art1..art4), same line format

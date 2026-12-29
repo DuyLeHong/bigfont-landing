@@ -3,7 +3,7 @@ gb('eu',
 '''
 T: Zergatik da zailagoa telefonoko testua irakurtzea 40 urtetik aurrera, eta zer egin
 D: 40 urte baino gehiago dituzu eta telefonoko testu txikia bat-batean lauso ikusten duzu? Presbizia da, begiaren aldaketa normal bat. Ikusi zergatik gertatzen den, nola antzeman eta nola konfiguratu Android telefonoa berriro eroso irakurtzeko.
-A: 40 urte inguruan, begi barruko kristalinoak malgutasuna galtzen du pixkanaka, eta zailagoa da gertuko gauzak fokuratzea, telefonoaren pantaila adibidez. Horri presbizia edo bista nekatua deitzen zaio, eta ia denoi gertatzen zaigu. Irakurtzeko betaurrekoek zuzentzen dute, eta telefonoan testu handiago eta lodiagoa jartzeak eguneroko ahaleginaren zatirik handiena kentzen du. Androideko letra-tamaina handiena oraindik txikia bada, doako Biggy aplikazioak % 1000 arte handitzen du.
+A: 40 urte inguruan, begi barruko kristalinoak malgutasuna galtzen du pixkanaka, eta zailagoa da gertuko gauzak fokuratzea, telefonoaren pantaila adibidez. Horri presbizia edo bista nekatua deitzen zaio, eta ia denoi gertatzen zaigu. Irakurtzeko betaurrekoek zuzentzen dute, eta telefonoan testu handiago eta lodiagoa jartzeak eguneroko ahaleginaren zatirik handiena kentzen du. Androideko letra-tamaina handiena oraindik txikia bada, doako BigFont aplikazioak % 1000 arte handitzen du.
 H: Zer aldatzen da begietan 40 urtetik aurrera
 P: Gertuko zerbait fokuratzeko, begi barruko gihar txiki batek kristalinoa gehiago kurbatzen du. Begi gaztean kristalinoa biguna da eta hori berehala gertatzen da. Adinarekin kristalinoa gogortu egiten da, ezin da behar adina kurbatu, eta argi ikusten duzun punturik hurbilena urrundu egiten da. Oftalmologoek presbizia deitzen diote. Ez da gaixotasuna eta telefonoa erabiltzeak ez du eragiten.
 P: Jende gehienak 40 eta 45 urte bitartean nabaritzen du lehen aldiz. Poliki okertzen da 65 urte inguru arte, eta gero egonkortu egiten da. Bizitza osoan primeran ikusi dutenak izan ohi dira harrituenak, inoiz ez baitute betaurrekorik behar izan.
@@ -25,8 +25,8 @@ L: Handitu Pantailaren tamaina botoiak eta teklak sakatzea zaila bada.
 L: Izan argi nahikoa inguruan eta saihestu pantaila distiratsua gela ilunean.
 L: Eutsi telefonoari pixka bat urrunago eta egin kliska maiz.
 H: Letra-tamaina handiena ere nahikoa ez denean
-P: Androideko letra-tamainaren graduatzailea % 200ean gelditzen da Android 14 eta berriagoetan, eta % 130 inguruan bertsio zaharragoetan. 50 urtetik gorako askorentzat hori oraindik txikiegia da, batez ere betaurrekorik gabe. Biggy doako Android aplikazio bat da, aplikazio guztietako letra-tamaina % 100 eta % 1000 arteko edozein baliotan ezartzen duena, root gabe.
-S: Instalatu Biggy :: Deskargatu doan Google Playtik eta ireki.
+P: Androideko letra-tamainaren graduatzailea % 200ean gelditzen da Android 14 eta berriagoetan, eta % 130 inguruan bertsio zaharragoetan. 50 urtetik gorako askorentzat hori oraindik txikiegia da, batez ere betaurrekorik gabe. BigFont doako Android aplikazio bat da, aplikazio guztietako letra-tamaina % 100 eta % 1000 arteko edozein baliotan ezartzen duena, root gabe.
+S: Instalatu BigFont :: Deskargatu doan Google Playtik eta ireki.
 S: Egin 30 segundoko ikusmen-proba :: Irakurri lagin-lerroak besoaren distantziara, eta aplikazioak zure begientzako tamaina egokia proposatuko du.
 S: Begiratu aurrebista :: Mezuak eta menuak nola geratuko diren ikusten duzu ezer aldatu aurretik.
 S: Sakatu Aplikatu :: Eman behin baimena aplikazioari sistemaren ezarpenak aldatzeko. Tamaina berria berehala aplikatzen da aplikazio guztietan.
@@ -35,12 +35,12 @@ H: Ohiko galderak
 Q: Zein adinetan hasten da presbizia? :: Normalean 40 eta 45 urte bitartean. Poliki aurrera egiten du 65 urte inguru arte.
 Q: Telefonoa erabiltzeak presbizia eragiten al du? :: Ez. Presbizia kristalinoaren gogortze naturala da adinarekin. Pantailari luzaro begiratzeak begiak neka ditzake, baina ez du presbizia eragiten.
 Q: Testu handiagoak begiak ahulduko al dizkit? :: Ez. Testu handiagoak irakurtzeko ahalegina murrizten du, besterik ez. Ez ditu zure begiak aldatzen.
-Q: Zein letra-tamaina da ona 50 urtetik gorakoentzat? :: Zure ikusmenaren eta pantailaren araberakoa da. Askori % 130 eta % 200 artekoa eroso egiten zaie. Egin Biggyren ikusmen-proba eta gehitu urrats bat gehiago irakurtzeak oraindik ahalegina eskatzen badu.
+Q: Zein letra-tamaina da ona 50 urtetik gorakoentzat? :: Zure ikusmenaren eta pantailaren araberakoa da. Askori % 130 eta % 200 artekoa eroso egiten zaie. Egin BigFonten ikusmen-proba eta gehitu urrats bat gehiago irakurtzeak oraindik ahalegina eskatzen badu.
 ''',
 '''
 T: Telefonoak begiak nekatzen dizkizu? 20-20-20 araua eta laguntzen duten 8 ezarpen
 D: Begi lehorrak, erresumina edo nekea telefonoarekin denbora luzea eman ondoren begi-neke digitalaren seinaleak dira. Ezagutu 20-20-20 araua, begiak babesten dituzten ohiturak eta irakurketa arintzen duten Androideko ezarpenak.
-A: Begi-neke digitala pantailari luzaro begiratzeak eragiten duen nekea, lehortasuna eta ikusmen lausoa da. Laguntzarik errazena 20-20-20 araua da: 20 minutuan behin, begiratu 20 segundoz 20 oinera, hau da, 6 metro ingurura, dagoen zerbaiti. Maizago kliska egiteak, telefonoa urrunago eusteak eta testua handitzeak karga are gehiago murrizten dute. Zure Android telefonoko letra handiena oraindik txikia bada, doako Biggy aplikazioak % 1000 arte handitzen du.
+A: Begi-neke digitala pantailari luzaro begiratzeak eragiten duen nekea, lehortasuna eta ikusmen lausoa da. Laguntzarik errazena 20-20-20 araua da: 20 minutuan behin, begiratu 20 segundoz 20 oinera, hau da, 6 metro ingurura, dagoen zerbaiti. Maizago kliska egiteak, telefonoa urrunago eusteak eta testua handitzeak karga are gehiago murrizten dute. Zure Android telefonoko letra handiena oraindik txikia bada, doako BigFont aplikazioak % 1000 arte handitzen du.
 H: Zer da begi-neke digitala
 P: Telefonoan irakurtzean, begiek luzaro eusten diote gertuko fokuari, eta ohi baino askoz gutxiago egiten duzu kliska, askotan erdia. Begiaren gainazala lehortu egiten da, eta fokuratzen duten giharrak nekatu. Medikuek begi-neke digitala edo ordenagailuaren ikusmen-sindromea deitzen diote.
 P: Deserosoa da, baina gehienetan aldi baterakoa da eta atsedenarekin desagertzen da. Begiak atseden hartu ondoren ere arazoek jarraitzen badute, joan oftalmologoarengana, benetako kausa begi lehorra, graduazio zaharkitua edo beste arazo bat izan baitaiteke.
@@ -68,9 +68,9 @@ L: Distira egokitua: pantaila inguruko argira egokitzen du.
 L: Gai iluna: itsualdi gutxiago iluntzean.
 L: Gaueko argia edo Begien erosotasuna: kolore beroagoak ilunabarraren ondoren.
 L: Oso ilun: distira ohiko minimoaren azpitik jaisten du ohean irakurtzeko.
-H: Egin testua behar bezain handi Biggyrekin
-P: Letra-tamaina handienarekin ere pantailarantz makurtzen bazara, testua txikiegia da zuretzat. Biggyk Androideko letra-tamaina % 100etik % 1000ra ezartzen du aplikazio guztietan, doan eta root gabe, telefonoa distantzia erosoan duzula irakur dezazun.
-S: Instalatu Biggy :: Eskuratu doan Google Playn.
+H: Egin testua behar bezain handi BigFontekin
+P: Letra-tamaina handienarekin ere pantailarantz makurtzen bazara, testua txikiegia da zuretzat. BigFontek Androideko letra-tamaina % 100etik % 1000ra ezartzen du aplikazio guztietan, doan eta root gabe, telefonoa distantzia erosoan duzula irakur dezazun.
+S: Instalatu BigFont :: Eskuratu doan Google Playn.
 S: Aurkitu zure tamaina :: Egin 30 segundoko ikusmen-proba edo aukeratu tamaina bat zerrendatik.
 S: Aplikatu :: Eman behin baimena sistemaren ezarpenak aldatzeko eta sakatu Aplikatu.
 S: Doitu aplikazioak banaka :: Eman tamaina handiagoa irakurtzeko aplikazioei, eta utzi mapak edo bankuko aplikazioak txikiago.
@@ -83,7 +83,7 @@ Q: Letra handiagoak laguntzen al du begi-nekearen aurka? :: Bai. Testu handiagoa
 '''
 T: Nola irakurri telefonoaren pantaila eguzki bizian
 D: Kanpoan ez duzu telefonoaren pantaila ikusten? Hona hemen Android pantaila eguzki zuzenean irakurgarri egiten duten ezarpenak eta trikimailu errazak: distira, kontrastea, gai argia, testu handiago eta lodiagoa eta gehiago.
-A: Telefonoa eguzki bizian irakurtzeko, igo distira gehienezkora edo utzi distira egokitua aktibatuta, aldatu gai argira, aktibatu testu lodia eta kontraste handiko testua, eta handitu letra. Gero, biratu pantaila eguzkiari bizkarra emanez, bilatu itzala eta garbitu beira. Letra handi eta lodiak irakurgarri mantentzen dira pantaila zurbil ikusten denean ere, eta doako Biggy aplikazioak Androideko testua % 1000 arte handitzen du.
+A: Telefonoa eguzki bizian irakurtzeko, igo distira gehienezkora edo utzi distira egokitua aktibatuta, aldatu gai argira, aktibatu testu lodia eta kontraste handiko testua, eta handitu letra. Gero, biratu pantaila eguzkiari bizkarra emanez, bilatu itzala eta garbitu beira. Letra handi eta lodiak irakurgarri mantentzen dira pantaila zurbil ikusten denean ere, eta doako BigFont aplikazioak Androideko testua % 1000 arte handitzen du.
 H: Zergatik ikusten da pantaila zurbil eguzkitan
 P: Telefonoaren pantailak bere argia sortzen du, eta kanpoan eguzkiarekin lehiatu behar du. Eguzki-argi zuzena edozein telefono-pantaila baino askoz indartsuagoa da, eta beirak, gainera, zerua islatzen du ispilu batek bezala. Biek letren eta atzeko planoaren arteko kontrastea murrizten dute, eta horregatik testu mehe eta txikia da desagertzen lehena.
 H: Edonon balio duten konponbide azkarrak
@@ -102,11 +102,11 @@ L: Letra-tamaina: letra handiek txikiek baino askoz hobeto jasaten dituzte islap
 L: Pantailaren denbora-muga: denbora luzeagoak pantaila ilun ez dadin laguntzen du irakurtzen ari zaren bitartean.
 H: Zergatik da testu handi eta lodia garrantzitsuena kanpoan
 P: Islapenak kontrastea kentzen du, eta begiak kontraste gehiago behar du xehetasun txikiak bereizteko. Horregatik, eguzkitan oraindik irakur dezakezu titular bat, baina ez haren azpiko testu txikia. Testua handiago eta lodiago egitea da telefono guztietan balio duen aldaketa bakarra, pantaila ahulagoa duten modelo zaharretan ere bai.
-P: Android % 200eko letra-tamainan gelditzen da 14. bertsiotik aurrera, eta % 130 inguruan bertsio zaharragoetan. Biggy % 1000ra iristen da aplikazio guztietan, eta, beraz, kanporako tamaina handi bat prest izan dezakezu eta etxean ohikora itzuli.
-S: Instalatu Biggy :: Deskargatu doan Google Playtik.
+P: Android % 200eko letra-tamainan gelditzen da 14. bertsiotik aurrera, eta % 130 inguruan bertsio zaharragoetan. BigFont % 1000ra iristen da aplikazio guztietan, eta, beraz, kanporako tamaina handi bat prest izan dezakezu eta etxean ohikora itzuli.
+S: Instalatu BigFont :: Deskargatu doan Google Playtik.
 S: Aukeratu kanporako tamaina :: Probatu lehenik % 150 eta % 200 artean, eta begiratu aurrebista.
 S: Sakatu Aplikatu :: Eman behin baimena aplikazioari sistemaren ezarpenak aldatzeko. Testua handitu egiten da aplikazio guztietan.
-S: Gehitu lauza edo widgeta :: Izan eskura Ezarpen bizkorretako lauza edo Biggyren widgeta, kalera ateratzean tamaina ukitu bakarrez aldatzeko.
+S: Gehitu lauza edo widgeta :: Izan eskura Ezarpen bizkorretako lauza edo BigFonten widgeta, kalera ateratzean tamaina ukitu bakarrez aldatzeko.
 H: Kontuz beroarekin eta bateriarekin
 P: Distira osoak bateria azkar agortzen du, eta eguzkitan dagoen telefonoa azkar berotzen da. Gehiegi berotzen denean, pantaila bere kabuz iluntzen du pantaila eta bateria babesteko. Eduki telefonoa itzalean, jaitsi distira barrura sartzean eta ez utzi autoaren aginte-mahaiaren gainean.
 H: Ohiko galderak
@@ -118,7 +118,7 @@ Q: Letra handiagoak laguntzen al du kanpoan? :: Bai. Letra handi eta lodiak irak
 '''
 T: Ikusmen urria eta Android: telefonoa berriro erabilgarri egiten duten 10 erabilerraztasun-ezarpen
 D: Androiden gida praktikoa ikusmen urria, kataratak, makula-endekapena edo glaukoma duten pertsonentzat eta haien familientzat: testu handiagoa, handitzea, kontrastea, kolore-aukerak, ozen irakurtzea eta ahots bidezko kontrola.
-A: Androidek tresna indartsuak ditu ikusmen urrirako: testu handiagoa eta lodia, kontraste handia, handitzea, kolore-zuzenketa, Hautatu ozen irakurtzeko, TalkBack pantaila-irakurgailua eta ahots bidezko kontrola Google-ren Laguntzailearekin. Hasi testuaren tamainarekin eta kontrastearekin, eta gero gehitu handitzea eta ozen irakurtzea. Letra-tamaina integratuaren gehienezkoa txikiegia denean, doako Biggy aplikazioak % 1000 arte igotzen du, eta inprimatutako testua ozen irakurtzen duen kameradun lupa bat gehitzen du.
+A: Androidek tresna indartsuak ditu ikusmen urrirako: testu handiagoa eta lodia, kontraste handia, handitzea, kolore-zuzenketa, Hautatu ozen irakurtzeko, TalkBack pantaila-irakurgailua eta ahots bidezko kontrola Google-ren Laguntzailearekin. Hasi testuaren tamainarekin eta kontrastearekin, eta gero gehitu handitzea eta ozen irakurtzea. Letra-tamaina integratuaren gehienezkoa txikiegia denean, doako BigFont aplikazioak % 1000 arte igotzen du, eta inprimatutako testua ozen irakurtzen duen kameradun lupa bat gehitzen du.
 H: Zer esan nahi du ikusmen urriak
 P: Ikusmen urria betaurrekoek, ukipen-lenteek edo ebakuntzak guztiz zuzendu ezin duten ikusmen murriztua da. Ohiko kausak dira adinari lotutako makula-endekapena, kataratak, glaukoma eta begietako gaixotasun diabetikoa. Batzuek zorroztasuna galtzen dute, beste batzuek ikus-eremuaren erdia edo ertzak, eta askori itsualdiak eta kontraste eskasak eragozten diete. Horregatik ez dago denontzako ezarpen bakar bat, eta merezi du beheko aukera bakoitza probatzea.
 H: 1. Letra-tamaina
@@ -141,9 +141,9 @@ H: 9. Ahots bidezko kontrola
 P: Google-ren Laguntzaileak deiak egin, mezuak bidali, alarmak ezarri eta aplikazioak ireki ditzake ahotsarekin. Ahots bidezko idazketak, hau da, teklatuko mikrofonoaren teklak, idazketa gehiena ordezkatzen du.
 H: 10. Hasierako pantaila sinpleagoa
 P: Kendu erabiltzen ez dituzun aplikazioak, utzi orri bakarra ikono handiekin eta jarri kontaktu garrantzitsuenak hasierako pantailan. Nahaste gutxiagok bilaketa gutxiago esan nahi du.
-H: Mugak gainditu Biggyrekin
-P: Ikusmen urria duten askorentzat, Androideko letra handiena oraindik txikiegia da. Biggyk % 100 eta % 1000 arteko edozein baliotan ezartzen du aplikazio guztietan, doan eta root gabe. Haren lupak kamera erabiltzen du gutunak, etiketak eta fakturak 8 aldiz handitzeko, linterna, irudia izozteko botoia eta kontraste handia ditu, eta inprimatutako testua ozen irakur dezake.
-S: Instalatu Biggy :: Deskargatu doan Google Playtik. Senide batek konfigura diezazuke.
+H: Mugak gainditu BigFontekin
+P: Ikusmen urria duten askorentzat, Androideko letra handiena oraindik txikiegia da. BigFontek % 100 eta % 1000 arteko edozein baliotan ezartzen du aplikazio guztietan, doan eta root gabe. Haren lupak kamera erabiltzen du gutunak, etiketak eta fakturak 8 aldiz handitzeko, linterna, irudia izozteko botoia eta kontraste handia ditu, eta inprimatutako testua ozen irakur dezake.
+S: Instalatu BigFont :: Deskargatu doan Google Playtik. Senide batek konfigura diezazuke.
 S: Aukeratu tamaina bat :: Egin 30 segundoko ikusmen-proba edo idatzi ehuneko bat, eta begiratu aurrebista.
 S: Sakatu Aplikatu :: Eman behin baimena sistemaren ezarpenak aldatzeko. Aplikazio guztiek tamaina berria erabiliko dute.
 S: Ireki lupa :: Zuzendu kamera inprimatutako testura, hurbildu, izoztu irudia edo utzi aplikazioari ozen irakurtzen.
@@ -154,14 +154,14 @@ L: Gehitu erabilerraztasun-lasterbidea, handitzea beti ukitu bakarrera egon dadi
 L: Galdetu oftalmologoari ikusmen urriko zerbitzuei buruz. Laguntza-tresnei eta argiztapenari buruz ere aholkatzen dute.
 H: Ohiko galderak
 Q: Zein da telefonoaren ezarpenik onena ikusmen urrirako? :: Hasi letra-tamaina handienarekin, testu lodiarekin eta kontraste handiarekin. Gero gehitu Handitzea eta Hautatu ozen irakurtzeko.
-Q: Telefonoak testua ozen irakur diezadake? :: Bai. Hautatu ozen irakurtzeko eginbideak sakatzen duzuna irakurtzen du, TalkBackek dena irakurtzen du, eta Biggyren lupak inprimatutako testua irakurtzen du kameraren bidez.
-Q: Ba al dago Androiden gehienezkoa baino letra-tamaina handiagorik? :: Bai. Biggyk sistemaren letra-tamaina % 1000 arte igotzen du aplikazio guztietan.
+Q: Telefonoak testua ozen irakur diezadake? :: Bai. Hautatu ozen irakurtzeko eginbideak sakatzen duzuna irakurtzen du, TalkBackek dena irakurtzen du, eta BigFonten lupak inprimatutako testua irakurtzen du kameraren bidez.
+Q: Ba al dago Androiden gehienezkoa baino letra-tamaina handiagorik? :: Bai. BigFontek sistemaren letra-tamaina % 1000 arte igotzen du aplikazio guztietan.
 Q: Samsung eta Xiaomi telefonoetan badabil? :: Bai. Android marka guztiek dituzte aukera hauek. Menuen izenak pixka bat aldatzen dira; beraz, bilatu izena Ezarpenak atalean.
 ''',
 '''
 T: Zein da letra-tamainarik onena telefonoan irakurtzeko?
 D: Zenbateko tamaina izan behar du zure telefonoko testuak? Proba erraz bat, adinaren eta ikusmenaren araberako tamaina gomendatuak, eta nola ezarri letra-tamaina egokia Androiden, gehienezko integratuaren gainetik ere bai.
-A: Letra-tamainarik onena telefonoa 35-40 zentimetroko distantzia erosoan duzula erraz irakurtzen duzun txikiena da, begiak erdi itxi gabe eta telefonoa hurbildu gabe. 40 urtetik beherako heldu gehienentzat, tamaina lehenetsia edo urrats bat gehiago da. 45 urtetik gorako askori % 130 eta % 200 artekoa eroso egiten zaie, eta ikusmen urria dutenek % 300 edo gehiago behar dezakete. Android % 200ean gelditzen da, eta doako Biggy aplikazioa % 1000ra iristen da.
+A: Letra-tamainarik onena telefonoa 35-40 zentimetroko distantzia erosoan duzula erraz irakurtzen duzun txikiena da, begiak erdi itxi gabe eta telefonoa hurbildu gabe. 40 urtetik beherako heldu gehienentzat, tamaina lehenetsia edo urrats bat gehiago da. 45 urtetik gorako askori % 130 eta % 200 artekoa eroso egiten zaie, eta ikusmen urria dutenek % 300 edo gehiago behar dezakete. Android % 200ean gelditzen da, eta doako BigFont aplikazioa % 1000ra iristen da.
 H: Ez dago tamaina onen bakar bat
 P: Testu erosoa hiru gauzaren araberakoa da: zure ikusmena, pantailarainoko distantzia eta pantaila bera. Hurbil eusten duzun telefono handi batean ezin hobea den tamaina txikiegia da besoaren distantziara dagoen telefono txiki batean. Adina da garrantzitsuena, 40 urtetik aurrera begiari gehiago kostatzen baitzaio gertutik fokuratzea eta kontraste eta argi gehiago behar baititu.
 H: Orain egin dezakezun proba erraz bat
@@ -187,14 +187,14 @@ L: Distantzia: hurbilegi eusten zaion telefonoak begiak nekatzen ditu testu hand
 H: Nola aldatu letra-tamaina Androiden
 P: Ireki Ezarpenak, joan Pantaila atalera eta aukeratu Letra-tamaina, Samsung telefonoetan Letra-tamaina eta estiloa. Mugitu graduatzailea eta begiratu lagin-testuari. Tarte integratua % 200ean gelditzen da Android 14 eta berriagoetan, eta % 130 inguruan bertsio zaharragoetan.
 H: Gehienezkoa baino gehiago behar duzunean
-P: Biggy doako Android aplikazio bat da, sistemaren letra-tamaina % 100etik % 1000ra ezartzen duena aplikazio guztietan, root gabe. 30 segundoko ikusmen-proba batekin tamaina bat proposatzen du, eta aurrebista erakusten du aplikatu aurretik.
-S: Instalatu Biggy :: Deskargatu doan Google Playtik.
+P: BigFont doako Android aplikazio bat da, sistemaren letra-tamaina % 100etik % 1000ra ezartzen duena aplikazio guztietan, root gabe. 30 segundoko ikusmen-proba batekin tamaina bat proposatzen du, eta aurrebista erakusten du aplikatu aurretik.
+S: Instalatu BigFont :: Deskargatu doan Google Playtik.
 S: Egin ikusmen-proba :: Eutsi telefonoari irakurtzeko ohiko distantzian, eta aukeratu erraz irakurtzen duzun lerrorik txikiena.
 S: Egiaztatu aurrebista eta aplikatu :: Begiratu aurrebista, sakatu Aplikatu eta eman behin baimena sistemaren ezarpenak aldatzeko.
 S: Ezarri tamainak aplikazioka :: Erabili tamaina handiagoa txaterako eta irakurtzeko aplikazioetarako, eta txikiagoa mapetarako eta bankurako.
 H: Ohiko galderak
 Q: Zein da letra-tamaina lehenetsia Androiden? :: Lehenetsia % 100 da. Ezarpenetako graduatzailea % 200era iristen da Android 14 eta berriagoetan, eta % 130 ingurura bertsio zaharragoetan.
-Q: Zein letra-tamaina da onena adinekoentzat? :: Adineko askok eroso irakurtzen dute % 130 eta % 200 artean, eta batzuek gehiago behar dute. Egin minutu bateko proba edo Biggyren ikusmen-proba zurea aurkitzeko.
+Q: Zein letra-tamaina da onena adinekoentzat? :: Adineko askok eroso irakurtzen dute % 130 eta % 200 artean, eta batzuek gehiago behar dute. Egin minutu bateko proba edo BigFonten ikusmen-proba zurea aurkitzeko.
 Q: Letra handiagoa txarra al da begientzat? :: Ez. Testu handiagoak ahalegina murrizten du. Ez ditu begiak ahultzen.
-Q: Izan al ditzaket tamaina desberdinak aplikazio desberdinetan? :: Androidek tamaina bakarra du telefono osorako. Biggyren aplikazioko testu-tamainaren eginbidearekin, aplikazio bakoitzak berea izan dezake.
+Q: Izan al ditzaket tamaina desberdinak aplikazio desberdinetan? :: Androidek tamaina bakarra du telefono osorako. BigFonten aplikazioko testu-tamainaren eginbidearekin, aplikazio bakoitzak berea izan dezake.
 ''')

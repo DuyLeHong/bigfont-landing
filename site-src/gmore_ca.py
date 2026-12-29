@@ -6,12 +6,12 @@ L: Del 180% al 200%: allunyes el mòbil o busques les ulleres per llegir un miss
 L: Del 250% al 300%: fins i tot amb ulleres, la lletra petita es veu borrosa.
 L: Del 400% al 500%: tens baixa visió i prefereixes poques paraules molt grosses a la pantalla.
 H: Mira la previsualització i després aplica
-P: Obre Mida personalitzada a Biggy i mou el control lliscant o toca més i menys. Un xat d'exemple creix i s'encongeix alhora, de manera que veus el resultat abans que canviï res al mòbil. Quan toques Aplica, el botó Desfés es queda a la pantalla. Si la lletra és massa gran, un toc torna la mida d'abans.
+P: Obre Mida personalitzada a BigFont i mou el control lliscant o toca més i menys. Un xat d'exemple creix i s'encongeix alhora, de manera que veus el resultat abans que canviï res al mòbil. Quan toques Aplica, el botó Desfés es queda a la pantalla. Si la lletra és massa gran, un toc torna la mida d'abans.
 H: Què fer quan una aplicació es veu malament
-P: Una lletra tres vegades més gran necessita el triple d'espai, i no totes les aplicacions hi estan preparades. Un botó pot quedar tallat o una línia acabar massa aviat. Per això no cal reduir la lletra de tot el mòbil. A la pestanya Eines, obre les mides per aplicació, tria l'aplicació i dona-li una mida més petita. Biggy la canvia quan l'obres i torna a la lletra gran quan en surts.
+P: Una lletra tres vegades més gran necessita el triple d'espai, i no totes les aplicacions hi estan preparades. Un botó pot quedar tallat o una línia acabar massa aviat. Per això no cal reduir la lletra de tot el mòbil. A la pestanya Eines, obre les mides per aplicació, tria l'aplicació i dona-li una mida més petita. BigFont la canvia quan l'obres i torna a la lletra gran quan en surts.
 H: Conserva la mida i canvia-la ràpidament
-P: Alguns mòbils obliden la mida del text després d'un reinici o d'una actualització. Activa Mantén la meva mida de text a la configuració de Biggy i l'aplicació la recupera. Allà també pots afegir un botó a la configuració ràpida, que alterna entre lletra normal i gran quan llisques cap avall, i un giny amb botons A− i A+ a la pantalla d'inici.
-Q: Una lletra molt gran pot fer malbé el mòbil o les aplicacions? :: No. Biggy canvia la mateixa opció que Android fa servir per a la mida del text. Les fotos, els missatges i les aplicacions queden igual, i el 100% torna l'aspecte habitual.
+P: Alguns mòbils obliden la mida del text després d'un reinici o d'una actualització. Activa Mantén la meva mida de text a la configuració de BigFont i l'aplicació la recupera. Allà també pots afegir un botó a la configuració ràpida, que alterna entre lletra normal i gran quan llisques cap avall, i un giny amb botons A− i A+ a la pantalla d'inici.
+Q: Una lletra molt gran pot fer malbé el mòbil o les aplicacions? :: No. BigFont canvia la mateixa opció que Android fa servir per a la mida del text. Les fotos, els missatges i les aplicacions queden igual, i el 100% torna l'aspecte habitual.
 Q: Per què en algunes aplicacions la lletra continua petita? :: Alguns jocs i unes poques aplicacions tenen una mida fixa i ignoren l'opció d'Android. En aquests casos, fes servir el gest d'ampliació de la configuració d'accessibilitat d'Android.
 Q: És millor augmentar la mida del text o la de la pantalla? :: Primer el text, perquè només creix la lletra. Augmenta també la mida de visualització si et costa encertar els botons i les icones.
 ''', '''
@@ -20,7 +20,7 @@ P: Demana al pare o a la mare que obri un missatge i te'l llegeixi. Si allunya e
 H: Tria una mida que llegeixin sense esforç
 P: Feu junts la revisió de la vista, amb la llum del lloc on seuen habitualment i amb les ulleres de sempre. Agafa la mida suggerida i obre un xat real. Amb una bona mida es pot llegir un missatge sencer en veu alta sense aturar-se. Per a moltes persones de més de 70 anys és entre el 150% i el 250%. Si dubten, puja un pas més.
 H: La família a un sol toc
-P: Una llista llarga de contactes és difícil per a qui hi veu poc o oblida els noms. A la pestanya Eines de Biggy, obre Trucar a la família i afegeix les persones a qui truquen més, amb nom i número o des dels contactes. Després n'hi ha prou amb un toc per trucar. Posa't a tu en primer lloc.
+P: Una llista llarga de contactes és difícil per a qui hi veu poc o oblida els noms. A la pestanya Eines de BigFont, obre Trucar a la família i afegeix les persones a qui truquen més, amb nom i número o des dels contactes. Després n'hi ha prou amb un toc per trucar. Posa't a tu en primer lloc.
 H: Deixa que el mòbil els llegeixi
 P: Quan els ulls estan cansats, és més fàcil escoltar. Llegir la pantalla afegeix un botó rodó que es queda sobre les aplicacions: un toc llegeix la pantalla en veu alta i un altre l'atura. Llegir papers fa el mateix amb cartes, factures i capses de medicaments amb la càmera. Ensenya'ls les dues coses una vegada, a poc a poc, i després deixa que ho provin sols.
 H: Comprova-ho abans de tornar el mòbil
@@ -30,12 +30,12 @@ L: La pantalla es manté encesa com a mínim un minut abans d'apagar-se.
 L: A la pantalla d'inici només hi ha les aplicacions que fan servir, amb el telèfon i els missatges a baix.
 L: El teu número és el primer a Trucar a la família.
 P: Canvia només unes quantes coses en un mateix dia. Un botó canviat de lloc desorienta més que la lletra petita. Torna-hi al cap d'una setmana, pregunta què costa encara i ajusta les coses d'una en una.
-Q: La lletra s'ha tornat a fer petita al mòbil de la mare. Què ha passat? :: Alguns mòbils restableixen la mida del text després d'un reinici o d'una actualització. Obre la configuració de Biggy i activa Mantén la meva mida de text perquè es recuperi.
+Q: La lletra s'ha tornat a fer petita al mòbil de la mare. Què ha passat? :: Alguns mòbils restableixen la mida del text després d'un reinici o d'una actualització. Obre la configuració de BigFont i activa Mantén la meva mida de text perquè es recuperi.
 Q: Poden canviar la mida sense voler? :: La mida només canvia quan algú toca Aplica o el giny. En aquest cas, Desfés o un toc a la mida habitual de la llista ho arregla.
 Q: Cal un mòbil especial per a gent gran? :: Normalment no. Un mòbil Android normal amb lletra gran, poques icones i trucades a la família amb un toc és suficient per a la majoria, i conserven les aplicacions que fa servir la resta de la família.
 ''', '''
 H: Lupa, Llegir papers o Llegir la pantalla: què necessites?
-P: Biggy té tres eines per al text que costa de llegir. Totes són a la pestanya Eines.
+P: BigFont té tres eines per al text que costa de llegir. Totes són a la pestanya Eines.
 L: Lupa: per fer un cop d'ull ràpid a un preu, un menú o un número de sèrie. Veus la imatge en directe, però més gran.
 L: Llegir papers: per a una carta, una factura o un prospecte. Fa una foto, mostra les paraules en lletra gran i les llegeix en veu alta.
 L: Llegir la pantalla: per a text que ja és al mòbil, com ara un missatge o una notícia.
@@ -46,10 +46,10 @@ L: Encén el llum, però amb paper brillant inclina una mica el mòbil perquè n
 L: Neteja la lent de la càmera. Una sola empremta fa borroses totes les lletres.
 L: Amplia només el que calgui. Amb menys zoom veus paraules senceres i no perds la línia.
 H: Escolta una carta o una capsa de medicaments
-P: Obre Llegir papers, enfoca tota la pàgina i fes una foto. També pots triar una foto que ja sigui al mòbil, per exemple una que t'hagi enviat un familiar. Biggy troba les paraules, les mostra en lletra gran i les llegeix en veu alta. Reconeix text imprès en alfabet llatí, xinès, japonès, coreà i devanagari. Amb els medicaments, compara sempre la dosi amb la capsa o pregunta al farmacèutic.
+P: Obre Llegir papers, enfoca tota la pàgina i fes una foto. També pots triar una foto que ja sigui al mòbil, per exemple una que t'hagi enviat un familiar. BigFont troba les paraules, les mostra en lletra gran i les llegeix en veu alta. Reconeix text imprès en alfabet llatí, xinès, japonès, coreà i devanagari. Amb els medicaments, compara sempre la dosi amb la capsa o pregunta al farmacèutic.
 H: Quan la lletra petita és al mateix mòbil
-P: Una càmera no pot ampliar la seva pròpia pantalla. Augmenta el text de tot el mòbil a la primera pestanya de Biggy i activa Llegir la pantalla per als textos llargs. Un botó rodó es queda sobre les aplicacions. Toca'l per escoltar i torna'l a tocar per aturar-lo.
+P: Una càmera no pot ampliar la seva pròpia pantalla. Augmenta el text de tot el mòbil a la primera pestanya de BigFont i activa Llegir la pantalla per als textos llargs. Un botó rodó es queda sobre les aplicacions. Toca'l per escoltar i torna'l a tocar per aturar-lo.
 Q: La lupa necessita internet? :: No, la lupa funciona sense connexió. Llegir papers pot baixar un petit mòdul de text la primera vegada, així que obre'l un cop quan tinguis Wi-Fi.
-Q: S'envien enlloc les meves cartes i fotos? :: No. Biggy troba les paraules al mateix mòbil i no envia res.
+Q: S'envien enlloc les meves cartes i fotos? :: No. BigFont troba les paraules al mateix mòbil i no envia res.
 Q: El mòbil és tan bo com una lupa de debò? :: Per a textos curts sovint és millor, perquè hi afegeix llum, contrast i veu. Per llegir un llibre durant una hora és més còmoda una lupa amb suport o un lector electrònic.
 ''')
