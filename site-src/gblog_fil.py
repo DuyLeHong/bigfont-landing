@@ -142,7 +142,7 @@ P: Kayang tumawag, magpadala ng mensahe, mag-set ng alarm, at magbukas ng app ng
 H: 10. Mas simpleng home screen
 P: Alisin ang mga app na hindi mo ginagamit, mag-iwan ng isang page na may malalaking icon, at ilagay sa home screen ang pinakamahahalagang contact. Mas kaunting kalat, mas kaunting paghahanap.
 H: Lampasan ang mga limitasyon gamit ang BigFont
-P: Para sa maraming may low vision, maliit pa rin ang pinakamalaking font ng Android. Itinatakda ito ng BigFont mula 50% hanggang 500% sa lahat ng app, libre at walang root. Ginagamit ng magnifier nito ang camera para palakihin ang mga sulat, label, at bill nang hanggang 8 beses, may flashlight, freeze button, at high contrast ito, at kaya nitong basahin nang malakas ang naka-print na text.
+P: Para sa maraming may low vision, maliit pa rin ang pinakamalaking font ng Android. Itinatakda ito ng BigFont mula 50% hanggang 500% sa lahat ng app, libre at walang root. Ginagamit ng magnifier nito ang camera para palakihin ang mga sulat, label, at bill nang hanggang 10 beses, may flashlight, freeze button, at high contrast ito, at kaya nitong basahin nang malakas ang naka-print na text.
 S: I-install ang BigFont :: I-download ito nang libre sa Google Play. Puwede itong i-set up ng kapamilya para sa iyo.
 S: Pumili ng laki :: Gawin ang 30-segundong eye test at tingnan ang preview.
 S: I-tap ang Ilapat :: Payagan nang isang beses ang pagbabago ng mga setting ng system. Gagamitin ng lahat ng app ang bagong laki.

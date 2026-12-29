@@ -142,7 +142,7 @@ P: Asisten Google dapat menelepon, mengirim pesan, menyetel alarm, dan membuka a
 H: 10. Layar utama yang lebih sederhana
 P: Hapus aplikasi yang tidak dipakai, sisakan satu halaman dengan ikon besar, dan letakkan kontak terpenting di layar utama. Makin sedikit yang berantakan, makin sedikit yang harus dicari.
 H: Lampaui batasnya dengan BigFont
-P: Bagi banyak penyandang low vision, font terbesar Android masih jauh terlalu kecil. BigFont mengaturnya dari 50% sampai 500% di semua aplikasi, gratis dan tanpa root. Kaca pembesarnya memakai kamera untuk memperbesar surat, label, dan tagihan hingga 8x, dengan senter, tombol bekukan gambar, dan kontras tinggi, serta dapat membacakan teks cetak.
+P: Bagi banyak penyandang low vision, font terbesar Android masih jauh terlalu kecil. BigFont mengaturnya dari 50% sampai 500% di semua aplikasi, gratis dan tanpa root. Kaca pembesarnya memakai kamera untuk memperbesar surat, label, dan tagihan hingga 10x, dengan senter, tombol bekukan gambar, dan kontras tinggi, serta dapat membacakan teks cetak.
 S: Instal BigFont :: Unduh gratis dari Google Play. Anggota keluarga juga bisa menyiapkannya untuk Anda.
 S: Pilih ukuran :: Ikuti tes mata 30 detik atau atur sendiri di Ukuran kustom, lalu lihat pratinjaunya.
 S: Ketuk Terapkan :: Izinkan perubahan setelan sistem satu kali. Semua aplikasi memakai ukuran baru.

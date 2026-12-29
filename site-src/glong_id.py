@@ -27,7 +27,7 @@ S: Pasang BigFont :: Unduh gratis dari Google Play lalu buka aplikasinya.
 S: Izinkan mengubah setelan sistem :: Android hanya memintanya sekali. Aktifkan tombolnya lalu kembali ke aplikasi.
 S: Pilih ukuran :: Ikuti tes mata atau pilih ukuran dari daftar, lalu lihat pratinjaunya.
 S: Ketuk Terapkan :: Ukuran baru langsung muncul di semua aplikasi yang mengikuti ukuran font sistem.
-P: Mulailah dengan nilai sedang seperti 150% atau 200% dan gunakan selama sehari. Ukuran yang sangat besar bisa memotong teks di beberapa aplikasi, jadi naikkan sedikit demi sedikit dan tetapkan ukuran lebih kecil khusus untuk aplikasi tersebut.
+P: Mulailah dengan nilai sedang seperti 150% atau 200% dan gunakan selama sehari. Setelah itu naikkan sedikit demi sedikit, dan beri aplikasi tertentu ukurannya sendiri bila perlu.
 H: Pertanyaan umum
 Q: Apakah ukuran font sama dengan ukuran tampilan? :: Tidak. Ukuran font hanya mengubah skala teks. Ukuran tampilan mengubah skala seluruh antarmuka, termasuk ikon dan tombol.
 Q: Mengapa beberapa aplikasi mengabaikan ukuran font saya? :: Beberapa aplikasi, terutama game dan aplikasi dengan desain sendiri, memakai ukuran teks tetap dan tidak mengikuti setelan sistem. Ukuran tampilan atau pembesaran tetap berfungsi di aplikasi itu.
@@ -89,7 +89,7 @@ P: Aktifkan Pembesaran di Setelan, pada bagian Aksesibilitas. Pintasan atau tiga
 H: 8. Biarkan HP membacakan untuk Anda
 P: Saat mata lelah, mendengarkan lebih mudah daripada membaca. Klik untuk diucapkan, di Aksesibilitas, membacakan apa pun yang Anda ketuk di layar. TalkBack melangkah lebih jauh dan mendeskripsikan semuanya, yang membantu orang yang nyaris tidak bisa melihat layar.
 H: 9. Gunakan kamera sebagai kaca pembesar untuk kertas
-P: Tulisan kecil tidak hanya ada di HP. Kaca pembesar di BigFont memakai kamera untuk memperbesar label obat, tagihan, dan menu hingga 8 kali, dilengkapi senter, tombol bekukan gambar, dan kontras tinggi, serta bisa membacakan teks cetak.
+P: Tulisan kecil tidak hanya ada di HP. Kaca pembesar di BigFont memakai kamera untuk memperbesar label obat, tagihan, dan menu hingga 10 kali, dilengkapi senter, tombol bekukan gambar, dan kontras tinggi, serta bisa membacakan teks cetak.
 H: Penyiapan cepat dalam dua menit
 S: Naikkan ukuran font :: Di Setelan, pada bagian Tampilan, naikkan penggeser ukuran font, atau gunakan BigFont jika butuh lebih dari batas maksimum.
 S: Aktifkan teks tebal :: Di menu yang sama, aktifkan teks tebal dan teks kontras tinggi.

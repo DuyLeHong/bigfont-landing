@@ -27,7 +27,7 @@ S: Cài BigFont :: Tải miễn phí từ Google Play rồi mở ứng dụng.
 S: Cho phép thay đổi cài đặt hệ thống :: Android chỉ hỏi một lần. Bật công tắc rồi quay lại ứng dụng.
 S: Chọn cỡ chữ :: Kiểm tra mắt hoặc chọn một cỡ trong danh sách, rồi xem phần xem trước.
 S: Chạm Áp dụng :: Cỡ chữ mới hiện ngay trong mọi ứng dụng tuân theo cỡ chữ hệ thống.
-P: Hãy bắt đầu với mức vừa phải như 150% hoặc 200% và dùng thử một ngày. Cỡ chữ quá lớn có thể làm chữ bị cắt ở một số ứng dụng, nên hãy tăng dần và đặt cỡ nhỏ hơn riêng cho những ứng dụng đó.
+P: Hãy bắt đầu với mức vừa phải như 150% hoặc 200% và dùng thử một ngày. Sau đó tăng dần, và đặt cỡ riêng cho từng ứng dụng nếu muốn.
 H: Câu hỏi thường gặp
 Q: Cỡ chữ có giống kích thước hiển thị không? :: Không. Cỡ chữ chỉ phóng to chữ. Kích thước hiển thị phóng to toàn bộ giao diện, gồm cả biểu tượng và nút bấm.
 Q: Vì sao một số ứng dụng không theo cỡ chữ của tôi? :: Một vài ứng dụng, chủ yếu là trò chơi và ứng dụng có thiết kế riêng, dùng cỡ chữ cố định và không theo cài đặt hệ thống. Kích thước hiển thị hoặc phóng to màn hình vẫn dùng được với chúng.
@@ -89,7 +89,7 @@ P: Bật Phóng to trong Cài đặt, mục Hỗ trợ tiếp cận. Một phím
 H: 8. Để điện thoại đọc cho bạn nghe
 P: Khi mắt mỏi, nghe dễ hơn đọc. Chọn để nói, trong mục Hỗ trợ tiếp cận, đọc to bất cứ thứ gì bạn chạm vào trên màn hình. TalkBack còn làm nhiều hơn và mô tả mọi thứ, hữu ích cho người gần như không nhìn thấy màn hình.
 H: 9. Dùng camera làm kính lúp cho giấy tờ
-P: Chữ nhỏ không chỉ có trên điện thoại. Kính lúp trong BigFont dùng camera để phóng to nhãn thuốc, hoá đơn và thực đơn tới 8 lần, có đèn pin, nút giữ đứng hình và tương phản cao, và có thể đọc to chữ in.
+P: Chữ nhỏ không chỉ có trên điện thoại. Kính lúp trong BigFont dùng camera để phóng to nhãn thuốc, hoá đơn và thực đơn tới 10 lần, có đèn pin, nút giữ đứng hình và tương phản cao, và có thể đọc to chữ in.
 H: Cài đặt nhanh trong hai phút
 S: Tăng cỡ chữ :: Trong Cài đặt, mục Màn hình, kéo thanh cỡ chữ lên, hoặc dùng BigFont nếu bạn cần hơn mức tối đa.
 S: Bật chữ đậm :: Cũng trong mục đó, bật chữ đậm và văn bản tương phản cao.

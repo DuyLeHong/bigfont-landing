@@ -7,7 +7,7 @@ g('vi', 'Hướng dẫn',
 |Cho phép thay đổi cài đặt hệ thống|Android chỉ hỏi một lần. Bật công tắc rồi quay lại ứng dụng.
 |Chọn cỡ chữ|Kiểm tra mắt 30 giây hoặc chọn một cỡ trong danh sách. Phần xem trước cho bạn thấy chữ sẽ trông thế nào.
 |Chạm Áp dụng|Chữ to lên ngay trong tin nhắn, danh bạ, cài đặt và mọi ứng dụng khác.
-|Cỡ chữ quá lớn có thể làm chữ bị cắt ở một vài ứng dụng. Hãy đặt cỡ nhỏ hơn cho riêng những ứng dụng đó trong mục Cỡ chữ theo ứng dụng, hoặc trở về 100% chỉ với một lần chạm.
+|Với “Cỡ chữ theo ứng dụng”, mỗi ứng dụng có thể có cỡ chữ riêng, và chỉ một lần chạm là trở về 100%.
 |Cỡ chữ tối đa trên Android là bao nhiêu?|Trong cài đặt của Android là 200% trên Android 14 trở lên và khoảng 130% trên các bản cũ hơn. Với BigFont, bạn có thể tăng tới 500%.
 |Có cần root máy không?|Không. BigFont chỉ cần quyền thay đổi cài đặt hệ thống, bạn cấp quyền bằng một công tắc.''',
 '''Cài điện thoại cho người lớn tuổi: 4 bước để bố mẹ, ông bà đọc chữ to, rõ
@@ -21,10 +21,10 @@ g('vi', 'Hướng dẫn',
 |Người lớn tuổi nên để cỡ chữ bao nhiêu?|Không có một cỡ chung cho tất cả: còn tuỳ thị lực và màn hình. Hãy bắt đầu bằng mục Kiểm tra mắt trong BigFont, rồi tăng thêm một mức nếu bố mẹ vẫn phải nheo mắt.
 |Tôi có thể làm mà không cần cầm máy của bố mẹ không?|Có. Gửi cho bố mẹ link hoặc mã QR từ BigFont. Khi bố mẹ cài và mở ứng dụng, cỡ chữ bạn chọn đã sẵn sàng.''',
 '''Dùng điện thoại làm kính lúp: soi chữ nhỏ và nghe đọc thành tiếng
-|Biến điện thoại Android thành kính lúp: phóng to tới 8 lần nhãn thuốc, thực đơn, hoá đơn, thêm đèn và độ tương phản, và nghe đọc to nội dung.
-|Bạn có thể dùng camera của điện thoại Android làm kính lúp. Kính lúp trong BigFont, ứng dụng miễn phí, phóng to tới 8 lần, có đèn soi, giữ hình và đọc to chữ.
+|Biến điện thoại Android thành kính lúp: phóng to tới 10 lần nhãn thuốc, thực đơn, hoá đơn, thêm đèn và độ tương phản, và nghe đọc to nội dung.
+|Bạn có thể dùng camera của điện thoại Android làm kính lúp. Kính lúp trong BigFont, ứng dụng miễn phí, phóng to tới 10 lần, có đèn soi, giữ hình và đọc to chữ.
 |Mở kính lúp|Cài BigFont từ Google Play, mở ứng dụng và chạm vào kính lúp. Cho phép dùng camera khi Android hỏi.
-|Hướng máy và phóng to|Đưa điện thoại lên trên dòng chữ và phóng to tới 8 lần. Bật đèn pin khi thiếu sáng.
+|Hướng máy và phóng to|Đưa điện thoại lên trên dòng chữ và phóng to tới 10 lần. Bật đèn pin khi thiếu sáng.
 |Giữ hình|Giữ hình lại để thong thả đọc mà không phải cầm máy thật yên, và tăng tương phản nếu chữ in mờ.
 |Nghe đọc chữ|Chạm nút đọc to, điện thoại sẽ đọc phần chữ mà nó nhìn thấy.
 |Rất tiện khi đọc nhãn thuốc, thực đơn, hoá đơn, bảng giá và tờ hướng dẫn sử dụng in chữ nhỏ.

@@ -142,7 +142,7 @@ P: Google Assistant boleh membuat panggilan, menghantar mesej, menetapkan pengge
 H: 10. Skrin utama yang ringkas
 P: Alih keluar aplikasi yang tidak digunakan, kekalkan satu halaman dengan ikon besar, dan letakkan kenalan paling penting pada skrin utama. Kurang serabut bermakna kurang mencari.
 H: Melangkaui had dengan BigFont
-P: Bagi ramai orang berpenglihatan terhad, fon terbesar Android masih terlalu kecil. BigFont menetapkannya dari 50% hingga 500% dalam semua aplikasi, percuma dan tanpa root. Kanta pembesarnya menggunakan kamera untuk membesarkan surat, label dan bil sehingga 8x, dengan lampu suluh, butang bekukan dan kontras tinggi, serta boleh membaca teks bercetak dengan lantang.
+P: Bagi ramai orang berpenglihatan terhad, fon terbesar Android masih terlalu kecil. BigFont menetapkannya dari 50% hingga 500% dalam semua aplikasi, percuma dan tanpa root. Kanta pembesarnya menggunakan kamera untuk membesarkan surat, label dan bil sehingga 10x, dengan lampu suluh, butang bekukan dan kontras tinggi, serta boleh membaca teks bercetak dengan lantang.
 S: Pasang BigFont :: Muat turun secara percuma dari Google Play. Ahli keluarga juga boleh menyediakannya untuk anda.
 S: Pilih saiz :: Buat ujian mata 30 saat atau laraskan sendiri dalam Saiz tersuai, kemudian lihat pratonton.
 S: Ketik Mohon :: Benarkan pengubahsuaian tetapan sistem sekali sahaja. Semua aplikasi menggunakan saiz baharu.
