@@ -4,7 +4,7 @@
 # title|desc|answer|s1t|s1p|s2t|s2p|s3t|s3p|s4t|s4p|tip|q1|a1|q2|a2
 import glob, os, importlib
 SLUGS = ['bigger-text-than-android-maximum', 'set-up-phone-for-elderly-parents', 'phone-camera-magnifier-read-aloud']
-ICONS = ['1000%', '♥', '🔍']
+ICONS = ['500%', '♥', '🔍']
 G = {}
 def g(key, label, *arts):
     assert len(arts) == 3, key
@@ -17,14 +17,14 @@ def g(key, label, *arts):
 
 g('en', 'Guides',
 '''How to make text bigger than Android's maximum font size
-|Android's font size slider stops too early? Here is how to go up to 1000% in every app with the free BigFont app, no root needed.
-|Android's own settings stop at a fixed maximum: 200% on Android 14 and later, less on older phones. To go further, install the free BigFont app: it raises the font size up to 1000% in all apps, without root.
+|Android's font size slider stops too early? Here is how to go up to 500% in every app with the free BigFont app, no root needed.
+|Android's own settings stop at a fixed maximum: 200% on Android 14 and later, less on older phones. To go further, install the free BigFont app: it raises the font size up to 500% in all apps, without root.
 |Install BigFont|Download it free from Google Play on the phone or tablet.
 |Allow it to change system settings|Android asks once. Turn on the switch and go back to the app.
 |Choose a size|Take the 30-second eye test or pick a size from 50% to 500%. A preview shows how the text will look.
 |Tap Apply|Bigger text appears right away in messages, contacts, settings and all other apps.
 |Each app can have its own size with the per-app setting, and you can go back to 100% with one tap.
-|What is the maximum font size on Android?|In Android's settings it is 200% on Android 14 and later and about 130% on older versions. With BigFont you can go up to 1000%.
+|What is the maximum font size on Android?|In Android's settings it is 200% on Android 14 and later and about 130% on older versions. With BigFont you can go up to 500%.
 |Do I need to root the phone?|No. BigFont only needs the permission to change system settings, which you grant with one switch.''',
 '''How to set up a phone for elderly parents: big text that is easy to read
 |A simple 4-step setup for a parent's or grandparent's Android phone: bigger text in every app, the right size for each app and a magnifier for small print.
