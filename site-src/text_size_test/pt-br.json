@@ -1,8 +1,8 @@
 {
- "title": "Teste de tamanho do texto: veja como o texto fica grande no celular",
- "meta": "Teste de tamanho do texto grátis e online. Mova o controle de 100% a 1000% e veja como ficariam as mensagens, uma notificação e as configurações em um celular Android. Nada para instalar.",
- "h1": "Teste de tamanho do texto: qual deve ser o tamanho do texto no seu celular?",
- "answer": "Mova o controle e veja como as mensagens, uma notificação e a tela de configurações ficam em cada tamanho. As configurações do próprio Android param em 200% (cerca de 130% em celulares mais antigos). O BigFont chega a 1000% em todos os apps.",
+ "title": "Teste de tamanho da letra: veja como a letra grande fica no celular",
+ "meta": "Teste de tamanho da letra grátis e online. Mova o controle de 100% a 500% e veja como ficariam as mensagens, uma notificação e as configurações em um celular Android. Nada para instalar.",
+ "h1": "Teste de tamanho da letra: qual deve ser o tamanho da letra no seu celular?",
+ "answer": "Mova o controle e veja como as mensagens, uma notificação e a tela de configurações ficam em cada tamanho. As configurações do próprio Android param em 200% (cerca de 130% em celulares mais antigos). O BigFont chega a 500% em todos os apps.",
  "crumb": "Teste de tamanho do texto",
  "size_label": "Tamanho do texto",
  "chip_normal": "Normal",
@@ -33,7 +33,7 @@
  "a2": "Não. Esta página só mostra uma prévia no seu navegador. Para deixar o texto maior em todos os apps, instale o BigFont e escolha o mesmo tamanho.",
  "q3": "A prévia é exata?",
  "a3": "É bem parecida, mas cada celular e cada app mostram o texto de um jeito um pouco diferente. Use-a para comparar tamanhos e depois faça o ajuste fino no BigFont, que mostra uma prévia ao vivo antes de você tocar em Aplicar.",
- "card_title": "Teste de tamanho do texto: veja como o texto fica grande no celular",
- "card_desc": "Teste tamanhos de 100% a 1000% em uma tela de celular de exemplo antes de mudar qualquer coisa no seu celular.",
+ "card_title": "Teste de tamanho da letra: veja como a letra grande fica no celular",
+ "card_desc": "Teste tamanhos de 100% a 500% em uma tela de celular de exemplo antes de mudar qualquer coisa no seu celular.",
  "guide_link": "Não sabe qual tamanho você precisa? Faça o teste de tamanho do texto."
 }

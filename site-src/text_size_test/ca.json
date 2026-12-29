@@ -1,8 +1,8 @@
 {
  "title": "Prova de mida del text: mira com es veu el text gran en un telèfon",
- "meta": "Prova gratuïta en línia de la mida del text. Mou el control lliscant del 100 % al 1000 % i mira com es veurien els missatges, una notificació i la configuració en un telèfon Android. No cal instal·lar res.",
+ "meta": "Prova gratuïta en línia de la mida del text. Mou el control lliscant del 100 % al 500 % i mira com es veurien els missatges, una notificació i la configuració en un telèfon Android. No cal instal·lar res.",
  "h1": "Prova de mida del text: com de gran hauria de ser el text del teu telèfon?",
- "answer": "Mou el control lliscant i mira com es veuen els missatges, una notificació i la pantalla de configuració a cada mida. La configuració d'Android s'atura al 200 % (al voltant del 130 % en telèfons més antics). BigFont arriba fins al 1000 % a totes les aplicacions.",
+ "answer": "Mou el control lliscant i mira com es veuen els missatges, una notificació i la pantalla de configuració a cada mida. La configuració d'Android s'atura al 200 % (al voltant del 130 % en telèfons més antics). BigFont arriba fins al 500 % a totes les aplicacions.",
  "crumb": "Prova de mida del text",
  "size_label": "Mida del text",
  "chip_normal": "Normal",
@@ -34,6 +34,6 @@
  "q3": "La previsualització és exacta?",
  "a3": "S'hi acosta, però cada telèfon i cada aplicació mostren el text una mica diferent. Fes-la servir per comparar mides i després ajusta-ho amb precisió a BigFont, que mostra una previsualització en directe abans de tocar Aplica.",
  "card_title": "Prova de mida del text: mira com es veu el text gran en un telèfon",
- "card_desc": "Prova mides del 100 % al 1000 % en una pantalla de telèfon d'exemple abans de canviar res al teu telèfon.",
+ "card_desc": "Prova mides del 100 % al 500 % en una pantalla de telèfon d'exemple abans de canviar res al teu telèfon.",
  "guide_link": "No saps quina mida necessites? Fes la prova de mida del text."
 }
