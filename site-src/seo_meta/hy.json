@@ -1,0 +1,62 @@
+{
+"android-accessibility-settings-for-low-vision": {
+"t": "Android թույլ տեսողության համար. 10 կարգավորում"
+},
+"android-read-text-aloud": {
+"t": "Տեքստի բարձրաձայն ընթերցում Android-ում. ինչպես միացնել"
+},
+"best-font-size-for-reading-on-phone": {
+"t": "Ո՞ր տառաչափն է լավագույնը հեռախոսով կարդալու համար"
+},
+"big-font-change-font-size-alternative": {
+"t": "Big Font (change font size)-ի անվճար այլընտրանք"
+},
+"big-launcher-alternative-seniors": {
+"t": "BIG Launcher-ի այլընտրանք՝ հեշտ հեռախոս տարեցների համար"
+},
+"bigger-text-than-android-maximum": {
+"t": "Ինչպես մեծացնել տառերը Android-ի առավելագույնից ավելի"
+},
+"biggy-5-50-new-design-read-aloud-call-family": {
+"t": "BigFont 5.50․ նոր տեսք, տեքստ մինչև 500%"
+},
+"dark-mode-or-light-mode-for-eyes": {
+"t": "Մուգ թե բաց ռեժիմ. ո՞րն է ավելի լավ աչքերի համար"
+},
+"different-font-size-for-each-app-android": {
+"t": "Տարբեր տառաչափ յուրաքանչյուր հավելվածի համար Android-ում"
+},
+"font-size-vs-display-size-android": {
+"t": "Տառաչափը և էկրանի չափը Android-ում. ո՞րն է տարբերությունը"
+},
+"magnifier-app-alternative-reads-aloud": {
+"t": "Խոշորացույց հավելված մանր տառերի համար, որը կարդում է"
+},
+"make-android-phone-easier-to-read": {
+"t": "Հեռախոսի տառերը փո՞քր են. տեքստը մեծացնելու 9 եղանակ"
+},
+"make-web-pages-bigger-android-browser": {
+"t": "Ինչպես մեծացնել տառերը Chrome-ում Android-ում"
+},
+"make-whatsapp-text-bigger": {
+"t": "Ինչպես մեծացնել Viber-ի, Telegram-ի և WhatsApp-ի տառերը"
+},
+"phone-camera-magnifier-read-aloud": {
+"t": "Խոշորացույց հեռախոսում, որը տեքստը բարձրաձայն է կարդում"
+},
+"phone-eye-strain-20-20-20-rule": {
+"t": "Աչքերը հոգնո՞ւմ են հեռախոսից։ 20-20-20 կանոնը"
+},
+"phone-text-size-changed-by-itself-reset": {
+"t": "Հեռախոսի տառաչափն ինքնի՞րեն փոխվեց։ Ինչպես վերադարձնել"
+},
+"read-phone-screen-in-sunlight": {
+"t": "Էկրանը արևի տակ չի՞ երևում։ Ինչն է օգնում"
+},
+"set-up-phone-for-elderly-parents": {
+"t": "Ինչպես կարգավորել հեռախոսը տարեց ծնողների համար"
+},
+"why-phone-text-is-harder-to-read-after-40": {
+"t": "Ինչու է 40-ից հետո դժվար կարդալ հեռախոսով"
+}
+}

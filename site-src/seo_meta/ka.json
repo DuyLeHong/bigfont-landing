@@ -1,0 +1,62 @@
+{
+"android-accessibility-settings-for-low-vision": {
+"t": "Android სუსტი მხედველობისთვის: 10 პარამეტრი"
+},
+"android-read-text-aloud": {
+"t": "ტექსტის ხმამაღლა წაკითხვა Android-ზე: როგორ ჩავრთოთ"
+},
+"best-font-size-for-reading-on-phone": {
+"t": "რა შრიფტის ზომაა საუკეთესო ტელეფონზე კითხვისთვის?"
+},
+"big-font-change-font-size-alternative": {
+"t": "Big Font (change font size)-ის უფასო ალტერნატივა"
+},
+"big-launcher-alternative-seniors": {
+"t": "BIG Launcher-ის ალტერნატივა: მარტივი ტელეფონი უფროსებისთვის"
+},
+"bigger-text-than-android-maximum": {
+"t": "როგორ გავზარდოთ შრიფტი Android-ის მაქსიმუმზე მეტად"
+},
+"biggy-5-50-new-design-read-aloud-call-family": {
+"t": "BigFont 5.50: ახალი იერი, ტექსტი 500%-მდე"
+},
+"dark-mode-or-light-mode-for-eyes": {
+"t": "მუქი თუ ღია რეჟიმი: რომელია უკეთესი თვალებისთვის?"
+},
+"different-font-size-for-each-app-android": {
+"t": "სხვადასხვა შრიფტის ზომა თითოეული აპისთვის Android-ზე"
+},
+"font-size-vs-display-size-android": {
+"t": "შრიფტის ზომა და ეკრანის ზომა: რა განსხვავებაა?"
+},
+"magnifier-app-alternative-reads-aloud": {
+"t": "ლუპის აპი წვრილი ასოებისთვის, რომელიც ხმამაღლა კითხულობს"
+},
+"make-android-phone-easier-to-read": {
+"t": "ტელეფონზე ასოები პატარაა? ტექსტის გადიდების 9 გზა"
+},
+"make-web-pages-bigger-android-browser": {
+"t": "როგორ გავადიდოთ შრიფტი Chrome-ში Android-ზე"
+},
+"make-whatsapp-text-bigger": {
+"t": "როგორ გავადიდოთ შრიფტი WhatsApp-სა და Messenger-ში"
+},
+"phone-camera-magnifier-read-aloud": {
+"t": "ლუპა ტელეფონში, რომელიც ტექსტს ხმამაღლა კითხულობს"
+},
+"phone-eye-strain-20-20-20-rule": {
+"t": "თვალები გეღლებათ ტელეფონისგან? 20-20-20 წესი"
+},
+"phone-text-size-changed-by-itself-reset": {
+"t": "ტელეფონში შრიფტი თავისით შეიცვალა? როგორ დავაბრუნოთ"
+},
+"read-phone-screen-in-sunlight": {
+"t": "მზეზე ტელეფონის ეკრანი არ ჩანს? რა გვშველის"
+},
+"set-up-phone-for-elderly-parents": {
+"t": "როგორ მოვამზადოთ ტელეფონი ხანდაზმული მშობლებისთვის"
+},
+"why-phone-text-is-harder-to-read-after-40": {
+"t": "რატომ ჭირს 40 წლის შემდეგ ტელეფონზე კითხვა"
+}
+}

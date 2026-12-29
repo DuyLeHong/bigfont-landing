@@ -3,7 +3,7 @@ ga('cs',
 '''
 T: Nejlepší bezplatná alternativa k Big Font (change font size): BigFont
 D: Hledáte alternativu k aplikaci Big Font (change font size)? BigFont zvětší text ve všech aplikacích od 50 % do 500 %, každá velikost zdarma, s tlačítkem Zpět, vlastní velikostí pro každou aplikaci a předčítáním nahlas.
-A: Pokud používáte Big Font (change font size) a chcete víc, BigFont je bezplatná alternativa, která zvládne všechno v jedné aplikaci. Nastaví velikost textu celého telefonu od 50 % do 500 % a každá velikost je zdarma, bez licence PRO ke koupi. Před použitím vidíte náhled, změnu vrátíte jedním klepnutím a každé aplikaci můžete dát vlastní velikost. BigFont také čte nahlas obrazovku i papírové dopisy, jedním klepnutím volá rodině a rodičům ho můžete nastavit z vlastního telefonu.
+A: Pokud používáte Big Font (change font size) a chcete víc, BigFont je bezplatná alternativa, která zvládne všechno v jedné aplikaci. Nastaví velikost textu celého telefonu od 50 % do 500 % a každá velikost je zdarma. Před použitím vidíte náhled, změnu vrátíte jedním klepnutím a každé aplikaci můžete dát vlastní velikost. BigFont také čte nahlas obrazovku i papírové dopisy, jedním klepnutím volá rodině a rodičům ho můžete nastavit z vlastního telefonu.
 H: Proč lidé hledají alternativu
 P: Big Font (change font size) patří k nejstarším aplikacím na písmo v Google Play a svou hlavní práci dělá dobře: zvětšuje systémový text od 25 % do 500 %. Podle její stránky v Google Play ale velikosti od 251 % výš vyžadují placenou licenci PRO. A kdo potřebuje opravdu velké písmo, používá právě tyto velké velikosti každý den.
 P: Jiní chtějí víc než posuvník. Chtějí vidět výsledek dřív, než se něco změní, snadno se vrátit, když je text moc velký, a mít pomoc, když větší písmo nestačí, třeba při čtení vyúčtování za elektřinu nebo příbalového letáku léku.
@@ -69,7 +69,7 @@ Q: Je BigFont zdarma? :: Ano. BigFont lze zdarma stáhnout i používat.
 ''', '''
 T: Alternativa k BIG Launcher: snadný telefon pro seniory bez nové plochy
 D: Hledáte alternativu k BIG Launcher pro seniory? BigFont ponechá telefon, který rodiče už znají, a udělá ho snadným: velké písmo ve všech aplikacích, volání rodině jedním klepnutím, předčítání a nastavení z vašeho telefonu. Zdarma.
-A: BIG Launcher pro seniory nahradí plochu velkými tlačítky. BigFont je bezplatná alternativa pro rodiny, které raději ponechají telefon, jejž rodiče už znají. Zvětší text každé aplikace od 50 % do 500 %, jedním klepnutím volá rodině, čte nahlas obrazovku i papírové dopisy a rodičům ho můžete nastavit odkazem nebo QR kódem. Nic nového k učení a žádná plná verze ke koupi.
+A: BIG Launcher pro seniory nahradí plochu velkými tlačítky. BigFont je bezplatná alternativa pro rodiny, které raději ponechají telefon, jejž rodiče už znají. Zvětší text každé aplikace od 50 % do 500 %, jedním klepnutím volá rodině, čte nahlas obrazovku i papírové dopisy a rodičům ho můžete nastavit odkazem nebo QR kódem. Není potřeba učit se nic nového.
 H: Proč mnoho rodin nechce novou plochu
 P: Launcher pro seniory změní celý vzhled telefonu. Pro někoho je to správná volba. Pro mnoho dalších je to velká změna: známé ikony zmizí, fotky a WhatsApp jsou na novém místě a každý člen rodiny, který pomáhá, se musí naučit nový systém. Když se něco pokazí, nikdo si nepamatuje, jak byl launcher nastavený.
 P: Skutečné problémy bývají často jednodušší: písmena jsou moc malá, seznam kontaktů moc dlouhý a tištěné papíry se špatně čtou. BigFont řeší právě tyto problémy a všechno ostatní nechá na svém místě.
