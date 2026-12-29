@@ -17,6 +17,14 @@ if not INPLACE:
     if os.path.exists(OUT): shutil.rmtree(OUT)
     shutil.copytree(BASE, OUT)
 changed = set()
+# the app sets 50%-500% since 5.50: no page text, slider or chip goes past 500%
+_K = re.compile(r'(?<!\d)1[\u00a0\u202f .,]?000(?!\d)|(?<!\d)১০০০(?!\d)|(?<!\d)۱۰۰۰(?!\d)|(?<!\d)١٠٠٠(?!\d)|(?<!\d)१०००(?!\d)')
+_R = {'1':'500','১':'৫০০','۱':'۵۰۰','١':'٥٠٠','१':'५००'}
+def cap500(v):
+    if isinstance(v, str): return _K.sub(lambda m: _R[m.group()[0]], v)
+    if isinstance(v, dict): return {a: cap500(b) for a, b in v.items()}
+    if isinstance(v, list): return [cap500(b) for b in v]
+    return v
 def rd(p): return open(os.path.join(OUT, p), encoding='utf-8').read()
 def wr(p, s):
     full = os.path.join(OUT, p); os.makedirs(os.path.dirname(full), exist_ok=True)
@@ -59,13 +67,13 @@ CSS = ('<style>/*tsz*/'
  '@media (max-width:820px){.tsz{grid-template-columns:1fr;grid-template-areas:"ctl" "phone" "more";grid-template-rows:auto}.tsz-ctl{padding:14px;gap:10px}.tsz-scr{height:min(460px,60vh)}}'
  '</style>\n')
 
-JS = r'''<script>(function(){var d=JSON.parse(document.getElementById('tsz-d').textContent),r=document.getElementById('tsz-r'),o=document.getElementById('tsz-o'),n=document.getElementById('tsz-n'),s=document.getElementById('tsz-s'),c=document.getElementById('tsz-ch'),i=document.getElementById('tsz-i'),m=document.getElementById('tsz-c3'),b=document.querySelectorAll('.tsz-chips button');function f(v){return d.fmt.replace('{v}',v)}function set(v){v=Math.max(100,Math.min(1000,Math.round(v/10)*10));r.value=v;var p=f(v);o.textContent=p;r.setAttribute('aria-valuetext',p);s.style.setProperty('--t',v/100);n.textContent=v<=100?d.n100:v<=130?d.n130:v<=200?d.n200:d.nbig;n.className='tsz-note'+(v>200?' big':'');c.textContent=d.cta.replace('{n}',p);for(var k=0;k<b.length;k++)b[k].setAttribute('aria-pressed',String(+b[k].getAttribute('data-v')===v))}r.addEventListener('input',function(){set(+r.value)});for(var k=0;k<b.length;k++)b[k].addEventListener('click',function(){set(+this.getAttribute('data-v'))});i.addEventListener('input',function(){m.textContent=i.value.trim()||d.c3});set(100)})()</script>
+JS = r'''<script>(function(){var d=JSON.parse(document.getElementById('tsz-d').textContent),r=document.getElementById('tsz-r'),o=document.getElementById('tsz-o'),n=document.getElementById('tsz-n'),s=document.getElementById('tsz-s'),c=document.getElementById('tsz-ch'),i=document.getElementById('tsz-i'),m=document.getElementById('tsz-c3'),b=document.querySelectorAll('.tsz-chips button');function f(v){return d.fmt.replace('{v}',v)}function set(v){v=Math.max(100,Math.min(500,Math.round(v/10)*10));r.value=v;var p=f(v);o.textContent=p;r.setAttribute('aria-valuetext',p);s.style.setProperty('--t',v/100);n.textContent=v<=100?d.n100:v<=130?d.n130:v<=200?d.n200:d.nbig;n.className='tsz-note'+(v>200?' big':'');c.textContent=d.cta.replace('{n}',p);for(var k=0;k<b.length;k++)b[k].setAttribute('aria-pressed',String(+b[k].getAttribute('data-v')===v))}r.addEventListener('input',function(){set(+r.value)});for(var k=0;k<b.length;k++)b[k].addEventListener('click',function(){set(+this.getAttribute('data-v'))});i.addEventListener('input',function(){m.textContent=i.value.trim()||d.c3});set(100)})()</script>
 '''
 
 home_html = {}
 report = {}
 for code, hl, name in LANGS:
-    t = json.load(open(f'{W}/{code}.json', encoding='utf-8'))
+    t = cap500(json.load(open(f'{W}/{code}.json', encoding='utf-8')))
     fmt = pctfmt(t)
     p = pre(code)
     shell = rd(f'{p}{SHELL}/index.html')
@@ -111,7 +119,7 @@ for code, hl, name in LANGS:
     g_h, g_ul = gsec.group(1), gsec.group(2)
     p100 = fmt.format(v=100)
     chips = ''.join(f'<button type="button" data-v="{v}" aria-pressed="{"true" if v == 100 else "false"}">' +
-                    (E(t['chip_normal']) + ' ' if v == 100 else '') + E(fmt.format(v=v)) + '</button>' for v in (100, 130, 200, 300, 500, 1000))
+                    (E(t['chip_normal']) + ' ' if v == 100 else '') + E(fmt.format(v=v)) + '</button>' for v in (100, 130, 150, 200, 300, 500))
     data = {'fmt': fmt, 'n100': t['note_100'], 'n130': t['note_130'], 'n200': t['note_200'], 'nbig': t['note_big'], 'cta': t['cta_h'], 'c3': t['chat_3']}
     faq = ''.join(f'<details open><summary><h3>{E(t[f"q{i}"])}</h3></summary><p>{E(t[f"a{i}"])}</p></details>' for i in (1, 2, 3))
     new = (f'<article class="art"><div class="wrap">\n'
@@ -119,7 +127,7 @@ for code, hl, name in LANGS:
      f'<h1>{E(t["h1"])}</h1>\n<p class="answer">{E(t["answer"])}</p>\n'
      f'<div class="tsz"><div class="tsz-ctl">'
      f'<label for="tsz-r">{E(t["size_label"])}: <output id="tsz-o" for="tsz-r">{E(p100)}</output></label>'
-     f'<input type="range" id="tsz-r" min="100" max="1000" step="10" value="100" aria-valuetext="{E(p100)}">'
+     f'<input type="range" id="tsz-r" min="100" max="500" step="10" value="100" aria-valuetext="{E(p100)}">'
      f'<div class="tsz-chips" role="group" aria-label="{E(t["size_label"])}">{chips}</div>'
      f'</div><div class="tsz-more">'
      f'<p class="tsz-note" id="tsz-n" aria-live="polite">{E(t["note_100"])}</p>'
@@ -168,7 +176,7 @@ sm = re.sub(r'<url><loc>([^<]*)</loc><lastmod>([^<]*)</lastmod>', bump, sm)
 if f'/{SLUG}/</loc>' not in sm: sm = sm.replace('</urlset>', add + '</urlset>')
 wr('sitemap.xml', sm)
 # ---- llms
-en = json.load(open(f'{W}/en.json'))
+en = cap500(json.load(open(f'{W}/en.json')))
 blk = (f'\n## Online text size test\n- https://bigfont.app/{SLUG}/ : {en["meta"]} '
        f'Available in {len(LANGS)} languages (e.g. https://bigfont.app/vi/{SLUG}/). The preview runs in the browser; nothing is uploaded.\n')
 for f in ('llms.txt', 'llms-full.txt'):

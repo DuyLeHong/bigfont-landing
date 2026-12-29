@@ -33,8 +33,8 @@ M = {
 'sv':('sv-SE','sv','sv_SE','Stor text - Förstora',1),
 }
 HL = {'zh-CN':'zh-CN','pt-PT':'pt-PT','fil':'fil','no':'no'}
-ICON8 = ['Aa','1000%','👁','▦','🔍','♥','⚡','✓']
-ICON9 = ['Aa','1000%','%','💾','🔔','✓','👁','▦','🔍']
+ICON8 = ['Aa','500%','👁','▦','🔍','♥','⚡','✓']
+ICON9 = ['Aa','500%','%','💾','🔔','✓','👁','▦','🔍']
 SEP = re.compile(r'\s*[:：៖]\s*| – | - ')
 def split1(s):
     m = SEP.search(s); return (s[:m.start()].strip(), s[m.end():].strip()) if m else (s, '')
