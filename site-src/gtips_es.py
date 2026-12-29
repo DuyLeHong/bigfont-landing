@@ -64,8 +64,8 @@ Q: ¿Ampliar gasta más datos móviles? :: No. La página ya está en tu teléfo
 Q: ¿Hay una forma rápida de ver una palabra pequeña? :: Sí. Separa dos dedos sobre la página para acercarte y júntalos para volver.
 ''', '''
 T: Cómo hacer que el celular lea en voz alta: mensajes, páginas web y cartas en Android
-D: Deja que el teléfono te lea. Cómo usar Enunciar selección en Android, elegir voz y velocidad, y escuchar mensajes, webs, cartas y medicamentos con BigFont, gratis.
-A: Android puede leer la pantalla en voz alta con Enunciar selección: abre Ajustes, Accesibilidad, Enunciar selección y activa el acceso directo. La aplicación gratuita BigFont lo hace más fácil con un botón redondo que lee cualquier pantalla, y además lee cartas, facturas y cajas de medicinas con la cámara.
+D: Deja que el celular te lea. Cómo usar Enunciar selección en Android, elegir voz y velocidad, y escuchar mensajes, webs, cartas y medicamentos con BigFont, gratis.
+A: Android puede leer la pantalla en voz alta con Enunciar selección (en algunos celulares se llama Seleccionar para pronunciar): abre Ajustes, Accesibilidad, Enunciar selección y activa el acceso directo. La aplicación gratuita BigFont lo hace más fácil con un botón redondo que lee cualquier pantalla, y además lee cartas, facturas y cajas de medicinas con la cámara.
 H: Enunciar selección, el lector que ya viene en Android
 P: Enunciar selección lee solo cuando se lo pides, así que el resto del tiempo el teléfono funciona como siempre. Si no lo encuentras, instala o actualiza Herramientas de accesibilidad de Android desde Google Play.
 L: Abre Ajustes, toca Accesibilidad, luego Enunciar selección, y activa el acceso directo.
