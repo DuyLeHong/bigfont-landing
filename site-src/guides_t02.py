@@ -160,65 +160,66 @@ g('th', 'คู่มือ',
 |แว่นขยายใช้ฟรีไหม|ฟรี แว่นขยายเป็นส่วนหนึ่งของ BigFont ซึ่งดาวน์โหลดฟรี''')
 
 g('id', 'Panduan',
-'''Cara membuat teks lebih besar dari batas maksimum Android
-|Penggeser ukuran font Android berhenti terlalu cepat? Begini cara mencapai 1000% di semua aplikasi dengan aplikasi gratis BigFont, tanpa root.
-|Setelan bawaan Android berhenti pada batas tetap: 200% di Android 14 ke atas, lebih kecil di ponsel lama. Untuk lebih besar lagi, pasang aplikasi gratis BigFont: aplikasi ini menaikkan ukuran font hingga 1000% di semua aplikasi, tanpa root.
-|Pasang BigFont|Unduh gratis dari Google Play di ponsel atau tablet.
+'''Ukuran font sudah maksimal tapi tulisan HP masih kecil? Cara memperbesarnya lagi
+|Penggeser ukuran font sudah mentok tetapi tulisan di HP masih kecil? Begini cara memperbesar huruf sampai 500% di semua aplikasi dengan BigFont, aplikasi gratis tanpa root.
+|Setelan bawaan Android berhenti pada batas tetap: 200% di Android 14 ke atas, lebih kecil di HP lama. Untuk lebih besar lagi, pasang BigFont, aplikasi gratis,: aplikasi ini menaikkan ukuran font hingga 500% di semua aplikasi, tanpa root.
+|Pasang BigFont|Unduh gratis dari Google Play di HP atau tablet.
 |Izinkan mengubah setelan sistem|Android hanya bertanya sekali. Aktifkan tombolnya lalu kembali ke aplikasi.
-|Pilih ukuran|Ikuti tes mata 30 detik, pilih ukuran dari 100% hingga 1000%, atau ketik persentase sendiri. Pratinjau menunjukkan tampilan teksnya nanti.
+|Pilih ukuran|Ikuti tes mata 30 detik atau pilih ukuran dari daftar. Pratinjau menunjukkan tampilan teksnya nanti.
 |Ketuk Terapkan|Teks yang lebih besar langsung muncul di pesan, kontak, setelan, dan semua aplikasi lain.
-|Ukuran yang sangat besar bisa membuat teks terpotong di beberapa aplikasi. Beri aplikasi tersebut ukuran yang lebih kecil dengan setelan per aplikasi, atau kembali ke 100% dengan sekali ketuk.
-|Berapa ukuran font maksimum di Android?|Di setelan Android, 200% pada Android 14 ke atas dan sekitar 130% pada versi lama. Dengan BigFont, Anda bisa mencapai 1000%.
-|Apakah ponsel perlu di-root?|Tidak. BigFont hanya memerlukan izin mengubah setelan sistem, yang Anda berikan dengan satu tombol.''',
-'''Cara menyiapkan ponsel untuk orang tua lansia: teks besar dan mudah dibaca
-|Penyiapan mudah 4 langkah untuk ponsel Android orang tua atau kakek-nenek: teks lebih besar di semua aplikasi, ukuran yang pas untuk tiap aplikasi, dan kaca pembesar untuk tulisan kecil.
-|Cara tercepat agar ponsel Android mudah dibaca oleh orang tua atau kakek-nenek adalah memperbesar teks di semua aplikasi. Dengan aplikasi gratis BigFont, Anda bisa melakukannya di ponsel mereka dalam satu menit, atau memilih ukuran di ponsel Anda sendiri lalu mengirimkannya lewat tautan atau kode QR.
-|Pasang BigFont di ponsel mereka|Gratis di Google Play dan berjalan di Android 7.0 ke atas.
+|Ukuran yang sangat besar bisa membuat teks terpotong di beberapa aplikasi. Beri aplikasi tersebut ukuran yang lebih kecil lewat Ukuran per aplikasi, atau kembali ke 100% dengan sekali ketuk.
+|Berapa ukuran font maksimum di Android?|Di setelan Android, 200% pada Android 14 ke atas dan sekitar 130% pada versi lama. Dengan BigFont, Anda bisa mencapai 500%.
+|Apakah HP perlu di-root?|Tidak. BigFont hanya memerlukan izin mengubah setelan sistem, yang Anda berikan dengan satu tombol.''',
+'''Cara mengatur HP untuk orang tua dan lansia: 4 langkah agar tulisan besar dan mudah dibaca
+|4 langkah mudah mengatur HP Android orang tua atau kakek-nenek: teks lebih besar di semua aplikasi, ukuran yang pas untuk tiap aplikasi, dan kaca pembesar untuk tulisan kecil.
+|Cara tercepat agar HP Android mudah dibaca oleh orang tua atau kakek-nenek adalah memperbesar teks di semua aplikasi. Dengan BigFont, aplikasi gratis,, Anda bisa melakukannya di HP mereka dalam satu menit, atau memilih ukuran di HP Anda sendiri lalu mengirimkannya lewat tautan atau kode QR.
+|Pasang BigFont di HP mereka|Gratis di Google Play dan berjalan di Android 7.0 ke atas.
 |Temukan ukuran yang cocok untuk mata mereka|Minta mereka mengikuti tes mata 30 detik: mereka mengetuk baris terkecil yang masih nyaman dibaca, lalu aplikasi menyarankan ukuran.
-|Atau atur dari jauh|Di BigFont pada ponsel Anda, pilih opsi untuk menyiapkan bagi kerabat, pilih ukuran, lalu kirim tautan atau kode QR. Ukuran langsung siap begitu mereka membuka aplikasi.
-|Sesuaikan aplikasi yang paling sering mereka pakai|Beri aplikasi pesan atau browser ukuran tersendiri, dan tambahkan widget ke layar utama agar mereka bisa mengubah ukuran dengan sekali ketuk.
+|Atau atur dari jauh|Di BigFont pada HP Anda, buka Atur untuk anggota keluarga, pilih ukuran, lalu kirim tautan atau kode QR. Ukuran langsung siap begitu mereka membuka aplikasi.
+|Sesuaikan aplikasi yang paling sering mereka pakai|Beri WhatsApp atau browser ukuran tersendiri, dan tambahkan widget ke layar utama agar mereka bisa mengubah ukuran dengan sekali ketuk.
 |Tunjukkan juga kaca pembesar kamera: fitur ini memperbesar label obat, tagihan, dan menu, serta bisa membacakan teksnya.
-|Berapa ukuran font terbaik untuk lansia?|Tidak ada satu ukuran untuk semua: tergantung penglihatan dan layar. Mulailah dengan tes mata di BigFont, lalu naikkan satu tingkat jika mereka masih harus menyipitkan mata.
-|Bisakah saya melakukannya tanpa memegang ponsel mereka?|Bisa. Kirim tautan atau kode QR dari BigFont. Saat mereka memasang dan membuka aplikasi, ukuran yang Anda pilih sudah siap.''',
-'''Cara memakai ponsel sebagai kaca pembesar yang membacakan teks
-|Ubah ponsel Android menjadi kaca pembesar: zoom hingga 8x pada label obat, menu, dan tagihan, tambah cahaya dan kontras, dan dengarkan teksnya dibacakan.
-|Anda bisa memakai kamera ponsel Android sebagai kaca pembesar. Kaca pembesar di aplikasi gratis BigFont memperbesar hingga 8x, menerangi halaman dengan senter, membekukan gambar, dan membacakan teks.
+|Berapa ukuran huruf yang pas untuk lansia?|Tidak ada satu ukuran untuk semua: tergantung penglihatan dan layar. Mulailah dengan tes mata di BigFont, lalu naikkan satu tingkat jika mereka masih harus menyipitkan mata.
+|Bisakah saya melakukannya tanpa memegang HP mereka?|Bisa. Kirim tautan atau kode QR dari BigFont. Saat mereka memasang dan membuka aplikasi, ukuran yang Anda pilih sudah siap.''',
+'''Cara memakai HP sebagai kaca pembesar: perbesar tulisan kecil dan dengarkan dibacakan
+|Ubah HP Android menjadi kaca pembesar: zoom hingga 8x pada label obat, menu, dan tagihan, tambah cahaya dan kontras, dan dengarkan teksnya dibacakan.
+|Anda bisa memakai kamera HP Android sebagai kaca pembesar. Kaca pembesar di BigFont, aplikasi gratis, memperbesar hingga 8x, menerangi halaman dengan lampu, membekukan gambar, dan membacakan teks.
 |Buka kaca pembesar|Pasang BigFont dari Google Play, buka, lalu ketuk kaca pembesar. Izinkan akses kamera saat Android bertanya.
-|Arahkan dan perbesar|Pegang ponsel di atas teks dan perbesar hingga 8x. Nyalakan senter saat cahaya redup.
-|Bekukan gambar|Bekukan gambar agar bisa membaca tanpa harus menahan ponsel tetap diam, dan aktifkan kontras tinggi jika cetakannya pudar.
-|Dengarkan teksnya|Ketuk tombol baca nyaring dan ponsel akan mengucapkan teks yang dilihatnya.
+|Arahkan dan perbesar|Pegang HP di atas teks dan perbesar hingga 8x. Nyalakan senter saat cahaya redup.
+|Bekukan gambar|Bekukan gambar agar bisa membaca tanpa harus menahan HP tetap diam, dan aktifkan kontras tinggi jika cetakannya pudar.
+|Dengarkan teksnya|Ketuk tombol baca nyaring dan HP akan mengucapkan teks yang dilihatnya.
 |Praktis untuk label obat, menu restoran, tagihan, label harga, dan petunjuk dengan tulisan kecil.
-|Apakah Android punya kaca pembesar bawaan?|Beberapa ponsel punya, misalnya model Pixel dan Samsung terbaru, tetapi banyak yang tidak, dan tidak selalu bisa membacakan teks. BigFont berjalan di ponsel apa pun dengan Android 7.0 ke atas.
+|Apakah Android punya kaca pembesar bawaan?|Beberapa HP punya, misalnya model Pixel dan Samsung terbaru, tetapi banyak yang tidak, dan tidak selalu bisa membacakan teks. BigFont berjalan di HP apa pun dengan Android 7.0 ke atas.
 |Apakah kaca pembesarnya gratis?|Ya. Fitur ini bagian dari BigFont, yang gratis diunduh.''')
 
 g('ms', 'Panduan',
-'''Cara membesarkan teks melebihi had maksimum Android
-|Peluncur saiz fon Android berhenti terlalu awal? Begini cara mencapai 1000% dalam semua aplikasi dengan aplikasi percuma BigFont, tanpa root.
-|Tetapan Android sendiri berhenti pada had tetap: 200% pada Android 14 dan ke atas, kurang pada telefon lama. Untuk lebih besar lagi, pasang aplikasi percuma BigFont: ia menaikkan saiz fon hingga 1000% dalam semua aplikasi, tanpa root.
+'''Saiz fon sudah maksimum tetapi tulisan masih kecil? Cara besarkan tulisan telefon lagi
+|Peluncur saiz fon sudah sampai hujung tetapi tulisan di telefon masih kecil? Begini cara membesarkan tulisan sehingga 500% dalam semua aplikasi dengan BigFont, aplikasi percuma tanpa root.
+|Tetapan Android sendiri berhenti pada had tetap: 200% pada Android 14 dan ke atas, kurang pada telefon lama. Untuk lebih besar lagi, pasang BigFont, aplikasi percuma,: ia menaikkan saiz fon hingga 500% dalam semua aplikasi, tanpa root.
 |Pasang BigFont|Muat turun secara percuma dari Google Play pada telefon atau tablet.
 |Benarkan pengubahan tetapan sistem|Android hanya bertanya sekali. Hidupkan suis dan kembali ke aplikasi.
-|Pilih saiz|Ambil ujian mata 30 saat, pilih saiz dari 100% hingga 1000%, atau taip peratusan anda sendiri. Pratonton menunjukkan rupa teks nanti.
-|Ketik Guna|Teks yang lebih besar terus muncul dalam mesej, kenalan, tetapan dan semua aplikasi lain.
-|Saiz yang sangat besar boleh menyebabkan teks terpotong dalam sesetengah aplikasi. Beri aplikasi itu saiz yang lebih kecil dengan tetapan mengikut aplikasi, atau kembali ke 100% dengan satu ketikan.
-|Berapakah saiz fon maksimum pada Android?|Dalam tetapan Android, 200% pada Android 14 dan ke atas dan kira-kira 130% pada versi lama. Dengan BigFont, anda boleh mencapai 1000%.
+|Pilih saiz|Buat ujian mata 30 saat atau pilih saiz daripada senarai. Pratonton menunjukkan rupa teks nanti.
+|Ketik Mohon|Teks yang lebih besar terus muncul dalam mesej, kenalan, tetapan dan semua aplikasi lain.
+|Saiz yang sangat besar boleh menyebabkan teks terpotong dalam sesetengah aplikasi. Beri aplikasi itu saiz yang lebih kecil melalui Saiz mengikut aplikasi, atau kembali ke 100% dengan satu ketikan.
+|Berapakah saiz fon maksimum pada Android?|Dalam tetapan Android, 200% pada Android 14 dan ke atas dan kira-kira 130% pada versi lama. Dengan BigFont, anda boleh mencapai 500%.
 |Perlukah telefon di-root?|Tidak. BigFont hanya memerlukan kebenaran mengubah tetapan sistem, yang anda berikan dengan satu suis.''',
-'''Cara menyediakan telefon untuk ibu bapa warga emas: teks besar dan mudah dibaca
-|Persediaan mudah 4 langkah untuk telefon Android ibu bapa atau datuk nenek: teks lebih besar dalam semua aplikasi, saiz yang sesuai bagi setiap aplikasi dan kanta pembesar untuk tulisan kecil.
-|Cara terpantas untuk menjadikan telefon Android mudah dibaca oleh ibu bapa atau datuk nenek ialah membesarkan teks dalam semua aplikasi. Dengan aplikasi percuma BigFont, anda boleh melakukannya pada telefon mereka dalam satu minit, atau pilih saiz pada telefon anda sendiri dan hantar kepada mereka melalui pautan atau kod QR.
+'''Cara sediakan telefon untuk ibu bapa dan warga emas: 4 langkah supaya tulisan besar dan mudah dibaca
+|4 langkah mudah menyediakan telefon Android ibu bapa atau datuk nenek: teks lebih besar dalam semua aplikasi, saiz yang sesuai bagi setiap aplikasi dan kanta pembesar untuk tulisan kecil.
+|Cara terpantas untuk menjadikan telefon Android mudah dibaca oleh ibu bapa atau datuk nenek ialah membesarkan teks dalam semua aplikasi. Dengan BigFont, aplikasi percuma,, anda boleh melakukannya pada telefon mereka dalam satu minit, atau pilih saiz pada telefon anda sendiri dan hantar kepada mereka melalui pautan atau kod QR.
 |Pasang BigFont pada telefon mereka|Ia percuma di Google Play dan berfungsi pada Android 7.0 dan ke atas.
-|Cari saiz yang sesuai dengan mata mereka|Minta mereka mengambil ujian mata 30 saat: mereka mengetik baris terkecil yang selesa dibaca dan aplikasi mencadangkan saiz.
-|Atau sediakan dari jauh|Dalam BigFont pada telefon anda, pilih pilihan untuk menyediakan bagi saudara, pilih saiz dan hantar pautan atau kod QR. Saiz sedia sebaik sahaja mereka membuka aplikasi.
-|Laraskan aplikasi yang paling kerap mereka guna|Beri aplikasi pemesejan atau pelayar saiznya sendiri, dan tambah widget pada skrin utama supaya mereka boleh menukar saiz dengan satu ketikan.
+|Cari saiz yang sesuai dengan mata mereka|Minta mereka membuat ujian mata 30 saat: mereka mengetik baris terkecil yang selesa dibaca dan aplikasi mencadangkan saiz.
+|Atau sediakan dari jauh|Dalam BigFont pada telefon anda, buka Sediakan untuk ahli keluarga, pilih saiz dan hantar pautan atau kod QR. Saiz sedia sebaik sahaja mereka membuka aplikasi.
+|Laraskan aplikasi yang paling kerap mereka guna|Beri WhatsApp atau pelayar web saiznya sendiri, dan tambah widget pada skrin utama supaya mereka boleh menukar saiz dengan satu ketikan.
 |Tunjukkan juga kanta pembesar kamera: ia membesarkan label ubat, bil dan menu serta boleh membaca teks dengan kuat.
-|Apakah saiz fon terbaik untuk warga emas?|Tiada satu saiz untuk semua: ia bergantung pada penglihatan dan skrin. Mulakan dengan ujian mata dalam BigFont, kemudian naik satu tahap jika mereka masih perlu mengecilkan mata.
+|Apakah saiz fon terbaik untuk warga emas?|Tiada satu saiz untuk semua: ia bergantung pada penglihatan dan skrin. Mulakan dengan ujian mata dalam BigFont, kemudian naik satu tahap jika mereka masih perlu mengecilkan mata untuk membaca.
 |Bolehkah saya melakukannya tanpa memegang telefon mereka?|Boleh. Hantar pautan atau kod QR daripada BigFont. Apabila mereka memasang dan membuka aplikasi, saiz yang anda pilih sudah sedia.''',
-'''Cara menggunakan telefon sebagai kanta pembesar yang membaca teks dengan kuat
+'''Cara guna telefon sebagai kanta pembesar: besarkan tulisan kecil dan dengar ia dibacakan
 |Jadikan telefon Android sebagai kanta pembesar: zum hingga 8x pada label ubat, menu dan bil, tambah cahaya dan kontras, dan dengar teks dibacakan.
-|Anda boleh menggunakan kamera telefon Android sebagai kanta pembesar. Kanta pembesar dalam aplikasi percuma BigFont mengezum hingga 8x, menerangi halaman dengan lampu suluh, membekukan imej dan membaca teks dengan kuat.
+|Anda boleh menggunakan kamera telefon Android sebagai kanta pembesar. Kanta pembesar dalam BigFont, aplikasi percuma, mengezum hingga 8x, menerangi halaman dengan lampu, memegunkan gambar dan membaca teks dengan kuat.
 |Buka kanta pembesar|Pasang BigFont dari Google Play, buka dan ketik kanta pembesar. Benarkan akses kamera apabila Android bertanya.
 |Hala dan zum|Pegang telefon di atas teks dan zum hingga 8x. Hidupkan lampu suluh dalam cahaya malap.
-|Bekukan imej|Bekukan imej supaya anda boleh membaca tanpa perlu memegang telefon dengan kaku, dan hidupkan kontras tinggi jika cetakan pudar.
+|Pegunkan gambar|Pegunkan gambar supaya anda boleh membaca tanpa perlu memegang telefon dengan kaku, dan hidupkan kontras tinggi jika cetakan pudar.
 |Dengar teks|Ketik butang baca kuat dan telefon akan menyebut teks yang dilihatnya.
 |Berguna untuk label ubat, menu restoran, bil, tanda harga dan arahan bertulisan kecil.
 |Adakah Android mempunyai kanta pembesar terbina dalam?|Sesetengah telefon ada, contohnya model Pixel dan Samsung terkini, tetapi banyak yang tiada, dan ia tidak selalu membaca teks dengan kuat. BigFont berfungsi pada mana-mana telefon dengan Android 7.0 atau ke atas.
 |Adakah kanta pembesar ini percuma?|Ya. Ia sebahagian daripada BigFont, yang percuma dimuat turun.''')
+
