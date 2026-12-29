@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 gb('it',
 '''
-T: Perché dopo i 40 anni il testo del telefono è più difficile da leggere e cosa fare
+T: Perché dopo i 40 anni si fa più fatica a leggere sul telefono e cosa fare
 D: Dopo i quarant'anni le scritte piccole del telefono sembrano all'improvviso sfocate? È la presbiopia, un normale cambiamento dell'occhio. Scopri perché succede, come riconoscerla e come impostare il telefono Android per tornare a leggere comodamente.
 A: A partire dai 40 anni circa il cristallino, la lente interna dell'occhio, perde poco a poco elasticità, quindi diventa più difficile mettere a fuoco gli oggetti vicini come lo schermo del telefono. Si chiama presbiopia e riguarda quasi tutti. Gli occhiali da lettura la correggono e un testo più grande e più marcato sul telefono elimina gran parte della fatica quotidiana. Se la dimensione massima dei caratteri di Android è ancora troppo piccola, l'app gratuita BigFont la porta fino al 1000%.
 H: Cosa cambia negli occhi dopo i 40 anni
@@ -38,7 +38,7 @@ Q: Un testo più grande indebolisce gli occhi? :: No. Un testo più grande riduc
 Q: Quale dimensione dei caratteri va bene sopra i 50 anni? :: Dipende dalla vista e dallo schermo. Molte persone si trovano bene tra il 130% e il 200%. Fai il test della vista in BigFont e sali di un livello se leggere richiede ancora sforzo.
 ''',
 '''
-T: Il telefono ti affatica gli occhi? La regola 20-20-20 e 8 impostazioni che aiutano
+T: Occhi stanchi per colpa del telefono? La regola 20-20-20 e 8 impostazioni che aiutano
 D: Occhi secchi, che bruciano o stanchi dopo tanto tempo al telefono sono segni di affaticamento visivo digitale. Scopri la regola 20-20-20, le abitudini che proteggono gli occhi e le impostazioni Android che rendono la lettura meno faticosa.
 A: L'affaticamento visivo digitale è la stanchezza, la secchezza e la vista offuscata che derivano dal guardare a lungo uno schermo. Il rimedio più semplice è la regola 20-20-20: ogni 20 minuti guarda per 20 secondi qualcosa a 20 piedi di distanza, circa 6 metri. Sbattere di più le palpebre, tenere il telefono più lontano e ingrandire il testo riducono ancora lo sforzo. Se il carattere più grande del tuo telefono Android è ancora piccolo, l'app gratuita BigFont lo porta fino al 1000%.
 H: Che cos'è l'affaticamento visivo digitale
@@ -116,7 +116,7 @@ Q: Perché il mio schermo si attenua al sole? :: Probabilmente il telefono è ca
 Q: Un carattere più grande aiuta all'aperto? :: Sì. Le lettere grandi e spesse restano leggibili con un contrasto molto più basso rispetto a quelle piccole.
 ''',
 '''
-T: Ipovisione e Android: 10 impostazioni di accessibilità che rendono di nuovo utilizzabile il telefono
+T: Ipovisione e Android: 10 impostazioni di accessibilità che rendono il telefono più facile da usare
 D: Una guida pratica ad Android per chi ha ipovisione, cataratta, degenerazione maculare o glaucoma e per i familiari: testo più grande, ingrandimento, contrasto, opzioni per i colori, lettura ad alta voce e controllo vocale.
 A: Android ha strumenti efficaci per l'ipovisione: testo più grande e in grassetto, alto contrasto, ingrandimento, correzione del colore, Seleziona per ascoltare, lo screen reader TalkBack e il controllo vocale con l'Assistente Google. Inizia da dimensione del testo e contrasto, poi aggiungi l'ingrandimento e la lettura ad alta voce. Quando il carattere massimo integrato è troppo piccolo, l'app gratuita BigFont lo porta fino al 1000% e aggiunge una lente d'ingrandimento con fotocamera che legge ad alta voce il testo stampato.
 H: Che cosa significa ipovisione

@@ -69,7 +69,7 @@ Q: Funcționează pe Samsung, Xiaomi, OPPO și alte mărci? :: Da. Funcționeaz�
 Q: Este sigur să activez serviciul de accesibilitate? :: BigFont folosește serviciul doar ca să detecteze aplicația deschisă pentru această funcție și nu colectează și nu distribuie conținutul ecranului. Îl poți dezactiva oricând.
 ''',
 '''
-T: Textul de pe telefon este prea mic? 9 moduri de a face un telefon Android mai ușor de citit
+T: Scrisul de pe telefon e prea mic? 9 moduri de a citi mai ușor pe Android
 D: Un ghid complet pentru un telefon Android mai blând cu ochii: text mai mare și mai gros, butoane mai mari, contrast mai bun, temă întunecată, zoom, citire cu voce tare și o lupă pentru scrisul mărunt tipărit.
 A: Ca să faci un telefon Android mai ușor de citit, crește mai întâi dimensiunea fontului, apoi activează textul aldin și contrastul ridicat, crește dimensiunea afișării dacă butoanele sunt greu de atins și folosește tema întunecată cu o luminozitate comodă ca să reduci strălucirea. Dacă cel mai mare font integrat este încă prea mic, aplicația gratuită BigFont îl ridică până la 1000% și adaugă o lupă cu camera care citește cu voce tare textul tipărit.
 H: 1. Crește dimensiunea fontului

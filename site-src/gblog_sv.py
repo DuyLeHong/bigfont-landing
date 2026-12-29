@@ -116,7 +116,7 @@ Q: Varför dimmas min skärm i solen? :: Mobilen är förmodligen varm. Den sän
 Q: Hjälper större text utomhus? :: Ja. Stora, feta bokstäver går att läsa vid mycket lägre kontrast än små.
 ''',
 '''
-T: Synnedsättning och Android: 10 tillgänglighetsinställningar som gör mobilen användbar igen
+T: Synnedsättning och Android: 10 tillgänglighetsinställningar som gör mobilen lättare att använda
 D: En praktisk Android-guide för personer med synnedsättning, grå starr, makuladegeneration eller glaukom och för deras anhöriga: större text, förstoring, kontrast, färgalternativ, uppläsning och röststyrning.
 A: Android har kraftfulla verktyg vid synnedsättning: större och fet text, hög kontrast, förstoring, färgkorrigering, Textuppläsning, skärmläsaren TalkBack och röststyrning med Google Assistent. Börja med textstorlek och kontrast och lägg sedan till förstoring och uppläsning. När den inbyggda största teckenstorleken är för liten höjer gratisappen BigFont den upp till 1000 % och lägger till ett förstoringsglas med kameran som läser upp tryckt text.
 H: Vad synnedsättning innebär

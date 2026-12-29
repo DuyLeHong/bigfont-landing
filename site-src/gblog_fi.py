@@ -116,7 +116,7 @@ Q: Miksi näyttöni himmenee auringossa? :: Puhelin on luultavasti kuuma. Se las
 Q: Auttaako suurempi fontti ulkona? :: Kyllä. Suuret, paksut kirjaimet pysyvät luettavina paljon heikommalla kontrastilla kuin pienet.
 ''',
 '''
-T: Heikkonäköisyys ja Android: 10 saavutettavuusasetusta, joilla puhelin on taas käyttökelpoinen
+T: Heikkonäköisyys ja Android: 10 saavutettavuusasetusta, joilla puhelinta on helpompi käyttää
 D: Käytännöllinen Android-opas heikkonäköisille, kaihia, silmänpohjan ikärappeumaa tai glaukoomaa sairastaville ja heidän läheisilleen: suurempi teksti, suurennus, kontrasti, värivalinnat, ääneen lukeminen ja ääniohjaus.
 A: Androidissa on tehokkaat työkalut heikkonäköisille: suurempi ja lihavoitu teksti, suuri kontrasti, suurennus, värinkorjaus, Teksti puhuttuna, TalkBack-näytönlukuohjelma ja ääniohjaus Google Assistantilla. Aloita tekstin koosta ja kontrastista ja lisää sitten suurennus ja ääneen lukeminen. Kun sisäänrakennettu suurin fontti on liian pieni, ilmainen BigFont-sovellus nostaa sen jopa 1000 %:iin ja tuo mukanaan kamerasuurennuslasin, joka lukee painetun tekstin ääneen.
 H: Mitä heikkonäköisyys tarkoittaa

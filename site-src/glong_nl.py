@@ -69,7 +69,7 @@ Q: Werkt het op Samsung, Xiaomi, OPPO en andere merken? :: Ja. De app werkt op A
 Q: Is het veilig om de toegankelijkheidsservice in te schakelen? :: BigFont gebruikt de service alleen om voor deze functie de geopende app te herkennen en verzamelt of deelt geen scherminhoud. Je kunt de service altijd uitzetten.
 ''',
 '''
-T: Tekst op je telefoon te klein? 9 manieren om een Android-telefoon beter leesbaar te maken
+T: Letters op je telefoon te klein? 9 manieren om Android beter leesbaar te maken
 D: Een complete gids om een Android-telefoon rustiger voor je ogen te maken: grotere en dikkere tekst, grotere knoppen, beter contrast, donker thema, zoom, voorlezen en een vergrootglas voor kleine gedrukte letters.
 A: Wil je een Android-telefoon beter leesbaar maken, verhoog dan eerst de lettergrootte, zet daarna vetgedrukte tekst en hoog contrast aan, verhoog de weergavegrootte als knoppen moeilijk aan te tikken zijn, en gebruik het donkere thema met een prettige helderheid om schittering te verminderen. Is de grootste ingebouwde lettergrootte nog te klein, dan brengt de gratis app BigFont die tot 1000% en voegt een cameravergrootglas toe dat gedrukte tekst voorleest.
 H: 1. Verhoog de lettergrootte

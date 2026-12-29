@@ -35,7 +35,7 @@ Q: Uma fonte maior deixa o celular mais lento ou gasta mais bateria? :: Não. O 
 Q: Posso desfazer a mudança? :: Sim. Volte o controle deslizante em Configurações ou toque em redefinir no BigFont para voltar a 100% na hora.
 ''',
 '''
-T: Como definir um tamanho de fonte diferente para cada aplicativo no Android
+T: Como colocar um tamanho de letra diferente em cada aplicativo no Android
 D: O Android tem apenas um tamanho de fonte para o celular inteiro. Este guia mostra como dar a cada aplicativo o seu próprio tamanho, por exemplo texto grande nas mensagens e texto normal nos mapas, com o aplicativo gratuito BigFont.
 A: O Android sozinho não consegue definir o tamanho da fonte por aplicativo: a configuração do sistema vale para o celular inteiro. Para usar tamanhos diferentes, instale o aplicativo gratuito BigFont, ative o recurso de tamanho por aplicativo e escolha uma porcentagem para cada aplicativo que quiser. Depois disso, o BigFont troca o tamanho automaticamente sempre que você abre um deles.
 H: Por que um único tamanho não serve para todos os aplicativos
@@ -43,7 +43,7 @@ P: Os aplicativos são projetados de formas muito diferentes. Um aplicativo de m
 P: Por isso quem precisa de texto grande costuma acabar cedendo: uma fonte pequena demais para ler mensagens, porque uma maior quebra um ou dois aplicativos. Um tamanho próprio para cada aplicativo acaba com esse dilema.
 H: O que o Android oferece sozinho
 P: Em Configurações você pode mudar o tamanho da fonte e o tamanho da exibição, mas ambos valem para tudo. As versões recentes do Android permitem escolher um idioma por aplicativo, mas não existe uma opção equivalente para o tamanho do texto. Alguns aplicativos têm ajuste próprio, como o tamanho da fonte no WhatsApp ou o zoom de texto no Chrome, mas cada um só funciona dentro daquele aplicativo e precisa ser configurado um por um.
-H: Como definir o tamanho por aplicativo com o BigFont
+H: Como colocar um tamanho de letra em cada aplicativo com o BigFont
 S: Instale o BigFont :: Baixe grátis no Google Play. Funciona no Android 7.0 ou mais recente e não precisa de root.
 S: Escolha seu tamanho geral :: Selecione o tamanho de fonte que você quer para o celular inteiro e toque em Aplicar. Permita que o aplicativo modifique as configurações do sistema quando o Android pedir.
 S: Ative o tamanho por aplicativo :: Abra o recurso por aplicativo e ative o serviço de acessibilidade do BigFont quando solicitado. O aplicativo o usa apenas para saber qual aplicativo está aberto.
@@ -69,10 +69,10 @@ Q: Funciona em Samsung, Xiaomi, OPPO e outras marcas? :: Sim. Funciona em celula
 Q: É seguro ativar o serviço de acessibilidade? :: O BigFont usa o serviço apenas para detectar o aplicativo aberto para este recurso e não coleta nem compartilha o conteúdo da tela. Você pode desativá-lo quando quiser.
 ''',
 '''
-T: Texto do celular pequeno demais? 9 maneiras de deixar o Android mais fácil de ler
-D: Um guia completo para deixar o celular Android mais confortável para os olhos: texto maior e mais grosso, botões maiores, melhor contraste, tema escuro, zoom, leitura em voz alta e uma lupa para letras miúdas impressas.
+T: Letra do celular muito pequena? 9 jeitos de deixar o Android mais fácil de ler
+D: A letra do celular está pequena demais? Um guia completo para deixar o Android mais confortável para os olhos: letra maior e em negrito, botões maiores, melhor contraste, tema escuro, zoom, leitura em voz alta e uma lupa para letras miúdas impressas.
 A: Para deixar o celular Android mais fácil de ler, primeiro aumente o tamanho da fonte, depois ative o texto em negrito e o alto contraste, aumente o tamanho da exibição se estiver difícil tocar nos botões e use o tema escuro com um brilho confortável para reduzir o ofuscamento. Se o maior tamanho de fonte padrão ainda for pequeno, o aplicativo gratuito BigFont leva a fonte até 1000% e traz uma lupa com câmera que lê em voz alta o texto impresso.
-H: 1. Aumente o tamanho da fonte
+H: 1. Aumente a letra do celular
 P: Esta é a mudança que mais ajuda. Abra Configurações, vá em Tela e mova o controle de Tamanho da fonte para a direita. O texto de mensagens, contatos, e-mail e da maioria dos aplicativos cresce na hora. O Android para em 200% na versão 14 e mais novas, e em cerca de 130% nas mais antigas.
 H: 2. Passe do máximo padrão
 P: Se o último nível do controle não for suficiente, instale o BigFont pelo Google Play. Ele define o tamanho da fonte em qualquer valor de 100% a 1000% em todos os aplicativos, sem root, e o teste de visão de 30 segundos sugere um tamanho adequado para seus olhos. Muitos idosos e pessoas com baixa visão acham o máximo padrão pequeno, e esta é a forma mais simples de ir além dele.

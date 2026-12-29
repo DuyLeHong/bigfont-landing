@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 gb('fr',
 '''
-T: Pourquoi le texte du téléphone devient plus difficile à lire après 40 ans, et que faire
+T: Pourquoi on lit moins bien sur son téléphone après 40 ans, et que faire
 D: Les petits caractères de votre téléphone deviennent flous à la quarantaine ? C'est la presbytie, une évolution normale de l'œil. Voici pourquoi elle apparaît, comment la reconnaître et comment régler un téléphone Android pour relire confortablement.
 A: À partir de 40 ans environ, le cristallin de l'œil perd peu à peu sa souplesse et la mise au point sur les objets proches, comme l'écran d'un téléphone, devient plus difficile. C'est la presbytie, et elle touche presque tout le monde. Des lunettes de lecture la corrigent, et une police plus grande et plus grasse sur le téléphone supprime l'essentiel de l'effort quotidien. Si la plus grande taille de police d'Android reste trop petite, l'application gratuite BigFont la porte jusqu'à 1000%.
 H: Ce qui change dans vos yeux après 40 ans
@@ -116,7 +116,7 @@ Q: Pourquoi mon écran s'assombrit-il au soleil ? :: Le téléphone est probable
 Q: Une police plus grande aide-t-elle dehors ? :: Oui. Des lettres grandes et grasses restent lisibles avec beaucoup moins de contraste que les petites.
 ''',
 '''
-T: Basse vision et Android : 10 réglages d'accessibilité qui rendent le téléphone à nouveau utilisable
+T: Malvoyance et Android : 10 réglages d'accessibilité qui facilitent l'usage du téléphone
 D: Un guide pratique d'Android pour les personnes malvoyantes, atteintes de cataracte, de dégénérescence maculaire ou de glaucome, et pour leurs proches : grand texte, agrandissement, contraste, options de couleur, lecture à voix haute et commande vocale.
 A: Android offre de solides outils pour la basse vision : texte grand et gras, contraste élevé, agrandissement, correction des couleurs, Sélectionner pour prononcer, le lecteur d'écran TalkBack et la commande vocale avec l'Assistant Google. Commencez par la taille du texte et le contraste, puis ajoutez l'agrandissement et la lecture à voix haute. Quand la police maximale intégrée est trop petite, l'application gratuite BigFont la porte jusqu'à 1000% et ajoute une loupe par caméra qui lit à voix haute le texte imprimé.
 H: Ce que signifie la basse vision
@@ -159,7 +159,7 @@ Q: Existe-t-il une taille de police supérieure au maximum d'Android ? :: Oui. B
 Q: Cela fonctionne-t-il sur les téléphones Samsung et Xiaomi ? :: Oui. Toutes les marques Android proposent ces options. Les noms des menus diffèrent un peu, alors cherchez le nom dans Paramètres.
 ''',
 '''
-T: Quelle est la meilleure taille de police pour lire sur un téléphone ?
+T: Quelle taille de police choisir pour bien lire sur son téléphone ?
 D: Quelle taille doit avoir le texte de votre téléphone ? Un test simple, des tailles recommandées selon l'âge et la vue, et comment régler la bonne taille de police sur Android, même au-delà du maximum intégré.
 A: La meilleure taille de police est la plus petite que vous lisez facilement en tenant le téléphone à une distance détendue de 35 à 40 centimètres, sans plisser les yeux et sans le rapprocher. Pour la plupart des adultes de moins de 40 ans, c'est la taille par défaut ou un cran au-dessus. Beaucoup de personnes de plus de 45 ans sont à l'aise entre 130% et 200%, et les personnes malvoyantes peuvent avoir besoin de 300% ou plus. Android s'arrête à 200%, et l'application gratuite BigFont monte à 1000%.
 H: Il n'existe pas de taille idéale unique

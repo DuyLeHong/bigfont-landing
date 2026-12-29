@@ -67,7 +67,7 @@ Q: Em que línguas o BigFont lê em voz alta? :: O BigFont fala com a voz do seu
 Q: Ler papéis envia as minhas cartas para algum lado? :: Não. O BigFont encontra as palavras no seu telemóvel com os serviços do Google Play e não envia nada. Da primeira vez, o telemóvel pode transferir um pequeno módulo de texto.
 Q: O BigFont é grátis? :: Sim. O BigFont é grátis para transferir e usar.
 ''', '''
-T: Uma alternativa ao BIG Launcher: um telemóvel fácil para seniores sem um novo ecrã principal
+T: Uma alternativa ao BIG Launcher: um telemóvel fácil para idosos sem mudar o ecrã principal
 D: Procura uma alternativa ao BIG Launcher para Seniores? O BigFont mantém o telemóvel que os seus pais já conhecem e torna-o fácil: letra grande em todas as aplicações, chamadas à família com um toque, leitura em voz alta e configuração a partir do seu telemóvel. Grátis.
 A: O BIG Launcher para Seniores substitui o ecrã principal por botões grandes. O BigFont é uma alternativa gratuita para famílias que preferem manter o telemóvel que os pais já conhecem. Aumenta a letra de todas as aplicações, de 50% a 500%, liga à família com um toque, lê em voz alta o ecrã e as cartas em papel, e pode configurá-lo para os seus pais com um link ou um código QR. Nada de novo para aprender e nenhuma versão completa para comprar.
 H: Porque é que muitas famílias não querem um novo ecrã principal

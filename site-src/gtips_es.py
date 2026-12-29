@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 gt('es',
 '''
-T: Cómo agrandar la letra de WhatsApp en Android (y de otras apps de chat)
+T: Cómo agrandar la letra de WhatsApp en el celular Android
 D: ¿Los mensajes de WhatsApp se ven pequeños? Cambia el tamaño de letra en WhatsApp y agranda toda la app con el ajuste de Android o con BigFont, gratis, hasta el 500%.
 A: Para agrandar la letra de WhatsApp, abre WhatsApp, toca los tres puntos, luego Ajustes, Chats, Tamaño de fuente y elige Grande. Eso cambia solo los mensajes. Para agrandar también la lista de chats, los nombres y los menús, sube el tamaño de letra del teléfono. Si el máximo de Android se queda corto, la aplicación gratuita BigFont llega al 500%.
 H: Cambiar el tamaño de letra dentro de WhatsApp
@@ -33,7 +33,7 @@ Q: ¿Los demás ven mi letra grande? :: No. El tamaño cambia solo en tu teléfo
 Q: ¿Puedo agrandar solo el mensaje que estoy leyendo? :: En WhatsApp no. Puedes usar el gesto de ampliación de los ajustes de accesibilidad de Android para agrandar un momento una parte de la pantalla.
 Q: Con letra muy grande se cortan algunas palabras. ¿Qué hago? :: Baja un paso, o deja el teléfono con tu tamaño y pon uno menor solo a esa aplicación en Tamaños por aplicación.
 ''', '''
-T: Cómo agrandar las páginas web en Android: Chrome y otros navegadores
+T: Cómo agrandar la letra de las páginas web en Android: Chrome y otros navegadores
 D: ¿Páginas con letra diminuta? Aprende a ampliar una página, a poner un tamaño mayor para todas en Chrome, a usar el modo de lectura y qué hacer si una web no crece.
 A: En Chrome para Android, abre una página, toca los tres puntos, luego Zoom y mueve el control. La letra crece y las líneas siguen cabiendo en la pantalla. Para agrandar todas las webs, entra en Configuración, Accesibilidad, dentro de Chrome, y sube el zoom predeterminado. Si quieres letra grande también en las demás aplicaciones, cambia el tamaño de letra del teléfono o usa BigFont, gratis, hasta el 500%.
 H: Ampliar una página o todas en Chrome
@@ -63,7 +63,7 @@ Q: ¿Cómo vuelvo al tamaño normal? :: Lleva el zoom del navegador al 100%. En 
 Q: ¿Ampliar gasta más datos móviles? :: No. La página ya está en tu teléfono. Solo cambia la forma de mostrarla.
 Q: ¿Hay una forma rápida de ver una palabra pequeña? :: Sí. Separa dos dedos sobre la página para acercarte y júntalos para volver.
 ''', '''
-T: Cómo hacer que Android lea en voz alta: mensajes, páginas web y cartas
+T: Cómo hacer que el celular lea en voz alta: mensajes, páginas web y cartas en Android
 D: Deja que el teléfono te lea. Cómo usar Enunciar selección en Android, elegir voz y velocidad, y escuchar mensajes, webs, cartas y medicamentos con BigFont, gratis.
 A: Android puede leer la pantalla en voz alta con Enunciar selección: abre Ajustes, Accesibilidad, Enunciar selección y activa el acceso directo. La aplicación gratuita BigFont lo hace más fácil con un botón redondo que lee cualquier pantalla, y además lee cartas, facturas y cajas de medicinas con la cámara.
 H: Enunciar selección, el lector que ya viene en Android
@@ -95,8 +95,8 @@ Q: ¿Qué idiomas puede leer el teléfono? :: Leer pantalla habla todos los idio
 Q: ¿Lo oyen los demás? :: Sí, el sonido sale por el altavoz. Usa auriculares para los mensajes privados.
 Q: ¿Por qué lee con un acento raro? :: La voz está en otro idioma. Cambia el idioma en Salida de síntesis de voz, en los ajustes de Android.
 ''', '''
-T: ¿La letra del teléfono cambió sola? Cómo volver al tamaño normal
-D: ¿La letra del teléfono está enorme o diminuta de repente? Descubre por qué cambió, vuelve al tamaño normal en un minuto y consérvalo tras actualizar o reiniciar.
+T: ¿La letra del celular cambió sola? Cómo volver al tamaño normal
+D: ¿La letra del celular está enorme o diminuta de repente? Descubre por qué cambió, vuelve al tamaño normal en un minuto y consérvalo tras actualizar o reiniciar.
 A: Si la letra del teléfono de pronto es demasiado grande o pequeña, abre Ajustes, Pantalla, y luego Tamaño de fuente o Tamaño de pantalla y texto, y lleva el control a la posición predeterminada o toca Restablecer. Si toda la pantalla parece ampliada, desactiva la ampliación en Accesibilidad. Para que no vuelva a cambiar, la aplicación gratuita BigFont puede reponer tu tamaño después de cada reinicio.
 H: Por qué cambia el tamaño de letra
 P: Un teléfono no cambia la letra sin motivo. Estos son los habituales:

@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 gb('de',
 '''
-T: Warum Text auf dem Handy ab 40 schwerer zu lesen ist und was dagegen hilft
+T: Warum das Lesen am Handy ab 40 schwerer fällt und was dagegen hilft
 D: Kleine Schrift auf dem Handy wirkt mit Mitte vierzig plötzlich unscharf? Das ist Alterssichtigkeit, eine normale Veränderung des Auges. Hier steht, warum sie entsteht, woran man sie erkennt und wie man ein Android-Handy so einstellt, dass Lesen wieder angenehm ist.
 A: Ab etwa 40 Jahren verliert die Linse im Auge langsam ihre Elastizität, und das Scharfstellen auf nahe Dinge wie den Handybildschirm fällt schwerer. Das nennt man Alterssichtigkeit oder Presbyopie, und es betrifft fast jeden. Eine Lesebrille gleicht sie aus, und eine größere, fettere Schrift auf dem Handy nimmt den größten Teil der täglichen Anstrengung. Wenn die größte Schriftgröße von Android noch zu klein ist, erhöht die kostenlose App BigFont sie auf bis zu 1000%.
 H: Was sich ab 40 im Auge verändert
@@ -81,7 +81,7 @@ Q: Verringert der Dunkelmodus die Augenbelastung? :: Er verringert die Blendung 
 Q: Helfen größere Schriften gegen Augenbelastung? :: Ja. Größerer Text erlaubt es, das Handy weiter weg zu halten und ohne Zusammenkneifen der Augen zu lesen, was die Anstrengung verringert.
 ''',
 '''
-T: So lesen Sie den Handybildschirm in hellem Sonnenlicht
+T: Handybildschirm in der Sonne ablesen: So klappt es
 D: Draußen ist das Handy nicht zu erkennen? Hier sind die Einstellungen und einfachen Tricks, die einen Android-Bildschirm in direkter Sonne lesbar machen: Helligkeit, Kontrast, helles Design, größerer und fetterer Text und mehr.
 A: Um das Handy in heller Sonne zu lesen, stellen Sie die Helligkeit auf Maximum oder lassen Sie die adaptive Helligkeit eingeschaltet, wechseln Sie zum hellen Design, schalten Sie fetten Text und hohen Kontrast ein und vergrößern Sie die Schrift. Drehen Sie dann den Bildschirm von der Sonne weg, suchen Sie Schatten und reinigen Sie das Glas. Große, dicke Buchstaben bleiben lesbar, auch wenn der Bildschirm ausgewaschen wirkt, und die kostenlose App BigFont vergrößert Android-Text auf bis zu 1000%.
 H: Warum der Bildschirm in der Sonne verblasst
@@ -116,7 +116,7 @@ Q: Warum wird mein Bildschirm in der Sonne dunkler? :: Das Handy ist vermutlich 
 Q: Hilft eine größere Schrift im Freien? :: Ja. Große, fette Buchstaben bleiben bei viel weniger Kontrast lesbar als kleine.
 ''',
 '''
-T: Sehbehinderung und Android: 10 Bedienungshilfen, die das Handy wieder nutzbar machen
+T: Sehbehinderung und Android: 10 Bedienungshilfen, die das Handy leichter bedienbar machen
 D: Ein praktischer Android-Ratgeber für Menschen mit Sehbehinderung, grauem Star, Makuladegeneration oder grünem Star und für ihre Angehörigen: großer Text, Vergrößerung, Kontrast, Farboptionen, Vorlesen und Sprachsteuerung.
 A: Android bietet starke Werkzeuge bei Sehbehinderung: großen und fetten Text, hohen Kontrast, Vergrößerung, Farbkorrektur, Vorlesen, den Screenreader TalkBack und Sprachsteuerung mit Google Assistant. Beginnen Sie mit Textgröße und Kontrast und nehmen Sie dann Vergrößerung und Vorlesen hinzu. Wenn die eingebaute maximale Schrift zu klein ist, erhöht die kostenlose App BigFont sie auf bis zu 1000% und bringt eine Kameralupe mit, die gedruckten Text vorliest.
 H: Was Sehbehinderung bedeutet
