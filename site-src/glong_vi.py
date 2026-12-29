@@ -37,7 +37,7 @@ Q: Tôi có thể hoàn tác thay đổi không? :: Có. Kéo thanh trượt tro
 '''
 T: Cách đặt cỡ chữ riêng cho từng ứng dụng trên Android: Zalo chữ to, ứng dụng khác cỡ thường
 D: Bình thường Android chỉ có một cỡ chữ cho cả máy. Hướng dẫn cách cho mỗi ứng dụng một cỡ chữ riêng, ví dụ chữ to trong Zalo và cỡ thường trong Google Maps, bằng BigFont, ứng dụng miễn phí.
-A: Bản thân Android không đặt được cỡ chữ theo từng ứng dụng: cài đặt cỡ chữ của hệ thống áp dụng cho cả máy. Để dùng cỡ khác nhau ở mỗi ứng dụng, hãy cài BigFont, ứng dụng miễn phí,, bật mục Cỡ chữ theo ứng dụng và chọn số phần trăm cho từng ứng dụng bạn muốn. Sau đó BigFont tự đổi cỡ chữ mỗi khi bạn mở một trong các ứng dụng đó.
+A: Bản thân Android không đặt được cỡ chữ theo từng ứng dụng: cài đặt cỡ chữ của hệ thống áp dụng cho cả máy. Để dùng cỡ khác nhau ở mỗi ứng dụng, hãy cài BigFont, ứng dụng miễn phí, bật mục Cỡ chữ theo ứng dụng và chọn số phần trăm cho từng ứng dụng bạn muốn. Sau đó BigFont tự đổi cỡ chữ mỗi khi bạn mở một trong các ứng dụng đó.
 H: Vì sao một cỡ chữ không hợp với mọi ứng dụng
 P: Các ứng dụng được thiết kế rất khác nhau. Ứng dụng nhắn tin hầu như toàn chữ, nên chữ to giúp đọc dễ chịu. Ứng dụng ngân hàng, bản đồ hay mua sắm lại dồn nhiều con số và nút bấm vào một màn hình, và cũng cỡ chữ lớn đó có thể đẩy chữ ra ngoài mép hoặc che mất nút.
 P: Vì vậy người cần chữ to thường phải chấp nhận thoả hiệp: một cỡ chữ quá nhỏ để đọc tin nhắn, vì to hơn nữa sẽ làm hỏng một hai ứng dụng khác. Cỡ chữ riêng cho từng ứng dụng xoá bỏ sự thoả hiệp đó.
