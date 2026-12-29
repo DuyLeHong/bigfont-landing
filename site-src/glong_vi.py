@@ -89,7 +89,7 @@ P: Bật Phóng to trong Cài đặt, mục Hỗ trợ tiếp cận. Một phím
 H: 8. Để điện thoại đọc cho bạn nghe
 P: Khi mắt mỏi, nghe dễ hơn đọc. Chọn để nói, trong mục Hỗ trợ tiếp cận, đọc to bất cứ thứ gì bạn chạm vào trên màn hình. TalkBack còn làm nhiều hơn và mô tả mọi thứ, hữu ích cho người gần như không nhìn thấy màn hình.
 H: 9. Dùng camera làm kính lúp cho giấy tờ
-P: Chữ nhỏ không chỉ có trên điện thoại. Kính lúp trong BigFont dùng camera để phóng to nhãn thuốc, hoá đơn và thực đơn tới 8 lần, có đèn pin, nút giữ đứng hình và tương phản cao, và có thể đọc to chữ in.
+P: Chữ nhỏ không chỉ có trên điện thoại. Kính lúp trong BigFont dùng camera để phóng to nhãn thuốc, hoá đơn và thực đơn tới 10 lần, có đèn pin, nút giữ đứng hình và tương phản cao, và có thể đọc to chữ in.
 H: Cài đặt nhanh trong hai phút
 S: Tăng cỡ chữ :: Trong Cài đặt, mục Màn hình, kéo thanh cỡ chữ lên, hoặc dùng BigFont nếu bạn cần hơn mức tối đa.
 S: Bật chữ đậm :: Cũng trong mục đó, bật chữ đậm và văn bản tương phản cao.

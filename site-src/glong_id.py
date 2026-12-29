@@ -89,7 +89,7 @@ P: Aktifkan Pembesaran di Setelan, pada bagian Aksesibilitas. Pintasan atau tiga
 H: 8. Biarkan HP membacakan untuk Anda
 P: Saat mata lelah, mendengarkan lebih mudah daripada membaca. Klik untuk diucapkan, di Aksesibilitas, membacakan apa pun yang Anda ketuk di layar. TalkBack melangkah lebih jauh dan mendeskripsikan semuanya, yang membantu orang yang nyaris tidak bisa melihat layar.
 H: 9. Gunakan kamera sebagai kaca pembesar untuk kertas
-P: Tulisan kecil tidak hanya ada di HP. Kaca pembesar di BigFont memakai kamera untuk memperbesar label obat, tagihan, dan menu hingga 8 kali, dilengkapi senter, tombol bekukan gambar, dan kontras tinggi, serta bisa membacakan teks cetak.
+P: Tulisan kecil tidak hanya ada di HP. Kaca pembesar di BigFont memakai kamera untuk memperbesar label obat, tagihan, dan menu hingga 10 kali, dilengkapi senter, tombol bekukan gambar, dan kontras tinggi, serta bisa membacakan teks cetak.
 H: Penyiapan cepat dalam dua menit
 S: Naikkan ukuran font :: Di Setelan, pada bagian Tampilan, naikkan penggeser ukuran font, atau gunakan BigFont jika butuh lebih dari batas maksimum.
 S: Aktifkan teks tebal :: Di menu yang sama, aktifkan teks tebal dan teks kontras tinggi.

@@ -181,10 +181,10 @@ g('fil', 'Mga Gabay',
 |Ano ang pinakamainam na laki ng font para sa mga senior?|Walang iisang laki para sa lahat: depende ito sa paningin nila at sa screen. Magsimula sa eye test sa BigFont, pagkatapos ay itaas ng isang antas kung kailangan pa rin nilang sumingkit.
 |Magagawa ko ba ito nang hindi hawak ang telepono nila?|Oo. Ipadala sa kanila ang link o QR code mula sa BigFont. Kapag na-install at binuksan nila ang app, handa na ang laking pinili mo.''',
 '''Paano gawing magnifying glass ang cellphone na nagbabasa pa ng text nang malakas
-|Gawing magnifier ang Android phone: mag-zoom hanggang 8x sa mga label ng gamot, menu at bill, magdagdag ng ilaw at contrast, at iparinig ang text nang malakas.
-|Magagamit mo ang camera ng Android phone bilang magnifying glass. Ang magnifier sa libreng BigFont app ay nagzu-zoom hanggang 8x, iniilawan ang pahina gamit ang flashlight, pini-freeze ang larawan at binabasa nang malakas ang text.
+|Gawing magnifier ang Android phone: mag-zoom hanggang 10x sa mga label ng gamot, menu at bill, magdagdag ng ilaw at contrast, at iparinig ang text nang malakas.
+|Magagamit mo ang camera ng Android phone bilang magnifying glass. Ang magnifier sa libreng BigFont app ay nagzu-zoom hanggang 10x, iniilawan ang pahina gamit ang flashlight, pini-freeze ang larawan at binabasa nang malakas ang text.
 |Buksan ang magnifier|I-install ang BigFont mula sa Google Play, buksan ito at i-tap ang magnifier. Payagan ang access sa camera kapag nagtanong ang Android.
-|Itutok at mag-zoom|Hawakan ang telepono sa ibabaw ng text at mag-zoom hanggang 8x. I-on ang flashlight kapag madilim.
+|Itutok at mag-zoom|Hawakan ang telepono sa ibabaw ng text at mag-zoom hanggang 10x. I-on ang flashlight kapag madilim.
 |I-freeze ang larawan|I-freeze ang larawan para makabasa nang hindi kailangang hawakan nang hindi gumagalaw ang telepono, at i-on ang high contrast kung malabo ang print.
 |Pakinggan ang text|I-tap ang button na basahin nang malakas at bibigkasin ng telepono ang text na nakikita nito.
 |Madaling gamitin para sa mga label ng gamot, menu ng restaurant, bill, price tag at mga tagubiling maliit ang letra.

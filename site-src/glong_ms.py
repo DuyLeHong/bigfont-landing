@@ -89,7 +89,7 @@ P: Hidupkan Pembesaran dalam Tetapan, di bawah Kebolehaksesan. Pintasan atau tig
 H: 8. Biarkan telefon membacakan untuk anda
 P: Apabila mata penat, mendengar lebih mudah daripada membaca. Pilih untuk Bercakap, di bawah Kebolehaksesan, membaca dengan lantang apa sahaja yang anda ketik pada skrin. TalkBack pergi lebih jauh dan menerangkan semuanya, yang membantu orang yang hampir tidak dapat melihat skrin.
 H: 9. Gunakan kamera sebagai kanta pembesar untuk kertas
-P: Tulisan kecil bukan hanya pada telefon. Kanta pembesar dalam BigFont menggunakan kamera untuk membesarkan label ubat, bil dan menu sehingga 8 kali, dilengkapi lampu suluh, butang bekukan imej dan kontras tinggi, serta boleh membaca teks bercetak dengan lantang.
+P: Tulisan kecil bukan hanya pada telefon. Kanta pembesar dalam BigFont menggunakan kamera untuk membesarkan label ubat, bil dan menu sehingga 10 kali, dilengkapi lampu suluh, butang bekukan imej dan kontras tinggi, serta boleh membaca teks bercetak dengan lantang.
 H: Persediaan pantas dalam dua minit
 S: Naikkan saiz fon :: Dalam Tetapan, di bawah Paparan, naikkan peluncur saiz fon, atau gunakan BigFont jika anda memerlukan lebih daripada had maksimum.
 S: Hidupkan teks tebal :: Dalam menu yang sama, hidupkan teks tebal dan teks kontras tinggi.

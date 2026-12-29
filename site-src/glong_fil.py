@@ -89,7 +89,7 @@ P: I-on ang Magnification sa Settings, sa ilalim ng Accessibility. Nagzu-zoom an
 H: 8. Hayaang basahin ng phone para sa iyo
 P: Kapag pagod na ang mata, mas madaling makinig kaysa magbasa. Binabasa nang malakas ng Select to Speak, sa ilalim ng Accessibility, ang anumang i-tap mo sa screen. Mas malawak pa ang TalkBack at inilalarawan nito ang lahat, na tulong sa mga taong halos hindi na makita ang screen.
 H: 9. Gamitin ang camera bilang magnifying glass para sa papel
-P: Hindi lang sa phone may maliliit na letra. Ginagamit ng magnifier ng BigFont ang camera para palakihin ang mga label ng gamot, bill, at menu nang hanggang 8 beses, may flashlight, button para i-freeze ang larawan, at high contrast, at kaya nitong basahin nang malakas ang nakalimbag na text.
+P: Hindi lang sa phone may maliliit na letra. Ginagamit ng magnifier ng BigFont ang camera para palakihin ang mga label ng gamot, bill, at menu nang hanggang 10 beses, may flashlight, button para i-freeze ang larawan, at high contrast, at kaya nitong basahin nang malakas ang nakalimbag na text.
 H: Mabilis na setup sa loob ng dalawang minuto
 S: Taasan ang laki ng font :: Sa Settings, sa ilalim ng Display, itaas ang slider ng laki ng font, o gamitin ang BigFont kung kailangan mo ng higit sa maximum.
 S: I-on ang bold na text :: Sa parehong menu, i-on ang bold na text at high contrast na text.

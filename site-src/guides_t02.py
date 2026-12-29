@@ -21,10 +21,10 @@ g('zh-TW', '使用教學',
 |長輩手機的字體要多大才適合？|沒有標準答案，要看視力和螢幕大小。先做 BigFont 的視力測試，如果還是要瞇著眼看，就再調大一級。
 |手機不在我手上也能設定嗎？|可以。從 BigFont 把連結或 QR Code 傳給他們，他們安裝並打開 BigFont 之後，你選的大小就已經準備好了。''',
 '''手機放大鏡怎麼用？用相機看小字，還能唸給你聽
-|把 Android 手機變成放大鏡：藥袋、菜單和帳單上的小字最高放大 8 倍，可以開燈、提高對比，還能把文字唸出來。
-|Android 手機的相機可以當放大鏡用。免費的 BigFont 內建放大鏡，最高放大 8 倍，可以開手電筒、定格畫面，還能把文字唸出來。
+|把 Android 手機變成放大鏡：藥袋、菜單和帳單上的小字最高放大 10 倍，可以開燈、提高對比，還能把文字唸出來。
+|Android 手機的相機可以當放大鏡用。免費的 BigFont 內建放大鏡，最高放大 10 倍，可以開手電筒、定格畫面，還能把文字唸出來。
 |開啟放大鏡|從 Google Play 安裝 BigFont，開啟後點選放大鏡。Android 詢問時請允許使用相機。
-|對準並放大|把手機拿到文字上方，最高可以放大 8 倍。光線不夠時就打開手電筒。
+|對準並放大|把手機拿到文字上方，最高可以放大 10 倍。光線不夠時就打開手電筒。
 |定格畫面|定格之後，手不用一直拿穩也能慢慢看；印刷比較淡的時候可以開高對比。
 |用聽的|點朗讀按鈕，手機就會把看到的文字唸出來。
 |很適合用來看藥袋、餐廳菜單、帳單、標價和說明書上的小字。
@@ -53,10 +53,10 @@ g('zh-CN', '使用教程',
 |长辈手机的字体要多大才适合？|没有标准答案，要看视力和屏幕大小。先做 BigFont 的视力测试，如果还是要瞇着眼看，就再调大一级。
 |手机不在我手上也能设置吗？|可以。从 BigFont 把链接或 QR Code 传给他们，他们安装并打开 BigFont 之后，你选的大小就已经准备好了。''',
 '''手机放大镜怎么用？用相机看小字，还能读给你听
-|把 Android 手机变成放大镜：药盒、菜单和帐单上的小字最高放大 8 倍，可以开灯、提高对比，还能把文字读出来。
-|Android 手机的相机可以当放大镜用。免费的 BigFont 内置放大镜，最高放大 8 倍，可以开手电筒、定格画面，还能把文字读出来。
+|把 Android 手机变成放大镜：药盒、菜单和帐单上的小字最高放大 10 倍，可以开灯、提高对比，还能把文字读出来。
+|Android 手机的相机可以当放大镜用。免费的 BigFont 内置放大镜，最高放大 10 倍，可以开手电筒、定格画面，还能把文字读出来。
 |打开放大镜|从 Google Play 安装 BigFont，打开后点击放大镜。Android 询问时请允许使用相机。
-|对准并放大|把手机拿到文字上方，最高可以放大 8 倍。光线不够时就打开手电筒。
+|对准并放大|把手机拿到文字上方，最高可以放大 10 倍。光线不够时就打开手电筒。
 |定格画面|定格之后，手不用一直拿稳也能慢慢看；印刷比较淡的时候可以开高对比。
 |听|点朗读按钮，手机就会把看到的文字读出来。
 |很适合用来看药盒、餐厅菜单、帐单、标价和说明书上的小字。
@@ -85,10 +85,10 @@ g('ja', '使い方ガイド',
 |シニアにはどのくらいの文字サイズがよいですか？|決まった正解はなく、視力や画面によって変わります。まず BigFont の視力チェックを試し、まだ目を細めるようならもう一段階大きくしてください。
 |親のスマホが手元になくても設定できますか？|はい。BigFont からリンクやQRコードを送ってください。相手がアプリをインストールして開くと、選んだサイズが用意されています。''',
 '''スマホを拡大鏡（虫めがね）代わりに使う方法：小さな文字を拡大して読み上げ
-|Androidスマホを拡大鏡に。薬のラベル、メニュー、請求書を最大8倍に拡大し、ライトやコントラストを調整して、文字を読み上げることもできます。
-|Androidスマホのカメラは拡大鏡として使えます。無料アプリ BigFont の拡大鏡は、最大8倍のズーム、ライト、画像の静止、文字の読み上げに対応しています。
+|Androidスマホを拡大鏡に。薬のラベル、メニュー、請求書を最大10倍に拡大し、ライトやコントラストを調整して、文字を読み上げることもできます。
+|Androidスマホのカメラは拡大鏡として使えます。無料アプリ BigFont の拡大鏡は、最大10倍のズーム、ライト、画像の静止、文字の読み上げに対応しています。
 |拡大鏡を開く|Google Play から BigFont をインストールして開き、拡大鏡をタップします。Androidに確認されたらカメラへのアクセスを許可します。
-|かざしてズーム|スマホを文字の上にかざし、最大8倍まで拡大します。暗い場所ではライトをオンにします。
+|かざしてズーム|スマホを文字の上にかざし、最大10倍まで拡大します。暗い場所ではライトをオンにします。
 |画像を静止|画像を静止させれば、スマホをじっと持っていなくても読めます。印刷が薄い場合はコントラストを上げます。
 |文字を聞く|読み上げボタンをタップすると、映っている文字をスマホが読み上げます。
 |薬のラベル、レストランのメニュー、請求書、値札、小さな文字の説明書を読むときに便利です。
@@ -117,10 +117,10 @@ g('ko', '사용 가이드',
 |어르신에게는 글자 크기가 얼마나 커야 좋을까요?|정해진 크기는 없으며 시력과 화면에 따라 다릅니다. BigFont의 시력 검사로 시작한 뒤, 여전히 눈을 찡그리신다면 한 단계 더 키우세요.
 |부모님 휴대폰이 내 손에 없어도 설정할 수 있나요?|네. BigFont에서 링크나 QR 코드를 보내세요. 부모님이 앱을 설치하고 열면 내가 고른 크기가 준비되어 있습니다.''',
 '''휴대폰을 돋보기로 쓰는 방법: 작은 글씨 확대하고 소리로 듣기
-|안드로이드 휴대폰을 돋보기로 써 보세요. 약 봉투, 메뉴판, 고지서를 최대 8배로 확대하고, 조명과 대비를 더하고, 글자를 소리로 들을 수 있습니다.
-|안드로이드 휴대폰의 카메라를 돋보기로 쓸 수 있습니다. 무료 앱 BigFont의 돋보기는 최대 8배까지 확대하고, 조명을 켜고, 화면을 고정하고, 글자를 소리 내어 읽어 줍니다.
+|안드로이드 휴대폰을 돋보기로 써 보세요. 약 봉투, 메뉴판, 고지서를 최대 10배로 확대하고, 조명과 대비를 더하고, 글자를 소리로 들을 수 있습니다.
+|안드로이드 휴대폰의 카메라를 돋보기로 쓸 수 있습니다. 무료 앱 BigFont의 돋보기는 최대 10배까지 확대하고, 조명을 켜고, 화면을 고정하고, 글자를 소리 내어 읽어 줍니다.
 |돋보기 열기|Google Play에서 BigFont를 설치하고 열어 돋보기를 누릅니다. Android가 물으면 카메라 접근을 허용합니다.
-|비추고 확대하기|휴대폰을 글자 위에 대고 최대 8배까지 확대합니다. 어두운 곳에서는 손전등을 켭니다.
+|비추고 확대하기|휴대폰을 글자 위에 대고 최대 10배까지 확대합니다. 어두운 곳에서는 손전등을 켭니다.
 |화면 고정|화면을 고정하면 휴대폰을 가만히 들고 있지 않아도 읽을 수 있습니다. 인쇄가 흐리면 대비를 높입니다.
 |글자 듣기|소리 내어 읽기 버튼을 누르면 휴대폰이 보이는 글자를 읽어 줍니다.
 |약 봉투, 식당 메뉴판, 고지서, 가격표, 글씨가 작은 설명서를 볼 때 유용합니다.
@@ -149,10 +149,10 @@ g('th', 'คู่มือ',
 |ผู้สูงอายุควรใช้ตัวอักษรขนาดเท่าไร|ไม่มีขนาดเดียวที่เหมาะกับทุกคน ขึ้นอยู่กับสายตาและขนาดหน้าจอ เริ่มจาก "ตรวจสายตา" ใน BigFont แล้วเพิ่มอีกหนึ่งระดับถ้าท่านยังต้องหรี่ตาอ่าน
 |ทำได้ไหมถ้าไม่มีโทรศัพท์ของท่านอยู่ในมือ|ได้ ส่งลิงก์หรือคิวอาร์โค้ดจาก BigFont ให้ท่าน เมื่อท่านติดตั้งและเปิดแอป ขนาดที่คุณเลือกไว้จะพร้อมใช้งาน''',
 '''ใช้มือถือเป็นแว่นขยาย: ส่องตัวหนังสือเล็ก แล้วให้อ่านออกเสียงให้ฟัง
-|เปลี่ยนมือถือ Android ให้เป็นแว่นขยาย: ซูมฉลากยา เมนู และบิลได้ถึง 8 เท่า เปิดไฟฉาย ปรับให้ตัวหนังสือคมชัด และให้อ่านออกเสียงให้ฟังได้
-|คุณใช้กล้องของโทรศัพท์ Android เป็นแว่นขยายได้ แว่นขยายในแอปฟรี BigFont ซูมได้ถึง 8 เท่า ส่องสว่างด้วยไฟฉาย หยุดภาพค้างไว้ และอ่านข้อความออกเสียง
+|เปลี่ยนมือถือ Android ให้เป็นแว่นขยาย: ซูมฉลากยา เมนู และบิลได้ถึง 10 เท่า เปิดไฟฉาย ปรับให้ตัวหนังสือคมชัด และให้อ่านออกเสียงให้ฟังได้
+|คุณใช้กล้องของโทรศัพท์ Android เป็นแว่นขยายได้ แว่นขยายในแอปฟรี BigFont ซูมได้ถึง 10 เท่า ส่องสว่างด้วยไฟฉาย หยุดภาพค้างไว้ และอ่านข้อความออกเสียง
 |เปิดแว่นขยาย|ติดตั้ง BigFont จาก Google Play เปิดแอปแล้วแตะแว่นขยาย อนุญาตให้ใช้กล้องเมื่อ Android ถาม
-|ส่องและซูม|ถือโทรศัพท์เหนือข้อความแล้วซูมได้ถึง 8 เท่า เปิดไฟฉายเมื่อแสงน้อย
+|ส่องและซูม|ถือโทรศัพท์เหนือข้อความแล้วซูมได้ถึง 10 เท่า เปิดไฟฉายเมื่อแสงน้อย
 |หยุดภาพนิ่ง|หยุดภาพค้างไว้ จะได้อ่านสบาย ๆ โดยไม่ต้องถือโทรศัพท์ให้นิ่ง ถ้าตัวพิมพ์จางให้เปิดความคมชัดเพิ่ม
 |ฟังข้อความ|แตะปุ่มอ่านออกเสียง แล้วโทรศัพท์จะอ่านข้อความที่มองเห็น
 |เหมาะกับฉลากยา ซองยา เมนูร้านอาหาร บิลค่าน้ำค่าไฟ ป้ายราคา และคู่มือที่พิมพ์ตัวเล็ก
@@ -181,10 +181,10 @@ g('id', 'Panduan',
 |Berapa ukuran huruf yang pas untuk lansia?|Tidak ada satu ukuran untuk semua: tergantung penglihatan dan layar. Mulailah dengan tes mata di BigFont, lalu naikkan satu tingkat jika mereka masih harus menyipitkan mata.
 |Bisakah saya melakukannya tanpa memegang HP mereka?|Bisa. Kirim tautan atau kode QR dari BigFont. Saat mereka memasang dan membuka aplikasi, ukuran yang Anda pilih sudah siap.''',
 '''Cara memakai HP sebagai kaca pembesar: perbesar tulisan kecil dan dengarkan dibacakan
-|Ubah HP Android menjadi kaca pembesar: zoom hingga 8x pada label obat, menu, dan tagihan, tambah cahaya dan kontras, dan dengarkan teksnya dibacakan.
-|Anda bisa memakai kamera HP Android sebagai kaca pembesar. Kaca pembesar di BigFont, aplikasi gratis, memperbesar hingga 8x, menerangi halaman dengan lampu, membekukan gambar, dan membacakan teks.
+|Ubah HP Android menjadi kaca pembesar: zoom hingga 10x pada label obat, menu, dan tagihan, tambah cahaya dan kontras, dan dengarkan teksnya dibacakan.
+|Anda bisa memakai kamera HP Android sebagai kaca pembesar. Kaca pembesar di BigFont, aplikasi gratis, memperbesar hingga 10x, menerangi halaman dengan lampu, membekukan gambar, dan membacakan teks.
 |Buka kaca pembesar|Pasang BigFont dari Google Play, buka, lalu ketuk kaca pembesar. Izinkan akses kamera saat Android bertanya.
-|Arahkan dan perbesar|Pegang HP di atas teks dan perbesar hingga 8x. Nyalakan senter saat cahaya redup.
+|Arahkan dan perbesar|Pegang HP di atas teks dan perbesar hingga 10x. Nyalakan senter saat cahaya redup.
 |Bekukan gambar|Bekukan gambar agar bisa membaca tanpa harus menahan HP tetap diam, dan aktifkan kontras tinggi jika cetakannya pudar.
 |Dengarkan teksnya|Ketuk tombol baca nyaring dan HP akan mengucapkan teks yang dilihatnya.
 |Praktis untuk label obat, menu restoran, tagihan, label harga, dan petunjuk dengan tulisan kecil.
@@ -213,10 +213,10 @@ g('ms', 'Panduan',
 |Apakah saiz fon terbaik untuk warga emas?|Tiada satu saiz untuk semua: ia bergantung pada penglihatan dan skrin. Mulakan dengan ujian mata dalam BigFont, kemudian naik satu tahap jika mereka masih perlu mengecilkan mata untuk membaca.
 |Bolehkah saya melakukannya tanpa memegang telefon mereka?|Boleh. Hantar pautan atau kod QR daripada BigFont. Apabila mereka memasang dan membuka aplikasi, saiz yang anda pilih sudah sedia.''',
 '''Cara guna telefon sebagai kanta pembesar: besarkan tulisan kecil dan dengar ia dibacakan
-|Jadikan telefon Android sebagai kanta pembesar: zum hingga 8x pada label ubat, menu dan bil, tambah cahaya dan kontras, dan dengar teks dibacakan.
-|Anda boleh menggunakan kamera telefon Android sebagai kanta pembesar. Kanta pembesar dalam BigFont, aplikasi percuma, mengezum hingga 8x, menerangi halaman dengan lampu, memegunkan gambar dan membaca teks dengan kuat.
+|Jadikan telefon Android sebagai kanta pembesar: zum hingga 10x pada label ubat, menu dan bil, tambah cahaya dan kontras, dan dengar teks dibacakan.
+|Anda boleh menggunakan kamera telefon Android sebagai kanta pembesar. Kanta pembesar dalam BigFont, aplikasi percuma, mengezum hingga 10x, menerangi halaman dengan lampu, memegunkan gambar dan membaca teks dengan kuat.
 |Buka kanta pembesar|Pasang BigFont dari Google Play, buka dan ketik kanta pembesar. Benarkan akses kamera apabila Android bertanya.
-|Hala dan zum|Pegang telefon di atas teks dan zum hingga 8x. Hidupkan lampu suluh dalam cahaya malap.
+|Hala dan zum|Pegang telefon di atas teks dan zum hingga 10x. Hidupkan lampu suluh dalam cahaya malap.
 |Pegunkan gambar|Pegunkan gambar supaya anda boleh membaca tanpa perlu memegang telefon dengan kaku, dan hidupkan kontras tinggi jika cetakan pudar.
 |Dengar teks|Ketik butang baca kuat dan telefon akan menyebut teks yang dilihatnya.
 |Berguna untuk label ubat, menu restoran, bil, tanda harga dan arahan bertulisan kecil.
