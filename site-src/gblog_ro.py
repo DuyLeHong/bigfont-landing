@@ -142,7 +142,7 @@ P: Asistentul Google poate suna, trimite mesaje, seta alarme și deschide aplica
 H: 10. Un ecran de pornire simplu
 P: Elimină aplicațiile pe care nu le folosești, păstrează o singură pagină cu pictograme mari și pune cele mai importante contacte pe ecranul de pornire. Mai puțină aglomerație înseamnă mai puțin căutat.
 H: Treci dincolo de limite cu BigFont
-P: Pentru multe persoane cu vedere slabă, cel mai mare font din Android este încă prea mic. BigFont îl setează la orice valoare între 100% și 1000% în toate aplicațiile, gratuit și fără root. Lupa folosește camera ca să mărească scrisori, etichete și facturi de până la 8 ori, are lanternă, buton de înghețare a imaginii și contrast ridicat și poate citi cu voce tare textul tipărit.
+P: Pentru multe persoane cu vedere slabă, cel mai mare font din Android este încă prea mic. BigFont îl setează la orice valoare între 100% și 1000% în toate aplicațiile, gratuit și fără root. Lupa folosește camera ca să mărească scrisori, etichete și facturi de până la 10 ori, are lanternă, buton de înghețare a imaginii și contrast ridicat și poate citi cu voce tare textul tipărit.
 S: Instalează BigFont :: Descarc-o gratuit din Google Play. O poate configura pentru tine și cineva din familie.
 S: Alege o dimensiune :: Fă testul de vedere de 30 de secunde sau tastează un procent, apoi uită-te la previzualizare.
 S: Atinge Aplică :: Permite o singură dată modificarea setărilor de sistem. Toate aplicațiile folosesc noua dimensiune.

@@ -15,7 +15,7 @@ H: Uma tela mais simples com botões grandes
 P: O BigFont agora tem só duas abas. Tamanho da letra mostra o tamanho que você usa agora e uma lista de tamanhos prontos, cada um com uma linha de exemplo, para você ver como fica antes de tocar em Aplicar. Ferramentas guarda todo o resto. Os botões são grandes, as palavras são curtas e o app continua fácil de usar mesmo quando a letra do celular está muito grande.
 H: Qualquer tamanho de 50% a 500%, e um toque para desfazer
 P: Na tela Tamanho personalizado você move um controle deslizante ou toca em mais e menos, e uma conversa de exemplo mostra o resultado na hora. O Android sozinho para em 200% nos celulares novos e em cerca de 130% nos mais antigos. O BigFont chega a 500% em todos os apps que seguem o tamanho de letra do sistema, e não precisa de root.
-P: Depois que você aplica um tamanho, o BigFont informa o novo tamanho e mostra um botão Desfazer. Se a letra ficou grande ou pequena demais, um toque traz de volta o tamanho anterior. Acima de 200% alguns apps podem cortar palavras, por isso o app avisa antes, e você sempre pode voltar ao tamanho normal.
+P: Depois que você aplica um tamanho, o BigFont informa o novo tamanho e mostra um botão Desfazer. Se a letra ficou grande ou pequena demais, um toque traz de volta o tamanho anterior.
 H: Ler papéis: cartas, contas e caixas de remédio em voz alta
 P: Letras miúdas no papel costumam ser mais difíceis de ler do que no celular. Abra Ler papéis, aponte a câmera para uma carta, uma conta ou uma caixa de remédio e tire uma foto. O BigFont encontra as palavras, mostra em letra grande e lê em voz alta. Você também pode escolher uma foto que já está no celular.
 H: Ler a tela: um botão redondo que lê qualquer tela em voz alta

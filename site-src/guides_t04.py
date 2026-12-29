@@ -21,10 +21,10 @@ g('sv', 'Guider',
 |Vilken teckenstorlek är bäst för seniorer?|Det finns ingen storlek som passar alla: det beror på synen och skärmen. Börja med syntestet i BigFont och gå upp ett steg om de fortfarande måste kisa.
 |Kan jag göra det utan att ha deras telefon i handen?|Ja. Skicka länken eller QR-koden från BigFont. När de installerar och öppnar appen är storleken du valde klar.''',
 '''Så använder du telefonen som ett förstoringsglas som läser upp text
-|Gör en Android-telefon till ett förstoringsglas: zooma upp till 8x på läkemedelsetiketter, menyer och räkningar, lägg till ljus och kontrast och få texten uppläst.
-|Du kan använda kameran på en Android-telefon som förstoringsglas. Förstoringsglaset i gratisappen BigFont zoomar upp till 8x, lyser upp sidan med ficklampan, fryser bilden och läser upp texten.
+|Gör en Android-telefon till ett förstoringsglas: zooma upp till 10x på läkemedelsetiketter, menyer och räkningar, lägg till ljus och kontrast och få texten uppläst.
+|Du kan använda kameran på en Android-telefon som förstoringsglas. Förstoringsglaset i gratisappen BigFont zoomar upp till 10x, lyser upp sidan med ficklampan, fryser bilden och läser upp texten.
 |Öppna förstoringsglaset|Installera BigFont från Google Play, öppna den och tryck på förstoringsglaset. Tillåt kameraåtkomst när Android frågar.
-|Rikta och zooma|Håll telefonen över texten och zooma in upp till 8x. Tänd ficklampan i svagt ljus.
+|Rikta och zooma|Håll telefonen över texten och zooma in upp till 10x. Tänd ficklampan i svagt ljus.
 |Frys bilden|Frys bilden så att du kan läsa utan att hålla telefonen stilla, och slå på hög kontrast om trycket är blekt.
 |Lyssna på texten|Tryck på uppläsningsknappen så läser telefonen upp texten den ser.
 |Praktiskt för läkemedelsetiketter, restaurangmenyer, räkningar, prislappar och bruksanvisningar med finstilt text.
@@ -53,10 +53,10 @@ g('da', 'Guider',
 |Hvilken skriftstørrelse er bedst til seniorer?|Der findes ikke én størrelse til alle: det afhænger af synet og skærmen. Start med synstesten i BigFont, og gå ét trin op, hvis de stadig må knibe øjnene sammen.
 |Kan jeg gøre det uden at have deres telefon i hånden?|Ja. Send dem linket eller QR-koden fra BigFont. Når de installerer og åbner appen, er den størrelse, du har valgt, klar.''',
 '''Sådan bruger du telefonen som en lup, der læser tekst højt
-|Gør en Android-telefon til en lup: zoom op til 8x på medicinetiketter, menukort og regninger, tilføj lys og kontrast, og få teksten læst højt.
-|Du kan bruge kameraet på en Android-telefon som lup. Luppen i den gratis app BigFont zoomer op til 8x, oplyser siden med lommelygten, fryser billedet og læser teksten højt.
+|Gør en Android-telefon til en lup: zoom op til 10x på medicinetiketter, menukort og regninger, tilføj lys og kontrast, og få teksten læst højt.
+|Du kan bruge kameraet på en Android-telefon som lup. Luppen i den gratis app BigFont zoomer op til 10x, oplyser siden med lommelygten, fryser billedet og læser teksten højt.
 |Åbn luppen|Installer BigFont fra Google Play, åbn den, og tryk på luppen. Giv adgang til kameraet, når Android spørger.
-|Peg og zoom|Hold telefonen over teksten, og zoom ind op til 8x. Tænd lommelygten i svagt lys.
+|Peg og zoom|Hold telefonen over teksten, og zoom ind op til 10x. Tænd lommelygten i svagt lys.
 |Frys billedet|Frys billedet, så du kan læse uden at holde telefonen stille, og slå høj kontrast til, hvis trykket er svagt.
 |Lyt til teksten|Tryk på oplæsningsknappen, så læser telefonen den tekst op, den ser.
 |Praktisk til medicinetiketter, menukort, regninger, prisskilte og vejledninger med småt.
@@ -85,10 +85,10 @@ g('no', 'Veiledninger',
 |Hvilken skriftstørrelse er best for seniorer?|Det finnes ikke én størrelse for alle: det kommer an på synet og skjermen. Start med synstesten i BigFont, og gå ett trinn opp hvis de fortsatt må myse.
 |Kan jeg gjøre det uten å ha telefonen deres i hånden?|Ja. Send dem lenken eller QR-koden fra BigFont. Når de installerer og åpner appen, er størrelsen du valgte klar.''',
 '''Slik bruker du telefonen som en lupe som leser tekst høyt
-|Gjør en Android-telefon om til en lupe: zoom opptil 8x på medisinetiketter, menyer og regninger, legg til lys og kontrast, og få teksten lest høyt.
-|Du kan bruke kameraet på en Android-telefon som lupe. Lupen i gratisappen BigFont zoomer opptil 8x, lyser opp siden med lommelykten, fryser bildet og leser teksten høyt.
+|Gjør en Android-telefon om til en lupe: zoom opptil 10x på medisinetiketter, menyer og regninger, legg til lys og kontrast, og få teksten lest høyt.
+|Du kan bruke kameraet på en Android-telefon som lupe. Lupen i gratisappen BigFont zoomer opptil 10x, lyser opp siden med lommelykten, fryser bildet og leser teksten høyt.
 |Åpne lupen|Installer BigFont fra Google Play, åpne den og trykk på lupen. Gi tilgang til kameraet når Android spør.
-|Pek og zoom|Hold telefonen over teksten og zoom inn opptil 8x. Slå på lommelykten i svakt lys.
+|Pek og zoom|Hold telefonen over teksten og zoom inn opptil 10x. Slå på lommelykten i svakt lys.
 |Frys bildet|Frys bildet slik at du kan lese uten å holde telefonen i ro, og slå på høy kontrast hvis trykken er svak.
 |Lytt til teksten|Trykk på opplesingsknappen, så leser telefonen opp teksten den ser.
 |Praktisk for medisinetiketter, restaurantmenyer, regninger, prislapper og bruksanvisninger med liten skrift.
@@ -117,10 +117,10 @@ g('fi', 'Oppaat',
 |Mikä fonttikoko on paras senioreille?|Yhtä kaikille sopivaa kokoa ei ole: se riippuu näöstä ja näytöstä. Aloita BigFontin näkötestillä ja suurenna yksi porras, jos he joutuvat vielä siristelemään.
 |Voinko tehdä sen ilman, että heidän puhelimensa on kädessäni?|Kyllä. Lähetä heille linkki tai QR-koodi BigFontista. Kun he asentavat ja avaavat sovelluksen, valitsemasi koko on valmiina.''',
 '''Näin käytät puhelinta suurennuslasina, joka lukee tekstin ääneen
-|Tee Android-puhelimesta suurennuslasi: zoomaa jopa 8-kertaiseksi lääkepakkauksiin, ruokalistoihin ja laskuihin, lisää valoa ja kontrastia ja kuuntele teksti ääneen luettuna.
-|Voit käyttää Android-puhelimen kameraa suurennuslasina. Ilmaisen BigFont-sovelluksen suurennuslasi zoomaa jopa 8-kertaiseksi, valaisee sivun taskulampulla, pysäyttää kuvan ja lukee tekstin ääneen.
+|Tee Android-puhelimesta suurennuslasi: zoomaa jopa 10-kertaiseksi lääkepakkauksiin, ruokalistoihin ja laskuihin, lisää valoa ja kontrastia ja kuuntele teksti ääneen luettuna.
+|Voit käyttää Android-puhelimen kameraa suurennuslasina. Ilmaisen BigFont-sovelluksen suurennuslasi zoomaa jopa 10-kertaiseksi, valaisee sivun taskulampulla, pysäyttää kuvan ja lukee tekstin ääneen.
 |Avaa suurennuslasi|Asenna BigFont Google Playsta, avaa se ja napauta suurennuslasia. Salli kameran käyttö, kun Android kysyy.
-|Kohdista ja zoomaa|Pidä puhelinta tekstin yllä ja zoomaa jopa 8-kertaiseksi. Sytytä taskulamppu hämärässä.
+|Kohdista ja zoomaa|Pidä puhelinta tekstin yllä ja zoomaa jopa 10-kertaiseksi. Sytytä taskulamppu hämärässä.
 |Pysäytä kuva|Pysäytä kuva, niin voit lukea pitämättä puhelinta paikallaan, ja ota suuri kontrasti käyttöön, jos painatus on haaleaa.
 |Kuuntele teksti|Napauta ääneenlukupainiketta, niin puhelin lukee näkemänsä tekstin.
 |Kätevä lääkepakkauksiin, ravintoloiden ruokalistoihin, laskuihin, hintalappuihin ja pienellä painettuihin ohjeisiin.
@@ -245,10 +245,10 @@ g('ro', 'Ghiduri',
 |Care este cea mai bună dimensiune a fontului pentru seniori?|Nu există o singură dimensiune: depinde de vedere și de ecran. Începe cu testul de vedere din BigFont, apoi urcă o treaptă dacă încă trebuie să își mijească ochii.
 |Pot face asta fără să am telefonul lor în mână?|Da. Trimite-le linkul sau codul QR din BigFont. Când instalează și deschid aplicația, dimensiunea aleasă de tine este pregătită.''',
 '''Lupă pe telefon: cum mărești scrisul mărunt și îl asculți cu voce tare
-|Transformă un telefon Android într-o lupă: zoom de până la 8x pe etichete de medicamente, meniuri și facturi, cu lumină și contrast, și text citit cu voce tare.
-|Poți folosi camera unui telefon Android ca lupă. Lupa din aplicația gratuită BigFont mărește de până la 8x, luminează pagina cu lanterna, îngheață imaginea și citește textul cu voce tare.
+|Transformă un telefon Android într-o lupă: zoom de până la 10x pe etichete de medicamente, meniuri și facturi, cu lumină și contrast, și text citit cu voce tare.
+|Poți folosi camera unui telefon Android ca lupă. Lupa din aplicația gratuită BigFont mărește de până la 10x, luminează pagina cu lanterna, îngheață imaginea și citește textul cu voce tare.
 |Deschide lupa|Instalează BigFont din Google Play, deschide-o și atinge lupa. Permite accesul la cameră când Android întreabă.
-|Îndreaptă și mărește|Ține telefonul deasupra textului și mărește de până la 8x. Aprinde lanterna dacă lumina e slabă.
+|Îndreaptă și mărește|Ține telefonul deasupra textului și mărește de până la 10x. Aprinde lanterna dacă lumina e slabă.
 |Îngheață imaginea|Îngheață imaginea ca să poți citi fără să ții telefonul nemișcat și activează contrastul ridicat dacă tiparul e șters.
 |Ascultă textul|Atinge butonul de citire cu voce tare, iar telefonul rostește textul pe care îl vede.
 |Util pentru etichete de medicamente, meniuri de restaurant, facturi, etichete de preț și instrucțiuni scrise mărunt.

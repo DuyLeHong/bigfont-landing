@@ -27,7 +27,7 @@ S: Installa BigFont :: Scaricala gratis da Google Play e aprila.
 S: Consenti la modifica delle impostazioni di sistema :: Android lo chiede una sola volta. Attiva l'interruttore e torna all'app.
 S: Scegli una dimensione :: Fai il test della vista, scegli un livello dall'elenco oppure scrivi la tua percentuale, e guarda l'anteprima.
 S: Tocca Applica :: La nuova dimensione compare subito in tutte le app che rispettano la dimensione del carattere di sistema.
-P: Parti da un valore moderato, come 150% o 200%, e usalo per un giorno. Le dimensioni molto grandi possono tagliare il testo in alcune app, quindi aumenta un po' alla volta e imposta una dimensione più piccola solo per quelle app.
+P: Parti da un valore moderato, come 150% o 200%, e usalo per un giorno.
 H: Domande frequenti
 Q: La dimensione del carattere è la stessa cosa della dimensione di visualizzazione? :: No. La dimensione del carattere ridimensiona solo il testo. La dimensione di visualizzazione ridimensiona tutta l'interfaccia, comprese icone e pulsanti.
 Q: Perché alcune app ignorano la mia dimensione del carattere? :: Alcune app, soprattutto giochi e app con un design proprio, usano dimensioni di testo fisse e non seguono l'impostazione di sistema. La dimensione di visualizzazione o l'ingrandimento funzionano comunque anche lì.
@@ -89,7 +89,7 @@ P: Attiva Ingrandimento in Impostazioni, sotto Accessibilità. Una scorciatoia o
 H: 8. Lascia che il telefono legga per te
 P: Quando gli occhi sono stanchi, ascoltare è più facile che leggere. Seleziona per ascoltare, in Accessibilità, legge ad alta voce tutto ciò che tocchi sullo schermo. TalkBack va oltre e descrive ogni cosa, il che aiuta chi vede a malapena lo schermo.
 H: 9. Usa la fotocamera come lente per la carta
-P: I caratteri piccoli non sono solo sul telefono. La lente di BigFont usa la fotocamera per ingrandire fino a 8 volte etichette dei farmaci, bollette e menu, con torcia, pulsante di fermo immagine e contrasto elevato, e può leggere ad alta voce il testo stampato.
+P: I caratteri piccoli non sono solo sul telefono. La lente di BigFont usa la fotocamera per ingrandire fino a 10 volte etichette dei farmaci, bollette e menu, con torcia, pulsante di fermo immagine e contrasto elevato, e può leggere ad alta voce il testo stampato.
 H: Configurazione rapida in due minuti
 S: Aumenta la dimensione del carattere :: In Impostazioni, sotto Schermo, alza il cursore della dimensione del carattere, oppure usa BigFont se ti serve più del massimo.
 S: Attiva il testo in grassetto :: Nello stesso menu, attiva il testo in grassetto e il testo ad alto contrasto.

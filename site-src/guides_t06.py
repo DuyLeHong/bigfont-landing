@@ -277,10 +277,10 @@ g('eu', 'Gidak',
 |Zein da letra-tamainarik onena adinekoentzat?|Ez dago tamaina bakar bat: ikusmenaren eta pantailaren araberakoa da. Hasi BigFont aplikazioko ikusmen-probarekin, eta igo maila bat oraindik begiak estutu behar badituzte.
 |Egin dezaket haien telefonoa eskuetan izan gabe?|Bai. Bidali esteka edo QR kodea BigFont aplikaziotik. Aplikazioa instalatu eta irekitzen dutenean, aukeratu duzun tamaina prest egongo da.''',
 '''Nola erabili telefonoa testua ozen irakurtzen duen lupa gisa
-|Bihurtu Android telefonoa lupa: 8x arteko zooma botiken etiketetan, menuetan eta fakturetan, argia eta kontrastea, eta testuaren irakurketa ozena.
-|Android telefonoaren kamera lupa gisa erabil dezakezu. Doako BigFont aplikazioko lupak 8x arte handitzen du, orria linternarekin argitzen du, irudia izozten du eta testua ozen irakurtzen du.
+|Bihurtu Android telefonoa lupa: 10x arteko zooma botiken etiketetan, menuetan eta fakturetan, argia eta kontrastea, eta testuaren irakurketa ozena.
+|Android telefonoaren kamera lupa gisa erabil dezakezu. Doako BigFont aplikazioko lupak 10x arte handitzen du, orria linternarekin argitzen du, irudia izozten du eta testua ozen irakurtzen du.
 |Ireki lupa|Instalatu BigFont Google Playtik, ireki eta sakatu lupa. Eman kamera erabiltzeko baimena Androidek eskatzen duenean.
-|Apuntatu eta handitu|Eutsi telefonoa testuaren gainean eta handitu 8x arte. Piztu linterna argi gutxi dagoenean.
+|Apuntatu eta handitu|Eutsi telefonoa testuaren gainean eta handitu 10x arte. Piztu linterna argi gutxi dagoenean.
 |Izoztu irudia|Izoztu irudia telefonoa geldirik eduki beharrik gabe irakurtzeko, eta aktibatu kontraste handia inprimaketa ahula bada.
 |Entzun testua|Sakatu ozen irakurtzeko botoia eta telefonoak ikusten duen testua esango du.
 |Erabilgarria botiken etiketetarako, jatetxeetako menuetarako, fakturetarako, prezio-etiketetarako eta letra txikiko argibideetarako.

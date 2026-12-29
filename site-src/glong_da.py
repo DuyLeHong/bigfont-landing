@@ -27,7 +27,7 @@ S: Installer BigFont :: Hent den gratis i Google Play, og åbn den.
 S: Tillad ændring af systemindstillinger :: Android spørger kun én gang. Slå kontakten til, og vend tilbage til appen.
 S: Vælg en størrelse :: Tag synstesten, vælg et niveau på listen, eller skriv din egen procentsats, og se forhåndsvisningen.
 S: Tryk på Anvend :: Den nye størrelse vises med det samme i alle apps, der følger systemets skriftstørrelse.
-P: Start med en moderat værdi som 150 % eller 200 %, og brug den en dag. Meget store størrelser kan skære tekst af i nogle apps, så hæv trinvist, og indstil kun en mindre størrelse for de apps.
+P: Start med en moderat værdi som 150 % eller 200 %, og brug den en dag.
 H: Ofte stillede spørgsmål
 Q: Er skriftstørrelse det samme som visningsstørrelse? :: Nej. Skriftstørrelsen skalerer kun tekst. Visningsstørrelsen skalerer hele brugerfladen, også ikoner og knapper.
 Q: Hvorfor ignorerer nogle apps min skriftstørrelse? :: Enkelte apps, mest spil og apps med deres eget design, bruger faste tekststørrelser og følger ikke systemindstillingen. Visningsstørrelse og forstørrelse virker stadig i dem.
@@ -89,7 +89,7 @@ P: Slå Forstørrelse til i Indstillinger under Hjælpefunktioner. En genvej ell
 H: 8. Lad telefonen læse op for dig
 P: Når øjnene er trætte, er det lettere at lytte end at læse. Tekstoplæsning under Hjælpefunktioner læser alt det højt, du trykker på på skærmen. TalkBack går videre og beskriver alt, hvilket hjælper dem, der næsten ikke kan se skærmen.
 H: 9. Brug kameraet som lup til papir
-P: Lille skrift findes ikke kun på telefonen. Luppen i BigFont bruger kameraet til at forstørre medicinetiketter, regninger og menukort op til 8 gange, med lommelygte, fryseknap og høj kontrast, og den kan læse trykt tekst højt.
+P: Lille skrift findes ikke kun på telefonen. Luppen i BigFont bruger kameraet til at forstørre medicinetiketter, regninger og menukort op til 10 gange, med lommelygte, fryseknap og høj kontrast, og den kan læse trykt tekst højt.
 H: Hurtig opsætning på to minutter
 S: Hæv skriftstørrelsen :: I Indstillinger under Skærm trækker du skyderen for skriftstørrelse op, eller bruger BigFont, hvis du har brug for mere end maksimum.
 S: Slå fed tekst til :: I den samme menu slår du fed tekst og tekst med høj kontrast til.

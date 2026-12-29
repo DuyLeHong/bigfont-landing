@@ -27,7 +27,7 @@ S: Instala BigFont :: Descárgaa gratis de Google Play e ábrea.
 S: Permite modificar a configuración do sistema :: Android só o pide unha vez. Activa o interruptor e volve á aplicación.
 S: Escolle un tamaño :: Fai a proba de visión, escolle un nivel da lista ou escribe a túa porcentaxe e mira a vista previa.
 S: Toca Aplicar :: O novo tamaño aparece de inmediato en todas as aplicacións que respectan o tamaño da letra do sistema.
-P: Comeza cun valor moderado, como o 150 % ou o 200 %, e úsao un día. Os tamaños moi grandes poden cortar o texto nalgunhas aplicacións, así que aumenta aos poucos e fixa un tamaño máis pequeno só para esas aplicacións.
+P: Comeza cun valor moderado, como o 150 % ou o 200 %, e úsao un día.
 H: Preguntas frecuentes
 Q: O tamaño da letra é o mesmo que o tamaño de visualización? :: Non. O tamaño da letra só cambia o texto. O tamaño de visualización cambia toda a interface, incluídas as iconas e os botóns.
 Q: Por que algunhas aplicacións non fan caso do meu tamaño de letra? :: Unhas poucas aplicacións, sobre todo xogos e aplicacións con deseño propio, usan tamaños de texto fixos e non seguen o axuste do sistema. O tamaño de visualización ou a ampliación seguen funcionando nelas.
@@ -89,7 +89,7 @@ P: Activa Ampliación en Configuración, no apartado Accesibilidade. Un atallo o
 H: 8. Deixa que o móbil che lea
 P: Cando os ollos están cansos, escoitar é máis doado que ler. Seleccionar para falar, no apartado Accesibilidade, le en voz alta calquera cousa que toques na pantalla. TalkBack vai máis alá e descríbeo todo, o que axuda ás persoas que case non ven a pantalla.
 H: 9. Usa a cámara como lupa para o papel
-P: A letra pequena non está só no móbil. A lupa de BigFont usa a cámara para ampliar etiquetas de medicamentos, facturas e cartas de restaurante ata 8 veces, ten lanterna, un botón para conxelar a imaxe e alto contraste, e pode ler o texto impreso en voz alta.
+P: A letra pequena non está só no móbil. A lupa de BigFont usa a cámara para ampliar etiquetas de medicamentos, facturas e cartas de restaurante ata 10 veces, ten lanterna, un botón para conxelar a imaxe e alto contraste, e pode ler o texto impreso en voz alta.
 H: Configuración rápida en dous minutos
 S: Aumenta o tamaño da letra :: En Configuración, no apartado Pantalla, sobe o control deslizante do tamaño da letra, ou usa BigFont se precisas máis ca o máximo.
 S: Activa o texto en grosa :: No mesmo menú, activa o texto en grosa e o texto de alto contraste.

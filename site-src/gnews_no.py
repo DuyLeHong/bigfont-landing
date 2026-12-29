@@ -15,7 +15,7 @@ H: En enklere skjerm med store knapper
 P: BigFont har nå bare to faner. Tekststørrelse viser størrelsen du bruker nå, og en liste med ferdige størrelser, hver med en eksempellinje, slik at du ser hvor stor teksten blir før du trykker på Bruk. Verktøy inneholder alt det andre. Knappene er store, ordene er korte, og appen er lett å bruke selv når teksten på telefonen er veldig stor.
 H: Hvilken som helst størrelse fra 50 % til 500 %, og ett trykk for å angre
 P: På skjermen Egendefinert størrelse flytter du en glidebryter eller trykker på pluss og minus, og en eksempelchat viser resultatet med en gang. Android selv stopper på 200 % på nye telefoner og på omtrent 130 % på eldre. BigFont går opp til 500 % i alle apper som følger systemets tekststørrelse, og trenger ikke root.
-P: Når du har tatt i bruk en størrelse, viser BigFont den nye størrelsen og en Angre-knapp. Hvis teksten er for stor eller for liten, får du tilbake den forrige størrelsen med ett trykk. Over 200 % kan noen apper kutte av ord, så appen advarer deg først, og du kan alltid gå tilbake til normal størrelse.
+P: Når du har tatt i bruk en størrelse, viser BigFont den nye størrelsen og en Angre-knapp. Hvis teksten er for stor eller for liten, får du tilbake den forrige størrelsen med ett trykk.
 H: Les opp papirer: brev, regninger og medisinesker lest høyt
 P: Liten skrift på papir er ofte vanskeligere å lese enn telefonen. Åpne Les opp papirer, rett kameraet mot et brev, en regning eller en medisineske og ta et bilde. BigFont finner ordene, viser dem med stor tekst og leser dem høyt. Du kan også velge et bilde som allerede ligger på telefonen.
 H: Les opp skjermen: en rund knapp som leser hvilken som helst skjerm høyt

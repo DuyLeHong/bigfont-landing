@@ -27,7 +27,7 @@ S: Instale o BigFont :: Baixe grátis no Google Play e abra o aplicativo.
 S: Permita modificar as configurações do sistema :: O Android pede isso uma única vez. Ative a chave e volte ao aplicativo.
 S: Escolha um tamanho :: Faça o teste de visão, escolha um nível da lista ou digite sua própria porcentagem e veja a prévia.
 S: Toque em Aplicar :: O novo tamanho aparece na hora em todos os aplicativos que seguem o tamanho da fonte do sistema.
-P: Comece com um valor moderado, como 150% ou 200%, e use por um dia. Tamanhos muito grandes podem cortar o texto em alguns aplicativos, então aumente aos poucos e defina um tamanho menor só para esses aplicativos.
+P: Comece com um valor moderado, como 150% ou 200%, e use por um dia.
 H: Perguntas frequentes
 Q: Tamanho da fonte é a mesma coisa que tamanho da exibição? :: Não. O tamanho da fonte aumenta só o texto. O tamanho da exibição aumenta a interface inteira, incluindo ícones e botões.
 Q: Por que alguns aplicativos ignoram meu tamanho de fonte? :: Alguns aplicativos, principalmente jogos e aplicativos com design próprio, usam tamanhos de texto fixos e não seguem a configuração do sistema. O tamanho da exibição ou a ampliação ainda funcionam neles.
@@ -89,7 +89,7 @@ P: Ative Ampliação em Configurações, em Acessibilidade. Um atalho ou três t
 H: 8. Deixe o celular ler para você
 P: Quando os olhos estão cansados, ouvir é mais fácil do que ler. O Selecionar para ouvir, em Acessibilidade, lê em voz alta tudo o que você toca na tela. O TalkBack vai além e descreve tudo, o que ajuda quem quase não enxerga a tela.
 H: 9. Use a câmera como lupa para o papel
-P: Letra miúda não está só no celular. A lupa do BigFont usa a câmera para ampliar bulas de remédio, contas e cardápios em até 8 vezes, com lanterna, botão de congelar imagem e alto contraste, e pode ler o texto impresso em voz alta.
+P: Letra miúda não está só no celular. A lupa do BigFont usa a câmera para ampliar bulas de remédio, contas e cardápios em até 10 vezes, com lanterna, botão de congelar imagem e alto contraste, e pode ler o texto impresso em voz alta.
 H: Configuração rápida em dois minutos
 S: Aumente o tamanho da fonte :: Em Configurações, em Tela, suba o controle de tamanho da fonte, ou use o BigFont se precisar de mais que o máximo.
 S: Ative o texto em negrito :: No mesmo menu, ative o texto em negrito e o texto em alto contraste.

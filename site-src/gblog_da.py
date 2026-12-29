@@ -142,7 +142,7 @@ P: Google Assistent kan ringe op, sende beskeder, sætte alarmer og åbne apps m
 H: 10. En enkel startskærm
 P: Fjern apps, du ikke bruger, behold én side med store ikoner, og læg de vigtigste kontakter på startskærmen. Mindre rod betyder mindre søgen.
 H: Gå ud over grænserne med BigFont
-P: For mange med nedsat syn er Androids største skrift stadig for lille. BigFont indstiller den til en hvilken som helst værdi mellem 100 % og 1000 % i alle apps, gratis og uden root. Luppen bruger kameraet til at forstørre breve, etiketter og regninger op til 8x, med lommelygte, frys-knap og høj kontrast, og den kan læse trykt tekst højt.
+P: For mange med nedsat syn er Androids største skrift stadig for lille. BigFont indstiller den til en hvilken som helst værdi mellem 100 % og 1000 % i alle apps, gratis og uden root. Luppen bruger kameraet til at forstørre breve, etiketter og regninger op til 10x, med lommelygte, frys-knap og høj kontrast, og den kan læse trykt tekst højt.
 S: Installer BigFont :: Download den gratis fra Google Play. En pårørende kan også sætte den op for dig.
 S: Vælg en størrelse :: Tag synstesten på 30 sekunder, eller skriv en procentsats, og se derefter forhåndsvisningen.
 S: Tryk på Anvend :: Giv lov til at ændre systemindstillinger én gang. Alle apps bruger den nye størrelse.

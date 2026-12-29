@@ -15,7 +15,7 @@ H: Een eenvoudiger scherm met grote knoppen
 P: BigFont heeft nu nog maar twee tabbladen. Tekstgrootte toont de grootte die je nu gebruikt en een lijst met kant-en-klare groottes, elk met een voorbeeldregel, zodat je ziet hoe groot het wordt voordat je op Toepassen tikt. Tools bevat al het andere. De knoppen zijn groot, de woorden kort, en de app blijft makkelijk te gebruiken, ook als de tekst van de telefoon heel groot is.
 H: Elke grootte van 50% tot 500%, en ongedaan maken met één tik
 P: Op het scherm Aangepaste grootte verschuif je de regelaar of tik je op plus en min, en een voorbeeldchat laat het resultaat meteen zien. Android zelf stopt bij 200% op nieuwe telefoons en bij ongeveer 130% op oudere. BigFont gaat tot 500% in alle apps die de tekstgrootte van het systeem volgen, en heeft geen root nodig.
-P: Nadat je een grootte hebt toegepast, laat BigFont de nieuwe grootte zien, met een knop Ongedaan maken. Is de tekst te groot of te klein, dan zet één tik de vorige grootte terug. Boven 200% kunnen sommige apps woorden afkappen, daarom waarschuwt de app je eerst, en je kunt altijd terug naar de normale grootte.
+P: Nadat je een grootte hebt toegepast, laat BigFont de nieuwe grootte zien, met een knop Ongedaan maken. Is de tekst te groot of te klein, dan zet één tik de vorige grootte terug.
 H: Papieren voorlezen: brieven, rekeningen en medicijndoosjes voorgelezen
 P: Kleine lettertjes op papier zijn vaak moeilijker te lezen dan op de telefoon. Open Papieren voorlezen, richt de camera op een brief, een rekening of een medicijndoosje en maak een foto. BigFont vindt de woorden, toont ze in grote letters en leest ze voor. Je kunt ook een foto kiezen die al op de telefoon staat.
 H: Scherm voorlezen: een ronde knop die elk scherm voorleest

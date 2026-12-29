@@ -142,7 +142,7 @@ P: Google-ren Laguntzaileak deiak egin, mezuak bidali, alarmak ezarri eta aplika
 H: 10. Hasierako pantaila sinpleagoa
 P: Kendu erabiltzen ez dituzun aplikazioak, utzi orri bakarra ikono handiekin eta jarri kontaktu garrantzitsuenak hasierako pantailan. Nahaste gutxiagok bilaketa gutxiago esan nahi du.
 H: Mugak gainditu BigFontekin
-P: Ikusmen urria duten askorentzat, Androideko letra handiena oraindik txikiegia da. BigFontek % 100 eta % 1000 arteko edozein baliotan ezartzen du aplikazio guztietan, doan eta root gabe. Haren lupak kamera erabiltzen du gutunak, etiketak eta fakturak 8 aldiz handitzeko, linterna, irudia izozteko botoia eta kontraste handia ditu, eta inprimatutako testua ozen irakur dezake.
+P: Ikusmen urria duten askorentzat, Androideko letra handiena oraindik txikiegia da. BigFontek % 100 eta % 1000 arteko edozein baliotan ezartzen du aplikazio guztietan, doan eta root gabe. Haren lupak kamera erabiltzen du gutunak, etiketak eta fakturak 10 aldiz handitzeko, linterna, irudia izozteko botoia eta kontraste handia ditu, eta inprimatutako testua ozen irakur dezake.
 S: Instalatu BigFont :: Deskargatu doan Google Playtik. Senide batek konfigura diezazuke.
 S: Aukeratu tamaina bat :: Egin 30 segundoko ikusmen-proba edo idatzi ehuneko bat, eta begiratu aurrebista.
 S: Sakatu Aplikatu :: Eman behin baimena sistemaren ezarpenak aldatzeko. Aplikazio guztiek tamaina berria erabiliko dute.

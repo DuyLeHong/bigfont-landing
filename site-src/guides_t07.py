@@ -213,10 +213,10 @@ g('is', 'Leiðbeiningar',
 |Hvaða leturstærð er best fyrir eldri borgara?|Það er engin ein stærð fyrir alla: hún fer eftir sjóninni og skjánum. Byrjaðu á sjónprófinu í BigFont og farðu einu þrepi ofar ef þau þurfa enn að píra augun.
 |Get ég gert þetta án þess að hafa símann þeirra í höndunum?|Já. Sendu þeim tengilinn eða QR-kóðann úr BigFont. Þegar þau setja upp og opna forritið er stærðin sem þú valdir tilbúin.''',
 '''Svona notar þú símann sem stækkunargler sem les texta upphátt
-|Breyttu Android-síma í stækkunargler: allt að 8x aðdráttur á lyfjamiða, matseðla og reikninga, með ljósi og birtuskilum, og textinn lesinn upphátt.
-|Þú getur notað myndavélina í Android-síma sem stækkunargler. Stækkunarglerið í ókeypis forritinu BigFont stækkar allt að 8x, lýsir upp síðuna með vasaljósinu, frystir myndina og les textann upphátt.
+|Breyttu Android-síma í stækkunargler: allt að 10x aðdráttur á lyfjamiða, matseðla og reikninga, með ljósi og birtuskilum, og textinn lesinn upphátt.
+|Þú getur notað myndavélina í Android-síma sem stækkunargler. Stækkunarglerið í ókeypis forritinu BigFont stækkar allt að 10x, lýsir upp síðuna með vasaljósinu, frystir myndina og les textann upphátt.
 |Opnaðu stækkunarglerið|Settu upp BigFont af Google Play, opnaðu það og ýttu á stækkunarglerið. Leyfðu aðgang að myndavélinni þegar Android spyr.
-|Beindu og stækkaðu|Haltu símanum yfir textanum og stækkaðu allt að 8x. Kveiktu á vasaljósinu í daufri birtu.
+|Beindu og stækkaðu|Haltu símanum yfir textanum og stækkaðu allt að 10x. Kveiktu á vasaljósinu í daufri birtu.
 |Frystu myndina|Frystu myndina svo þú getir lesið án þess að halda símanum kyrrum og kveiktu á miklum birtuskilum ef prentið er dauft.
 |Hlustaðu á textann|Ýttu á upplestrarhnappinn og síminn les upp textann sem hann sér.
 |Hentugt fyrir lyfjamiða, matseðla á veitingastöðum, reikninga, verðmiða og leiðbeiningar með smáu letri.
@@ -245,10 +245,10 @@ g('rm', 'Guidas',
 |Tge grondezza da scrittira è la meglra per seniors?|I na dat betg ina suletta grondezza: quai dependa da la vesida e dal visur. Cumenzai cun il test dals egls en BigFont ed engrondì per in stgalim, sch'els ston anc adina serrar mez ils egls.
 |Poss jau far quai senza avair lur telefonin en maun?|Gea. Tramettai ad els il link u il code QR da BigFont. Cur ch'els installeschan ed avran l'app, è la grondezza che Vus avais tschernì pronta.''',
 '''Co duvrar il telefonin sco marella che legia il text ad auta vusch
-|Faschai d'in telefonin Android ina marella: zoom fin a 8x sin etichettas da medicaments, cartas da menu e quints, cun glisch e contrast, ed il text vegn legì ad auta vusch.
-|Vus pudais duvrar la camera d'in telefonin Android sco marella. La marella en l'app gratuita BigFont engrondescha fin a 8x, sclerescha la pagina cun la lampa da giaglioffa, ferma il maletg e legia il text ad auta vusch.
+|Faschai d'in telefonin Android ina marella: zoom fin a 10x sin etichettas da medicaments, cartas da menu e quints, cun glisch e contrast, ed il text vegn legì ad auta vusch.
+|Vus pudais duvrar la camera d'in telefonin Android sco marella. La marella en l'app gratuita BigFont engrondescha fin a 10x, sclerescha la pagina cun la lampa da giaglioffa, ferma il maletg e legia il text ad auta vusch.
 |Avrir la marella|Installai BigFont da Google Play, avri l'app e tutgai la marella. Permettai l'access a la camera cur che Android dumonda.
-|Drizzar ed engrondir|Tegnai il telefonin sur il text ed engrondì fin a 8x. Envidai la lampa da giaglioffa sch'i ha pauca glisch.
+|Drizzar ed engrondir|Tegnai il telefonin sur il text ed engrondì fin a 10x. Envidai la lampa da giaglioffa sch'i ha pauca glisch.
 |Fermar il maletg|Fermai il maletg per pudair leger senza stuair tegnair airi il telefonin, ed activai il contrast aut sche la stampa è sblatga.
 |Tadlar il text|Tutgai il buttun per leger ad auta vusch ed il telefonin di il text ch'el vesa.
 |Pratic per etichettas da medicaments, cartas da menu, quints, etichettas da pretsch ed instrucziuns en scrittira pitschna.

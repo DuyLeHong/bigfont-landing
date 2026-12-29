@@ -31,7 +31,7 @@ P: Du kan beholde begge appene, men bare én app bør endre systemets skriftstø
 H: Vanlige spørsmål
 Q: Er BigFont virkelig gratis på 300 %, 400 % og 500 %? :: Ja. Alle størrelser fra 50 % til 500 % er gratis i BigFont.
 Q: Fungerer BigFont på telefoner fra Samsung, Motorola, OnePlus og Google Pixel? :: Ja. BigFont fungerer på Android 7.0 og nyere, på telefoner, nettbrett og sammenleggbare telefoner fra alle store merker, og krever ikke root.
-Q: Ser appene rare ut med veldig stor tekst? :: Over 200 % kan noen apper kutte av ord, og derfor advarer BigFont deg først. Prøv 150 % eller 200 % først, og bruk Angre hvis størrelsen blir for stor.
+Q: Hvilken størrelse bør jeg begynne med? :: Prøv 150 % eller 200 % først, og bruk Angre hvis størrelsen blir for stor.
 Q: Kan jeg bruke BigFont og Big Font-skift skriftstørrelse sammen? :: Du kan installere begge, men la bare én av dem stille inn tekststørrelsen. Ellers kan den ene appen endre størrelsen den andre har satt.
 ''', '''
 T: En bedre lupe-app for liten tekst: BigFont leser den opp

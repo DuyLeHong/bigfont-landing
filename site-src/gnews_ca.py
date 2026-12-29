@@ -15,7 +15,7 @@ H: Una pantalla més senzilla amb botons grans
 P: BigFont ara només té dues pestanyes. Mida de la lletra mostra la mida que fas servir ara i una llista de mides preparades, cadascuna amb una línia d'exemple, perquè vegis com és de gran abans de tocar Aplica. Eines conté tota la resta. Els botons són grans, les paraules són curtes i l'aplicació continua sent fàcil d'utilitzar fins i tot quan la lletra del mòbil és molt gran.
 H: Qualsevol mida del 50 % al 500 %, i un toc per desfer
 P: A la pantalla Mida personalitzada mous un control lliscant o toques més i menys, i un xat d'exemple mostra el resultat a l'instant. Android per si sol s'atura al 200 % als mòbils nous i al voltant del 130 % als més antics. BigFont arriba al 500 % a totes les aplicacions que segueixen la mida de lletra del sistema, i no necessita root.
-P: Després d'aplicar una mida, BigFont et diu la nova mida i mostra un botó Desfés. Si la lletra queda massa gran o massa petita, un toc recupera la mida que tenies abans. Per sobre del 200 % algunes aplicacions poden tallar paraules, per això l'aplicació t'avisa abans, i sempre pots tornar a la mida normal.
+P: Després d'aplicar una mida, BigFont et diu la nova mida i mostra un botó Desfés. Si la lletra queda massa gran o massa petita, un toc recupera la mida que tenies abans.
 H: Llegir papers: cartes, factures i capses de medicaments en veu alta
 P: La lletra petita en paper sovint és més difícil de llegir que la del mòbil. Obre Llegir papers, apunta la càmera a una carta, una factura o una capsa de medicaments i fes una foto. BigFont troba les paraules, les mostra en lletra gran i les llegeix en veu alta. També pots triar una foto que ja sigui al mòbil.
 H: Llegir la pantalla: un botó rodó que llegeix en veu alta qualsevol pantalla

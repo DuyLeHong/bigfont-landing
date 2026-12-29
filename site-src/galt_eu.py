@@ -31,7 +31,7 @@ P: Bi aplikazioak mantendu ditzakezu, baina utzi bakar bati sistemaren letra-tam
 H: Ohiko galderak
 Q: BigFont benetan doakoa al da % 300, % 400 eta % 500ean? :: Bai. BigFonten % 50etik % 500erako tamaina guztiak doakoak dira.
 Q: BigFontek funtzionatzen al du Samsung, Xiaomi, Motorola eta Google Pixel telefonoetan? :: Bai. BigFontek Android 7.0 edo berriagoan funtzionatzen du, marka nagusi guztien telefono, tableta eta telefono tolesgarrietan, root gabe.
-Q: Aplikazioak gaizki ikusiko al dira testu oso handiarekin? :: % 200etik gora aplikazio batzuek hitzak moztu ditzakete, horregatik BigFontek aldez aurretik ohartarazten dizu. Probatu lehenik % 150 edo % 200 eta erabili Desegin gehiegi bada.
+Q: Zein tamainarekin hasi behar dut? :: Probatu lehenik % 150 edo % 200 eta erabili Desegin gehiegi bada.
 Q: Erabil al dezaket BigFont Big Font (change font size) aplikazioarekin batera? :: Biak instala ditzakezu, baina utzi bakar bati testu-tamaina ezartzen. Bestela, aplikazio batek besteak ezarritako tamaina alda dezake.
 ''', '''
 T: Letra txikirako lupa-aplikazio hobea: BigFontek ozen irakurtzen du

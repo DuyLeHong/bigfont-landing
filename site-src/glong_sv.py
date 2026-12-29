@@ -27,7 +27,7 @@ S: Installera BigFont :: Ladda ner den gratis från Google Play och öppna den.
 S: Tillåt ändring av systeminställningar :: Android frågar bara en gång. Slå på reglaget och gå tillbaka till appen.
 S: Välj en storlek :: Gör syntestet, välj en nivå i listan eller skriv in en egen procentsats, och titta på förhandsvisningen.
 S: Tryck på Verkställ :: Den nya storleken visas direkt i alla appar som följer systemets teckenstorlek.
-P: Börja med ett måttligt värde som 150 % eller 200 % och använd det en dag. Mycket stora storlekar kan klippa text i vissa appar, så höj stegvis och ställ in en mindre storlek bara för de apparna.
+P: Börja med ett måttligt värde som 150 % eller 200 % och använd det en dag.
 H: Vanliga frågor
 Q: Är teckenstorlek samma sak som visningsstorlek? :: Nej. Teckenstorleken skalar bara text. Visningsstorleken skalar hela gränssnittet, även ikoner och knappar.
 Q: Varför struntar vissa appar i min teckenstorlek? :: Några appar, främst spel och appar med egen design, använder fasta textstorlekar och följer inte systeminställningen. Visningsstorlek och förstoring fungerar ändå i dem.
@@ -89,7 +89,7 @@ P: Slå på Förstoring i Inställningar under Tillgänglighet. En genväg eller
 H: 8. Låt telefonen läsa för dig
 P: När ögonen är trötta är det lättare att lyssna än att läsa. Textuppläsning under Tillgänglighet läser upp allt du trycker på på skärmen. TalkBack går längre och beskriver allt, vilket hjälper den som knappt kan se skärmen.
 H: 9. Använd kameran som förstoringsglas för papper
-P: Finstilt finns inte bara i telefonen. Förstoringsglaset i BigFont använder kameran för att förstora medicinetiketter, räkningar och menyer upp till 8 gånger, med ficklampa, frysknapp och hög kontrast, och det kan läsa upp tryckt text.
+P: Finstilt finns inte bara i telefonen. Förstoringsglaset i BigFont använder kameran för att förstora medicinetiketter, räkningar och menyer upp till 10 gånger, med ficklampa, frysknapp och hög kontrast, och det kan läsa upp tryckt text.
 H: Snabb inställning på två minuter
 S: Höj teckenstorleken :: I Inställningar under Skärm drar du upp reglaget för teckenstorlek, eller använder BigFont om du behöver mer än maxvärdet.
 S: Slå på fet text :: I samma meny slår du på fet text och text med hög kontrast.

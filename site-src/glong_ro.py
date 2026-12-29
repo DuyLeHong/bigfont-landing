@@ -27,7 +27,7 @@ S: Instalează BigFont :: Descarc-o gratuit din Google Play și deschide-o.
 S: Permite modificarea setărilor de sistem :: Android cere acest lucru o singură dată. Activează comutatorul și revino în aplicație.
 S: Alege o dimensiune :: Fă testul de vedere, alege un nivel din listă sau scrie propriul procent și uită-te la previzualizare.
 S: Atinge Aplică :: Noua dimensiune apare imediat în toate aplicațiile care respectă dimensiunea fontului de sistem.
-P: Începe cu o valoare moderată, cum ar fi 150% sau 200%, și folosește-o o zi. Dimensiunile foarte mari pot tăia textul în unele aplicații, așa că mărește treptat și setează o dimensiune mai mică doar pentru acele aplicații.
+P: Începe cu o valoare moderată, cum ar fi 150% sau 200%, și folosește-o o zi.
 H: Întrebări frecvente
 Q: Dimensiunea fontului este același lucru cu dimensiunea afișării? :: Nu. Dimensiunea fontului redimensionează doar textul. Dimensiunea afișării redimensionează întreaga interfață, inclusiv pictogramele și butoanele.
 Q: De ce unele aplicații ignoră dimensiunea fontului meu? :: Câteva aplicații, mai ales jocuri și aplicații cu design propriu, folosesc dimensiuni fixe ale textului și nu urmează setarea sistemului. Dimensiunea afișării sau mărirea funcționează totuși în ele.
@@ -89,7 +89,7 @@ P: Activează Mărirea în Setări, la Accesibilitate. O comandă rapidă sau tr
 H: 8. Lasă telefonul să îți citească
 P: Când ochii sunt obosiți, este mai ușor să asculți decât să citești. Selectează și ascultă, de la Accesibilitate, citește cu voce tare orice atingi pe ecran. TalkBack merge mai departe și descrie totul, ceea ce îi ajută pe cei care abia văd ecranul.
 H: 9. Folosește camera ca lupă pentru hârtie
-P: Scrisul mărunt nu este doar pe telefon. Lupa din BigFont folosește camera ca să mărească de până la 8 ori etichete de medicamente, facturi și meniuri, cu lanternă, buton de înghețare a imaginii și contrast ridicat, și poate citi cu voce tare textul tipărit.
+P: Scrisul mărunt nu este doar pe telefon. Lupa din BigFont folosește camera ca să mărească de până la 10 ori etichete de medicamente, facturi și meniuri, cu lanternă, buton de înghețare a imaginii și contrast ridicat, și poate citi cu voce tare textul tipărit.
 H: Configurare rapidă în două minute
 S: Mărește dimensiunea fontului :: În Setări, la Afișaj, ridică glisorul pentru dimensiunea fontului sau folosește BigFont dacă ai nevoie de mai mult decât maximul.
 S: Activează textul aldin :: În același meniu, activează textul aldin și textul cu contrast ridicat.
