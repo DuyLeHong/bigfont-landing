@@ -1,0 +1,62 @@
+{
+"android-accessibility-settings-for-low-vision": {
+"t": "Android gyengénlátóknak: 10 kisegítő beállítás"
+},
+"android-read-text-aloud": {
+"t": "Szöveg felolvasása Androidon: így kapcsolható be"
+},
+"best-font-size-for-reading-on-phone": {
+"t": "Mekkora betűméret a legjobb a telefonon olvasáshoz?"
+},
+"big-font-change-font-size-alternative": {
+"t": "Ingyenes alternatíva a Big Font (change font size) helyett"
+},
+"big-launcher-alternative-seniors": {
+"t": "BIG Launcher alternatíva: egyszerű telefon időseknek"
+},
+"bigger-text-than-android-maximum": {
+"t": "Betűméret növelése Androidon a maximum fölé"
+},
+"biggy-5-50-new-design-read-aloud-call-family": {
+"t": "BigFont 5.50: új külső, 500%-os szöveg, felolvasás"
+},
+"dark-mode-or-light-mode-for-eyes": {
+"t": "Sötét vagy világos mód: melyik jobb a szemnek?"
+},
+"different-font-size-for-each-app-android": {
+"t": "Külön betűméret minden alkalmazáshoz Androidon"
+},
+"font-size-vs-display-size-android": {
+"t": "Betűméret és megjelenítési méret: mi a különbség?"
+},
+"magnifier-app-alternative-reads-aloud": {
+"t": "Nagyító alkalmazás apró betűkhöz, amely fel is olvas"
+},
+"make-android-phone-easier-to-read": {
+"t": "Kicsi a betű a telefonon? 9 módszer a nagyításra"
+},
+"make-web-pages-bigger-android-browser": {
+"t": "Betűméret növelése Chrome-ban Androidon"
+},
+"make-whatsapp-text-bigger": {
+"t": "WhatsApp betűméret növelése Androidon"
+},
+"phone-camera-magnifier-read-aloud": {
+"t": "Nagyító a telefonon, amely fel is olvassa a szöveget"
+},
+"phone-eye-strain-20-20-20-rule": {
+"t": "Fáradt a szeme a telefontól? A 20-20-20 szabály"
+},
+"phone-text-size-changed-by-itself-reset": {
+"t": "Magától megváltozott a betűméret? Így állítsa vissza"
+},
+"read-phone-screen-in-sunlight": {
+"t": "Nem látszik a kijelző napfényben? Ez segít"
+},
+"set-up-phone-for-elderly-parents": {
+"t": "Telefon beállítása időseknek: nagy betűk"
+},
+"why-phone-text-is-harder-to-read-after-40": {
+"t": "Miért nehezebb 40 felett olvasni a telefonon?"
+}
+}

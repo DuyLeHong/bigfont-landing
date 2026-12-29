@@ -1,8 +1,8 @@
 {
  "title": "Teste do tamanho do texto: veja como fica o texto grande num telemóvel",
- "meta": "Teste gratuito do tamanho do texto online. Mova o controlo deslizante de 100% a 1000% e veja como ficariam as mensagens, uma notificação e as definições num telemóvel Android. Não é preciso instalar nada.",
+ "meta": "Teste gratuito do tamanho do texto online. Mova o controlo deslizante de 100% a 500% e veja como ficariam as mensagens, uma notificação e as definições num telemóvel Android. Não é preciso instalar nada.",
  "h1": "Teste do tamanho do texto: que tamanho deve ter o texto do seu telemóvel?",
- "answer": "Mova o controlo deslizante e veja como ficam as mensagens, uma notificação e o ecrã de definições em cada tamanho. As definições do próprio Android param nos 200% (cerca de 130% em telemóveis mais antigos). A BigFont vai até 1000% em todas as apps.",
+ "answer": "Mova o controlo deslizante e veja como ficam as mensagens, uma notificação e o ecrã de definições em cada tamanho. As definições do próprio Android param nos 200% (cerca de 130% em telemóveis mais antigos). A BigFont vai até 500% em todas as apps.",
  "crumb": "Teste do tamanho do texto",
  "size_label": "Tamanho do texto",
  "chip_normal": "Normal",
@@ -34,6 +34,6 @@
  "q3": "A pré-visualização é exata?",
  "a3": "É aproximada, mas cada telemóvel e cada app mostram o texto de forma um pouco diferente. Use-a para comparar tamanhos e depois faça o ajuste fino na BigFont, que mostra uma pré-visualização em tempo real antes de tocar em Aplicar.",
  "card_title": "Teste do tamanho do texto: veja como fica o texto grande num telemóvel",
- "card_desc": "Experimente tamanhos de 100% a 1000% num ecrã de telemóvel de exemplo antes de mudar alguma coisa no seu telemóvel.",
+ "card_desc": "Experimente tamanhos de 100% a 500% num ecrã de telemóvel de exemplo antes de mudar alguma coisa no seu telemóvel.",
  "guide_link": "Não sabe de que tamanho precisa? Experimente o teste do tamanho do texto."
 }

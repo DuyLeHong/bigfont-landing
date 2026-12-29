@@ -1,8 +1,8 @@
 {
  "title": "Leturstærðarpróf: sjáðu hvernig stór texti lítur út í síma",
- "meta": "Ókeypis leturstærðarpróf á netinu. Færðu sleðann frá 100% upp í 1000% og sjáðu hvernig skilaboð, tilkynning og stillingar myndu líta út í Android-síma. Ekkert þarf að setja upp.",
+ "meta": "Ókeypis leturstærðarpróf á netinu. Færðu sleðann frá 100% upp í 500% og sjáðu hvernig skilaboð, tilkynning og stillingar myndu líta út í Android-síma. Ekkert þarf að setja upp.",
  "h1": "Leturstærðarpróf: hversu stór á textinn í símanum þínum að vera?",
- "answer": "Færðu sleðann og sjáðu hvernig skilaboð, tilkynning og stillingaskjárinn líta út í hverri stærð. Stillingar Android sjálfs stoppa við 200% (um 130% í eldri símum). BigFont fer upp í 1000% í öllum forritum.",
+ "answer": "Færðu sleðann og sjáðu hvernig skilaboð, tilkynning og stillingaskjárinn líta út í hverri stærð. Stillingar Android sjálfs stoppa við 200% (um 130% í eldri símum). BigFont fer upp í 500% í öllum forritum.",
  "crumb": "Leturstærðarpróf",
  "size_label": "Leturstærð",
  "chip_normal": "Venjuleg",
@@ -34,6 +34,6 @@
  "q3": "Er forskoðunin nákvæm?",
  "a3": "Hún er nálægt því, en hver sími og hvert forrit birtir texta aðeins öðruvísi. Notaðu hana til að bera saman stærðir og fínstilltu svo í BigFont, sem sýnir forskoðun í rauntíma áður en þú ýtir á Nota.",
  "card_title": "Leturstærðarpróf: sjáðu hvernig stór texti lítur út í síma",
- "card_desc": "Prófaðu stærðir frá 100% upp í 1000% á sýnishorni af símaskjá áður en þú breytir einhverju í símanum þínum.",
+ "card_desc": "Prófaðu stærðir frá 100% upp í 500% á sýnishorni af símaskjá áður en þú breytir einhverju í símanum þínum.",
  "guide_link": "Ekki viss um hvaða stærð þú þarft? Prófaðu leturstærðarprófið."
 }

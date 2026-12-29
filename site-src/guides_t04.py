@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 g('sv', 'Guider',
-'''Så gör du texten större än Androids maxstorlek
-|Tar Androids reglage för teckenstorlek slut för tidigt? Så kommer du upp till 1000 % i alla appar med gratisappen BigFont, utan root.
+'''Så gör du texten i mobilen större än Androids maxstorlek
+|Har du redan valt största textstorleken men texten är ändå för liten? Så förstorar du texten upp till 500 % i alla appar med gratisappen BigFont, utan root.
 |Androids egna inställningar stannar vid ett fast maxvärde: 200 % i Android 14 och senare, mindre på äldre telefoner. Vill du gå längre installerar du gratisappen BigFont: den ökar teckenstorleken upp till 1000 % i alla appar, utan root.
 |Installera BigFont|Ladda ner den gratis från Google Play till telefonen eller surfplattan.
 |Tillåt ändring av systeminställningar|Android frågar bara en gång. Slå på reglaget och gå tillbaka till appen.
@@ -10,7 +10,7 @@ g('sv', 'Guider',
 |Mycket stora storlekar kan göra att text klipps av i vissa appar. Ge de apparna en egen, mindre storlek med inställningen per app, eller gå tillbaka till 100 % med ett tryck.
 |Vilken är den största teckenstorleken i Android?|I Androids inställningar är den 200 % i Android 14 och senare och ungefär 130 % i äldre versioner. Med BigFont kan du gå upp till 1000 %.
 |Måste jag roota telefonen?|Nej. BigFont behöver bara behörighet att ändra systeminställningar, och den ger du med ett reglage.''',
-'''Så ställer du in en telefon för äldre föräldrar: stor och lättläst text
+'''Så ställer du in en mobil för äldre: stor text och enkel att använda
 |En enkel inställning i 4 steg för en förälders eller mor- och farförälders Android-telefon: större text i alla appar, rätt storlek för varje app och ett förstoringsglas för finstilt text.
 |Det snabbaste sättet att göra en Android-telefon lättläst för en förälder eller mor- och farförälder är att förstora texten i alla appar. Med gratisappen BigFont gör du det på deras telefon på en minut, eller så väljer du storleken på din egen telefon och skickar den som länk eller QR-kod.
 |Installera BigFont på deras telefon|Den är gratis på Google Play och fungerar på Android 7.0 och senare.
@@ -32,8 +32,8 @@ g('sv', 'Guider',
 |Är förstoringsglaset gratis?|Ja. Det ingår i BigFont, som är gratis att ladda ner.''')
 
 g('da', 'Guider',
-'''Sådan gør du teksten større end Androids maksimum
-|Stopper Androids skyder til skriftstørrelse for tidligt? Sådan kommer du op på 1000 % i alle apps med den gratis app BigFont, uden root.
+'''Sådan gør du teksten på telefonen større end Androids maksimum
+|Står skriftstørrelsen allerede på maksimum, og er teksten stadig for lille? Sådan forstørrer du teksten op til 500 % i alle apps med den gratis app BigFont, uden root.
 |Androids egne indstillinger stopper ved et fast maksimum: 200 % i Android 14 og nyere, mindre på ældre telefoner. Vil du længere, skal du installere den gratis app BigFont: den øger skriftstørrelsen op til 1000 % i alle apps, uden root.
 |Installer BigFont|Hent den gratis i Google Play på telefonen eller tabletten.
 |Tillad ændring af systemindstillinger|Android spørger kun én gang. Slå kontakten til, og gå tilbage til appen.
@@ -42,7 +42,7 @@ g('da', 'Guider',
 |Meget store størrelser kan skære teksten af i nogle apps. Giv de apps deres egen, mindre størrelse med indstillingen pr. app, eller gå tilbage til 100 % med ét tryk.
 |Hvad er den største skriftstørrelse i Android?|I Androids indstillinger er den 200 % i Android 14 og nyere og cirka 130 % i ældre versioner. Med BigFont kan du gå op til 1000 %.
 |Skal jeg roote telefonen?|Nej. BigFont skal kun have tilladelse til at ændre systemindstillinger, og den giver du med én kontakt.''',
-'''Sådan sætter du en telefon op til ældre forældre: stor og letlæselig tekst
+'''Sådan sætter du en telefon op til ældre: stor tekst og nem at bruge
 |En enkel opsætning i 4 trin til en forælders eller bedsteforælders Android-telefon: større tekst i alle apps, den rigtige størrelse til hver app og en lup til det med småt.
 |Den hurtigste måde at gøre en Android-telefon let at læse for en forælder eller bedsteforælder er at forstørre teksten i alle apps. Med den gratis app BigFont gør du det på deres telefon på et minut, eller du vælger størrelsen på din egen telefon og sender den som link eller QR-kode.
 |Installer BigFont på deres telefon|Den er gratis i Google Play og virker på Android 7.0 og nyere.
@@ -64,8 +64,8 @@ g('da', 'Guider',
 |Er luppen gratis?|Ja. Den er en del af BigFont, som er gratis at hente.''')
 
 g('no', 'Veiledninger',
-'''Slik gjør du teksten større enn Androids maksimum
-|Stopper Androids glidebryter for skriftstørrelse for tidlig? Slik kommer du opp til 1000 % i alle apper med gratisappen BigFont, uten root.
+'''Slik gjør du teksten på telefonen større enn Androids maksimum
+|Står skriftstørrelsen allerede på maks, og er teksten fortsatt for liten? Slik forstørrer du teksten opptil 500 % i alle apper med gratisappen BigFont, uten root.
 |Androids egne innstillinger stopper på et fast maksimum: 200 % i Android 14 og nyere, mindre på eldre telefoner. Vil du lenger, installerer du gratisappen BigFont: den øker skriftstørrelsen opptil 1000 % i alle apper, uten root.
 |Installer BigFont|Last den ned gratis fra Google Play på telefonen eller nettbrettet.
 |Tillat endring av systeminnstillinger|Android spør bare én gang. Slå på bryteren og gå tilbake til appen.
@@ -74,7 +74,7 @@ g('no', 'Veiledninger',
 |Veldig store størrelser kan kutte teksten i noen apper. Gi de appene sin egen, mindre størrelse med innstillingen per app, eller gå tilbake til 100 % med ett trykk.
 |Hva er den største skriftstørrelsen i Android?|I Androids innstillinger er den 200 % i Android 14 og nyere og omtrent 130 % i eldre versjoner. Med BigFont kan du gå opp til 1000 %.
 |Må jeg roote telefonen?|Nei. BigFont trenger bare tillatelse til å endre systeminnstillinger, og den gir du med én bryter.''',
-'''Slik setter du opp en telefon for eldre foreldre: stor og lettlest tekst
+'''Slik setter du opp en telefon for eldre: stor tekst og enkel å bruke
 |Et enkelt oppsett i 4 trinn for Android-telefonen til foreldre eller besteforeldre: større tekst i alle apper, riktig størrelse for hver app og en lupe for liten skrift.
 |Den raskeste måten å gjøre en Android-telefon lett å lese for en forelder eller besteforelder er å forstørre teksten i alle apper. Med gratisappen BigFont gjør du det på telefonen deres på ett minutt, eller du velger størrelsen på din egen telefon og sender den som lenke eller QR-kode.
 |Installer BigFont på telefonen deres|Den er gratis på Google Play og fungerer på Android 7.0 og nyere.
@@ -97,8 +97,8 @@ g('no', 'Veiledninger',
 
 g('fi', 'Oppaat',
 '''Näin teet tekstistä suurempaa kuin Androidin enimmäiskoko
-|Loppuuko Androidin fonttikoon liukusäädin liian aikaisin? Näin pääset 1000 %:iin kaikissa sovelluksissa ilmaisella BigFont -sovelluksella, ilman roottausta.
-|Androidin omat asetukset pysähtyvät kiinteään enimmäisarvoon: 200 % Android 14:ssä ja uudemmissa, vanhemmissa puhelimissa vähemmän. Jos haluat suurempaa, asenna ilmainen BigFont -sovellus: se suurentaa fonttikoon jopa 1000 %:iin kaikissa sovelluksissa, ilman roottausta.
+|Onko fonttikoko jo suurimmillaan ja teksti silti liian pientä? Näin suurennat tekstin jopa 500 %:iin kaikissa sovelluksissa ilmaisella BigFont-sovelluksella, ilman roottausta.
+|Androidin omat asetukset pysähtyvät kiinteään enimmäisarvoon: 200 % Android 14:ssä ja uudemmissa, vanhemmissa puhelimissa vähemmän. Jos haluat suurempaa, asenna ilmainen BigFont-sovellus: se suurentaa fonttikoon jopa 1000 %:iin kaikissa sovelluksissa, ilman roottausta.
 |Asenna BigFont|Lataa se ilmaiseksi Google Playsta puhelimeen tai tablettiin.
 |Salli järjestelmäasetusten muuttaminen|Android kysyy vain kerran. Kytke valitsin päälle ja palaa sovellukseen.
 |Valitse koko|Tee 30 sekunnin näkötesti, valitse koko väliltä 100–1000 % tai kirjoita oma prosenttiluku. Esikatselu näyttää, miltä teksti tulee näyttämään.
@@ -106,9 +106,9 @@ g('fi', 'Oppaat',
 |Hyvin suurilla kooilla teksti voi leikkautua joissakin sovelluksissa. Anna niille oma, pienempi koko sovelluskohtaisella asetuksella tai palaa 100 %:iin yhdellä napautuksella.
 |Mikä on Androidin suurin fonttikoko?|Androidin asetuksissa se on 200 % Android 14:ssä ja uudemmissa ja noin 130 % vanhemmissa versioissa. BigFontilla pääset 1000 %:iin asti.
 |Pitääkö puhelin rootata?|Ei. BigFont tarvitsee vain luvan muuttaa järjestelmäasetuksia, ja sen annat yhdellä valitsimella.''',
-'''Näin määrität puhelimen ikääntyneille vanhemmille: suuri ja helppolukuinen teksti
+'''Näin määrität puhelimen ikäihmiselle: suuri teksti ja helppo käyttää
 |Helppo neljän vaiheen määritys vanhempien tai isovanhempien Android-puhelimeen: suurempi teksti kaikissa sovelluksissa, sopiva koko jokaiselle sovellukselle ja suurennuslasi pientä tekstiä varten.
-|Nopein tapa tehdä Android-puhelimesta helppolukuinen vanhemmalle tai isovanhemmalle on suurentaa teksti kaikissa sovelluksissa. Ilmaisella BigFont -sovelluksella teet sen heidän puhelimessaan minuutissa, tai voit valita koon omassa puhelimessasi ja lähettää sen linkkinä tai QR-koodina.
+|Nopein tapa tehdä Android-puhelimesta helppolukuinen vanhemmalle tai isovanhemmalle on suurentaa teksti kaikissa sovelluksissa. Ilmaisella BigFont-sovelluksella teet sen heidän puhelimessaan minuutissa, tai voit valita koon omassa puhelimessasi ja lähettää sen linkkinä tai QR-koodina.
 |Asenna BigFont heidän puhelimeensa|Se on ilmainen Google Playssa ja toimii Android 7.0:ssa ja uudemmissa.
 |Etsi heidän silmilleen sopiva koko|Pyydä heitä tekemään 30 sekunnin näkötesti: he napauttavat pienintä riviä, jonka pystyvät lukemaan vaivatta, ja sovellus ehdottaa kokoa.
 |Tai määritä etänä|Valitse oman puhelimesi BigFontissa läheisen puolesta määrittäminen, valitse koko ja lähetä linkki tai QR-koodi. Koko on valmiina heti, kun he avaavat sovelluksen.
@@ -118,7 +118,7 @@ g('fi', 'Oppaat',
 |Voinko tehdä sen ilman, että heidän puhelimensa on kädessäni?|Kyllä. Lähetä heille linkki tai QR-koodi BigFontista. Kun he asentavat ja avaavat sovelluksen, valitsemasi koko on valmiina.''',
 '''Näin käytät puhelinta suurennuslasina, joka lukee tekstin ääneen
 |Tee Android-puhelimesta suurennuslasi: zoomaa jopa 8-kertaiseksi lääkepakkauksiin, ruokalistoihin ja laskuihin, lisää valoa ja kontrastia ja kuuntele teksti ääneen luettuna.
-|Voit käyttää Android-puhelimen kameraa suurennuslasina. Ilmaisen BigFont -sovelluksen suurennuslasi zoomaa jopa 8-kertaiseksi, valaisee sivun taskulampulla, pysäyttää kuvan ja lukee tekstin ääneen.
+|Voit käyttää Android-puhelimen kameraa suurennuslasina. Ilmaisen BigFont-sovelluksen suurennuslasi zoomaa jopa 8-kertaiseksi, valaisee sivun taskulampulla, pysäyttää kuvan ja lukee tekstin ääneen.
 |Avaa suurennuslasi|Asenna BigFont Google Playsta, avaa se ja napauta suurennuslasia. Salli kameran käyttö, kun Android kysyy.
 |Kohdista ja zoomaa|Pidä puhelinta tekstin yllä ja zoomaa jopa 8-kertaiseksi. Sytytä taskulamppu hämärässä.
 |Pysäytä kuva|Pysäytä kuva, niin voit lukea pitämättä puhelinta paikallaan, ja ota suuri kontrasti käyttöön, jos painatus on haaleaa.
@@ -224,8 +224,8 @@ g('hu', 'Útmutatók',
 |Ingyenes a nagyító?|Igen. A BigFont része, amely ingyenesen letölthető.''')
 
 g('ro', 'Ghiduri',
-'''Cum faci textul mai mare decât maximul din Android
-|Cursorul pentru dimensiunea fontului din Android se oprește prea devreme? Iată cum ajungi până la 1000% în toate aplicațiile cu aplicația gratuită BigFont, fără root.
+'''Cum mărești scrisul pe telefon peste maximul din Android
+|Ai pus deja fontul la maximum și scrisul e tot mic? Iată cum îl mărești până la 500% în toate aplicațiile cu aplicația gratuită BigFont, fără root.
 |Setările din Android se opresc la un maxim fix: 200% pe Android 14 și versiunile ulterioare, mai puțin pe telefoanele mai vechi. Pentru mai mult, instalează aplicația gratuită BigFont: mărește dimensiunea fontului până la 1000% în toate aplicațiile, fără root.
 |Instalează BigFont|Descarc-o gratuit din Google Play pe telefon sau tabletă.
 |Permite modificarea setărilor de sistem|Android întreabă o singură dată. Activează comutatorul și revino în aplicație.
@@ -234,7 +234,7 @@ g('ro', 'Ghiduri',
 |La dimensiuni foarte mari, textul poate fi tăiat în unele aplicații. Dă-le acelor aplicații o dimensiune mai mică din setarea pentru fiecare aplicație sau revino la 100% cu o singură atingere.
 |Care este dimensiunea maximă a fontului pe Android?|În setările Android este 200% pe Android 14 și versiunile ulterioare și aproximativ 130% pe versiunile mai vechi. Cu BigFont poți ajunge până la 1000%.
 |Trebuie să fac root telefonului?|Nu. BigFont are nevoie doar de permisiunea de a modifica setările de sistem, pe care o acorzi cu un singur comutator.''',
-'''Cum configurezi un telefon pentru părinții în vârstă: text mare, ușor de citit
+'''Cum configurezi un telefon pentru vârstnici: scris mare și ușor de folosit
 |O configurare simplă în 4 pași pentru telefonul Android al părinților sau bunicilor: text mai mare în toate aplicațiile, dimensiunea potrivită pentru fiecare aplicație și o lupă pentru scrisul mărunt.
 |Cel mai rapid mod de a face un telefon Android ușor de citit pentru un părinte sau un bunic este să mărești textul în toate aplicațiile. Cu aplicația gratuită BigFont o faci pe telefonul lor într-un minut sau alegi dimensiunea pe telefonul tău și le-o trimiți printr-un link sau un cod QR.
 |Instalează BigFont pe telefonul lor|Este gratuită în Google Play și funcționează pe Android 7.0 și versiunile ulterioare.
@@ -244,7 +244,7 @@ g('ro', 'Ghiduri',
 |Arată-le și lupa cu cameră: mărește etichetele medicamentelor, facturile și meniurile și poate citi textul cu voce tare.
 |Care este cea mai bună dimensiune a fontului pentru seniori?|Nu există o singură dimensiune: depinde de vedere și de ecran. Începe cu testul de vedere din BigFont, apoi urcă o treaptă dacă încă trebuie să își mijească ochii.
 |Pot face asta fără să am telefonul lor în mână?|Da. Trimite-le linkul sau codul QR din BigFont. Când instalează și deschid aplicația, dimensiunea aleasă de tine este pregătită.''',
-'''Cum folosești telefonul ca lupă care citește textul cu voce tare
+'''Lupă pe telefon: cum mărești scrisul mărunt și îl asculți cu voce tare
 |Transformă un telefon Android într-o lupă: zoom de până la 8x pe etichete de medicamente, meniuri și facturi, cu lumină și contrast, și text citit cu voce tare.
 |Poți folosi camera unui telefon Android ca lupă. Lupa din aplicația gratuită BigFont mărește de până la 8x, luminează pagina cu lanterna, îngheață imaginea și citește textul cu voce tare.
 |Deschide lupa|Instalează BigFont din Google Play, deschide-o și atinge lupa. Permite accesul la cameră când Android întreabă.

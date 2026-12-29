@@ -1,0 +1,62 @@
+{
+"android-accessibility-settings-for-low-vision": {
+"t": "Начар көргөндөр үчүн Android: 10 параметр"
+},
+"android-read-text-aloud": {
+"t": "Android'де текстти үн чыгарып окутууну кантип күйгүзөт"
+},
+"best-font-size-for-reading-on-phone": {
+"t": "Телефондон окуу үчүн кандай ариптин өлчөмү эң жакшы?"
+},
+"big-font-change-font-size-alternative": {
+"t": "Big Font (change font size) колдонмосунун акысыз альтернативасы"
+},
+"big-launcher-alternative-seniors": {
+"t": "BIG Launcher альтернативасы: улгайгандарга жеңил телефон"
+},
+"bigger-text-than-android-maximum": {
+"t": "Android'де арипти эң чоң өлчөмдөн кантип чоңойтсо болот"
+},
+"biggy-5-50-new-design-read-aloud-call-family": {
+"t": "BigFont 5.50: жаңы көрүнүш, 500%га чейинки текст"
+},
+"dark-mode-or-light-mode-for-eyes": {
+"t": "Караңгы режимби же жарык режимби: көзгө кайсынысы жакшы?"
+},
+"different-font-size-for-each-app-android": {
+"t": "Android'де ар бир колдонмого өзүнчө ариптин өлчөмү"
+},
+"font-size-vs-display-size-android": {
+"t": "Ариптин өлчөмү жана дисплейдин өлчөмү: айырмасы эмнеде?"
+},
+"magnifier-app-alternative-reads-aloud": {
+"t": "Майда жазуу үчүн үн чыгарып окуган лупа колдонмосу"
+},
+"make-android-phone-easier-to-read": {
+"t": "Телефондогу тамгалар майдабы? Текстти чоңойтуунун 9 жолу"
+},
+"make-web-pages-bigger-android-browser": {
+"t": "Android'де Chrome'до арипти кантип чоңойтуу керек"
+},
+"make-whatsapp-text-bigger": {
+"t": "WhatsApp жана Telegram'да арипти кантип чоңойтуу керек"
+},
+"phone-camera-magnifier-read-aloud": {
+"t": "Телефондогу лупа: текстти чоңойтуп, үн чыгарып окуйт"
+},
+"phone-eye-strain-20-20-20-rule": {
+"t": "Телефондон көз чарчайбы? 20-20-20 эрежеси"
+},
+"phone-text-size-changed-by-itself-reset": {
+"t": "Телефондогу арип өзү өзгөрүп кеттиби? Кантип кайтарат"
+},
+"read-phone-screen-in-sunlight": {
+"t": "Күндө телефондун экраны көрүнбөйбү? Эмне кылуу керек"
+},
+"set-up-phone-for-elderly-parents": {
+"t": "Улгайган ата-эне үчүн телефонду кантип жөндөсө болот"
+},
+"why-phone-text-is-harder-to-read-after-40": {
+"t": "40 жаштан кийин телефондон окуу эмне үчүн кыйындайт"
+}
+}

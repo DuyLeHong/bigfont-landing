@@ -3,7 +3,7 @@ gl('fi',
 '''
 T: Fonttikoko ja näyttökoko Androidissa: mikä niiden ero on ja kumpaa kannattaa muuttaa?
 D: Fonttikoko, näyttökoko, lihavoitu teksti ja suurennus tekevät Android-puhelimesta helpomman lukea, mutta jokainen niistä toimii eri tavalla. Tämä opas kertoo, mitä kukin asetus muuttaa, milloin sitä kannattaa käyttää ja miten sisäänrakennetun rajan voi ylittää.
-A: Fonttikoko muuttaa vain tekstiä. Näyttökoko suurentaa kaiken: tekstin, kuvakkeet, painikkeet ja kuvat. Suurennus lähentää hetkeksi osaa näytöstä. Jos sanoja on vaikea lukea, suurenna ensin fonttikokoa. Jos painikkeisiinkin on vaikea osua, suurenna myös näyttökokoa. Jos suurin fonttikoko on yhä liian pieni, ilmainen BigFont -sovellus nostaa sen jopa 1000 prosenttiin.
+A: Fonttikoko muuttaa vain tekstiä. Näyttökoko suurentaa kaiken: tekstin, kuvakkeet, painikkeet ja kuvat. Suurennus lähentää hetkeksi osaa näytöstä. Jos sanoja on vaikea lukea, suurenna ensin fonttikokoa. Jos painikkeisiinkin on vaikea osua, suurenna myös näyttökokoa. Jos suurin fonttikoko on yhä liian pieni, ilmainen BigFont-sovellus nostaa sen jopa 1000 prosenttiin.
 H: Mitä fonttikoko muuttaa
 P: Fonttikoko on asetus, jota useimmat tarvitsevat. Se suurentaa kirjaimia viesteissä, yhteystiedoissa, sähköpostissa, asetuksissa ja kaikissa sovelluksissa, jotka noudattavat järjestelmän asetusta, kun taas kuvakkeet ja kuvat pysyvät ennallaan. Koska vain teksti kasvaa, sovellusten asettelu säilyy samana ja lukeminen on vain mukavampaa.
 P: Löydät sen Asetuksista kohdasta Näyttö, yleensä nimellä Fonttikoko tai Fonttikoko ja -tyyli. Liukusäädin pysähtyy Androidin määräämään enimmäisarvoon: 200 % Android 14:ssä ja uudemmissa ja noin 130 % vanhemmissa versioissa. Jotkin valmistajat lisäävät yhden tai kaksi porrasta, mutta monelle heikkonäköiselle katto on silti matala.
@@ -36,8 +36,8 @@ Q: Voinko kumota muutoksen? :: Kyllä. Siirrä liukusäädin takaisin Asetuksiss
 ''',
 '''
 T: Näin asetat eri fonttikoon jokaiselle sovellukselle Androidissa
-D: Androidissa on vain yksi fonttikoko koko puhelimelle. Tämä opas näyttää, miten annat jokaiselle sovellukselle oman koon, esimerkiksi suuren tekstin viestisovellukseen ja tavallisen tekstin karttoihin, ilmaisella BigFont -sovelluksella.
-A: Android ei itse osaa asettaa fonttikokoa sovelluskohtaisesti: järjestelmän fonttikoko koskee koko puhelinta. Jos haluat käyttää eri kokoja, asenna ilmainen BigFont -sovellus, ota käyttöön sovelluskohtainen koko ja valitse prosenttiluku jokaiselle haluamallesi sovellukselle. Sen jälkeen BigFont vaihtaa koon automaattisesti aina, kun avaat jonkin näistä sovelluksista.
+D: Androidissa on vain yksi fonttikoko koko puhelimelle. Tämä opas näyttää, miten annat jokaiselle sovellukselle oman koon, esimerkiksi suuren tekstin viestisovellukseen ja tavallisen tekstin karttoihin, ilmaisella BigFont-sovelluksella.
+A: Android ei itse osaa asettaa fonttikokoa sovelluskohtaisesti: järjestelmän fonttikoko koskee koko puhelinta. Jos haluat käyttää eri kokoja, asenna ilmainen BigFont-sovellus, ota käyttöön sovelluskohtainen koko ja valitse prosenttiluku jokaiselle haluamallesi sovellukselle. Sen jälkeen BigFont vaihtaa koon automaattisesti aina, kun avaat jonkin näistä sovelluksista.
 H: Miksi yksi koko ei sovi kaikille sovelluksille
 P: Sovellukset on suunniteltu hyvin eri tavoin. Viestisovellus on lähes pelkkää tekstiä, joten suuri fontti tekee lukemisesta mukavaa. Pankki-, kartta- tai ostossovellus mahduttaa yhdelle näytölle paljon numeroita ja painikkeita, ja sama suuri fontti voi työntää tekstin reunan yli tai peittää painikkeita.
 P: Siksi suurta tekstiä tarvitsevat päätyvät usein kompromissiin: fonttiin, joka on liian pieni viestien lukemiseen, koska suurempi rikkoo yhden tai kaksi sovellusta. Oma koko jokaiselle sovellukselle poistaa tämän kompromissin.
@@ -71,7 +71,7 @@ Q: Onko saavutettavuuspalvelun käyttöönotto turvallista? :: BigFont käyttä�
 '''
 T: Onko puhelimen teksti liian pientä? 9 tapaa tehdä Android-puhelimesta helpompi lukea
 D: Täydellinen opas silmille ystävällisempään Android-puhelimeen: suurempi ja paksumpi teksti, suuremmat painikkeet, parempi kontrasti, tumma teema, zoomaus, ääneen lukeminen ja suurennuslasi pienelle painetulle tekstille.
-A: Kun haluat tehdä Android-puhelimesta helpomman lukea, suurenna ensin fonttikokoa, ota sitten käyttöön lihavoitu teksti ja suuri kontrasti, suurenna näyttökokoa, jos painikkeisiin on vaikea osua, ja käytä tummaa teemaa ja miellyttävää kirkkautta häikäisyn vähentämiseksi. Jos suurin sisäänrakennettu fonttikoko on yhä liian pieni, ilmainen BigFont -sovellus nostaa sen jopa 1000 prosenttiin ja tarjoaa lisäksi kamerasuurennuslasin, joka lukee painetun tekstin ääneen.
+A: Kun haluat tehdä Android-puhelimesta helpomman lukea, suurenna ensin fonttikokoa, ota sitten käyttöön lihavoitu teksti ja suuri kontrasti, suurenna näyttökokoa, jos painikkeisiin on vaikea osua, ja käytä tummaa teemaa ja miellyttävää kirkkautta häikäisyn vähentämiseksi. Jos suurin sisäänrakennettu fonttikoko on yhä liian pieni, ilmainen BigFont-sovellus nostaa sen jopa 1000 prosenttiin ja tarjoaa lisäksi kamerasuurennuslasin, joka lukee painetun tekstin ääneen.
 H: 1. Suurenna fonttikokoa
 P: Tämä muutos auttaa eniten. Avaa Asetukset, siirry kohtaan Näyttö ja vedä Fonttikoko-liukusäädintä oikealle. Teksti viesteissä, yhteystiedoissa, sähköpostissa ja useimmissa sovelluksissa suurenee heti. Android pysähtyy 200 prosenttiin versiossa 14 ja uudemmissa ja noin 130 prosenttiin vanhemmissa versioissa.
 H: 2. Ylitä sisäänrakennettu enimmäisarvo

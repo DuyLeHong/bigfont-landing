@@ -116,7 +116,7 @@ Q: Por que se atenúa a pantalla ao sol? :: Probablemente o móbil está quente.
 Q: Unha letra máis grande axuda no exterior? :: Si. As letras grandes e grosas seguen sendo lexibles cun contraste moito máis baixo ca as pequenas.
 ''',
 '''
-T: Baixa visión e Android: 10 axustes de accesibilidade que fan que o móbil volva ser útil
+T: Baixa visión e Android: 10 axustes de accesibilidade que fan o móbil máis doado de usar
 D: Guía práctica de Android para persoas con baixa visión, cataratas, dexeneración macular ou glaucoma e para as súas familias: texto máis grande, ampliación, contraste, opcións de cor, lectura en voz alta e control por voz.
 A: Android ten ferramentas potentes para a baixa visión: texto máis grande e en grosa, alto contraste, ampliación, corrección de cor, Seleccionar para falar, o lector de pantalla TalkBack e control por voz co Asistente de Google. Comece polo tamaño do texto e o contraste, e despois engada a ampliación e a lectura en voz alta. Cando o máximo de letra integrado é pequeno de máis, a aplicación gratuíta BigFont súbeo ata o 1000% e engade unha lupa coa cámara que le o texto impreso en voz alta.
 H: Que significa baixa visión

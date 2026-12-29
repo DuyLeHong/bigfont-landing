@@ -69,8 +69,8 @@ Q: Funziona su Samsung, Xiaomi, OPPO e altre marche? :: Sì. Funziona su telefon
 Q: È sicuro attivare il servizio di accessibilità? :: BigFont usa il servizio solo per rilevare l'app aperta per questa funzione e non raccoglie né condivide il contenuto dello schermo. Puoi disattivarlo quando vuoi.
 ''',
 '''
-T: Testo del telefono troppo piccolo? 9 modi per rendere un telefono Android più facile da leggere
-D: Una guida completa per rendere un telefono Android più riposante per gli occhi: testo più grande e più marcato, pulsanti più grandi, contrasto migliore, tema scuro, zoom, lettura ad alta voce e una lente per i caratteri piccoli stampati.
+T: Scritte del telefono troppo piccole? 9 modi per leggere meglio su Android
+D: Le scritte del telefono sono troppo piccole? Una guida completa per rendere Android più riposante per gli occhi: caratteri più grandi e in grassetto, pulsanti più grandi, contrasto migliore, tema scuro, zoom, lettura ad alta voce e una lente per i caratteri piccoli stampati.
 A: Per rendere un telefono Android più facile da leggere, aumenta prima la dimensione del carattere, poi attiva il testo in grassetto e il contrasto elevato, aumenta la dimensione di visualizzazione se i pulsanti sono difficili da toccare e usa il tema scuro con una luminosità comoda per ridurre l'abbagliamento. Se il carattere integrato più grande è ancora troppo piccolo, l'app gratuita BigFont lo porta fino al 1000% e aggiunge una lente con fotocamera che legge ad alta voce il testo stampato.
 H: 1. Aumenta la dimensione del carattere
 P: È la modifica che aiuta di più. Apri Impostazioni, vai su Schermo e sposta il cursore Dimensione carattere verso destra. Il testo nei messaggi, nei contatti, nelle email e nella maggior parte delle app cresce subito. Android si ferma al 200% sulla versione 14 e successive, e a circa il 130% sulle versioni precedenti.
