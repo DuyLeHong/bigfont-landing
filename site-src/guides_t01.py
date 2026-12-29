@@ -7,7 +7,7 @@ g('vi', 'Hướng dẫn',
 |Cho phép thay đổi cài đặt hệ thống|Android chỉ hỏi một lần. Bật công tắc rồi quay lại ứng dụng.
 |Chọn cỡ chữ|Kiểm tra mắt 30 giây hoặc chọn một cỡ trong danh sách. Phần xem trước cho bạn thấy chữ sẽ trông thế nào.
 |Chạm Áp dụng|Chữ to lên ngay trong tin nhắn, danh bạ, cài đặt và mọi ứng dụng khác.
-|Cỡ chữ quá lớn có thể làm chữ bị cắt ở một vài ứng dụng. Hãy đặt cỡ nhỏ hơn cho riêng những ứng dụng đó trong mục Cỡ chữ theo ứng dụng, hoặc trở về 100% chỉ với một lần chạm.
+|Với “Cỡ chữ theo ứng dụng”, mỗi ứng dụng có thể có cỡ chữ riêng, và chỉ một lần chạm là trở về 100%.
 |Cỡ chữ tối đa trên Android là bao nhiêu?|Trong cài đặt của Android là 200% trên Android 14 trở lên và khoảng 130% trên các bản cũ hơn. Với BigFont, bạn có thể tăng tới 500%.
 |Có cần root máy không?|Không. BigFont chỉ cần quyền thay đổi cài đặt hệ thống, bạn cấp quyền bằng một công tắc.''',
 '''Cài điện thoại cho người lớn tuổi: 4 bước để bố mẹ, ông bà đọc chữ to, rõ

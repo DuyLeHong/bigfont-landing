@@ -167,7 +167,7 @@ g('fil', 'Mga Gabay',
 |Payagan itong baguhin ang mga setting ng system|Isang beses lang magtatanong ang Android. I-on ang switch at bumalik sa app.
 |Pumili ng laki|Gawin ang 30-segundong eye test o pumili ng laki mula sa listahan. Ipinapakita ng preview kung ano ang magiging hitsura ng text.
 |I-tap ang Ilapat|Agad lalabas ang mas malaking text sa mga mensahe, contact, setting at lahat ng iba pang app.
-|Sa sobrang laking size, maaaring maputol ang text sa ilang app. Bigyan ang mga app na iyon ng sarili nilang mas maliit na laki gamit ang “Laki bawat app”, o bumalik sa 100% sa isang tap.
+|Gamit ang “Laki bawat app”, puwedeng magkaroon ng sariling laki ang bawat app, at isang tap lang para bumalik sa 100%.
 |Ano ang maximum na laki ng font sa Android?|Sa mga setting ng Android, 200% ito sa Android 14 at mas bago at humigit-kumulang 130% sa mas lumang bersyon. Sa BigFont, maaari kang umabot sa 500%.
 |Kailangan ko bang i-root ang telepono?|Hindi. Ang kailangan lang ng BigFont ay pahintulot na baguhin ang mga setting ng system, na ibinibigay mo sa isang switch.''',
 '''Paano i-set up ang cellphone nina nanay, tatay, lolo at lola: malaking sulat na madaling basahin

@@ -7,7 +7,7 @@ g('zh-TW', '使用教學',
 |允許修改系統設定|Android 只會問一次。把開關打開，再回到 BigFont。
 |選擇大小|做 30 秒視力測試，或從清單選一個大小，預覽會顯示文字實際的樣子。
 |點「應用」|訊息、聯絡人、設定和其他所有 App 的文字會立刻變大。
-|字太大的時候，有些 App 的文字可能會被切掉。可以用「獨立應用程式字型」幫這些 App 設小一點的字，或點一下就回到 100%。
+|用「獨立應用程式字型」可以幫個別 App 設定自己的大小，也可以點一下就回到 100%。
 |Android 手機字體最大可以調到多少？|在手機的設定裡，Android 14 以上最大 200%，舊版本大約 130%。用 BigFont 最高可以到 500%。
 |需要 Root 手機嗎？|不需要。BigFont 只需要修改系統設定的權限，開啟一個開關即可授權。''',
 '''長輩手機設定教學：4 步驟把爸媽的手機調成大字、好讀
@@ -39,7 +39,7 @@ g('zh-CN', '使用教程',
 |允许修改系统设置|Android 只会问一次。把开关打开，再回到 BigFont。
 |选择大小|做 30 秒视力测试，或从列表选一个大小，预览会显示文字实际的样子。
 |点击“应用”|消息、联系人、设置和其他所有应用的文字会立刻变大。
-|字太大的时候，有些应用的文字可能会被切掉。可以用“独立应用字号”给这些应用设小一点的字，或点一下就回到 100%。
+|用“独立应用字号”可以给个别应用设置自己的大小，也可以点一下就回到 100%。
 |Android 手机字体最大可以调到多少？|在手机的设置里，Android 14 以上最大 200%，旧版本大约 130%。用 BigFont 最高可以到 500%。
 |需要 Root 手机吗？|不需要。BigFont 只需要修改系统设置的权限，打开一个开关即可授权。''',
 '''长辈手机设置教程：4 步骤把爸妈的手机调成大字、易读
@@ -71,7 +71,7 @@ g('ja', '使い方ガイド',
 |システム設定の変更を許可|Androidからの確認は一度だけです。スイッチをオンにしてアプリに戻ります。
 |サイズを選ぶ|30秒の視力チェックを受けるか、リストからサイズを選びます。プレビューで文字の見え方を確認できます。
 |「適用」をタップ|メッセージ、連絡先、設定など、すべてのアプリの文字がすぐに大きくなります。
-|サイズが大きすぎると、アプリによっては文字が切れることがあります。その場合は「アプリごとの文字サイズ」で小さめのサイズを指定するか、ワンタップで100%に戻せます。
+|「アプリごとの文字サイズ」を使えばアプリごとに別のサイズを設定でき、ワンタップで100%に戻すこともできます。
 |Androidの文字サイズの上限は？|Androidの設定では、Android 14以降は200%、それ以前のバージョンは約130%です。BigFont なら最大500%まで大きくできます。
 |root化は必要ですか？|いいえ。BigFont に必要なのはシステム設定を変更する権限だけで、スイッチひとつで許可できます。''',
 '''親のスマホ設定ガイド：4ステップで文字を大きく、読みやすく
@@ -103,7 +103,7 @@ g('ko', '사용 가이드',
 |시스템 설정 변경 허용|Android가 한 번만 물어봅니다. 스위치를 켜고 앱으로 돌아옵니다.
 |크기 선택|30초 시력 검사를 하거나 목록에서 크기를 고릅니다. 미리보기로 글자가 어떻게 보일지 확인할 수 있습니다.
 |적용 누르기|메시지, 연락처, 설정을 비롯한 모든 앱에서 글자가 바로 커집니다.
-|글자가 너무 크면 일부 앱에서 글자가 잘릴 수 있습니다. '앱별 글자 크기'로 해당 앱에만 더 작은 크기를 지정하거나, 한 번의 터치로 100%로 되돌리세요.
+|‘앱별 글자 크기’로 앱마다 다른 크기를 지정할 수 있고, 한 번의 탭으로 100%로 돌아갈 수도 있습니다.
 |안드로이드 글자 크기는 최대 얼마까지 되나요?|휴대폰 설정에서는 안드로이드 14 이상이 200%, 이전 버전은 약 130%입니다. BigFont를 사용하면 최대 500%까지 키울 수 있습니다.
 |휴대폰을 루팅해야 하나요?|아니요. BigFont는 시스템 설정을 변경하는 권한만 필요하며, 스위치 하나로 허용할 수 있습니다.''',
 '''부모님 스마트폰 설정 방법: 4단계로 글씨 크게, 보기 편하게
@@ -135,7 +135,7 @@ g('th', 'คู่มือ',
 |อนุญาตให้แก้ไขการตั้งค่าระบบ|Android จะถามเพียงครั้งเดียว เปิดสวิตช์แล้วกลับมาที่แอป
 |เลือกขนาด|ตรวจสายตา 30 วินาที หรือเลือกขนาดจากรายการ แล้วดูตัวอย่างว่าตัวหนังสือจะออกมาเป็นอย่างไร
 |แตะ "นำไปใช้"|ตัวหนังสือจะใหญ่ขึ้นทันทีทั้งในข้อความ รายชื่อติดต่อ การตั้งค่า และแอปอื่นทั้งหมด
-|ถ้าตั้งตัวใหญ่มาก บางแอปอาจแสดงข้อความไม่ครบ ให้ตั้งขนาดที่เล็กลงเฉพาะแอปนั้นด้วย "ขนาดเฉพาะแอป" หรือแตะครั้งเดียวเพื่อกลับไปที่ 100%
+|ใช้ "ขนาดเฉพาะแอป" ตั้งขนาดให้แต่ละแอปแยกกันได้ และแตะครั้งเดียวก็กลับไปที่ 100% ได้
 |Android ปรับขนาดตัวอักษรได้สูงสุดเท่าไร|ในการตั้งค่าของเครื่องได้สูงสุด 200% บน Android 14 ขึ้นไป และราว 130% ในเวอร์ชันเก่า ส่วน BigFont ขยายได้ถึง 500%
 |ต้องรูทเครื่องไหม|ไม่ต้อง BigFont ต้องการเพียงสิทธิ์แก้ไขการตั้งค่าระบบ ซึ่งคุณอนุญาตได้ด้วยสวิตช์เดียว''',
 '''ตั้งค่ามือถือให้ผู้สูงอายุ: 4 ขั้นตอนให้พ่อแม่อ่านง่าย ตัวหนังสือใหญ่
@@ -167,7 +167,7 @@ g('id', 'Panduan',
 |Izinkan mengubah setelan sistem|Android hanya bertanya sekali. Aktifkan tombolnya lalu kembali ke aplikasi.
 |Pilih ukuran|Ikuti tes mata 30 detik atau pilih ukuran dari daftar. Pratinjau menunjukkan tampilan teksnya nanti.
 |Ketuk Terapkan|Teks yang lebih besar langsung muncul di pesan, kontak, setelan, dan semua aplikasi lain.
-|Ukuran yang sangat besar bisa membuat teks terpotong di beberapa aplikasi. Beri aplikasi tersebut ukuran yang lebih kecil lewat Ukuran per aplikasi, atau kembali ke 100% dengan sekali ketuk.
+|Dengan “Ukuran per aplikasi”, tiap aplikasi bisa punya ukurannya sendiri, dan sekali ketuk mengembalikan ke 100%.
 |Berapa ukuran font maksimum di Android?|Di setelan Android, 200% pada Android 14 ke atas dan sekitar 130% pada versi lama. Dengan BigFont, Anda bisa mencapai 500%.
 |Apakah HP perlu di-root?|Tidak. BigFont hanya memerlukan izin mengubah setelan sistem, yang Anda berikan dengan satu tombol.''',
 '''Cara mengatur HP untuk orang tua dan lansia: 4 langkah agar tulisan besar dan mudah dibaca
@@ -199,7 +199,7 @@ g('ms', 'Panduan',
 |Benarkan pengubahan tetapan sistem|Android hanya bertanya sekali. Hidupkan suis dan kembali ke aplikasi.
 |Pilih saiz|Buat ujian mata 30 saat atau pilih saiz daripada senarai. Pratonton menunjukkan rupa teks nanti.
 |Ketik Mohon|Teks yang lebih besar terus muncul dalam mesej, kenalan, tetapan dan semua aplikasi lain.
-|Saiz yang sangat besar boleh menyebabkan teks terpotong dalam sesetengah aplikasi. Beri aplikasi itu saiz yang lebih kecil melalui Saiz mengikut aplikasi, atau kembali ke 100% dengan satu ketikan.
+|Dengan “Saiz mengikut aplikasi”, setiap aplikasi boleh ada saiznya sendiri, dan sekali ketik mengembalikan ke 100%.
 |Berapakah saiz fon maksimum pada Android?|Dalam tetapan Android, 200% pada Android 14 dan ke atas dan kira-kira 130% pada versi lama. Dengan BigFont, anda boleh mencapai 500%.
 |Perlukah telefon di-root?|Tidak. BigFont hanya memerlukan kebenaran mengubah tetapan sistem, yang anda berikan dengan satu suis.''',
 '''Cara sediakan telefon untuk ibu bapa dan warga emas: 4 langkah supaya tulisan besar dan mudah dibaca
