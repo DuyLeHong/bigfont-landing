@@ -31,7 +31,7 @@ P: Unaweza kubaki na programu zote mbili, lakini ruhusu moja tu kubadilisha ukub
 H: Maswali yanayoulizwa mara kwa mara
 Q: Je, BigFont ni bure kweli kwa 300%, 400% na 500%? :: Ndiyo. Kila ukubwa kuanzia 50% hadi 500% ni bure katika BigFont.
 Q: Je, BigFont inafanya kazi kwenye simu za Samsung, Tecno, Infinix na itel? :: Ndiyo. BigFont hufanya kazi kwenye Android 7.0 na mpya zaidi, kwenye simu, kompyuta kibao na simu zinazokunjika za chapa zote kubwa, bila root.
-Q: Je, programu zitaonekana vibaya kwa maandishi makubwa sana? :: Zaidi ya 200% baadhi ya programu zinaweza kukata maneno, ndiyo sababu BigFont hukuonya kwanza. Jaribu 150% au 200% kwanza na utumie Tendua ikiwa ni mno.
+Q: Je, programu zitaonekana vibaya kwa maandishi makubwa sana? :: Jaribu 150% au 200% kwanza na utumie Tendua ikiwa ni mno.
 Q: Je, ninaweza kutumia BigFont pamoja na Big Font (change font size)? :: Unaweza kusakinisha zote mbili, lakini ruhusu moja tu kuweka ukubwa wa maandishi. Vinginevyo programu moja inaweza kubadilisha ukubwa ulioweka na nyingine.
 ''', '''
 T: Programu bora ya kikuzaji kwa maandishi madogo: BigFont huyasoma kwa sauti

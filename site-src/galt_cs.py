@@ -31,7 +31,7 @@ P: Můžete si nechat obě aplikace, ale systémovou velikost písma by měla m�
 H: Časté dotazy
 Q: Je BigFont opravdu zdarma i při 300 %, 400 % a 500 %? :: Ano. Každá velikost od 50 % do 500 % je v BigFont zdarma.
 Q: Funguje BigFont na telefonech Samsung, Xiaomi, Motorola a Honor? :: Ano. BigFont funguje na Androidu 7.0 a novějším, na telefonech, tabletech i skládacích telefonech všech velkých značek, a nepotřebuje root.
-Q: Nebudou aplikace s velmi velkým písmem vypadat rozbitě? :: Nad 200 % mohou některé aplikace usekávat slova, proto vás BigFont předem upozorní. Zkuste nejdřív 150 % nebo 200 % a když je velikost moc velká, použijte Zpět.
+Q: Nebudou aplikace s velmi velkým písmem vypadat rozbitě? :: Zkuste nejdřív 150 % nebo 200 % a když je velikost moc velká, použijte Zpět.
 Q: Můžu používat BigFont a Big Font (change font size) zároveň? :: Nainstalovat můžete obě, ale velikost textu ať nastavuje jen jedna. Jinak může každá měnit velikost, kterou nastavila ta druhá.
 ''', '''
 T: Lepší aplikace lupa na drobné písmo: BigFont ho přečte nahlas

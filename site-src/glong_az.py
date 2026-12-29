@@ -27,7 +27,7 @@ S: BigFont-u quraşdırın :: Onu Google Play-dən pulsuz yükləyin və açın.
 S: Sistem ayarlarını dəyişməyə icazə verin :: Android bunu yalnız bir dəfə soruşur. Açarı yandırın və tətbiqə qayıdın.
 S: Ölçü seçin :: Görmə testindən keçin, siyahıdan səviyyə seçin və ya öz faizinizi yazın, sonra önizləməyə baxın.
 S: Tətbiq et düyməsinə toxunun :: Yeni ölçü sistemin şrift ölçüsünə əməl edən hər tətbiqdə dərhal görünür.
-P: 150% və ya 200% kimi orta dəyərdən başlayın və bir gün istifadə edin. Çox böyük ölçülər bəzi tətbiqlərdə mətni kəsə bilər, ona görə tədricən artırın və yalnız həmin tətbiqlər üçün kiçik ölçü təyin edin.
+P: 150% və ya 200% kimi orta dəyərdən başlayın və bir gün istifadə edin.
 H: Tez-tez verilən suallar
 Q: Şrift ölçüsü ekran ölçüsü ilə eynidir? :: Xeyr. Şrift ölçüsü yalnız mətni dəyişir. Ekran ölçüsü ikonalar və düymələr daxil olmaqla bütün interfeysi dəyişir.
 Q: Niyə bəzi tətbiqlər mənim şrift ölçümü nəzərə almır? :: Bir neçə tətbiq, əsasən oyunlar və öz dizaynı olan tətbiqlər sabit mətn ölçülərindən istifadə edir və sistem ayarına əməl etmir. Ekran ölçüsü və ya böyütmə onlarda yenə də işləyir.
@@ -89,7 +89,7 @@ P: Ayarlarda, Xüsusi imkanlar bölməsində Böyütməni yandırın. Qısayol v
 H: 8. Qoy telefon sizə oxusun
 P: Gözlər yorulanda dinləmək oxumaqdan asandır. Xüsusi imkanlar bölməsindəki Seçib dinləyin funksiyası ekranda toxunduğunuz hər şeyi səsli oxuyur. TalkBack daha irəli gedir və hər şeyi təsvir edir, bu da ekranı demək olar ki, görməyən insanlara kömək edir.
 H: 9. Kameradan kağız üçün böyüdücü şüşə kimi istifadə edin
-P: Kiçik yazı təkcə telefonda olmur. BigFont-dakı böyüdücü kameradan istifadə edərək dərman etiketlərini, hesabları və menyuları 8 dəfəyə qədər böyüdür, fənəri, görüntünü dondurma düyməsi və yüksək kontrastı var, çap olunmuş mətni səsli oxuya bilir.
+P: Kiçik yazı təkcə telefonda olmur. BigFont-dakı böyüdücü kameradan istifadə edərək dərman etiketlərini, hesabları və menyuları 10 dəfəyə qədər böyüdür, fənəri, görüntünü dondurma düyməsi və yüksək kontrastı var, çap olunmuş mətni səsli oxuya bilir.
 H: İki dəqiqəyə sürətli quraşdırma
 S: Şrift ölçüsünü artırın :: Ayarlarda, Ekran bölməsində şrift ölçüsü sürgüsünü qaldırın və ya maksimumdan çox lazımdırsa BigFont istifadə edin.
 S: Qalın mətni yandırın :: Eyni menyuda qalın mətni və yüksək kontrastlı mətni yandırın.

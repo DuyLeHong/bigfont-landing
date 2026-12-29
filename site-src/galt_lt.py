@@ -31,7 +31,7 @@ P: Galite palikti abi programas, bet sistemos šrifto dydį turėtų keisti tik 
 H: Dažni klausimai
 Q: Ar BigFont tikrai nemokama esant 300 %, 400 % ir 500 %? :: Taip. Kiekvienas dydis nuo 50 % iki 500 % BigFont yra nemokamas.
 Q: Ar BigFont veikia Samsung, Xiaomi, Motorola ir Honor telefonuose? :: Taip. BigFont veikia Android 7.0 ir naujesnėse versijose, visų didžiųjų gamintojų telefonuose, planšetėse ir sulankstomuose telefonuose, ir jai nereikia root.
-Q: Ar programos atrodys sugadintos esant labai dideliam tekstui? :: Virš 200 % kai kurios programos gali nukirpti žodžius, todėl BigFont iš anksto įspėja. Pirmiausia išbandykite 150 % ar 200 % ir naudokite Anuliuoti, jei per didelis.
+Q: Ar programos atrodys sugadintos esant labai dideliam tekstui? :: Pirmiausia išbandykite 150 % ar 200 % ir naudokite Anuliuoti, jei per didelis.
 Q: Ar galiu naudoti BigFont ir Big Font (change font size) kartu? :: Galite įdiegti abi, bet teksto dydį tegul nustato tik viena. Kitaip kiekviena gali pakeisti dydį, kurį nustatė kita.
 ''', '''
 T: Geresnė didinamojo stiklo programa smulkiam šriftui: BigFont jį perskaito balsu

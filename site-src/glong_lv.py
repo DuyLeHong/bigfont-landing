@@ -27,7 +27,7 @@ S: Instalējiet BigFont :: Lejupielādējiet to bez maksas no Google Play un atv
 S: Atļaujiet mainīt sistēmas iestatījumus :: Android to prasa tikai vienreiz. Ieslēdziet slēdzi un atgriezieties lietotnē.
 S: Izvēlieties lielumu :: Veiciet redzes testu, izvēlieties līmeni no saraksta vai ievadiet savu procentu un apskatiet priekšskatījumu.
 S: Pieskarieties Lietot :: Jaunais lielums uzreiz parādās visās lietotnēs, kas ievēro sistēmas fonta lielumu.
-P: Sāciet ar mērenu vērtību, piemēram, 150 % vai 200 %, un lietojiet to vienu dienu. Ļoti lieli lielumi dažās lietotnēs var nogriezt tekstu, tāpēc palieliniet pakāpeniski un mazāku lielumu iestatiet tikai šīm lietotnēm.
+P: Sāciet ar mērenu vērtību, piemēram, 150 % vai 200 %, un lietojiet to vienu dienu.
 H: Biežāk uzdotie jautājumi
 Q: Vai fonta lielums ir tas pats, kas attēlojuma lielums? :: Nē. Fonta lielums maina tikai tekstu. Attēlojuma lielums maina visu saskarni, ieskaitot ikonas un pogas.
 Q: Kāpēc dažas lietotnes neņem vērā manu fonta lielumu? :: Dažas lietotnes, galvenokārt spēles un lietotnes ar savu dizainu, izmanto fiksētus teksta lielumus un neievēro sistēmas iestatījumu. Attēlojuma lielums vai palielināšana tajās tomēr darbojas.
@@ -89,7 +89,7 @@ P: Ieslēdziet Palielināšanu Iestatījumos, sadaļā Pieejamība. Saīsne vai 
 H: 8. Ļaujiet tālrunim lasīt jums priekšā
 P: Kad acis ir nogurušas, klausīties ir vieglāk nekā lasīt. Funkcija Atlasīt, lai izrunātu, sadaļā Pieejamība, balsī nolasa visu, kam pieskaraties ekrānā. TalkBack iet tālāk un apraksta visu, kas palīdz cilvēkiem, kuri ekrānu gandrīz neredz.
 H: 9. Izmantojiet kameru kā palielināmo stiklu papīram
-P: Sīks teksts nav tikai tālrunī. BigFont lupa izmanto kameru, lai palielinātu zāļu etiķetes, rēķinus un ēdienkartes līdz 8 reizēm, tai ir lukturītis, attēla sastindzināšanas poga un augsts kontrasts, un tā var nolasīt drukātu tekstu balsī.
+P: Sīks teksts nav tikai tālrunī. BigFont lupa izmanto kameru, lai palielinātu zāļu etiķetes, rēķinus un ēdienkartes līdz 10 reizēm, tai ir lukturītis, attēla sastindzināšanas poga un augsts kontrasts, un tā var nolasīt drukātu tekstu balsī.
 H: Ātra iestatīšana divās minūtēs
 S: Palieliniet fonta lielumu :: Iestatījumos, sadaļā Displejs, paceliet fonta lieluma slīdni vai izmantojiet BigFont, ja vajag vairāk par maksimumu.
 S: Ieslēdziet treknrakstu :: Tajā pašā izvēlnē ieslēdziet treknrakstu un augsta kontrasta tekstu.

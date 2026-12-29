@@ -149,10 +149,10 @@ g('cs', 'Návody',
 |Jaká velikost písma je pro seniory nejlepší?|Jedna správná velikost neexistuje: záleží na zraku a displeji. Začněte testem zraku v BigFont a přidejte o stupeň, pokud musí stále mhouřit oči.
 |Mohu to udělat, aniž bych měl jejich telefon v ruce?|Ano. Pošlete jim odkaz nebo QR kód z BigFont. Až aplikaci nainstalují a otevřou, velikost, kterou jste vybrali, bude připravená.''',
 '''Jak používat telefon jako lupu, která čte text nahlas
-|Udělejte z telefonu s Androidem lupu: až 8násobné přiblížení příbalových letáků, jídelních lístků a účtů, světlo a kontrast a čtení textu nahlas.
-|Fotoaparát telefonu s Androidem můžete používat jako lupu. Lupa v bezplatné aplikaci BigFont přiblíží až 8krát, posvítí na stránku svítilnou, zmrazí obraz a přečte text nahlas.
+|Udělejte z telefonu s Androidem lupu: až 10násobné přiblížení příbalových letáků, jídelních lístků a účtů, světlo a kontrast a čtení textu nahlas.
+|Fotoaparát telefonu s Androidem můžete používat jako lupu. Lupa v bezplatné aplikaci BigFont přiblíží až 10krát, posvítí na stránku svítilnou, zmrazí obraz a přečte text nahlas.
 |Otevřete lupu|Nainstalujte BigFont z Google Play, otevřete ji a klepněte na lupu. Povolte přístup k fotoaparátu, až se Android zeptá.
-|Zamiřte a přibližte|Držte telefon nad textem a přibližte až 8krát. Při slabém světle zapněte svítilnu.
+|Zamiřte a přibližte|Držte telefon nad textem a přibližte až 10krát. Při slabém světle zapněte svítilnu.
 |Zmrazte obraz|Zmrazte obraz, abyste mohli číst, aniž byste museli držet telefon v klidu, a zapněte vysoký kontrast, pokud je tisk vybledlý.
 |Poslechněte si text|Klepněte na tlačítko čtení nahlas a telefon vysloví text, který vidí.
 |Hodí se na příbalové letáky, jídelní lístky, účty, cenovky a návody psané drobným písmem.
@@ -181,10 +181,10 @@ g('sk', 'Návody',
 |Aká veľkosť písma je pre seniorov najlepšia?|Jedna správna veľkosť neexistuje: závisí od zraku a displeja. Začnite testom zraku v BigFont a pridajte o stupeň, ak musia stále žmúriť.
 |Môžem to urobiť bez toho, aby som mal ich telefón v ruke?|Áno. Pošlite im odkaz alebo QR kód z BigFont. Keď aplikáciu nainštalujú a otvoria, veľkosť, ktorú ste vybrali, bude pripravená.''',
 '''Ako používať telefón ako lupu, ktorá číta text nahlas
-|Urobte z telefónu s Androidom lupu: až 8-násobné priblíženie príbalových letákov, jedálnych lístkov a účtov, svetlo a kontrast a čítanie textu nahlas.
-|Fotoaparát telefónu s Androidom môžete používať ako lupu. Lupa v bezplatnej aplikácii BigFont priblíži až 8-krát, posvieti na stránku baterkou, zmrazí obraz a prečíta text nahlas.
+|Urobte z telefónu s Androidom lupu: až 10-násobné priblíženie príbalových letákov, jedálnych lístkov a účtov, svetlo a kontrast a čítanie textu nahlas.
+|Fotoaparát telefónu s Androidom môžete používať ako lupu. Lupa v bezplatnej aplikácii BigFont priblíži až 10-krát, posvieti na stránku baterkou, zmrazí obraz a prečíta text nahlas.
 |Otvorte lupu|Nainštalujte BigFont z Google Play, otvorte ju a ťuknite na lupu. Povoľte prístup k fotoaparátu, keď sa Android opýta.
-|Zamierte a priblížte|Držte telefón nad textom a priblížte až 8-krát. Pri slabom svetle zapnite baterku.
+|Zamierte a priblížte|Držte telefón nad textom a priblížte až 10-krát. Pri slabom svetle zapnite baterku.
 |Zmrazte obraz|Zmrazte obraz, aby ste mohli čítať bez toho, aby ste museli držať telefón nehybne, a zapnite vysoký kontrast, ak je tlač vyblednutá.
 |Vypočujte si text|Ťuknite na tlačidlo čítania nahlas a telefón vysloví text, ktorý vidí.
 |Hodí sa na príbalové letáky, jedálne lístky, účty, cenovky a návody písané drobným písmom.
@@ -213,10 +213,10 @@ g('hu', 'Útmutatók',
 |Mi a legjobb betűméret időseknek?|Nincs egyetlen jó méret: a látástól és a kijelzőtől függ. Kezdje a BigFont látástesztjével, majd lépjen egy fokozattal feljebb, ha még mindig hunyorogniuk kell.
 |Megtehetem úgy is, hogy nincs a kezemben a telefonjuk?|Igen. Küldje el nekik a linket vagy a QR-kódot a BigFont alkalmazásból. Amikor telepítik és megnyitják az alkalmazást, az Ön által választott méret készen áll.''',
 '''Hogyan használhatja a telefont nagyítóként, amely fel is olvassa a szöveget
-|Alakítsa androidos telefonját nagyítóvá: akár 8-szoros nagyítás gyógyszercímkékhez, étlapokhoz és számlákhoz, fénnyel és kontraszttal, a szöveg felolvasásával.
-|Az androidos telefon kameráját nagyítóként is használhatja. Az ingyenes BigFont alkalmazás nagyítója akár 8-szorosra nagyít, zseblámpával megvilágítja az oldalt, kimerevíti a képet, és felolvassa a szöveget.
+|Alakítsa androidos telefonját nagyítóvá: akár 10-szeres nagyítás gyógyszercímkékhez, étlapokhoz és számlákhoz, fénnyel és kontraszttal, a szöveg felolvasásával.
+|Az androidos telefon kameráját nagyítóként is használhatja. Az ingyenes BigFont alkalmazás nagyítója akár 10-szeresre nagyít, zseblámpával megvilágítja az oldalt, kimerevíti a képet, és felolvassa a szöveget.
 |Nyissa meg a nagyítót|Telepítse a BigFont alkalmazást a Google Play áruházból, nyissa meg, és koppintson a nagyítóra. Engedélyezze a kamera használatát, amikor az Android rákérdez.
-|Irányítsa rá és nagyítson|Tartsa a telefont a szöveg fölé, és nagyítson akár 8-szorosra. Gyenge fényben kapcsolja be a zseblámpát.
+|Irányítsa rá és nagyítson|Tartsa a telefont a szöveg fölé, és nagyítson akár 10-szeresre. Gyenge fényben kapcsolja be a zseblámpát.
 |Merevítse ki a képet|Merevítse ki a képet, hogy a telefon mozdulatlanul tartása nélkül olvashasson, és kapcsolja be a nagy kontrasztot, ha halvány a nyomtatás.
 |Hallgassa meg a szöveget|Koppintson a felolvasás gombra, és a telefon kimondja a látott szöveget.
 |Hasznos gyógyszercímkékhez, éttermi étlapokhoz, számlákhoz, árcédulákhoz és apró betűs útmutatókhoz.

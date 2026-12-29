@@ -15,7 +15,7 @@ H: Vienkāršāks ekrāns ar lielām pogām
 P: BigFont tagad ir tikai divas cilnes. Teksta izmērs rāda izmēru, ko lietojat pašlaik, un gatavu izmēru sarakstu, katru ar parauga rindu, tāpēc redzat, cik liels būs teksts, pirms pieskaraties Lietot. Rīki satur visu pārējo. Pogas ir lielas, vārdi īsi, un lietotni ir viegli lietot arī tad, kad tālruņa teksts ir ļoti liels.
 H: Jebkurš izmērs no 50 % līdz 500 % un viens pieskāriens, lai atsauktu
 P: Ekrānā Pielāgots izmērs pārvietojat slīdni vai pieskaraties plusam un mīnusam, un parauga tērzēšana uzreiz parāda rezultātu. Pati Android sistēma apstājas pie 200 % jaunos tālruņos un aptuveni pie 130 % vecākos. BigFont sasniedz 500 % visās lietotnēs, kas ievēro sistēmas teksta izmēru, un tai nav vajadzīga root piekļuve.
-P: Kad esat lietojis izmēru, BigFont pasaka jauno izmēru un parāda pogu Atsaukt. Ja teksts ir par lielu vai par mazu, viens pieskāriens atjauno iepriekšējo izmēru. Virs 200 % dažas lietotnes var apgriezt vārdus, tāpēc lietotne jūs vispirms brīdina, un vienmēr varat atgriezties pie parastā izmēra.
+P: Kad esat lietojis izmēru, BigFont pasaka jauno izmēru un parāda pogu Atsaukt. Ja teksts ir par lielu vai par mazu, viens pieskāriens atjauno iepriekšējo izmēru.
 H: Lasīt papīrus: vēstules, rēķini un zāļu kastītes balsī
 P: Sīko druku uz papīra bieži ir grūtāk izlasīt nekā tālrunī. Atveriet Lasīt papīrus, pavērsiet kameru pret vēstuli, rēķinu vai zāļu kastīti un uzņemiet attēlu. BigFont atrod vārdus, parāda tos lielā tekstā un nolasa balsī. Varat arī izvēlēties fotoattēlu, kas jau ir tālrunī.
 H: Lasīt ekrānu: apaļa poga, kas balsī nolasa jebkuru ekrānu

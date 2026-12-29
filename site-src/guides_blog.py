@@ -185,9 +185,9 @@ P: Google Assistant can call, send messages, set alarms and open apps by voice. 
 H: 10. A simpler home screen
 P: Remove the apps you do not use, keep one page of large icons and put the most important contacts on the home screen. Less clutter means less searching.
 H: Go beyond the limits with BigFont
-P: For many people with low vision the largest Android font is still far too small. BigFont sets it anywhere from 100% to 1000% in all apps, free and without root. Its magnifier uses the camera to enlarge letters, labels and bills up to 8x with a flashlight, a freeze button and high contrast, and it can read the printed text aloud.
+P: For many people with low vision the largest Android font is still far too small. BigFont sets it anywhere from 100% to 1000% in all apps, free and without root. Its magnifier uses the camera to enlarge letters, labels and bills up to 10x with a flashlight, a freeze button and high contrast, and it can read the printed text aloud.
 S: Install BigFont :: Download it free from Google Play. A family member can also set it up for you.
-S: Choose a size :: Take the 30-second eye test or type a percentage, then check the preview.
+S: Choose a size :: Take the 30-second eye test or pick a size on the list, then check the preview.
 S: Tap Apply :: Allow the change of system settings once. All apps use the new size.
 S: Open the magnifier :: Point the camera at printed text, zoom, freeze the picture or let the app read it aloud.
 H: Tips for family members

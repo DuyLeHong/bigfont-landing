@@ -142,7 +142,7 @@ P: Google Assistent səslə zəng edə, mesaj göndərə, zəngli saat qura və 
 H: 10. Daha sadə əsas ekran
 P: İstifadə etmədiyiniz tətbiqləri silin, iri ikonalı bir səhifə saxlayın və ən vacib kontaktları əsas ekrana qoyun. Az qarışıqlıq az axtarış deməkdir.
 H: BigFont ilə hədləri aşın
-P: Zəif görən bir çox insan üçün Android-in ən böyük şrifti hələ də çox kiçikdir. BigFont onu bütün tətbiqlərdə 100%-dən 1000%-ə qədər istənilən dəyərə qoyur, pulsuz və root-suz. Onun böyüdücüsü kamera vasitəsilə məktubları, etiketləri və hesabları 8 dəfəyə qədər böyüdür, fənəri, təsviri dondurma düyməsi və yüksək kontrastı var və çap mətnini səsli oxuya bilir.
+P: Zəif görən bir çox insan üçün Android-in ən böyük şrifti hələ də çox kiçikdir. BigFont onu bütün tətbiqlərdə 100%-dən 1000%-ə qədər istənilən dəyərə qoyur, pulsuz və root-suz. Onun böyüdücüsü kamera vasitəsilə məktubları, etiketləri və hesabları 10 dəfəyə qədər böyüdür, fənəri, təsviri dondurma düyməsi və yüksək kontrastı var və çap mətnini səsli oxuya bilir.
 S: BigFont-u quraşdırın :: Onu Google Play-dən pulsuz yükləyin. Onu sizin üçün ailə üzvü də ayarlaya bilər.
 S: Ölçü seçin :: 30 saniyəlik göz yoxlamasından keçin və ya faiz daxil edin və önizləməyə baxın.
 S: Tətbiq et düyməsinə toxunun :: Bir dəfə sistem ayarlarını dəyişməyə icazə verin. Bütün tətbiqlər yeni ölçüdən istifadə edəcək.

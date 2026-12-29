@@ -27,7 +27,7 @@ S: Įdiekite „BigFont“ :: Nemokamai atsisiųskite ją iš „Google Play“ 
 S: Leiskite keisti sistemos nustatymus :: „Android“ to prašo tik vieną kartą. Įjunkite jungiklį ir grįžkite į programą.
 S: Pasirinkite dydį :: Atlikite regėjimo testą, pasirinkite lygį iš sąrašo arba įveskite savo procentą ir pažiūrėkite peržiūrą.
 S: Palieskite Taikyti :: Naujas dydis iškart atsiranda kiekvienoje programoje, kuri paiso sistemos šrifto dydžio.
-P: Pradėkite nuo vidutinės reikšmės, pavyzdžiui, 150 % arba 200 %, ir naudokite ją vieną dieną. Labai dideli dydžiai kai kuriose programose gali nukirpti tekstą, todėl didinkite palaipsniui ir mažesnį dydį nustatykite tik toms programoms.
+P: Pradėkite nuo vidutinės reikšmės, pavyzdžiui, 150 % arba 200 %, ir naudokite ją vieną dieną.
 H: Dažnai užduodami klausimai
 Q: Ar šrifto dydis yra tas pats, kas rodinio dydis? :: Ne. Šrifto dydis keičia tik tekstą. Rodinio dydis keičia visą sąsają, įskaitant piktogramas ir mygtukus.
 Q: Kodėl kai kurios programos nepaiso mano šrifto dydžio? :: Kelios programos, daugiausia žaidimai ir savito dizaino programos, naudoja fiksuotus teksto dydžius ir nesilaiko sistemos nustatymo. Rodinio dydis arba didinimas jose vis tiek veikia.
@@ -89,7 +89,7 @@ P: Įjunkite Didinimą Nustatymuose, skiltyje Pritaikymas neįgaliesiems. Nuorod
 H: 8. Leiskite telefonui skaityti jums
 P: Kai akys pavargusios, klausytis lengviau nei skaityti. Funkcija Pasirinkti ir klausytis, esanti skiltyje Pritaikymas neįgaliesiems, balsu perskaito viską, ką paliečiate ekrane. „TalkBack“ eina toliau ir apibūdina viską, o tai padeda žmonėms, kurie ekrano beveik nemato.
 H: 9. Naudokite kamerą kaip didinamąjį stiklą popieriui
-P: Smulkus šriftas būna ne tik telefone. „BigFont“ didintuvas naudoja kamerą ir padidina vaistų etiketes, sąskaitas ir meniu iki 8 kartų, turi žibintuvėlį, vaizdo sustabdymo mygtuką ir didelį kontrastą, taip pat gali skaityti spausdintą tekstą balsu.
+P: Smulkus šriftas būna ne tik telefone. „BigFont“ didintuvas naudoja kamerą ir padidina vaistų etiketes, sąskaitas ir meniu iki 10 kartų, turi žibintuvėlį, vaizdo sustabdymo mygtuką ir didelį kontrastą, taip pat gali skaityti spausdintą tekstą balsu.
 H: Greita sąranka per dvi minutes
 S: Padidinkite šrifto dydį :: Nustatymuose, skiltyje Ekranas, pakelkite šrifto dydžio šliaužiklį arba naudokite „BigFont“, jei reikia daugiau nei maksimumas.
 S: Įjunkite paryškintą tekstą :: Tame pačiame meniu įjunkite paryškintą tekstą ir didelio kontrasto tekstą.

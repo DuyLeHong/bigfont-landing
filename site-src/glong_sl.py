@@ -27,7 +27,7 @@ S: Namestite BigFont :: Brezplačno jo prenesite iz Google Playa in odprite.
 S: Dovolite spreminjanje sistemskih nastavitev :: Android to vpraša samo enkrat. Vklopite stikalo in se vrnite v aplikacijo.
 S: Izberite velikost :: Opravite test vida, izberite stopnjo s seznama ali vnesite svoj odstotek in si oglejte predogled.
 S: Tapnite Uporabi :: Nova velikost se takoj pojavi v vseh aplikacijah, ki upoštevajo sistemsko velikost pisave.
-P: Začnite z zmerno vrednostjo, na primer 150 % ali 200 %, in jo uporabljajte en dan. Zelo velike velikosti lahko v nekaterih aplikacijah odrežejo besedilo, zato povečujte postopoma in manjšo velikost nastavite samo za te aplikacije.
+P: Začnite z zmerno vrednostjo, na primer 150 % ali 200 %, in jo uporabljajte en dan.
 H: Pogosta vprašanja
 Q: Ali je velikost pisave enako kot velikost prikaza? :: Ne. Velikost pisave spremeni samo besedilo. Velikost prikaza spremeni celoten vmesnik, vključno z ikonami in gumbi.
 Q: Zakaj nekatere aplikacije ne upoštevajo moje velikosti pisave? :: Nekaj aplikacij, večinoma igre in aplikacije z lastno zasnovo, uporablja nespremenljive velikosti besedila in ne sledi sistemski nastavitvi. Velikost prikaza ali povečava v njih vseeno delujeta.
@@ -89,7 +89,7 @@ P: Vklopite Povečavo v Nastavitvah, v razdelku Dostopnost. Bližnjica ali trojn
 H: 8. Naj vam telefon bere
 P: Ko so oči utrujene, je poslušati lažje kot brati. Izberite in poslušajte, v razdelku Dostopnost, na glas prebere vse, česar se dotaknete na zaslonu. TalkBack gre dlje in opiše vse, kar pomaga ljudem, ki zaslona skoraj ne vidijo.
 H: 9. Kamero uporabite kot povečevalno steklo za papir
-P: Drobni tisk ni samo v telefonu. Povečevalnik v aplikaciji BigFont s kamero poveča nalepke na zdravilih, račune in jedilnike do 8-krat, ima svetilko, gumb za zamrznitev slike in visok kontrast ter lahko natisnjeno besedilo bere na glas.
+P: Drobni tisk ni samo v telefonu. Povečevalnik v aplikaciji BigFont s kamero poveča nalepke na zdravilih, račune in jedilnike do 10-krat, ima svetilko, gumb za zamrznitev slike in visok kontrast ter lahko natisnjeno besedilo bere na glas.
 H: Hitra nastavitev v dveh minutah
 S: Povečajte velikost pisave :: V Nastavitvah, v razdelku Zaslon, dvignite drsnik velikosti pisave ali uporabite BigFont, če potrebujete več od največje vrednosti.
 S: Vklopite krepko besedilo :: V istem meniju vklopite krepko besedilo in besedilo z visokim kontrastom.

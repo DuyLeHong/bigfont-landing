@@ -15,7 +15,7 @@ H: Jednoduchšia obrazovka s veľkými tlačidlami
 P: BigFont má teraz len dve karty. Veľkosť textu ukazuje veľkosť, ktorú práve používate, a zoznam hotových veľkostí, každú s ukážkovým riadkom, takže vidíte, aký veľký text bude, ešte skôr než ťuknete na Použiť. Nástroje obsahujú všetko ostatné. Tlačidlá sú veľké, slová krátke a aplikácia sa ľahko ovláda, aj keď je text v telefóne veľmi veľký.
 H: Akákoľvek veľkosť od 50 % do 500 % a jedno ťuknutie na vrátenie
 P: Na obrazovke Vlastná veľkosť posuniete posúvač alebo ťuknete na plus a mínus a ukážkový chat hneď ukáže výsledok. Samotný Android končí na 200 % pri nových telefónoch a približne na 130 % pri starších. BigFont ide až na 500 % vo všetkých aplikáciách, ktoré sa riadia systémovou veľkosťou textu, a nepotrebuje root.
-P: Keď veľkosť použijete, BigFont vám oznámi novú veľkosť a zobrazí tlačidlo Späť. Ak je text príliš veľký alebo príliš malý, jedno ťuknutie vráti predchádzajúcu veľkosť. Nad 200 % môžu niektoré aplikácie orezávať slová, preto vás aplikácia vopred upozorní a vždy sa môžete vrátiť k normálnej veľkosti.
+P: Keď veľkosť použijete, BigFont vám oznámi novú veľkosť a zobrazí tlačidlo Späť. Ak je text príliš veľký alebo príliš malý, jedno ťuknutie vráti predchádzajúcu veľkosť.
 H: Čítať papiere: listy, účty a škatuľky liekov nahlas
 P: Drobné písmo na papieri sa často číta horšie než telefón. Otvorte Čítať papiere, namierte fotoaparát na list, účet alebo škatuľku liekov a odfoťte ich. BigFont nájde slová, zobrazí ich veľkým textom a prečíta ich nahlas. Môžete tiež vybrať fotku, ktorá už v telefóne je.
 H: Čítať obrazovku: okrúhle tlačidlo, ktoré prečíta nahlas akúkoľvek obrazovku

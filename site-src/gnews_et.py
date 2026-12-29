@@ -15,7 +15,7 @@ H: Lihtsam ekraan suurte nuppudega
 P: BigFontil on nüüd ainult kaks vahekaarti. Teksti suurus näitab suurust, mida praegu kasutad, ja valmis suuruste loendit, igaühel näidisrida, nii et näed teksti suurust enne, kui puudutad nuppu Rakenda. Tööriistad sisaldab kõike muud. Nupud on suured, sõnad lühikesed ja rakendust on lihtne kasutada ka siis, kui telefoni tekst on väga suur.
 H: Mis tahes suurus 50% kuni 500% ja üks puudutus tagasivõtmiseks
 P: Ekraanil Kohandatud suurus liigutad liugurit või puudutad plussi ja miinust ning näidisvestlus näitab tulemust kohe. Android ise peatub uutel telefonidel 200% juures ja vanematel umbes 130% juures. BigFont jõuab 500%-ni kõigis rakendustes, mis järgivad süsteemi teksti suurust, ega vaja root-õigusi.
-P: Kui oled suuruse rakendanud, ütleb BigFont uue suuruse ja näitab nuppu Võta tagasi. Kui tekst on liiga suur või liiga väike, toob üks puudutus eelmise suuruse tagasi. Üle 200% võivad mõned rakendused sõnu ära lõigata, seepärast hoiatab rakendus sind enne ja saad alati tavasuuruse juurde naasta.
+P: Kui oled suuruse rakendanud, ütleb BigFont uue suuruse ja näitab nuppu Võta tagasi. Kui tekst on liiga suur või liiga väike, toob üks puudutus eelmise suuruse tagasi.
 H: Loe pabereid: kirjad, arved ja ravimikarbid ette loetuna
 P: Väikest kirja paberil on sageli raskem lugeda kui telefoni. Ava Loe pabereid, suuna kaamera kirjale, arvele või ravimikarbile ja tee pilt. BigFont leiab sõnad, näitab neid suure tekstina ja loeb ette. Võid valida ka foto, mis on juba telefonis.
 H: Loe ekraani: ümmargune nupp, mis loeb ette mis tahes ekraani

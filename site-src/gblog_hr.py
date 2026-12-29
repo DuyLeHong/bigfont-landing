@@ -142,7 +142,7 @@ P: Google asistent može glasom zvati, slati poruke, postavljati alarme i otvara
 H: 10. Jednostavniji početni zaslon
 P: Uklonite aplikacije koje ne koristite, ostavite jednu stranicu s velikim ikonama i stavite najvažnije kontakte na početni zaslon. Manje nereda znači manje traženja.
 H: Preko ograničenja uz BigFont
-P: Mnogim slabovidnim osobama najveći font Androida i dalje je premalen. BigFont ga postavlja na bilo koju vrijednost od 100% do 1000% u svim aplikacijama, besplatno i bez roota. Njezino povećalo pomoću kamere uvećava pisma, etikete i račune do 8 puta, ima svjetiljku, gumb za zamrzavanje i visoki kontrast te može čitati tiskani tekst naglas.
+P: Mnogim slabovidnim osobama najveći font Androida i dalje je premalen. BigFont ga postavlja na bilo koju vrijednost od 100% do 1000% u svim aplikacijama, besplatno i bez roota. Njezino povećalo pomoću kamere uvećava pisma, etikete i račune do 10 puta, ima svjetiljku, gumb za zamrzavanje i visoki kontrast te može čitati tiskani tekst naglas.
 S: Instalirajte BigFont :: Preuzmite je besplatno s Google Playa. Može vam je podesiti i član obitelji.
 S: Odaberite veličinu :: Napravite test vida od 30 sekundi ili upišite postotak i pogledajte pregled.
 S: Dodirnite Primijeni :: Jednom dopustite izmjenu postavki sustava. Sve će aplikacije koristiti novu veličinu.

@@ -31,7 +31,7 @@ P: Hər iki tətbiqi saxlaya bilərsiniz, amma sistemin şrift ölçüsünü yal
 H: Tez-tez verilən suallar
 Q: BigFont 300%, 400% və 500%-də həqiqətən pulsuzdurmu? :: Bəli. BigFont-da 50%-dən 500%-ə qədər hər ölçü pulsuzdur.
 Q: BigFont Samsung, Xiaomi, Honor və realme telefonlarında işləyirmi? :: Bəli. BigFont Android 7.0 və daha yeni versiyalarda, bütün böyük markaların telefon, planşet və qatlanan telefonlarında root olmadan işləyir.
-Q: Çox böyük yazıda tətbiqlər pis görünəcəkmi? :: 200%-dən yuxarıda bəzi tətbiqlər sözləri kəsə bilər, buna görə BigFont əvvəlcədən xəbərdarlıq edir. Əvvəlcə 150% və ya 200% sınayın, çox olarsa Geri qaytar istifadə edin.
+Q: Çox böyük yazıda tətbiqlər pis görünəcəkmi? :: Əvvəlcə 150% və ya 200% sınayın, çox olarsa Geri qaytar istifadə edin.
 Q: BigFont-u Big Font (change font size) ilə birlikdə istifadə etmək olarmı? :: Hər ikisini quraşdıra bilərsiniz, amma yazı ölçüsünü yalnız birinə qurmağa icazə verin. Əks halda bir tətbiq digərinin qurduğu ölçünü dəyişə bilər.
 ''', '''
 T: Xırda yazılar üçün daha yaxşı böyüdücü tətbiqi: BigFont onları səsli oxuyur

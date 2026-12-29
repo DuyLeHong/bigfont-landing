@@ -80,9 +80,18 @@ for k in list(G): G[k] = cap500(G[k])
 for k in list(GL): GL[k] = cap500(GL[k])
 for k in list(C): C[k] = cap500(C[k])   # home pages, FAQ, JSON-LD and llms too (store texts still said 1000%)
 for k in list(A): A[k] = cap500(A[k])
+# the camera magnifier zooms up to 10x (5.55, MagnifierActivity); store-listing texts still said 8x
+_Z8 = re.compile(r'(?<![\d.,%])8(?=\s?[x×х](?![a-zа-я]))')
+def zoom10(v):
+    if isinstance(v, str): return _Z8.sub('10', v)
+    if isinstance(v, dict): return {a: zoom10(b) for a, b in v.items()}
+    if isinstance(v, (list, tuple)): return type(v)(zoom10(b) for b in v)
+    return v
+for k in list(C): C[k] = zoom10(C[k])
+for k in list(A): A[k] = zoom10(A[k])
 for k, s_ in PICK.items():   # step 'choose a size' in three articles; the old text told people to type a percentage
     a_ = G[k]['arts'][0]; a_['steps'] = [(t, s_ if i == 2 else p) for i, (t, p) in enumerate(a_['steps'])]
-    for n_, j in ((0, 2), (6, 0)):
+    for n_, j in ((0, 2), (6, 1)):
         if len(GL.get(k, [])) > n_:
             a_ = GL[k][n_]; a_['steps'] = [(t, s_ if i == j else p) for i, (t, p) in enumerate(a_['steps'])]; m_ = iter(a_['steps'])
             a_['els'] = [(kd, next(m_)) if kd == 'S' else (kd, v) for kd, v in a_['els']]

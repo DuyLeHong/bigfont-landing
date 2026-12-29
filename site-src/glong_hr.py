@@ -27,7 +27,7 @@ S: Instalirajte BigFont :: Preuzmite je besplatno s Google Playa i otvorite.
 S: Dopustite izmjenu postavki sustava :: Android to traži samo jednom. Uključite prekidač i vratite se u aplikaciju.
 S: Odaberite veličinu :: Napravite test vida, odaberite razinu s popisa ili upišite vlastiti postotak pa pogledajte pregled.
 S: Dodirnite Primijeni :: Nova veličina odmah se pojavljuje u svim aplikacijama koje poštuju veličinu fonta sustava.
-P: Počnite s umjerenom vrijednošću, poput 150 % ili 200 %, i koristite je jedan dan. Vrlo velike veličine mogu odrezati tekst u nekim aplikacijama, stoga povećavajte postupno i manju veličinu postavite samo za te aplikacije.
+P: Počnite s umjerenom vrijednošću, poput 150 % ili 200 %, i koristite je jedan dan.
 H: Česta pitanja
 Q: Je li veličina fonta isto što i veličina prikaza? :: Nije. Veličina fonta mijenja samo tekst. Veličina prikaza mijenja cijelo sučelje, uključujući ikone i gumbe.
 Q: Zašto neke aplikacije zanemaruju moju veličinu fonta? :: Nekoliko aplikacija, uglavnom igre i aplikacije s vlastitim dizajnom, koristi fiksne veličine teksta i ne slijedi postavku sustava. Veličina prikaza ili povećanje u njima i dalje rade.
@@ -89,7 +89,7 @@ P: Uključite Povećanje u Postavkama, u odjeljku Pristupačnost. Prečac ili tr
 H: 8. Neka vam telefon čita
 P: Kada su oči umorne, lakše je slušati nego čitati. Odabir za izgovor, u odjeljku Pristupačnost, naglas čita sve što dodirnete na zaslonu. TalkBack ide dalje i opisuje sve, što pomaže osobama koje jedva vide zaslon.
 H: 9. Koristite kameru kao povećalo za papir
-P: Sitna slova nisu samo na telefonu. Povećalo u BigFont pomoću kamere povećava naljepnice lijekova, račune i jelovnike do 8 puta, ima svjetiljku, gumb za zamrzavanje slike i visoki kontrast te može čitati tiskani tekst naglas.
+P: Sitna slova nisu samo na telefonu. Povećalo u BigFont pomoću kamere povećava naljepnice lijekova, račune i jelovnike do 10 puta, ima svjetiljku, gumb za zamrzavanje slike i visoki kontrast te može čitati tiskani tekst naglas.
 H: Brzo postavljanje u dvije minute
 S: Povećajte veličinu fonta :: U Postavkama, u odjeljku Zaslon, podignite klizač veličine fonta ili upotrijebite BigFont ako vam treba više od maksimuma.
 S: Uključite podebljani tekst :: U istom izborniku uključite podebljani tekst i tekst visokog kontrasta.

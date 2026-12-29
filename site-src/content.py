@@ -17,7 +17,7 @@ C['en'] = dict(
   ('1000%','Up to 1000% font size','Go far beyond Android\'s built-in limit: 100%, 140%, 200%, 500%… up to 1000%, with a live preview before you apply.'),
   ('👁','30-second eye test','Tap the smallest line you can read comfortably and BigFont suggests the text size that suits your eyes.'),
   ('▦','A size for each app','WhatsApp at 160%, the browser at 120%: BigFont switches the size automatically when you open each app.'),
-  ('🔍','Camera magnifier with read-aloud','Read medicine labels, menus and bills: zoom up to 8x, flashlight, freeze, high contrast, and have the text read aloud.'),
+  ('🔍','Camera magnifier with read-aloud','Read medicine labels, menus and bills: zoom up to 10x, flashlight, freeze, high contrast, and have the text read aloud.'),
   ('♥','Set up for a relative','Send a link or QR code and set up the right text size on your parents\' or grandparents\' phone in seconds.'),
   ('⚡','Widget & Quick Settings tile','Change or reset the text size from your home screen, the Quick Settings panel or the notification bar.'),
   ('✓','Simple, light and safe','A clear interface with big buttons, a small download and no root required.'),

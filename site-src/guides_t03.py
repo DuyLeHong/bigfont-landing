@@ -21,10 +21,10 @@ g('ru', 'Инструкции',
 |Какой размер шрифта лучше всего подходит пожилым людям?|Единого размера нет: всё зависит от зрения и экрана. Начните с теста зрения в BigFont, а если всё ещё приходится щуриться, увеличьте на один шаг.
 |Можно ли это сделать, не держа их телефон в руках?|Да. Отправьте им ссылку или QR-код из BigFont. Когда они установят и откроют приложение, выбранный вами размер будет готов.''',
 '''Как использовать телефон как лупу, которая читает текст вслух
-|Превратите Android-телефон в лупу: увеличение до 8x для инструкций к лекарствам, меню и счетов, подсветка и контраст, а также чтение текста вслух.
-|Камеру Android-телефона можно использовать как лупу. Лупа в бесплатном приложении BigFont увеличивает до 8x, подсвечивает страницу фонариком, останавливает изображение и читает текст вслух.
+|Превратите Android-телефон в лупу: увеличение до 10x для инструкций к лекарствам, меню и счетов, подсветка и контраст, а также чтение текста вслух.
+|Камеру Android-телефона можно использовать как лупу. Лупа в бесплатном приложении BigFont увеличивает до 10x, подсвечивает страницу фонариком, останавливает изображение и читает текст вслух.
 |Откройте лупу|Установите BigFont из Google Play, откройте его и нажмите на лупу. Разрешите доступ к камере, когда Android спросит.
-|Наведите и увеличьте|Держите телефон над текстом и увеличивайте до 8x. При слабом освещении включите фонарик.
+|Наведите и увеличьте|Держите телефон над текстом и увеличивайте до 10x. При слабом освещении включите фонарик.
 |Остановите изображение|Зафиксируйте картинку, чтобы читать, не удерживая телефон неподвижно, и включите высокий контраст, если печать бледная.
 |Прослушайте текст|Нажмите кнопку чтения вслух, и телефон произнесёт текст, который видит.
 |Удобно для инструкций к лекарствам, меню в ресторане, счетов, ценников и инструкций мелким шрифтом.
@@ -53,10 +53,10 @@ g('uk', 'Інструкції',
 |Який розмір шрифту найкращий для літніх людей?|Єдиного розміру немає: усе залежить від зору та екрана. Почніть із тесту зору в BigFont, а якщо все ще доводиться мружитися, збільште на один крок.
 |Чи можна це зробити, не тримаючи їхній телефон у руках?|Так. Надішліть їм посилання або QR-код із BigFont. Коли вони встановлять і відкриють застосунок, вибраний вами розмір буде готовий.''',
 '''Як використовувати телефон як лупу, що читає текст уголос
-|Перетворіть Android-телефон на лупу: збільшення до 8x для інструкцій до ліків, меню та рахунків, підсвічування й контраст, а також читання тексту вголос.
-|Камеру Android-телефона можна використовувати як лупу. Лупа в безкоштовному застосунку BigFont збільшує до 8x, підсвічує сторінку ліхтариком, зупиняє зображення та читає текст уголос.
+|Перетворіть Android-телефон на лупу: збільшення до 10x для інструкцій до ліків, меню та рахунків, підсвічування й контраст, а також читання тексту вголос.
+|Камеру Android-телефона можна використовувати як лупу. Лупа в безкоштовному застосунку BigFont збільшує до 10x, підсвічує сторінку ліхтариком, зупиняє зображення та читає текст уголос.
 |Відкрийте лупу|Встановіть BigFont із Google Play, відкрийте його й торкніться лупи. Дозвольте доступ до камери, коли Android запитає.
-|Наведіть і збільште|Тримайте телефон над текстом і збільшуйте до 8x. За слабкого освітлення ввімкніть ліхтарик.
+|Наведіть і збільште|Тримайте телефон над текстом і збільшуйте до 10x. За слабкого освітлення ввімкніть ліхтарик.
 |Зупиніть зображення|Зафіксуйте картинку, щоб читати, не тримаючи телефон нерухомо, і ввімкніть високий контраст, якщо друк блідий.
 |Прослухайте текст|Торкніться кнопки читання вголос, і телефон вимовить текст, який бачить.
 |Зручно для інструкцій до ліків, меню в ресторані, рахунків, цінників та інструкцій дрібним шрифтом.
@@ -85,10 +85,10 @@ g('pl', 'Poradniki',
 |Jaki rozmiar czcionki jest najlepszy dla seniorów?|Nie ma jednego rozmiaru: zależy to od wzroku i ekranu. Zacznij od testu wzroku w BigFont, a jeśli nadal muszą mrużyć oczy, zwiększ o jeden stopień.
 |Czy mogę to zrobić, nie mając ich telefonu w rękach?|Tak. Wyślij im link lub kod QR z BigFont. Gdy zainstalują i otworzą aplikację, wybrany przez ciebie rozmiar będzie gotowy.''',
 '''Jak używać telefonu jako lupy, która czyta tekst na głos
-|Zamień telefon z Androidem w lupę: powiększenie do 8x dla ulotek leków, menu i rachunków, światło i kontrast oraz czytanie tekstu na głos.
-|Aparat telefonu z Androidem może służyć jako lupa. Lupa w bezpłatnej aplikacji BigFont powiększa do 8x, oświetla stronę latarką, zatrzymuje obraz i czyta tekst na głos.
+|Zamień telefon z Androidem w lupę: powiększenie do 10x dla ulotek leków, menu i rachunków, światło i kontrast oraz czytanie tekstu na głos.
+|Aparat telefonu z Androidem może służyć jako lupa. Lupa w bezpłatnej aplikacji BigFont powiększa do 10x, oświetla stronę latarką, zatrzymuje obraz i czyta tekst na głos.
 |Otwórz lupę|Zainstaluj BigFont z Google Play, otwórz aplikację i dotknij lupy. Zezwól na dostęp do aparatu, gdy Android o to zapyta.
-|Wyceluj i powiększ|Trzymaj telefon nad tekstem i powiększ do 8x. Przy słabym świetle włącz latarkę.
+|Wyceluj i powiększ|Trzymaj telefon nad tekstem i powiększ do 10x. Przy słabym świetle włącz latarkę.
 |Zatrzymaj obraz|Zatrzymaj obraz, by czytać bez trzymania telefonu nieruchomo, i włącz wysoki kontrast, jeśli druk jest blady.
 |Posłuchaj tekstu|Dotknij przycisku czytania na głos, a telefon wypowie tekst, który widzi.
 |Przydatne przy ulotkach leków, menu w restauracji, rachunkach, metkach z cenami i instrukcjach drobnym drukiem.
@@ -117,10 +117,10 @@ g('tr', 'Rehberler',
 |Yaşlılar için en iyi yazı tipi boyutu nedir?|Tek bir doğru boyut yoktur: görme durumuna ve ekrana bağlıdır. BigFont'taki göz testiyle başlayın, hâlâ gözlerini kısmaları gerekiyorsa bir kademe büyütün.
 |Telefonları elimde olmadan yapabilir miyim?|Evet. BigFont'tan bağlantıyı veya QR kodunu gönderin. Uygulamayı yükleyip açtıklarında seçtiğiniz boyut hazır olur.''',
 '''Telefonunuzu yazıları sesli okuyan bir büyüteç olarak kullanma
-|Android telefonu büyütece dönüştürün: ilaç prospektüslerinde, menülerde ve faturalarda 8x'e kadar yakınlaştırın, ışık ve kontrast ekleyin, yazıyı sesli dinleyin.
-|Android telefonun kamerasını büyüteç olarak kullanabilirsiniz. Ücretsiz BigFont uygulamasındaki büyüteç 8x'e kadar yakınlaştırır, sayfayı el feneriyle aydınlatır, görüntüyü dondurur ve yazıyı sesli okur.
+|Android telefonu büyütece dönüştürün: ilaç prospektüslerinde, menülerde ve faturalarda 10x'a kadar yakınlaştırın, ışık ve kontrast ekleyin, yazıyı sesli dinleyin.
+|Android telefonun kamerasını büyüteç olarak kullanabilirsiniz. Ücretsiz BigFont uygulamasındaki büyüteç 10x'a kadar yakınlaştırır, sayfayı el feneriyle aydınlatır, görüntüyü dondurur ve yazıyı sesli okur.
 |Büyüteci açın|BigFont'u Google Play'den yükleyin, açın ve büyütece dokunun. Android sorduğunda kamera erişimine izin verin.
-|Doğrultun ve yakınlaştırın|Telefonu yazının üzerinde tutun ve 8x'e kadar yakınlaştırın. Loş ışıkta el fenerini açın.
+|Doğrultun ve yakınlaştırın|Telefonu yazının üzerinde tutun ve 10x'a kadar yakınlaştırın. Loş ışıkta el fenerini açın.
 |Görüntüyü dondurun|Telefonu sabit tutmak zorunda kalmadan okumak için görüntüyü dondurun, baskı soluksa yüksek kontrastı açın.
 |Yazıyı dinleyin|Sesli okuma düğmesine dokunun; telefon gördüğü yazıyı seslendirir.
 |İlaç prospektüsleri, restoran menüleri, faturalar, fiyat etiketleri ve küçük yazılı kullanım talimatları için kullanışlıdır.

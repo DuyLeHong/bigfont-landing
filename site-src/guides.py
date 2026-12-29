@@ -21,9 +21,9 @@ g('en', 'Guides',
 |Android's own settings stop at a fixed maximum: 200% on Android 14 and later, less on older phones. To go further, install the free BigFont app: it raises the font size up to 1000% in all apps, without root.
 |Install BigFont|Download it free from Google Play on the phone or tablet.
 |Allow it to change system settings|Android asks once. Turn on the switch and go back to the app.
-|Choose a size|Take the 30-second eye test, pick a size from 100% to 1000%, or type your own percentage. A preview shows how the text will look.
+|Choose a size|Take the 30-second eye test or pick a size from 50% to 500%. A preview shows how the text will look.
 |Tap Apply|Bigger text appears right away in messages, contacts, settings and all other apps.
-|Very large sizes can cut off text in some apps. Give those apps their own smaller size with the per-app setting, or go back to 100% with one tap.
+|Each app can have its own size with the per-app setting, and you can go back to 100% with one tap.
 |What is the maximum font size on Android?|In Android's settings it is 200% on Android 14 and later and about 130% on older versions. With BigFont you can go up to 1000%.
 |Do I need to root the phone?|No. BigFont only needs the permission to change system settings, which you grant with one switch.''',
 '''How to set up a phone for elderly parents: big text that is easy to read
@@ -37,10 +37,10 @@ g('en', 'Guides',
 |What is the best font size for seniors?|There is no single size: it depends on their eyesight and the screen. Start with the eye test in BigFont, then go one step bigger if they still have to squint.
 |Can I do it without having their phone in my hands?|Yes. Send them the link or QR code from BigFont. When they install and open the app, the size you chose is ready.''',
 '''How to use your phone as a magnifying glass that reads text aloud
-|Turn an Android phone into a magnifier: zoom up to 8x on medicine labels, menus and bills, add light and contrast, and have the text read aloud.
-|You can use the camera of an Android phone as a magnifying glass. The magnifier in the free BigFont app zooms up to 8x, lights the page with the flashlight, freezes the image and reads the text aloud.
+|Turn an Android phone into a magnifier: zoom up to 10x on medicine labels, menus and bills, add light and contrast, and have the text read aloud.
+|You can use the camera of an Android phone as a magnifying glass. The magnifier in the free BigFont app zooms up to 10x, lights the page with the flashlight, freezes the image and reads the text aloud.
 |Open the magnifier|Install BigFont from Google Play, open it and tap the magnifier. Allow camera access when Android asks.
-|Point and zoom|Hold the phone over the text and zoom in up to 8x. Turn on the flashlight in dim light.
+|Point and zoom|Hold the phone over the text and zoom in up to 10x. Turn on the flashlight in dim light.
 |Freeze the image|Freeze the picture so you can read without holding the phone still, and switch on high contrast if the print is faint.
 |Listen to the text|Tap the read-aloud button and the phone speaks the text it sees.
 |Handy for medicine labels, restaurant menus, bills, price tags and instructions in small print.

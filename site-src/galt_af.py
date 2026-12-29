@@ -31,7 +31,7 @@ P: Jy kan albei toepassings hou, maar laat net een die stelsel se lettergrootte 
 H: Algemene vrae
 Q: Is BigFont regtig gratis by 300%, 400% en 500%? :: Ja. Elke grootte van 50% tot 500% is gratis in BigFont.
 Q: Werk BigFont op Samsung-, Xiaomi-, Huawei- en Hisense-fone? :: Ja. BigFont werk op Android 7.0 en nuwer, op fone, tablette en voubare fone van alle groot handelsmerke, sonder root.
-Q: Sal toepassings sleg lyk met baie groot teks? :: Bo 200% kan sommige toepassings woorde afsny, daarom waarsku BigFont jou vooraf. Probeer eers 150% of 200% en gebruik Ontdoen as dit te veel is.
+Q: Sal toepassings sleg lyk met baie groot teks? :: Probeer eers 150% of 200% en gebruik Ontdoen as dit te veel is.
 Q: Kan ek BigFont saam met Big Font (change font size) gebruik? :: Jy kan albei installeer, maar laat net een die teksgrootte stel. Anders kan een toepassing die grootte verander wat die ander gestel het.
 ''', '''
 T: 'n Beter vergrootglas-toepassing vir klein druk: BigFont lees dit hardop

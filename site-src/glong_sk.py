@@ -27,7 +27,7 @@ S: Nainštalujte BigFont :: Stiahnite si ju zadarmo z Google Play a otvorte ju.
 S: Povoľte zmenu nastavení systému :: Android sa na to opýta len raz. Zapnite prepínač a vráťte sa do aplikácie.
 S: Vyberte veľkosť :: Urobte si test zraku, vyberte stupeň zo zoznamu alebo zadajte vlastné percento a pozrite si ukážku.
 S: Klepnite na Použiť :: Nová veľkosť sa okamžite prejaví vo všetkých aplikáciách, ktoré rešpektujú systémovú veľkosť písma.
-P: Začnite s miernou hodnotou, napríklad 150 % alebo 200 %, a používajte ju jeden deň. Veľmi veľké veľkosti môžu v niektorých aplikáciách text orezať, preto zvyšujte postupne a menšiu veľkosť nastavte len pre tieto aplikácie.
+P: Začnite s miernou hodnotou, napríklad 150 % alebo 200 %, a používajte ju jeden deň.
 H: Časté otázky
 Q: Je veľkosť písma to isté ako veľkosť zobrazenia? :: Nie. Veľkosť písma mení iba text. Veľkosť zobrazenia mení celé rozhranie vrátane ikon a tlačidiel.
 Q: Prečo niektoré aplikácie moju veľkosť písma ignorujú? :: Niektoré aplikácie, najmä hry a aplikácie s vlastným vzhľadom, používajú pevné veľkosti textu a neriadia sa systémovým nastavením. Veľkosť zobrazenia alebo zväčšenie v nich napriek tomu funguje.
@@ -89,7 +89,7 @@ P: Zapnite Zväčšenie v Nastaveniach v časti Dostupnosť. Skratka alebo troji
 H: 8. Nechajte telefón, nech vám číta
 P: Keď sú oči unavené, počúvať je ľahšie ako čítať. Počúvanie vybraného textu v časti Dostupnosť prečíta nahlas všetko, na čo na obrazovke klepnete. TalkBack ide ďalej a opisuje všetko, čo pomáha ľuďom, ktorí obrazovku takmer nevidia.
 H: 9. Použite fotoaparát ako lupu na papier
-P: Drobné písmo nie je len v telefóne. Lupa v BigFont pomocou fotoaparátu zväčší štítky liekov, účty a jedálne lístky až osemkrát, má baterku, tlačidlo na zmrazenie obrazu a vysoký kontrast a vie čítať tlačený text nahlas.
+P: Drobné písmo nie je len v telefóne. Lupa v BigFont pomocou fotoaparátu zväčší štítky liekov, účty a jedálne lístky až desaťkrát, má baterku, tlačidlo na zmrazenie obrazu a vysoký kontrast a vie čítať tlačený text nahlas.
 H: Rýchle nastavenie za dve minúty
 S: Zvýšte veľkosť písma :: V Nastaveniach v časti Obrazovka posuňte posúvač veľkosti písma nahor, alebo použite BigFont, ak potrebujete viac ako maximum.
 S: Zapnite tučný text :: V tej istej ponuke zapnite tučný text a text s vysokým kontrastom.

@@ -27,7 +27,7 @@ S: Installeer BigFont :: Laai dit gratis van Google Play af en maak dit oop.
 S: Laat toe dat stelselinstellings gewysig word :: Android vra dit net een keer. Skakel die skakelaar aan en gaan terug na die app.
 S: Kies 'n grootte :: Doen die oogtoets, kies 'n vlak uit die lys of tik jou eie persentasie in, en kyk dan na die voorskou.
 S: Tik op Pas toe :: Die nuwe grootte verskyn dadelik in elke app wat die stelsel se lettergrootte respekteer.
-P: Begin met 'n matige waarde soos 150% of 200% en gebruik dit vir 'n dag. Baie groot groottes kan teks in sommige apps afsny, so verhoog geleidelik en stel 'n kleiner grootte net vir daardie apps.
+P: Begin met 'n matige waarde soos 150% of 200% en gebruik dit vir 'n dag.
 H: Algemene vrae
 Q: Is lettergrootte dieselfde as vertoongrootte? :: Nee. Lettergrootte verander net teks. Vertoongrootte verander die hele koppelvlak, ikone en knoppies ingesluit.
 Q: Hoekom ignoreer sommige apps my lettergrootte? :: 'n Paar apps, meestal speletjies en apps met hul eie ontwerp, gebruik vaste teksgroottes en volg nie die stelselinstelling nie. Vertoongrootte of vergroting werk steeds daarin.
@@ -89,7 +89,7 @@ P: Skakel Vergroting aan in Instellings onder Toeganklikheid. 'n Kortpad of drie
 H: 8. Laat die foon vir jou lees
 P: Wanneer jou oë moeg is, is luister makliker as lees. Kies om te praat, onder Toeganklikheid, lees enigiets waarop jy op die skerm tik hardop voor. TalkBack gaan verder en beskryf alles, wat mense help wat die skerm amper nie kan sien nie.
 H: 9. Gebruik die kamera as vergrootglas vir papier
-P: Klein druk is nie net op die foon nie. Die vergrootglas in BigFont gebruik die kamera om medisyne-etikette, rekeninge en spyskaarte tot 8 keer te vergroot, het 'n flitslig, 'n knoppie om die beeld te vries en hoë kontras, en kan gedrukte teks hardop lees.
+P: Klein druk is nie net op die foon nie. Die vergrootglas in BigFont gebruik die kamera om medisyne-etikette, rekeninge en spyskaarte tot 10 keer te vergroot, het 'n flitslig, 'n knoppie om die beeld te vries en hoë kontras, en kan gedrukte teks hardop lees.
 H: Vinnige opstelling in twee minute
 S: Verhoog die lettergrootte :: In Instellings, onder Skerm, skuif die lettergrootte-skuifbalk op, of gebruik BigFont as jy meer as die maksimum nodig het.
 S: Skakel vet teks aan :: In dieselfde kieslys, skakel vet teks en hoëkontrasteks aan.

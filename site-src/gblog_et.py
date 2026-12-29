@@ -142,7 +142,7 @@ P: Google'i assistent saab hääle abil helistada, sõnumeid saata, äratusi sea
 H: 10. Lihtsam avakuva
 P: Eemaldage rakendused, mida te ei kasuta, jätke üks leht suurte ikoonidega ja pange tähtsaimad kontaktid avakuvale. Vähem segadust tähendab vähem otsimist.
 H: Piiridest kaugemale BigFontiga
-P: Paljudele vaegnägijatele on Androidi suurim font ikka liiga väike. BigFont määrab selle kõigis rakendustes mis tahes väärtusele vahemikus 100% kuni 1000%, tasuta ja ilma juurõigusteta. Selle luup suurendab kaamera abil kirju, silte ja arveid kuni 8 korda, sellel on taskulamp, pildi külmutamise nupp ja suur kontrastsus ning see oskab trükitud teksti ette lugeda.
+P: Paljudele vaegnägijatele on Androidi suurim font ikka liiga väike. BigFont määrab selle kõigis rakendustes mis tahes väärtusele vahemikus 100% kuni 1000%, tasuta ja ilma juurõigusteta. Selle luup suurendab kaamera abil kirju, silte ja arveid kuni 10 korda, sellel on taskulamp, pildi külmutamise nupp ja suur kontrastsus ning see oskab trükitud teksti ette lugeda.
 S: Installige BigFont :: Laadige see tasuta alla Google Playst. Selle võib teile seadistada ka pereliige.
 S: Valige suurus :: Tehke 30-sekundiline nägemiskontroll või sisestage protsent ja vaadake eelvaadet.
 S: Puudutage nuppu Rakenda :: Lubage üks kord süsteemiseadete muutmine. Kõik rakendused kasutavad uut suurust.

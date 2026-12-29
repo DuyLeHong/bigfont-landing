@@ -27,7 +27,7 @@ S: Instaloni BigFont :: Shkarkojeni falas nga Google Play dhe hapeni.
 S: Lejoni ndryshimin e cilësimeve të sistemit :: Android e kërkon këtë vetëm një herë. Aktivizoni çelësin dhe kthehuni tek aplikacioni.
 S: Zgjidhni një madhësi :: Bëni testin e shikimit, zgjidhni një nivel nga lista ose shkruani përqindjen tuaj, pastaj shihni parapamjen.
 S: Prekni Zbato :: Madhësia e re shfaqet menjëherë në çdo aplikacion që respekton madhësinë e shkronjave të sistemit.
-P: Filloni me një vlerë të moderuar, si 150% ose 200%, dhe përdoreni një ditë. Madhësitë shumë të mëdha mund ta presin tekstin në disa aplikacione, ndaj rriteni gradualisht dhe caktoni një madhësi më të vogël vetëm për ato aplikacione.
+P: Filloni me një vlerë të moderuar, si 150% ose 200%, dhe përdoreni një ditë.
 H: Pyetje të shpeshta
 Q: A është madhësia e shkronjave e njëjtë me madhësinë e ekranit? :: Jo. Madhësia e shkronjave ndryshon vetëm tekstin. Madhësia e ekranit ndryshon gjithë ndërfaqen, përfshirë ikonat dhe butonat.
 Q: Pse disa aplikacione e shpërfillin madhësinë time të shkronjave? :: Disa aplikacione, kryesisht lojëra dhe aplikacione me dizajn të vetin, përdorin madhësi të fiksuara teksti dhe nuk e ndjekin cilësimin e sistemit. Madhësia e ekranit ose zmadhimi funksionojnë gjithsesi në to.
@@ -89,7 +89,7 @@ P: Aktivizoni Zmadhimin te Cilësimet, në seksionin Qasshmëria. Një shkurtore
 H: 8. Lëreni telefonin t'ju lexojë
 P: Kur sytë janë të lodhur, të dëgjosh është më e lehtë se të lexosh. Zgjidh për të folur, në seksionin Qasshmëria, lexon me zë çdo gjë që prekni në ekran. TalkBack shkon më tej dhe përshkruan gjithçka, gjë që u ndihmon njerëzve që mezi e shohin ekranin.
 H: 9. Përdoreni kamerën si xham zmadhues për letrën
-P: Shkrimi i vogël nuk është vetëm në telefon. Zmadhuesi i BigFont përdor kamerën për të zmadhuar etiketat e ilaçeve, faturat dhe menytë deri në 8 herë, ka elektrik dore, një buton për të ngrirë pamjen dhe kontrast të lartë, dhe mund ta lexojë me zë tekstin e shtypur.
+P: Shkrimi i vogël nuk është vetëm në telefon. Zmadhuesi i BigFont përdor kamerën për të zmadhuar etiketat e ilaçeve, faturat dhe menytë deri në 10 herë, ka elektrik dore, një buton për të ngrirë pamjen dhe kontrast të lartë, dhe mund ta lexojë me zë tekstin e shtypur.
 H: Konfigurim i shpejtë në dy minuta
 S: Rritni madhësinë e shkronjave :: Te Cilësimet, në seksionin Ekrani, ngrini rrëshqitësin e madhësisë së shkronjave, ose përdorni BigFont nëse ju duhet më shumë se maksimumi.
 S: Aktivizoni tekstin e trashë :: Në të njëjtën meny, aktivizoni tekstin e trashë dhe tekstin me kontrast të lartë.

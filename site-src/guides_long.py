@@ -61,9 +61,9 @@ H: How to go beyond the maximum font size
 P: BigFont is a free Android app that sets the system font size to any value from 100% to 1000%. It works in all apps, needs no root and shows a preview before you apply. It also includes a 30-second eye test that suggests a comfortable size.
 S: Install BigFont :: Download it free from Google Play and open it.
 S: Allow it to change system settings :: Android asks once. Turn on the switch and return to the app.
-S: Pick a size :: Take the eye test, choose a size on the list or type your own percentage, then check the preview.
+S: Pick a size :: Take the eye test, choose a size on the list or use Custom size, then check the preview.
 S: Tap Apply :: The new size appears right away in all apps that follow the system font size.
-P: Start with a moderate step such as 150% or 200% and live with it for a day. Very large sizes can cut off words in some apps, so raise the size gradually and give those apps their own smaller size.
+P: Start with a moderate step such as 150% or 200% and live with it for a day.
 H: Frequently asked questions
 Q: Is font size the same as display size? :: No. Font size scales only text. Display size scales the whole interface, including icons and buttons.
 Q: Why do some apps ignore my font size? :: A few apps, mostly games and apps with their own design, use fixed text sizes and do not follow the system setting. Display size or magnification still works in them.
@@ -125,7 +125,7 @@ P: Turn on Magnification in Settings under Accessibility. A shortcut or a triple
 H: 8. Let the phone read to you
 P: When your eyes are tired, listening is easier than reading. Select to Speak, in the Accessibility menu, reads aloud whatever you tap on the screen. TalkBack goes further and describes everything, which is helpful for people who can hardly see the screen.
 H: 9. Use the camera as a magnifier for paper
-P: Small print is not only on the phone. The magnifier in BigFont uses the camera to enlarge medicine labels, bills and menus up to 8x, with a flashlight, a freeze button and high contrast, and it can read the printed text aloud.
+P: Small print is not only on the phone. The magnifier in BigFont uses the camera to enlarge medicine labels, bills and menus up to 10x, with a flashlight, a freeze button and high contrast, and it can read the printed text aloud.
 H: Quick setup in two minutes
 S: Raise the font size :: In Settings under Display, move the font size slider up, or use BigFont if you need more than the maximum.
 S: Switch on bold text :: In the same menu, turn on bold text and high contrast text.

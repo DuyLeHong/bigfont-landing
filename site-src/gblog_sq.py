@@ -142,7 +142,7 @@ P: Asistenti i Google mund të telefonojë, të dërgojë mesazhe, të vendosë 
 H: 10. Ekran bazë më i thjeshtë
 P: Hiqni aplikacionet që nuk i përdorni, lini një faqe me ikona të mëdha dhe vendosni kontaktet më të rëndësishme në ekranin bazë. Më pak rrëmujë do të thotë më pak kërkim.
 H: Përtej kufijve me BigFont
-P: Për shumë njerëz me shikim të dobët, shkronjat më të mëdha të Android-it janë ende tepër të vogla. BigFont i vendos në çdo vlerë nga 100% deri në 1000% në të gjitha aplikacionet, falas dhe pa root. Zmadhuesi i tij përdor kamerën për të zmadhuar letra, etiketa dhe fatura deri në 8 herë, ka elektrik dore, buton ngrirjeje dhe kontrast të lartë, si dhe mund ta lexojë me zë tekstin e shtypur.
+P: Për shumë njerëz me shikim të dobët, shkronjat më të mëdha të Android-it janë ende tepër të vogla. BigFont i vendos në çdo vlerë nga 100% deri në 1000% në të gjitha aplikacionet, falas dhe pa root. Zmadhuesi i tij përdor kamerën për të zmadhuar letra, etiketa dhe fatura deri në 10 herë, ka elektrik dore, buton ngrirjeje dhe kontrast të lartë, si dhe mund ta lexojë me zë tekstin e shtypur.
 S: Instaloni BigFont :: Shkarkojeni falas nga Google Play. Mund t'jua konfigurojë edhe një familjar.
 S: Zgjidhni një madhësi :: Bëni testin e syve 30 sekonda ose shkruani një përqindje dhe shihni pamjen paraprake.
 S: Prekni Zbato :: Lejoni një herë ndryshimin e cilësimeve të sistemit. Të gjitha aplikacionet do të përdorin madhësinë e re.

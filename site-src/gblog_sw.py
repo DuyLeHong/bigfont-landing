@@ -142,7 +142,7 @@ P: Mratibu wa Google anaweza kupiga simu, kutuma ujumbe, kuweka kengele na kufun
 H: 10. Skrini ya kwanza iliyo rahisi zaidi
 P: Ondoa programu usizotumia, baki na ukurasa mmoja wenye aikoni kubwa na uweke anwani muhimu zaidi kwenye skrini ya kwanza. Vitu vichache humaanisha kutafuta kidogo.
 H: Vuka mipaka kwa BigFont
-P: Kwa watu wengi wenye uoni hafifu, fonti kubwa zaidi ya Android bado ni ndogo mno. BigFont huiweka kwenye thamani yoyote kuanzia 100% hadi 1000% katika programu zote, bila malipo na bila root. Kikuzaji chake hutumia kamera kukuza barua, lebo na bili hadi mara 8, kina tochi, kitufe cha kugandisha picha na utofautishaji wa juu, na kinaweza kusoma maandishi yaliyochapishwa kwa sauti.
+P: Kwa watu wengi wenye uoni hafifu, fonti kubwa zaidi ya Android bado ni ndogo mno. BigFont huiweka kwenye thamani yoyote kuanzia 100% hadi 1000% katika programu zote, bila malipo na bila root. Kikuzaji chake hutumia kamera kukuza barua, lebo na bili hadi mara 10, kina tochi, kitufe cha kugandisha picha na utofautishaji wa juu, na kinaweza kusoma maandishi yaliyochapishwa kwa sauti.
 S: Sakinisha BigFont :: Ipakue bila malipo kutoka Google Play. Mwanafamilia anaweza kukuwekea.
 S: Chagua ukubwa :: Fanya kipimo cha macho cha sekunde 30 au andika asilimia na utazame onyesho la kukagua.
 S: Gusa Tumia :: Ruhusu mara moja kubadilisha mipangilio ya mfumo. Programu zote zitatumia ukubwa mpya.

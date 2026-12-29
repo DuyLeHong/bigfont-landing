@@ -31,7 +31,7 @@ P: İki uygulamayı da tutabilirsiniz, ama sistem yazı boyutunu yalnızca biri 
 H: Sık sorulan sorular
 Q: BigFont %300, %400 ve %500'de gerçekten ücretsiz mi? :: Evet. %50'den %500'e kadar tüm boyutlar BigFont'ta ücretsizdir.
 Q: BigFont Samsung, Xiaomi, OPPO ve realme telefonlarda çalışır mı? :: Evet. BigFont, Android 7.0 ve üzerinde, tüm büyük markaların telefon, tablet ve katlanabilir cihazlarında çalışır ve root gerektirmez.
-Q: Çok büyük yazıda uygulamalar bozulur mu? :: %200'ün üzerinde bazı uygulamalar kelimeleri kesebilir, bu yüzden BigFont önce uyarır. Önce %150 ya da %200'ü deneyin, fazla büyükse Geri al'ı kullanın.
+Q: Çok büyük yazıda uygulamalar bozulur mu? :: Önce %150 ya da %200'ü deneyin, fazla büyükse Geri al'ı kullanın.
 Q: BigFont ve Big Font (change font size) birlikte kullanılabilir mi? :: İkisini de yükleyebilirsiniz, ama yazı boyutunu yalnızca biri ayarlasın. Yoksa her uygulama diğerinin az önce ayarladığı boyutu değiştirebilir.
 ''', '''
 T: Küçük yazılar için daha iyi bir büyüteç uygulaması: BigFont sesli okur

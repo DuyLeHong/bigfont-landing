@@ -142,7 +142,7 @@ P: Asystent Google potrafi głosem zadzwonić, wysłać wiadomość, ustawić bu
 H: 10. Prosty ekran główny
 P: Usuń aplikacje, których nie używasz, zostaw jedną stronę z dużymi ikonami i umieść najważniejsze kontakty na ekranie głównym. Mniej bałaganu to mniej szukania.
 H: Czcionka większa niż maksimum Androida z BigFont
-P: Dla wielu osób słabowidzących największa czcionka Androida jest nadal za mała. BigFont ustawia ją na dowolną wartość od 100% do 1000% we wszystkich aplikacjach, bezpłatnie i bez roota. Lupa w aplikacji używa aparatu do powiększania listów, etykiet i rachunków do 8x, ma latarkę, przycisk zatrzymania obrazu i wysoki kontrast, a także potrafi czytać na głos tekst drukowany.
+P: Dla wielu osób słabowidzących największa czcionka Androida jest nadal za mała. BigFont ustawia ją na dowolną wartość od 100% do 1000% we wszystkich aplikacjach, bezpłatnie i bez roota. Lupa w aplikacji używa aparatu do powiększania listów, etykiet i rachunków do 10x, ma latarkę, przycisk zatrzymania obrazu i wysoki kontrast, a także potrafi czytać na głos tekst drukowany.
 S: Zainstaluj BigFont :: Pobierz aplikację bezpłatnie z Google Play. Może ją dla Ciebie skonfigurować także ktoś z rodziny.
 S: Wybierz rozmiar :: Zrób 30-sekundowe badanie wzroku albo wpisz wartość procentową, a potem sprawdź podgląd.
 S: Dotknij Zastosuj :: Jeden raz zezwól na modyfikowanie ustawień systemu. Wszystkie aplikacje będą używać nowego rozmiaru.

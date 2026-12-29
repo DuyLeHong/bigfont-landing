@@ -15,7 +15,7 @@ H: Preprostejši zaslon z velikimi gumbi
 P: BigFont ima zdaj samo dva zavihka. Velikost besedila prikazuje velikost, ki jo uporabljate zdaj, in seznam pripravljenih velikosti, vsako z vzorčno vrstico, tako da vidite, kako veliko bo besedilo, preden se dotaknete Uporabi. Orodja vsebujejo vse ostalo. Gumbi so veliki, besede kratke in aplikacija ostane preprosta za uporabo tudi, ko je besedilo v telefonu zelo veliko.
 H: Katera koli velikost od 50 % do 500 % in en dotik za razveljavitev
 P: Na zaslonu Velikost po meri premaknete drsnik ali se dotaknete plusa in minusa, vzorčni klepet pa takoj pokaže rezultat. Sam Android se ustavi pri 200 % na novih telefonih in pri približno 130 % na starejših. BigFont gre do 500 % v vseh aplikacijah, ki upoštevajo sistemsko velikost besedila, in ne potrebuje dostopa root.
-P: Ko uporabite velikost, vam BigFont pove novo velikost in prikaže gumb Razveljavi. Če je besedilo preveliko ali premajhno, en dotik vrne prejšnjo velikost. Nad 200 % lahko nekatere aplikacije odrežejo besede, zato vas aplikacija najprej opozori, vedno pa se lahko vrnete na običajno velikost.
+P: Ko uporabite velikost, vam BigFont pove novo velikost in prikaže gumb Razveljavi. Če je besedilo preveliko ali premajhno, en dotik vrne prejšnjo velikost.
 H: Beri papirje: pisma, računi in škatlice zdravil na glas
 P: Drobni tisk na papirju je pogosto težje brati kot telefon. Odprite Beri papirje, usmerite kamero v pismo, račun ali škatlico zdravila in posnemite fotografijo. BigFont poišče besede, jih prikaže z velikim besedilom in prebere na glas. Izberete lahko tudi fotografijo, ki je že v telefonu.
 H: Beri zaslon: okrogel gumb, ki na glas prebere kateri koli zaslon

@@ -31,7 +31,7 @@ P: Võid mõlemad rakendused alles jätta, kuid süsteemi fondi suurust peaks mu
 H: Korduma kippuvad küsimused
 Q: Kas BigFont on tõesti tasuta ka 300%, 400% ja 500% juures? :: Jah. Iga suurus 50%-st 500%-ni on BigFontis tasuta.
 Q: Kas BigFont töötab Samsungi, Xiaomi, Motorola ja Honori telefonides? :: Jah. BigFont töötab Android 7.0 ja uuemates versioonides, kõigi suurte tootjate telefonides, tahvelarvutites ja volditavates telefonides, ning ei vaja rooti.
-Q: Kas rakendused näevad väga suure tekstiga katki välja? :: Üle 200% võivad mõned rakendused sõnu ära lõigata, seepärast hoiatab BigFont ette. Proovi kõigepealt 150% või 200% ja kasuta Võta tagasi, kui on liiga suur.
+Q: Kas rakendused näevad väga suure tekstiga katki välja? :: Proovi kõigepealt 150% või 200% ja kasuta Võta tagasi, kui on liiga suur.
 Q: Kas saan kasutada BigFonti ja Big Font (change font size) koos? :: Saad paigaldada mõlemad, kuid lase teksti suurust seada ainult ühel. Muidu võib kumbki muuta suurust, mille teine seadis.
 ''', '''
 T: Parem luubirakendus peenikese kirja jaoks: BigFont loeb selle ette

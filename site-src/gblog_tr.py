@@ -142,7 +142,7 @@ P: Google Asistan sesle arama yapabilir, mesaj gönderebilir, alarm kurabilir ve
 H: 10. Sade bir ana ekran
 P: Kullanmadığınız uygulamaları kaldırın, büyük simgeli tek bir sayfa bırakın ve en önemli kişileri ana ekrana koyun. Daha az kalabalık, daha az arama demektir.
 H: BigFont ile sınırların ötesine geçin
-P: Az gören birçok kişi için Android'in en büyük yazısı hâlâ çok küçüktür. BigFont onu tüm uygulamalarda %100 ile %1000 arasında dilediğiniz değere ayarlar, ücretsizdir ve root gerektirmez. Büyüteci, mektupları, etiketleri ve faturaları kamerayla 8 kata kadar büyütür; el feneri, görüntü dondurma ve yüksek kontrast seçenekleri vardır, basılı metni sesli okuyabilir.
+P: Az gören birçok kişi için Android'in en büyük yazısı hâlâ çok küçüktür. BigFont onu tüm uygulamalarda %100 ile %1000 arasında dilediğiniz değere ayarlar, ücretsizdir ve root gerektirmez. Büyüteci, mektupları, etiketleri ve faturaları kamerayla 10 kata kadar büyütür; el feneri, görüntü dondurma ve yüksek kontrast seçenekleri vardır, basılı metni sesli okuyabilir.
 S: BigFont'u yükleyin :: Google Play'den ücretsiz indirin. Bir aile üyesi de sizin için kurabilir.
 S: Bir boyut seçin :: 30 saniyelik göz testini yapın ya da listeden bir boyut seçin, sonra önizlemeye bakın.
 S: Uygula'ya dokunun :: Bir kez sistem ayarlarını değiştirme izni verin. Tüm uygulamalar yeni boyutu kullanır.

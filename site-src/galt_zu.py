@@ -31,7 +31,7 @@ P: Ungagcina womabili ama-app, kodwa vumela eyodwa kuphela ukuthi ishintshe usay
 H: Imibuzo evame ukubuzwa
 Q: Ingabe i-BigFont imahhala ngempela ku-300%, 400% no-500%? :: Yebo. Wonke usayizi kusuka ku-50% kuya ku-500% umahhala ku-BigFont.
 Q: Ingabe i-BigFont iyasebenza kumafoni e-Samsung, Hisense, Huawei ne-Xiaomi? :: Yebo. I-BigFont isebenza ku-Android 7.0 nangaphezulu, kumafoni, amathebulethi namafoni agoqekayo azo zonke izinhlobo ezinkulu, ngaphandle kwe-root.
-Q: Ingabe ama-app azobukeka kabi ngombhalo omkhulu kakhulu? :: Ngaphezu kuka-200% amanye ama-app angasika amagama, yingakho i-BigFont ikuxwayisa kuqala. Zama u-150% noma u-200% kuqala bese usebenzisa Hlehlisa uma kukuningi.
+Q: Ingabe ama-app azobukeka kabi ngombhalo omkhulu kakhulu? :: Zama u-150% noma u-200% kuqala bese usebenzisa Hlehlisa uma kukuningi.
 Q: Ngingayisebenzisa i-BigFont kanye ne-Big Font (change font size)? :: Ungafaka zombili, kodwa vumela eyodwa kuphela ukuthi isethe usayizi wombhalo. Uma kungenjalo enye i-app ingashintsha usayizi osethwe enye.
 ''', '''
 T: I-app yesikhulisi engcono yombhalo omncane: i-BigFont iwufunda ngokuzwakalayo
