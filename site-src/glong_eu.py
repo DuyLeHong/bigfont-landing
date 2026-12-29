@@ -3,7 +3,7 @@ gl('eu',
 '''
 T: Letra-tamaina eta pantailaren tamaina Androiden: zer alde dago eta zein aldatu behar da?
 D: Letra-tamainak, pantailaren tamainak, testu lodiak eta handitzeak errazago egiten dute Android telefonoan irakurtzea, baina bakoitzak bere erara funtzionatzen du. Gida honek azaltzen du ezarpen bakoitzak zer aldatzen duen, noiz erabili eta nola gainditu muga integratua.
-A: Letra-tamainak testua bakarrik aldatzen du. Pantailaren tamainak dena handitzen du: testua, ikonoak, botoiak eta irudiak. Handitzeak pantailaren zati bat hurbiltzen du une batez. Hitzak irakurtzea zaila bada, handitu lehenik letra-tamaina. Botoiak sakatzea ere zaila bada, handitu pantailaren tamaina ere. Letra handiena ere txikiegia bada oraindik, doako BigFont aplikazioak % 1000 arte handitzen du.
+A: Letra-tamainak testua bakarrik aldatzen du. Pantailaren tamainak dena handitzen du: testua, ikonoak, botoiak eta irudiak. Handitzeak pantailaren zati bat hurbiltzen du une batez. Hitzak irakurtzea zaila bada, handitu lehenik letra-tamaina. Botoiak sakatzea ere zaila bada, handitu pantailaren tamaina ere. Letra handiena ere txikiegia bada oraindik, doako BigFont aplikazioak % 1000era arte handitzen du.
 H: Zer aldatzen du letra-tamainak
 P: Letra-tamaina da jende gehienak behar duen ezarpena. Letrak handitzen ditu mezuetan, kontaktuetan, postan, ezarpenetan eta sistemaren ezarpena errespetatzen duen aplikazio orotan; ikonoak eta irudiak, berriz, berdin geratzen dira. Testua bakarrik hazten denez, aplikazioen diseinua bere horretan geratzen da eta erosoago irakurtzen da.
 P: Ezarpenak atalean aurkituko duzu, Pantaila azpian, normalean Letra-tamaina edo Letra-tamaina eta estiloa izenarekin. Graduatzailea Androidek finkatutako gehienekoan gelditzen da: % 200 Android 14 eta berriagoetan, eta % 130 inguru bertsio zaharragoetan. Fabrikatzaile batzuek maila bat edo bi gehitzen dituzte, baina ikusmen urria duten askorentzat sabaia baxua da oraindik.
@@ -71,11 +71,11 @@ Q: Segurua da erabilerraztasun-zerbitzua gaitzea? :: BigFontek eginbide honetara
 '''
 T: Telefonoko testua txikiegia da? Android telefonoa irakurterrazago egiteko 9 modu
 D: Android telefonoa begientzat atseginagoa izateko gida osoa: testu handiagoa eta lodiagoa, botoi handiagoak, kontraste hobea, gai iluna, zooma, ozen irakurtzea eta inprimatutako letra txikirako lupa.
-A: Android telefonoa irakurterrazago egiteko, handitu lehenik letra-tamaina, gero aktibatu testu lodia eta kontraste handia, handitu pantailaren tamaina botoiak sakatzea zaila bada, eta erabili gai iluna distira eroso batekin itsualdia murrizteko. Letra integratu handiena ere txikiegia bada oraindik, doako BigFont aplikazioak % 1000 arte handitzen du eta inprimatutako testua ozen irakurtzen duen kamera-lupa bat gehitzen du.
+A: Android telefonoa irakurterrazago egiteko, handitu lehenik letra-tamaina, gero aktibatu testu lodia eta kontraste handia, handitu pantailaren tamaina botoiak sakatzea zaila bada, eta erabili gai iluna distira eroso batekin itsualdia murrizteko. Letra integratu handiena ere txikiegia bada oraindik, doako BigFont aplikazioak % 1000era arte handitzen du eta inprimatutako testua ozen irakurtzen duen kamera-lupa bat gehitzen du.
 H: 1. Handitu letra-tamaina
 P: Hau da gehien laguntzen duen aldaketa. Ireki Ezarpenak, joan Pantaila atalera eta mugitu Letra-tamaina graduatzailea eskuinera. Mezuetako, kontaktuetako, postako eta aplikazio gehienetako testua berehala handitzen da. Android % 200ean gelditzen da 14. bertsioan eta berriagoetan, eta % 130 inguruan bertsio zaharragoetan.
 H: 2. Gainditu gehieneko integratua
-P: Graduatzailearen azken maila nahikoa ez bada, instalatu BigFont Google Play-tik. Letra-tamaina % 100etik % 1000ra arteko edozein baliotan ezartzen du aplikazio guztietan, root gabe, eta 30 segundoko ikusmen-proba batek zure begietarako tamaina egokia iradokitzen du. Adineko askok eta ikusmen urria duten askok txikiegia ikusten dute gehieneko integratua, eta hau da hura gainditzeko modurik errazena.
+P: Graduatzailearen azken maila nahikoa ez bada, instalatu BigFont Google Play-tik. Letra-tamaina % 100etik % 1000era arteko edozein baliotan ezartzen du aplikazio guztietan, root gabe, eta 30 segundoko ikusmen-proba batek zure begietarako tamaina egokia iradokitzen du. Adineko askok eta ikusmen urria duten askok txikiegia ikusten dute gehieneko integratua, eta hau da hura gainditzeko modurik errazena.
 H: 3. Aktibatu testu lodia eta kontraste handia
 P: Pantaila edo Erabilerraztasuna menu berean, aktibatu Testu lodia eta Kontraste handiko testua. Letrak lodiagoak eta ilunagoak bihurtzen dira, eta horrek asko laguntzen du hondo zuriko testu gris mehearekin. Aukera hauek ez dute leku gehigarririk hartzen pantailan.
 H: 4. Handitu pantailaren tamaina
@@ -96,7 +96,7 @@ S: Aktibatu testu lodia :: Menu berean, aktibatu testu lodia eta kontraste handi
 S: Aukeratu gai iluna :: Aktibatu gai iluna eta distira moldagarria.
 S: Gehitu lasterbide bat :: Jarri BigFonten widgeta edo Ezarpen bizkorren lauza eskura, tamaina ukitu bakarrarekin aldatzeko.
 H: Ohiko galderak
-Q: Zein da Androiden testua handitzeko modurik azkarrena? :: Ireki Ezarpenak, joan Pantaila atalera eta handitu letra-tamaina. Gehienekoa gainditzeko, instalatu BigFont eta aukeratu % 1000 arteko tamaina bat.
+Q: Zein da Androiden testua handitzeko modurik azkarrena? :: Ireki Ezarpenak, joan Pantaila atalera eta handitu letra-tamaina. Gehienekoa gainditzeko, instalatu BigFont eta aukeratu % 1000era arteko tamaina bat.
 Q: Zein letra-tamaina da onena adinekoentzat? :: Ikusmenaren eta pantailaren tamainaren araberakoa da. Hasi BigFonten ikusmen-probarekin eta igo maila bat irakurtzeak oraindik ahalegina eskatzen badu.
 Q: Benetan hobea da gai iluna begientzat? :: Itsualdia murrizten du argi gutxiko geletan, eta askorentzat erosoagoa da. Egun-argitan, hondo argiko testu iluna irakurtzeko errazagoa izan daiteke, beraz erabili erosoen zaizuna.
 Q: Ezarpen hauek Android telefono guztietan funtzionatzen dute? :: Bai, nahiz eta menuen izenak pixka bat aldatu markaren arabera. Ezarpenak aplikazioan letra-tamaina bilatzen baduzu, leku egokira iritsiko zara.

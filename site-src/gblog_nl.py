@@ -14,10 +14,10 @@ L: Na kort lezen heb je vermoeide ogen of hoofdpijn.
 L: Je zet je bril voor veraf af om een bericht te lezen.
 L: Als je opkijkt van je telefoon, duurt het even voor je weer scherp ziet.
 H: Waarom een telefoon lastiger is dan een boek
-P: Tekst op een telefoon is vaak kleiner dan gedrukte tekst, en veel apps gebruiken dunne grijze letters op een witte achtergrond. We houden een telefoon ook dichterbij dan een boek, meestal op 30 tot 40 centimeter van de ogen, precies de afstand waarop presbyopie zich het eerst laat merken. Tel daar een fel scherm in een donkere kamer bij op en je ogen moeten op hun grens werken.
+P: Tekst op een telefoon is vaak kleiner dan gedrukte tekst, en veel apps gebruiken dunne grijze letters op een witte achtergrond. We houden een telefoon ook dichterbij dan een boek, meestal op 30 tot 40 centimeter van de ogen, precies de afstand waarop presbyopie zich het eerst laat merken. Tel daar een fel scherm in een donkere kamer bij op en je ogen moeten tot het uiterste gaan.
 H: Ga eerst naar de oogarts of opticien
-P: Een oogmeting is de juiste eerste stap. Een leesbril, bifocale of multifocale glazen en contactlenzen corrigeren presbyopie, en bij de controle wordt ook de gezondheid van je ogen bekeken. Laat je ogen na je 40e elke één tot twee jaar controleren, en eerder als je zicht plotseling verandert, als je wazig of vervormd ziet of als één oog veel slechter ziet dan het andere. Dat zijn geen normale tekenen van presbyopie.
-H: Stel je telefoon in voor makkelijk lezen
+P: Een oogmeting is de juiste eerste stap. Een leesbril, bifocale of multifocale glazen en contactlenzen corrigeren presbyopie, en bij de controle wordt ook de gezondheid van je ogen bekeken. Laat je ogen na je 40e om de één à twee jaar controleren, en eerder als je zicht plotseling verandert, als je wazig of vervormd ziet of als één oog veel slechter ziet dan het andere. Dat zijn geen normale tekenen van presbyopie.
+H: Stel je telefoon in om makkelijker te lezen
 P: Een bril zit niet altijd op je neus, en ook met bril zijn kleine letters vermoeiend. Een paar instellingen maken een groot verschil en kosten twee minuten.
 L: Vergroot de lettergrootte in Instellingen onder Weergave. Dat helpt het meest.
 L: Zet Vetgedrukte tekst en Tekst met hoog contrast aan, zodat letters dikker en donkerder zijn.
@@ -30,7 +30,7 @@ S: Installeer BigFont :: Download de app gratis via Google Play en open hem.
 S: Doe de oogtest van 30 seconden :: Lees de voorbeeldregels op armlengte en de app stelt een grootte voor die bij je ogen past.
 S: Bekijk het voorbeeld :: Zie hoe berichten en menu's eruit gaan zien voordat er iets verandert.
 S: Tik op Toepassen :: Geef de app één keer toestemming om systeeminstellingen te wijzigen. De nieuwe grootte is direct in alle apps te zien.
-P: Je kunt ook elke app een eigen grootte geven, bijvoorbeeld heel grote tekst in chats en normale tekst in kaarten, en het ingebouwde camera-vergrootglas gebruiken voor menukaarten en medicijnetiketten als je bril in een andere kamer ligt.
+P: Je kunt ook elke app een eigen grootte geven, bijvoorbeeld heel grote tekst in chats en normale tekst in kaarten, en het ingebouwde cameravergrootglas gebruiken voor menukaarten en medicijnetiketten als je bril in een andere kamer ligt.
 H: Veelgestelde vragen
 Q: Op welke leeftijd begint presbyopie? :: Meestal tussen 40 en 45 jaar. Het neemt langzaam toe tot ongeveer 65 jaar.
 Q: Veroorzaakt telefoongebruik presbyopie? :: Nee. Presbyopie is het natuurlijke stijver worden van de lens met de jaren. Lang naar een scherm kijken kan je ogen vermoeien, maar veroorzaakt geen presbyopie.
@@ -40,7 +40,7 @@ Q: Welke lettergrootte is goed voor 50-plussers? :: Dat hangt af van je zicht en
 '''
 T: Vermoeide ogen van je telefoon? De 20-20-20-regel en 8 instellingen die helpen
 D: Droge, branderige of vermoeide ogen na lang telefoongebruik wijzen op digitale oogvermoeidheid. Lees over de 20-20-20-regel, gewoonten die je ogen beschermen en de Android-instellingen die lezen minder vermoeiend maken.
-A: Digitale oogvermoeidheid is de vermoeidheid, droogte en het wazige zicht die ontstaan door lang naar een scherm te kijken. De eenvoudigste oplossing is de 20-20-20-regel: kijk elke 20 minuten 20 seconden naar iets op 20 voet afstand, ongeveer 6 meter. Vaker knipperen, de telefoon verder weg houden en de tekst vergroten verminderen de belasting nog meer. Is het grootste lettertype op je Android-telefoon nog te klein, dan vergroot de gratis app BigFont het tot 1000%.
+A: Digitale oogvermoeidheid is de vermoeidheid, droogte en het wazige zicht die ontstaan door lang naar een scherm te kijken. De eenvoudigste oplossing is de 20-20-20-regel: kijk elke 20 minuten 20 seconden naar iets op 20 voet afstand, ongeveer 6 meter. Vaker knipperen, de telefoon verder weg houden en de tekst vergroten verminderen de belasting nog meer. Is de grootste lettergrootte op je Android-telefoon nog te klein, dan vergroot de gratis app BigFont die tot 1000%.
 H: Wat digitale oogvermoeidheid is
 P: Als je op je telefoon leest, blijven je ogen lang op dichtbij scherpgesteld en knipper je veel minder dan normaal, vaak ongeveer de helft. Het oogoppervlak droogt uit en de spieren die scherpstellen raken moe. Artsen noemen dit digitale oogvermoeidheid of computer vision syndrome.
 P: Het is vervelend, maar bij de meeste mensen tijdelijk, en het verdwijnt met rust. Blijven de klachten ook nadat je je ogen rust hebt gegeven, ga dan naar een oogarts of opticien, want de echte oorzaak kan droge ogen, een verouderde brilsterkte of een ander probleem zijn.
@@ -73,7 +73,7 @@ P: Buig je zelfs bij de grootste lettergrootte naar het scherm toe, dan is de te
 S: Installeer BigFont :: Haal de app gratis uit Google Play.
 S: Vind jouw grootte :: Doe de oogtest van 30 seconden of kies een grootte uit de lijst.
 S: Pas toe :: Geef één keer toestemming om systeeminstellingen te wijzigen en tik op Toepassen.
-S: Stel elke app af :: Geef leesapps een grotere tekst en houd kaarten of bankapps kleiner.
+S: Stel elke app apart in :: Geef leesapps een grotere tekst en houd kaarten of bankapps kleiner.
 H: Veelgestelde vragen
 Q: Wat is de 20-20-20-regel? :: Kijk elke 20 minuten 20 seconden naar iets op 20 voet afstand, ongeveer 6 meter, om je ogen rust te geven.
 Q: Beschadigt telefoongebruik je ogen blijvend? :: Bij volwassenen is oogvermoeidheid door schermen meestal tijdelijk en verdwijnt die met rust. Laat je ogen controleren als de klachten blijven.
@@ -88,11 +88,11 @@ H: Waarom schermen vervagen in de zon
 P: Een telefoonscherm maakt zijn eigen licht, en buiten moet het concurreren met de zon. Direct zonlicht is vele malen feller dan elk telefoonscherm, en het glas weerkaatst bovendien de lucht als een spiegel. Beide verlagen het contrast tussen letters en achtergrond, waardoor dunne, kleine tekst het eerst verdwijnt.
 H: Snelle oplossingen die overal werken
 L: Ga met je rug naar de zon staan of ga in de schaduw staan, desnoods in de schaduw van je eigen lichaam.
-L: Kantel de telefoon tot de weerspiegeling van de lucht van het scherm is.
+L: Kantel de telefoon tot de weerspiegeling van de lucht van het scherm af is.
 L: Veeg het scherm schoon. Vingerafdrukken verstrooien het licht en maken de schittering erger.
 L: Zet een gepolariseerde zonnebril af als het scherm zwart of in regenboogkleuren lijkt, of draai de telefoon.
 L: Een matte screenprotector vermindert weerspiegelingen als je veel buiten werkt.
-H: Instellingen die het waard zijn om te veranderen
+H: Instellingen die het aanpassen waard zijn
 P: Deze opties staan in Instellingen onder Weergave en Toegankelijkheid. De namen verschillen iets per merk.
 L: Helderheid: schuif de regelaar helemaal open of laat de aanpasbare helderheid aan. Veel telefoons halen hun hoogste buitenhelderheid alleen in de automatische modus.
 L: Extra helderheid: Samsung en enkele andere merken hebben hier een aparte schakelaar voor.
@@ -113,12 +113,12 @@ H: Veelgestelde vragen
 Q: Waarom zie ik mijn telefoonscherm niet in de zon? :: Zonlicht is veel feller dan het scherm en het glas weerkaatst het, waardoor het contrast van het beeld daalt en kleine tekst vervaagt.
 Q: Is de lichte of de donkere modus beter in zonlicht? :: De lichte modus. Donkere letters op een lichte achtergrond houden buiten meer contrast.
 Q: Waarom dimt mijn scherm in de zon? :: De telefoon is waarschijnlijk warm. Hij verlaagt de helderheid om af te koelen. Leg hem een paar minuten in de schaduw.
-Q: Helpt een groter lettertype buiten? :: Ja. Grote, vette letters blijven leesbaar bij een veel lager contrast dan kleine letters.
+Q: Helpen grotere letters buiten? :: Ja. Grote, vette letters blijven leesbaar bij een veel lager contrast dan kleine letters.
 ''',
 '''
 T: Slechtziend en Android: 10 toegankelijkheidsinstellingen die je telefoon makkelijker maken
 D: Een praktische Android-gids voor mensen met slechtziendheid, staar, maculadegeneratie of glaucoom en voor hun familie: grotere tekst, vergroting, contrast, kleuropties, voorlezen en spraakbesturing.
-A: Android heeft sterke hulpmiddelen bij slechtziendheid: grotere en vette tekst, hoog contrast, vergroting, kleurcorrectie, Selecteer om voor te lezen, de schermlezer TalkBack en spraakbesturing met Google Assistent. Begin met tekstgrootte en contrast, en voeg daarna vergroting en voorlezen toe. Is het ingebouwde maximum te klein, dan vergroot de gratis app BigFont de letters tot 1000% en voegt hij een camera-vergrootglas toe dat gedrukte tekst voorleest.
+A: Android heeft sterke hulpmiddelen bij slechtziendheid: grotere en vette tekst, hoog contrast, vergroting, kleurcorrectie, Selecteer om uitgesproken te worden, de schermlezer TalkBack en spraakbesturing met Google Assistent. Begin met tekstgrootte en contrast, en voeg daarna vergroting en voorlezen toe. Is het ingebouwde maximum te klein, dan vergroot de gratis app BigFont de letters tot 1000% en voegt hij een cameravergrootglas toe dat gedrukte tekst voorleest.
 H: Wat slechtziendheid betekent
 P: Slechtziendheid is verminderd zicht dat een bril, contactlenzen of een operatie niet volledig kunnen corrigeren. Veelvoorkomende oorzaken zijn leeftijdsgebonden maculadegeneratie, staar, glaucoom en diabetische oogziekte. Sommige mensen zien minder scherp, anderen missen het midden of de randen van hun gezichtsveld, en velen hebben last van schittering en weinig contrast. Daarom past geen enkele instelling bij iedereen en loont het om elke optie hieronder te proberen.
 H: 1. Lettergrootte
@@ -133,28 +133,28 @@ H: 5. Donker thema en kleurinversie
 P: Veel mensen met last van schittering lezen prettiger met lichte letters op een zwarte achtergrond. Het donkere thema doet dat in apps die het ondersteunen, en Kleurinversie dwingt het overal af.
 H: 6. Kleurcorrectie
 P: Als je bepaalde kleuren door elkaar haalt, verschuift kleurcorrectie ze zodat ze makkelijker te onderscheiden zijn. Er is ook een grijstintenmodus.
-H: 7. Selecteer om voor te lezen
-P: Met Selecteer om voor te lezen tik je op tekst of trek je een kader om een deel van het scherm, en de telefoon leest het voor. Ideaal als je het scherm wel kunt zien, maar lange tekst vermoeiend is.
+H: 7. Selecteer om uitgesproken te worden
+P: Met Selecteer om uitgesproken te worden tik je op tekst of trek je een kader om een deel van het scherm, en de telefoon leest het voor. Ideaal als je het scherm wel kunt zien, maar lange tekst vermoeiend is.
 H: 8. TalkBack
-P: TalkBack is de volledige schermlezer van Android. Hij spreekt alles uit wat onder je vinger zit en wordt met gebaren bediend. Het vraagt oefening en geeft mensen die heel weinig zien volledige toegang tot de telefoon.
+P: TalkBack is de volledige schermlezer van Android. Hij spreekt alles uit wat onder je vinger zit en wordt met gebaren bediend. Het vraagt oefening, maar geeft mensen die heel weinig zien volledige toegang tot de telefoon.
 H: 9. Spraakbesturing
 P: Google Assistent kan met je stem bellen, berichten sturen, wekkers zetten en apps openen. Spraakgestuurd typen, de microfoontoets op het toetsenbord, vervangt het meeste typwerk.
 H: 10. Een eenvoudig startscherm
 P: Verwijder apps die je niet gebruikt, houd één pagina met grote pictogrammen over en zet de belangrijkste contacten op het startscherm. Minder rommel betekent minder zoeken.
-H: Ga verder dan de grenzen met BigFont
-P: Voor veel slechtzienden is het grootste lettertype van Android nog te klein. BigFont stelt het in alle apps in op elke waarde tussen 100% en 1000%, gratis en zonder root. Het vergrootglas gebruikt de camera om brieven, etiketten en rekeningen tot 8x te vergroten, met zaklamp, bevriesknop en hoog contrast, en kan gedrukte tekst voorlezen.
+H: Verder dan het maximum met BigFont
+P: Voor veel slechtzienden is de grootste lettergrootte van Android nog te klein. BigFont stelt die in alle apps in op elke waarde tussen 100% en 1000%, gratis en zonder root. Het vergrootglas gebruikt de camera om brieven, etiketten en rekeningen tot 8x te vergroten, met zaklamp, bevriesknop en hoog contrast, en kan gedrukte tekst voorlezen.
 S: Installeer BigFont :: Download de app gratis via Google Play. Een familielid kan hem ook voor je instellen.
 S: Kies een grootte :: Doe de oogtest van 30 seconden of typ een percentage en bekijk het voorbeeld.
 S: Tik op Toepassen :: Geef één keer toestemming om systeeminstellingen te wijzigen. Alle apps gebruiken de nieuwe grootte.
 S: Open het vergrootglas :: Richt de camera op gedrukte tekst, zoom in, bevries het beeld of laat de app het voorlezen.
 H: Tips voor familieleden
-L: Verander één ding tegelijk en laat de persoon het een dag gebruiken.
+L: Verander één ding tegelijk en laat je familielid het een dag gebruiken.
 L: Schrijf op wat je hebt veranderd, zodat het kan worden teruggezet.
 L: Voeg de snelkoppeling voor toegankelijkheid toe, zodat vergroting altijd één tik verwijderd is.
 L: Vraag de oogarts naar hulp bij slechtziendheid. Daar krijg je ook advies over hulpmiddelen en verlichting.
 H: Veelgestelde vragen
-Q: Wat is de beste telefooninstelling bij slechtziendheid? :: Begin met de grootste lettergrootte, vetgedrukte tekst en hoog contrast. Voeg daarna Vergroting en Selecteer om voor te lezen toe.
-Q: Kan de telefoon tekst aan mij voorlezen? :: Ja. Selecteer om voor te lezen leest wat je aantikt, TalkBack leest alles en het vergrootglas van BigFont leest gedrukte tekst via de camera.
+Q: Wat is de beste telefooninstelling bij slechtziendheid? :: Begin met de grootste lettergrootte, vetgedrukte tekst en hoog contrast. Voeg daarna Vergroting en Selecteer om uitgesproken te worden toe.
+Q: Kan de telefoon mij tekst voorlezen? :: Ja. Selecteer om uitgesproken te worden leest wat je aantikt, TalkBack leest alles en het vergrootglas van BigFont leest gedrukte tekst via de camera.
 Q: Bestaat er een lettergrootte groter dan het maximum van Android? :: Ja. BigFont verhoogt de systeemlettergrootte in alle apps tot 1000%.
 Q: Werkt dit op telefoons van Samsung en Xiaomi? :: Ja. Alle Android-merken hebben deze opties. De menunamen verschillen iets, dus zoek de naam op in Instellingen.
 ''',
@@ -178,7 +178,7 @@ L: 55 tot 70 jaar: 130% tot 200%.
 L: Boven de 70, of lezen zonder bril: 150% tot 300%.
 L: Slechtziendheid: 300% en hoger, samen met vetgedrukte tekst en hoog contrast.
 H: Groter is niet altijd beter
-P: Heel grote tekst heeft een prijs. Er passen minder woorden op een regel, dus je scrolt meer, en sommige apps kappen labels af of verbergen knoppen. Het doel is makkelijk lezen, niet het hoogste getal. Loopt één app vast bij de grootte die jij fijn vindt, geef dan alleen die app een kleinere grootte en houd de tekst overal elders groot.
+P: Heel grote tekst heeft ook een keerzijde. Er passen minder woorden op een regel, dus je scrolt meer, en sommige apps kappen labels af of verbergen knoppen. Het doel is makkelijk lezen, niet het hoogste getal. Gaat het in één app mis bij de grootte die jij fijn vindt, geef dan alleen die app een kleinere grootte en houd de tekst overal elders groot.
 H: Grootte is maar één deel van leesbaarheid
 L: Dikte: vette tekst is bij dezelfde grootte makkelijker te lezen dan dunne tekst.
 L: Contrast: zwart op wit of wit op zwart is beter dan grijs op grijs.
@@ -187,7 +187,7 @@ L: Afstand: een telefoon die je te dichtbij houdt, vermoeit je ogen ook bij grot
 H: Zo verander je de lettergrootte op Android
 P: Open Instellingen, ga naar Weergave en kies Lettergrootte, of Lettergrootte en -stijl op Samsung-telefoons. Verschuif de regelaar en bekijk de voorbeeldtekst. Het ingebouwde bereik eindigt bij 200% op Android 14 en hoger en bij ongeveer 130% op oudere versies.
 H: Als je meer nodig hebt dan het maximum
-P: BigFont is een gratis Android-app die de systeemlettergrootte in alle apps instelt van 100% tot 1000%, zonder root. De app stelt een grootte voor met een oogtest van 30 seconden en toont een voorbeeld voordat je toepast.
+P: BigFont is een gratis Android-app die de systeemlettergrootte in alle apps instelt van 100% tot 1000%, zonder root. De app stelt een grootte voor met een oogtest van 30 seconden en toont een voorbeeld voordat je de grootte toepast.
 S: Installeer BigFont :: Download de app gratis via Google Play.
 S: Doe de oogtest :: Houd de telefoon op je gewone leesafstand en kies de kleinste regel die je makkelijk leest.
 S: Bekijk het voorbeeld en pas toe :: Controleer het voorbeeld, tik op Toepassen en geef één keer toestemming om systeeminstellingen te wijzigen.
@@ -195,6 +195,6 @@ S: Stel groottes per app in :: Gebruik een grotere tekst voor chat- en leesapps 
 H: Veelgestelde vragen
 Q: Wat is de standaardlettergrootte op Android? :: De standaard is 100%. De regelaar in Instellingen gaat tot 200% op Android 14 en hoger en tot ongeveer 130% op oudere versies.
 Q: Welke lettergrootte is het best voor ouderen? :: Veel ouderen lezen prettig tussen 130% en 200%, en sommigen hebben meer nodig. Doe de test van één minuut of de oogtest in BigFont om jouw grootte te vinden.
-Q: Is een groter lettertype slecht voor je ogen? :: Nee. Grotere tekst vermindert de inspanning. Je ogen worden er niet zwakker van.
+Q: Zijn grotere letters slecht voor je ogen? :: Nee. Grotere tekst vermindert de inspanning. Je ogen worden er niet zwakker van.
 Q: Kan ik in verschillende apps verschillende groottes gebruiken? :: Android heeft één grootte voor de hele telefoon. Met de functie voor tekstgrootte per app in BigFont kan elke app een eigen grootte krijgen.
 ''')

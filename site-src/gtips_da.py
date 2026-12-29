@@ -34,7 +34,7 @@ Q: Kan jeg forstørre kun den besked, jeg læser? :: Ikke i WhatsApp. Med forst�
 Q: Nogle ord bliver klippet af ved stor størrelse. Hvad gør jeg? :: Gå et trin ned, eller behold din størrelse på telefonen, og giv kun den app en mindre størrelse.
 ''', '''
 T: Gør hjemmesider større på Android: Chrome og andre browsere
-D: Er teksten på hjemmesider bittesmå? Zoom én side eller alle sider i Chrome på Android, brug læsetilstand, og løs problemet med sider, der ikke vil vokse.
+D: Er teksten på hjemmesider bittelille? Zoom én side eller alle sider i Chrome på Android, brug læsetilstand, og løs problemet med sider, der ikke vil vokse.
 A: Åbn en side i Chrome på Android, tryk på de tre prikker og så på Zoom, og træk i skyderen. Teksten vokser, og linjerne passer stadig på skærmen. For alle hjemmesider åbner du Indstillinger og Hjælpefunktioner i Chrome og øger standardzoomen. Vil du også have stor tekst i andre apps, ændrer du telefonens skriftstørrelse eller bruger gratisappen BigFont, op til 500 %.
 H: Forstør én side eller alle sider i Chrome
 P: Når du spreder to fingre, bliver siden større, men du skal trække den fra side til side for hver linje. Zoomen i Chromes menu er bedre til læsning, fordi teksten ombrydes efter skærmens bredde.
@@ -97,7 +97,7 @@ Q: Hvorfor læser telefonen med en mærkelig accent? :: Stemmen er indstillet ti
 ''', '''
 T: Har telefonens tekststørrelse ændret sig af sig selv? Sådan nulstiller du
 D: Er bogstaverne på telefonen pludselig kæmpestore eller bittesmå? Se hvorfor, få normal størrelse på et minut, og behold den efter opdateringer og genstart.
-A: Er teksten på telefonen pludselig for stor eller for lille, så åbn Indstillinger, Skærm og derefter Skriftstørrelse eller Skærmstørrelse og tekst, og træk skyderen til standard, eller tryk på Nulstil. Ser hele skærmen zoomet ud, slår du forstørrelse fra under Hjælpefunktioner. For at det ikke sker igen, kan gratisappen BigFont sætte din størrelse tilbage efter hver genstart.
+A: Er teksten på telefonen pludselig for stor eller for lille, så åbn Indstillinger, Skærm og derefter Skriftstørrelse eller Skærmstørrelse og tekst, og træk skyderen til standard, eller tryk på Nulstil. Ser hele skærmen ud til at være zoomet ind, slår du forstørrelse fra under Hjælpefunktioner. For at det ikke sker igen, kan gratisappen BigFont sætte din størrelse tilbage efter hver genstart.
 H: Derfor ændrer tekststørrelsen sig
 P: En telefon ændrer ikke teksten uden grund. Det her er de mest almindelige årsager:
 L: En systemopdatering eller genstart har nulstillet indstillingen.
@@ -109,7 +109,7 @@ H: Nulstil tekststørrelsen i Android
 P: Navnene varierer lidt fra mærke til mærke, men vejen er næsten den samme på Samsung, Motorola, OnePlus, Xiaomi, HONOR og Pixel.
 L: Åbn Indstillinger, og tryk på Skærm. På nogle telefoner ligger det under Hjælpefunktioner.
 L: Tryk på Skriftstørrelse eller Skærmstørrelse og tekst.
-L: Træk tekstskyderen til standard. På mange telefoner er det andet eller tredje trin.
+L: Træk tekstskyderen til standard. På mange telefoner er det det andet eller tredje trin.
 L: Tjek også skyderen for skærmstørrelse nedenunder. Den ændrer ikoner og knapper.
 P: Er bogstaverne så store, at du ikke kan nå skyderen, så vend telefonen på siden, eller skriv "skrift" i søgefeltet øverst i Indstillinger.
 H: Nulstil med BigFont med tre tryk
@@ -119,7 +119,7 @@ S: Find 100 % på listen :: Eksempellinjen ud for hver størrelse viser, hvor st
 S: Tryk på Anvend :: Hele telefonen ændrer sig med det samme.
 S: Tryk på Fortryd, hvis du ombestemmer dig :: Ét tryk giver dig den forrige størrelse tilbage.
 H: Behold størrelsen efter en genstart
-P: Nogle telefoner glemmer tekststørrelsen, hver gang de starter. Åbn indstillingerne i BigFont, og slå Behold min tekststørrelse til. Er din størrelse væk, når telefonen starter, sætter BigFont den igen. Samme sted kan du tilføje en knap til Kvikmenuen, der skifter mellem normal og stor tekst.
+P: Nogle telefoner glemmer tekststørrelsen, hver gang de starter. Åbn indstillingerne i BigFont, og slå Behold min tekststørrelse til. Er din størrelse væk, når telefonen starter, indstiller BigFont den igen. Samme sted kan du tilføje en knap til Kvikmenuen, der skifter mellem normal og stor tekst.
 P: Har du to apps, der ændrer tekststørrelsen, så fjern den ene. Ellers ødelægger de hinandens arbejde.
 H: Når hele skærmen er zoomet ind
 P: Kan du kun se en del af skærmen og skal trække den rundt, er det ikke teksten, der er problemet, men at forstørrelsen er slået til. Tryk hurtigt tre gange på skærmen, eller saml to fingre, indtil alt kan være der. Åbn derefter Indstillinger, Hjælpefunktioner, Forstørrelse, og slå genvejen fra.

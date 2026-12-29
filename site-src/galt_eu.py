@@ -3,7 +3,7 @@ ga('eu',
 '''
 T: Big Font (change font size) aplikazioaren doako alternatibarik onena: BigFont
 D: Big Font (change font size) aplikazioaren ordezkoa bilatzen? BigFontek aplikazio guztietako testua handitzen du % 50etik % 500era, tamaina guztiak doan, ukitu bakarreko Desegin, aplikazio bakoitzeko tamaina eta ozen irakurtzearekin.
-A: Big Font (change font size) erabiltzen baduzu eta gehiago nahi baduzu, BigFont da dena aplikazio bakarrean egiten duen doako alternatiba. Telefono osoaren testu-tamaina ezartzen du % 50etik % 500era, eta tamaina guztiak doakoak dira, PRO lizentziarik gabe. Emaitza ikusten duzu aplikatu aurretik, ukitu batez desegiten duzu, eta aplikazio bakoitzari bere tamaina eman diezaiokezu. BigFontek gutunak eta pantaila ozen irakurtzen ditu, familiari ukitu batez deitzen dio eta zure telefonotik prestatu dezakezu gurasoentzat.
+A: Big Font (change font size) erabiltzen baduzu eta gehiago nahi baduzu, BigFont da dena aplikazio bakarrean egiten duen doako alternatiba. Telefono osoaren testu-tamaina ezartzen du % 50etik % 500era, eta tamaina guztiak doakoak dira. Emaitza ikusten duzu aplikatu aurretik, ukitu batez desegiten duzu, eta aplikazio bakoitzari bere tamaina eman diezaiokezu. BigFontek gutunak eta pantaila ozen irakurtzen ditu, familiari ukitu batez deitzen dio eta zure telefonotik prestatu dezakezu gurasoentzat.
 H: Zergatik bilatzen duen jendeak alternatiba bat
 P: Big Font (change font size) Google Playko letra-aplikazio zaharrenetako bat da eta bere lan nagusia ondo egiten du: sistemaren testua handitzen du % 25etik % 500era. Baina bere Google Play orriaren arabera, % 251tik gorako tamainek ordainpeko PRO lizentzia behar dute. Eta hain zuzen ere testu oso handia behar duten pertsonek erabiltzen dituzte tamaina horiek egunero.
 P: Beste batzuek graduatzaile bat baino gehiago nahi dute. Emaitza ikusi nahi dute ezer aldatu aurretik, erraz atzera egin testua handiegia geratzen denean, eta laguntza testu handia ere nahikoa ez denean, bankuko gutun batekin edo mezu luze batekin adibidez.
@@ -15,7 +15,7 @@ L: Testu-tamaina: BigFont % 50etik % 500era, dena doan. Big Font (change font si
 L: Desegin: BigFontek Desegin botoi bat erakusten du aldaketa bakoitzaren ondoren.
 L: Aplikazio bakoitzeko tamaina: BigFontekin testu handia izan dezakezu WhatsAppen eta tamaina arrunta mapetan.
 L: Ikusmen-proba: BigFontek 30 segundotan zure begiei egokitzen zaien tamaina proposatzen du.
-L: Ozen irakurtzea: BigFontek gutunak, fakturak eta pantaila ozen irakurtzen ditu. Big Fontek (change font size) lupa bat du, baina ez du ozen irakurtzen.
+L: Ozen irakurtzea: BigFontek gutunak, fakturak eta pantaila ozen irakurtzen ditu. Big Font (change font size) aplikazioak lupa bat du, baina ez du ozen irakurtzen.
 L: Familia: BigFont gurasoentzat presta daiteke esteka edo QR kode batekin, eta familiari ukitu batez deitzen dio.
 P: Beste aplikazioari buruzko datuak bere Google Play orritik hartu dira 2026ko abenduan, eta alda daitezke.
 H: Letra-graduatzaile bat baino askoz gehiago
@@ -69,7 +69,7 @@ Q: BigFont doakoa al da? :: Bai. BigFont doan deskargatu eta erabil daiteke.
 ''', '''
 T: BIG Launcher aplikazioaren alternatiba: adinekoentzako telefono errazagoa hasierako pantaila berririk gabe
 D: BIG Launcher for Seniors aplikazioaren alternatiba bilatzen? BigFontek zure gurasoek ezagutzen duten telefonoa mantentzen du eta errazagoa egiten du: testu handia aplikazio guztietan, Deitu familiari ukitu batez, ozen irakurtzea eta zure telefonotik prestatzea. Doan.
-A: BIG Launcher for Seniors aplikazioak hasierako pantaila botoi handiekin ordezten du. BigFont gurasoak dagoeneko ezagutzen duen telefonoa mantendu nahi duten familientzako doako alternatiba da. Aplikazio guztietako testua handitzen du % 50etik % 500era, familiari ukitu batez deitzen dio, pantaila eta gutunak ozen irakurtzen ditu, eta zure gurasoarentzat prestatu dezakezu esteka edo QR kode batekin. Ez dago ezer berririk ikasteko ezta bertsio osorik erosteko ere.
+A: BIG Launcher for Seniors aplikazioak hasierako pantaila botoi handiekin ordezten du. BigFont gurasoak dagoeneko ezagutzen duen telefonoa mantendu nahi duten familientzako doako alternatiba da. Aplikazio guztietako testua handitzen du % 50etik % 500era, familiari ukitu batez deitzen dio, pantaila eta gutunak ozen irakurtzen ditu, eta zure gurasoarentzat prestatu dezakezu esteka edo QR kode batekin. Ez dago ezer berririk ikasteko.
 H: Zergatik ez duten familia askok hasierako pantaila berririk nahi
 P: Adinekoentzako launcher batek telefono osoaren itxura aldatzen du. Pertsona batzuentzat hori da egokiena. Beste askorentzat aldaketa handia da: ikono ezagunak desagertzen dira, argazkiak eta mezuak leku berrietara mugitzen dira, eta laguntzen duen senide bakoitzak sistema berri bat ikasi behar du. Zerbait gaizki doanean, inork ez du gogoratzen nola zegoen konfiguratuta launcherra.
 P: Askotan benetako arazoa sinpleagoa da: letrak txikiegiak dira, kontaktu-zerrenda luzeegia, eta mezu luzeak nekagarriak irakurtzeko. BigFontek hori bera konpontzen du eta gainerako guztia bere lekuan uzten du.

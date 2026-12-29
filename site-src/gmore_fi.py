@@ -2,7 +2,7 @@ gm('fi', 'Tee 30 sekunnin näöntarkistus, valitse koko luettelosta tai käytä 
 H: Mistä koosta kannattaa aloittaa?
 P: Useimmat tarvitsevat vähemmän kuin luulevat. Suurenna vähän kerrallaan, lue jokaisella koolla muutama oikea viesti ja lopeta, kun silmiä ei enää tarvitse siristää. Nämä lähtökohdat sopivat useimmille:
 L: 130–150 %: puhelinta pystyy lukemaan, mutta silmät väsyvät illalla.
-L: 180–200 %: pidät puhelinta kaukana tai etsit silmälaseja viestin lukemista varten.
+L: 180–200 %: pidät puhelinta kaukana tai joudut etsimään silmälasit, kun pitää lukea viesti.
 L: 250–300 %: pienet kirjaimet ovat sumeita silmälaseillakin.
 L: 400–500 %: olet heikkonäköinen ja haluat näytölle mieluummin muutaman hyvin suuren sanan.
 H: Katso esikatselu ja ota koko käyttöön
@@ -12,13 +12,13 @@ P: Kolme kertaa suurempi teksti tarvitsee kolme kertaa enemmän tilaa, eivätkä
 H: Säilytä koko ja vaihda sitä nopeasti
 P: Jotkin puhelimet unohtavat tekstikoon uudelleenkäynnistyksen tai päivityksen jälkeen. Ota BigFontin asetuksissa käyttöön Säilytä tekstikokoni, niin sovellus palauttaa sen. Samassa paikassa voit lisätä pika-asetuksiin painikkeen, joka vaihtaa tavallisen ja suuren tekstin välillä, kun pyyhkäiset alas, sekä aloitusnäytölle widgetin, jossa on A−- ja A+-painikkeet.
 Q: Voiko hyvin suuri teksti vahingoittaa puhelinta tai sovelluksia? :: Ei. BigFont muuttaa samaa asetusta, jota Android itse käyttää tekstikokoon. Kuvat, viestit ja sovellukset pysyvät ennallaan, ja 100 % palauttaa tavallisen ulkoasun.
-Q: Miksi teksti on joissakin sovelluksissa yhä pientä? :: Jotkin pelit ja muutamat muut sovellukset käyttävät kiinteää tekstikokoa eivätkä noudata Androidin asetusta. Käytä niissä Androidin esteettömyysasetusten suurennuselettä.
+Q: Miksi teksti on joissakin sovelluksissa yhä pientä? :: Jotkin pelit ja muutamat muut sovellukset käyttävät kiinteää tekstikokoa eivätkä noudata Androidin asetusta. Käytä niissä Androidin saavutettavuusasetusten suurennuselettä.
 Q: Kannattaako suurentaa tekstikokoa vai näytön kokoa? :: Ensin tekstikokoa, koska silloin vain teksti kasvaa. Suurenna myös näytön kokoa, jos painikkeisiin ja kuvakkeisiin on vaikea osua.
 ''', '''
-H: Ennen kuin aloitat: katso, miten he käyttävät puhelinta
+H: Ennen kuin aloitat: katso, miten vanhempasi käyttää puhelinta
 P: Pyydä vanhempaasi avaamaan viesti ja lukemaan se sinulle. Jos hän vie puhelimen kauas, kallistaa sitä tai arvailee sanoja, teksti on liian pientä. Kirjoita muistiin ne kolme tai neljä sovellusta, joita hän avaa joka päivä. Niiden pitää toimia hyvin; muut voivat odottaa seuraavaan käyntiin.
 H: Valitse koko, jota on helppo lukea
-P: Tehkää Näöntarkistus yhdessä siinä valossa, jossa hän yleensä istuu, ja hänen tavallisilla silmälaseillaan. Ota ehdotettu koko käyttöön ja avaa oikea keskustelu. Hyvällä koolla koko viestin voi lukea ääneen pysähtymättä. Monella yli 70-vuotiaalla se on 150–250 %. Jos lukeminen takeltelee, nosta kokoa yhden askeleen.
+P: Tehkää Näöntarkistus yhdessä siinä valossa, jossa hän yleensä istuu, ja hänen tavallisilla silmälaseillaan. Ota ehdotettu koko käyttöön ja avaa oikea keskustelu. Hyvällä koolla koko viestin voi lukea ääneen pysähtymättä. Monella yli 70-vuotiaalla se on 150–250 %. Jos lukeminen takeltelee, nosta kokoa yhdellä portaalla.
 H: Perhe yhden napautuksen päässä
 P: Pitkä yhteystietoluettelo on hankala, jos näkee huonosti tai unohtaa nimiä. Avaa BigFontin Työkalut-välilehdeltä Soita perheelle ja lisää ihmiset, joille hän soittaa eniten, nimellä ja numerolla tai yhteystiedoista. Sen jälkeen soittamiseen riittää yksi napautus. Laita itsesi ensimmäiseksi.
 H: Anna puhelimen lukea ääneen
@@ -46,10 +46,10 @@ L: Sytytä valo, mutta kallista puhelinta hieman kiiltävällä paperilla, jotta
 L: Pyyhi kameran linssi. Yksi sormenjälki sumentaa kaikki kirjaimet.
 L: Suurenna vain sen verran kuin on tarpeen. Pienemmällä zoomilla näet kokonaisia sanoja eikä rivi katoa.
 H: Kuuntele kirje tai lääkepakkaus
-P: Avaa Lue paperit, suuntaa kamera koko sivuun ja ota kuva. Voit valita myös puhelimessa jo olevan kuvan, esimerkiksi sukulaisen lähettämän. BigFont löytää sanat, näyttää ne suurina ja lukee ne ääneen. Se tunnistaa painetun tekstin latinalaisilla kirjaimilla sekä kiinaksi, japaniksi, koreaksi ja devanagarilla. Vertaa lääkkeen annosta aina pakkaukseen tai kysy apteekista.
-H: Kun pieni teksti on puhelimessa itsessään
+P: Avaa Lue paperit, suuntaa kamera koko sivuun ja ota kuva. Voit valita myös puhelimessa jo olevan kuvan, esimerkiksi sukulaisen lähettämän. BigFont löytää sanat, näyttää ne suurina ja lukee ne ääneen. Se tunnistaa latinalaisin kirjaimin painetun tekstin sekä kiinan, japanin, korean ja devanagarin. Vertaa lääkkeen annosta aina pakkaukseen tai kysy apteekista.
+H: Kun pieni teksti on itse puhelimessa
 P: Kamera ei voi suurentaa omaa näyttöään. Suurenna koko puhelimen tekstiä BigFontin ensimmäisellä välilehdellä ja ota pitkiä tekstejä varten käyttöön Lue näyttö. Pyöreä painike pysyy sovellusten päällä. Napauta sitä kuunnellaksesi ja uudelleen lopettaaksesi.
-Q: Tarvitseeko suurennuslasi internetin? :: Ei, suurennuslasi toimii ilman yhteyttä. Lue paperit voi ladata ensimmäisellä kerralla pienen tekstimoduulin, joten avaa se kerran wifi-yhteydellä.
+Q: Tarvitseeko suurennuslasi internetyhteyttä? :: Ei, suurennuslasi toimii ilman yhteyttä. Lue paperit voi ladata ensimmäisellä kerralla pienen tekstimoduulin, joten avaa se kerran wifi-yhteydellä.
 Q: Lähetetäänkö kirjeitäni ja kuviani jonnekin? :: Ei. BigFont löytää sanat itse puhelimessa eikä lähetä mitään.
-Q: Onko puhelin yhtä hyvä kuin oikea suurennuslasi? :: Lyhyille teksteille usein parempikin, koska siinä on lisäksi valo, kontrasti ja ääni. Tunnin mittaiseen kirjan lukemiseen jalallinen suurennuslasi tai lukulaite on mukavampi.
+Q: Onko puhelin yhtä hyvä kuin oikea suurennuslasi? :: Lyhyille teksteille usein parempikin, koska siinä on lisäksi valo, kontrasti ja ääni. Kun luet kirjaa tunnin putkeen, jalallinen suurennuslasi tai lukulaite on mukavampi.
 ''')

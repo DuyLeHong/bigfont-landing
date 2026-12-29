@@ -23,7 +23,7 @@ P: Ative Ler a tela e um botão redondo fica por cima dos seus apps. Toque nele 
 H: Ligar para a família com um toque
 P: Adicione as pessoas para quem você mais liga, digitando um nome e um número ou escolhendo nos seus contatos. Depois disso, um toque faz a ligação, sem procurar em uma lista longa de contatos. É um carinho deixar isso pronto para pais e avós que acham a agenda comum difícil de usar.
 H: Cores claras ou escuras, e um tamanho que permanece
-P: Em Configuração você escolhe cores claras, cores escuras ou automático. Manter meu tamanho de texto define seu tamanho de novo se o celular perdê-lo depois de reiniciar, o que acontece em algumas marcas. O botão das Configurações rápidas, o widget da tela inicial, a lupa, o teste de visão e um tamanho de letra diferente para cada app continuam lá.
+P: Em Configuração você escolhe cores claras, cores escuras ou automático. Manter meu tamanho de texto coloca seu tamanho de volta se o celular perder depois de reiniciar, o que acontece em algumas marcas. O botão das Configurações rápidas, o widget da tela inicial, a lupa, o teste de visão e um tamanho de letra diferente para cada app continuam lá.
 H: Como receber a atualização
 S: Abra o Google Play :: Procure por BigFont ou use o botão do Google Play nesta página.
 S: Toque em Atualizar :: Se aparecer Abrir em vez de Atualizar, você já tem a nova versão ou ela vai chegar ao seu celular em alguns dias.

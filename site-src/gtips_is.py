@@ -14,7 +14,7 @@ H: Stækkaðu allt í spjallinu
 P: Messenger og WhatsApp fylgja leturstærð símans. Þegar þú stækkar hana stækka skilaboðin, spjalllistinn, nöfnin og stillingarnar í einu. Í flestum símum er sleðinn undir Stillingar, Skjár, og svo Leturstærð eða Skjástærð og texti. Android 14 og nýrri ná 200%, eldri stoppa við um 130%.
 P: Settu WhatsApp fyrst aftur á miðlungs. Stillingarnar tvær leggjast saman og það er auðveldara að finna þægilega stærð ef þú breytir bara annarri.
 H: Lengra en Android leyfir, með BigFont
-P: Ef þú þarft enn að halda símanum upp að andlitinu til að lesa skilaboð er letrið of smátt fyrir þig. BigFont stillir textastærðina í öllum símanum frá 50% upp í 500%, ókeypis og án root.
+P: Ef þú þarft enn að halda símanum upp að andlitinu til að lesa skilaboð er letrið of smátt fyrir þig. BigFont stillir textastærðina í öllum símanum frá 50% upp í 500%, ókeypis og án rótaraðgangs.
 S: Settu upp BigFont :: Sæktu það ókeypis í Google Play með hnappinum á þessari síðu.
 S: Opnaðu Sérsniðin stærð :: Færðu sleðann og horfðu á sýnishornið af spjalli. Svona stór verða skilaboðin þín.
 S: Ýttu á Virkja :: Leyfðu BigFont einu sinni að breyta kerfisstillingum. Nýja stærðin sést í öllum forritum.
@@ -131,7 +131,7 @@ Q: Af hverju stækkuðu bara táknin? :: Það er skjástærðin, ekki leturstæ
 ''', '''
 T: Dökkur eða ljós hamur: hvor er betri fyrir augun?
 D: Er dökkur hamur í alvöru betri fyrir augun? Hvað rannsóknir segja, hvenær hann hjálpar, hvenær er léttara að lesa ljósan og hvernig þú stillir Android.
-A: Flestir lesa auðveldar í ljósum ham, það er dökkt letur á ljósum grunni, sérstaklega smátt letur og að degi til. Dökkur er þægilegri í dimmu herbergi og sumir með skýi á auga eða ljósnæmi lesa betur með honum. Hvorugur skaðar heilbrigð augu. Stærð letursins skiptir meira máli en liturinn og með BigFont nær hún ókeypis 500%.
+A: Flestir lesa auðveldar í ljósum ham, það er dökkt letur á ljósum grunni, sérstaklega smátt letur og að degi til. Dökkur er þægilegri í dimmu herbergi og sumir með ský á auga eða ljósnæmi lesa betur með honum. Hvorugur skaðar heilbrigð augu. Stærð letursins skiptir meira máli en liturinn og með BigFont nær hún ókeypis 500%.
 H: Hvað segja rannsóknir
 P: Rannsakendur hafa borið hamina saman í áratugi. Fólk með eðlilega sjón, ungt og eldra, les yfirleitt hraðar og með færri villum dökkt letur á ljósum grunni. Bjartur grunnur þrengir sjáaldrið og minna sjáaldur gefur skarpari mynd. Því smærra letur, því meiri munur.
 P: Í sömu rannsóknum tóku margir ekki eftir muninum. Þér getur því líkað dökki hamurinn en samt lesið aðeins hægar með honum. Augnþreytan var svipuð í báðum.

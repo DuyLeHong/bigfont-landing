@@ -3,13 +3,13 @@ gl('no',
 '''
 T: Skriftstørrelse og visningsstørrelse på Android: hva er forskjellen, og hva bør du endre?
 D: Skriftstørrelse, visningsstørrelse, fet tekst og forstørring gjør en Android-telefon lettere å lese, men de gjør hver sin ting. Denne veiledningen forklarer hva hver innstilling endrer, når du bør bruke den, og hvordan du kommer forbi den innebygde grensen.
-A: Skriftstørrelsen endrer bare teksten. Visningsstørrelsen gjør alt større: tekst, ikoner, knapper og bilder. Forstørring zoomer inn på en del av skjermen et øyeblikk. Hvis ordene er vanskelige å lese, øker du skriftstørrelsen først. Hvis knappene også er vanskelige å treffe, øker du visningsstørrelsen i tillegg. Hvis den største skriftstørrelsen fortsatt er for liten, løfter gratisappen BigFont den opptil 1000 %.
+A: Skriftstørrelsen endrer bare teksten. Visningsstørrelsen gjør alt større: tekst, ikoner, knapper og bilder. Forstørring zoomer inn på en del av skjermen et øyeblikk. Hvis ordene er vanskelige å lese, øker du skriftstørrelsen først. Hvis knappene også er vanskelige å treffe, øker du visningsstørrelsen i tillegg. Hvis den største skriftstørrelsen fortsatt er for liten, øker gratisappen BigFont den helt opp til 1000 %.
 H: Hva skriftstørrelsen endrer
-P: Skriftstørrelsen er innstillingen de fleste trenger. Den forstørrer bokstavene i meldinger, kontakter, e-post, innstillinger og alle apper som følger systeminnstillingen, mens ikoner og bilder forblir like. Fordi bare teksten vokser, ser oppsettet i appene likt ut, bare mer behagelig å lese.
+P: Skriftstørrelsen er innstillingen de fleste trenger. Den forstørrer bokstavene i meldinger, kontakter, e-post, innstillinger og alle apper som følger systeminnstillingen, mens ikoner og bilder ser ut som før. Fordi bare teksten vokser, ser oppsettet i appene likt ut, bare mer behagelig å lese.
 P: Du finner den i Innstillinger under Skjerm, vanligvis som Skriftstørrelse eller Skriftstørrelse og stil. Glidebryteren stopper på et maksimum som Android bestemmer: 200 % på Android 14 og nyere, og omtrent 130 % på eldre versjoner. Noen produsenter legger til ett eller to trinn, men for mange svaksynte er taket fortsatt lavt.
 H: Hva visningsstørrelsen endrer
 P: Visningsstørrelsen, som heter Skjermzoom på Samsung-telefoner, skalerer hele grensesnittet. Teksten blir større, og det blir også ikoner, knapper, tastaturet og bilder. Det hjelper når problemet er små trykkflater, for eksempel hvis du ofte treffer feil tast.
-P: Prisen er plass. Med stor visningsstørrelse får mindre innhold plass på skjermen, så du ruller mer, og noen apper bytter til et trangt oppsett. De fleste telefoner tilbyr bare tre eller fire trinn, så den kan ikke erstatte en virkelig større skrift.
+P: Det koster plass. Med stor visningsstørrelse får mindre innhold plass på skjermen, så du ruller mer, og noen apper bytter til et trangt oppsett. De fleste telefoner tilbyr bare tre eller fire trinn, så den kan ikke erstatte virkelig stor skrift.
 H: Hva fet tekst og høy kontrast gjør
 P: Fet tekst gjør hver bokstav tykkere, og tekst med høy kontrast legger til en kontur eller en sterkere farge rundt ordene. Ingen av dem gjør teksten større, men tynne grå bokstaver synes mye bedre, særlig utendørs. De bruker ingen plass på skjermen, så de er verdt å slå på sammen med en større skrift.
 H: Hva forstørring gjør
@@ -25,7 +25,7 @@ H: Slik kommer du forbi den største skriftstørrelsen
 P: BigFont er en gratis Android-app som setter systemets skriftstørrelse til en hvilken som helst verdi mellom 100 % og 1000 %. Den virker i alle apper, krever ikke root og viser en forhåndsvisning før du bruker endringen. Den har også en synstest på 30 sekunder som foreslår en behagelig størrelse.
 S: Installer BigFont :: Last den ned gratis fra Google Play, og åpne den.
 S: Tillat endring av systeminnstillinger :: Android spør bare én gang. Slå på bryteren, og gå tilbake til appen.
-S: Velg en størrelse :: Ta synstesten, velg et nivå fra listen eller skriv inn din egen prosent, og se på forhåndsvisningen.
+S: Velg en størrelse :: Ta synstesten, velg et nivå fra listen eller skriv inn din egen prosentverdi, og se på forhåndsvisningen.
 S: Trykk på Bruk :: Den nye størrelsen vises med en gang i alle apper som følger systemets skriftstørrelse.
 P: Begynn med en moderat verdi som 150 % eller 200 %, og bruk den en dag. Svært store størrelser kan kutte tekst i noen apper, så øk trinnvis og sett en mindre størrelse bare for de appene.
 H: Vanlige spørsmål
@@ -37,7 +37,7 @@ Q: Kan jeg angre endringen? :: Ja. Dra glidebryteren tilbake i Innstillinger, el
 '''
 T: Slik angir du ulik skriftstørrelse for hver app på Android
 D: Android har bare én skriftstørrelse for hele telefonen. Denne veiledningen viser hvordan du gir hver app sin egen størrelse, for eksempel stor tekst i meldingsappen og vanlig tekst i kart, med gratisappen BigFont.
-A: Android kan ikke på egen hånd angi skriftstørrelse per app: systemets skriftstørrelse gjelder for hele telefonen. Vil du bruke ulike størrelser, installerer du gratisappen BigFont, slår på funksjonen for størrelse per app og velger en prosent for hver app du ønsker. Deretter bytter BigFont størrelse automatisk hver gang du åpner en av disse appene.
+A: Android kan ikke på egen hånd angi skriftstørrelse per app: systemets skriftstørrelse gjelder for hele telefonen. Vil du bruke ulike størrelser, installerer du gratisappen BigFont, slår på funksjonen for størrelse per app og velger en prosentverdi for hver app du vil. Deretter bytter BigFont størrelse automatisk hver gang du åpner en av disse appene.
 H: Hvorfor én størrelse ikke passer for alle apper
 P: Apper er utformet svært ulikt. En meldingsapp består stort sett av tekst, så en stor skrift gjør lesingen behagelig. En bankapp, kartapp eller handleapp samler mange tall og knapper på én skjerm, og den samme store skriften kan skyve tekst utenfor kanten eller skjule knapper.
 P: Derfor ender de som trenger stor tekst, ofte med et kompromiss: en skrift som er for liten til å lese meldinger, fordi en større ødelegger én eller to apper. En egen størrelse for hver app fjerner dette kompromisset.
@@ -47,7 +47,7 @@ H: Slik angir du størrelse per app med BigFont
 S: Installer BigFont :: Last den ned gratis fra Google Play. Den virker på Android 7.0 og nyere og krever ikke root.
 S: Velg den generelle størrelsen :: Velg skriftstørrelsen du vil ha for hele telefonen, og trykk på Bruk. Tillat at appen endrer systeminnstillinger når Android spør.
 S: Slå på størrelse per app :: Åpne funksjonen per app, og aktiver tilgjengelighetstjenesten til BigFont når du blir bedt om det. Appen bruker den bare til å vite hvilken app som er åpen.
-S: Velg en app og en størrelse :: Velg en app fra listen, og gi den sin egen prosent. Gjenta for hver app som trenger en annen størrelse.
+S: Velg en app og en størrelse :: Velg en app fra listen, og gi den sin egen prosentverdi. Gjenta for hver app som trenger en annen størrelse.
 S: Bruk telefonen som vanlig :: Når du åpner en av disse appene, endres teksten til appens størrelse. Når du går ut, kommer den generelle størrelsen tilbake.
 H: Størrelser som fungerer godt i praksis
 P: Det finnes ikke noe perfekt tall, fordi syn og skjermer varierer, men disse utgangspunktene hjelper. Juster etter en dags bruk.
@@ -71,7 +71,7 @@ Q: Er det trygt å aktivere tilgjengelighetstjenesten? :: BigFont bruker tjenest
 '''
 T: Er teksten på telefonen for liten? 9 måter å gjøre en Android-telefon lettere å lese på
 D: En komplett veiledning til en Android-telefon som er mer skånsom for øynene: større og fetere tekst, større knapper, bedre kontrast, mørkt tema, zoom, opplesing og en lupe for liten trykt skrift.
-A: For å gjøre en Android-telefon lettere å lese øker du først skriftstørrelsen, slår deretter på fet tekst og høy kontrast, øker visningsstørrelsen hvis knappene er vanskelige å treffe, og bruker mørkt tema med behagelig lysstyrke for å redusere blending. Hvis den største innebygde skriftstørrelsen fortsatt er for liten, løfter gratisappen BigFont den opptil 1000 % og har i tillegg en kameralupe som leser trykt tekst høyt.
+A: For å gjøre en Android-telefon lettere å lese øker du først skriftstørrelsen, slår deretter på fet tekst og høy kontrast, øker visningsstørrelsen hvis knappene er vanskelige å treffe, og bruker mørkt tema med behagelig lysstyrke for å redusere blending. Hvis den største innebygde skriftstørrelsen fortsatt er for liten, øker gratisappen BigFont den helt opp til 1000 % og har i tillegg en kameralupe som leser trykt tekst høyt.
 H: 1. Øk skriftstørrelsen
 P: Dette er endringen som hjelper mest. Åpne Innstillinger, gå til Skjerm, og dra glidebryteren Skriftstørrelse mot høyre. Teksten i meldinger, kontakter, e-post og de fleste apper vokser med en gang. Android stopper på 200 % i versjon 14 og nyere, og på omtrent 130 % i eldre versjoner.
 H: 2. Gå forbi det innebygde maksimumet
@@ -79,11 +79,11 @@ P: Hvis det siste trinnet på glidebryteren ikke er nok, installerer du BigFont 
 H: 3. Slå på fet tekst og høy kontrast
 P: I den samme menyen under Skjerm eller Tilgjengelighet slår du på Fet tekst og Tekst med høy kontrast. Bokstavene blir tykkere og mørkere, noe som hjelper mye med tynn grå tekst på hvit bakgrunn. Disse valgene bruker ingen ekstra plass på skjermen.
 H: 4. Øk visningsstørrelsen
-P: Visningsstørrelsen, eller Skjermzoom på Samsung, forstørrer ikoner, knapper og tastaturet sammen med teksten. Bruk den når du ofte bommer på tasten eller knappen du siktet på. Øk ett trinn om gangen, for hver skjerm vil vise mindre innhold.
+P: Visningsstørrelsen, eller Skjermzoom på Samsung, forstørrer ikoner, knapper og tastaturet sammen med teksten. Bruk den når du ofte bommer på tasten eller knappen du siktet på. Øk ett trinn om gangen, for det blir plass til mindre innhold på hver skjerm.
 H: 5. Reduser blending med mørkt tema og lysstyrke
-P: En lys hvit skjerm sliter ut øynene, særlig om kvelden. Mørkt tema viser lys tekst på mørk bakgrunn, og mange med følsomme øyne synes det er mildere. La tilpasset lysstyrke stå på slik at skjermen retter seg etter lyset i rommet, og prøv nattlys eller øyekomfortmodus når det har blitt mørkt.
+P: En lys hvit skjerm sliter ut øynene, særlig om kvelden. Mørkt tema viser lys tekst på mørk bakgrunn, og mange med følsomme øyne synes det er mer skånsomt. La tilpasset lysstyrke stå på slik at skjermen retter seg etter lyset i rommet, og prøv nattlys eller øyekomfortmodus når det har blitt mørkt.
 H: 6. Gi hver app sin egen størrelse
-P: En størrelse som er perfekt i meldingsappen, kan være for stor for kart eller banken. Med funksjonen for størrelse per app i BigFont kan du lese meldinger på 180 % og beholde alt annet på 120 %. Appen bytter selv når du åpner hver av dem.
+P: En størrelse som er perfekt i meldingsappen, kan være for stor for kart eller banken. Med funksjonen for størrelse per app i BigFont kan du lese meldinger på 180 % og beholde alt annet på 120 %. Appen bytter størrelse selv når du åpner dem.
 H: 7. Zoom inn når du trenger å se nærmere
 P: Slå på Forstørring i Innstillinger under Tilgjengelighet. En snarvei eller tre trykk zoomer inn på en hvilken som helst del av skjermen, noe som er praktisk for bilder, kart eller apper som ignorerer skriftstørrelsen. I en nettleser kan du også knipe for å zoome eller øke tekstzoom i innstillingene.
 H: 8. La telefonen lese for deg
@@ -94,7 +94,7 @@ H: Raskt oppsett på to minutter
 S: Øk skriftstørrelsen :: I Innstillinger under Skjerm drar du opp glidebryteren for skriftstørrelse, eller bruker BigFont hvis du trenger mer enn maksimumet.
 S: Slå på fet tekst :: I den samme menyen slår du på fet tekst og tekst med høy kontrast.
 S: Velg mørkt tema :: Slå på mørkt tema og tilpasset lysstyrke.
-S: Legg til en snarvei :: Plasser modulen eller hurtiginnstillingsruten til BigFont innen rekkevidde, slik at du bytter størrelse med ett trykk.
+S: Legg til en snarvei :: Plasser BigFont-widgeten eller ruten i Hurtiginnstillinger innen rekkevidde, slik at du bytter størrelse med ett trykk.
 H: Vanlige spørsmål
 Q: Hva er den raskeste måten å gjøre teksten større på Android? :: Åpne Innstillinger, gå til Skjerm, og øk skriftstørrelsen. Vil du ha mer enn maksimumet, installerer du BigFont og velger en størrelse opptil 1000 %.
 Q: Hvilken skriftstørrelse er best for eldre? :: Det avhenger av synet og skjermstørrelsen. Begynn med synstesten i BigFont, og gå ett trinn opp hvis det fortsatt er anstrengende å lese.

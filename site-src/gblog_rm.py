@@ -51,7 +51,7 @@ L: Mal il chau enturn il frunt u davos ils egls.
 L: Fadia da midar il focus da datiers a lunsch.
 L: Culiez e spatlas tendids pervia da sa storscher sur il telefonin.
 H: La regla 20-20-20
-P: Questa regla è simpla da tegnair endament. Mintga 20 minutas guarda davent dal visur, sin insatge ch'è almain 20 pes, pia circa 6 meters, davent, e resta là cun l'egliada durant 20 secundas. Guardar lunsch schluccà il muscul che focussescha, ed il paus ta dat temp da batter endretg cun ils egls. Guardar or da fanestra funcziuna bain. In timer u las regurdientschas dal temp al visur dal telefonin gidan fin ch'i daventa ina disa.
+P: Questa regla è simpla da tegnair endament. Mintga 20 minutas guarda davent dal visur, sin insatge ch'è almain 20 pes, pia circa 6 meters, davent, e resta là cun l'egliada durant 20 secundas. Guardar lunsch schlucca il muscul che focussescha, ed il paus ta dat temp da batter endretg cun ils egls. Guardar or da fanestra funcziuna bain. In timer u las regurdientschas dal temp al visur dal telefonin gidan fin ch'i daventa ina disa.
 H: Disas che protegian ils egls
 L: Batta dal tuttafatg e savens cun ils egls, surtut cura che ti legias texts lungs.
 L: Tegna il telefonin 35 fin 40 centimeters davent dals egls, betg gist davant la fatscha.

@@ -25,7 +25,7 @@ H: D’autres astuces pour discuter plus facilement
 L: Demandez à vos proches des messages vocaux quand vos yeux sont fatigués.
 L: Touchez le micro du clavier et parlez au lieu de taper.
 L: Touchez une photo pour l’ouvrir, puis écartez deux doigts pour zoomer.
-L: Retirez le fond d’écran des discussions ou choisissez-en un uni. Les lettres ressortent mieux sur un fond calme.
+L: Retirez le fond d’écran des discussions ou choisissez-en un uni. Les lettres ressortent mieux sur un fond sobre.
 L: Épinglez vos trois discussions les plus importantes pour les garder en haut.
 H: Questions fréquentes
 Q: Pourquoi le texte de WhatsApp est-il soudain petit ? :: Le plus souvent, la taille du texte du téléphone a été réinitialisée par une mise à jour ou un redémarrage, ou quelqu’un a changé la police dans WhatsApp. Vérifiez les deux. Garder ma taille de texte, dans BigFont, rétablit votre taille toute seule.
@@ -50,7 +50,7 @@ L: Utilisez le mode lecture si le navigateur en a un. Il masque les menus et ne 
 L: Tournez le téléphone. Les lignes s’allongent et les lettres sont souvent plus grandes.
 L: Utilisez le geste d’agrandissement d’Android pour les images, les tableaux et les cartes.
 H: Mettre tout le téléphone à la même taille
-P: C’est fatigant quand le site est grand mais que la barre d’adresse, les messages et les paramètres restent petits. Agrandissez d’abord le texte du téléphone, puis ajustez le navigateur. Android s’arrête à 200 % à partir de la version 14 et vers 130 % sur les plus anciennes. BigFont va de 50 % à 500 %.
+P: C’est fatigant quand le site s’affiche en grand mais que la barre d’adresse, les messages et les paramètres restent petits. Agrandissez d’abord le texte du téléphone, puis ajustez le navigateur. Android s’arrête à 200 % à partir de la version 14 et vers 130 % sur les plus anciennes. BigFont va de 50 % à 500 %.
 S: Installez BigFont :: Téléchargez-la gratuitement sur Google Play.
 S: Choisissez une taille :: Touchez Appliquer à côté d’une taille de la liste, ou ouvrez Taille personnalisée.
 S: Ouvrez votre site préféré :: Lisez quelques lignes à votre distance habituelle. Si la page est devenue trop grande, baissez le zoom du navigateur.
@@ -61,7 +61,7 @@ H: Questions fréquentes
 Q: Pourquoi certains sites restent-ils petits alors que j’ai changé la taille du texte ? :: Certains navigateurs et sites utilisent leur propre taille et ignorent le réglage du téléphone. Augmentez aussi le zoom du navigateur.
 Q: Comment revenir à la taille normale ? :: Remettez le zoom du navigateur à 100 %. Dans BigFont, touchez Annuler ou choisissez 100 % dans la liste.
 Q: Zoomer consomme-t-il plus de données mobiles ? :: Non. La page est déjà sur votre téléphone. Seul l’affichage change.
-Q: Y a-t-il un moyen rapide pour un seul petit mot ? :: Oui. Écartez deux doigts sur la page pour voir de plus près, puis rapprochez-les pour revenir.
+Q: Y a-t-il un moyen rapide de voir un seul petit mot ? :: Oui. Écartez deux doigts sur la page pour voir de plus près, puis rapprochez-les pour revenir.
 ''', '''
 T: Faire lire un texte à voix haute par son téléphone Android : messages, sites et courrier
 D: Laissez votre téléphone lire pour vous : Sélectionner pour prononcer, choix de la voix et de la vitesse, lecture des messages, sites, lettres et boîtes de médicaments.
@@ -79,7 +79,7 @@ H: Un bouton rond à la place des gestes
 P: Les gestes à deux doigts ne sont pas faciles pour tout le monde. BigFont place un bouton rond au-dessus de vos applications. Touchez-le et le téléphone lit l’écran, touchez-le encore et il s’arrête. Vous pouvez le faire glisser là où il ne gêne pas.
 S: Installez BigFont :: Téléchargez-la gratuitement sur Google Play avec le bouton de cette page.
 S: Ouvrez Lire l’écran :: Touchez l’onglet Outils en bas, puis Lire l’écran.
-S: Activez le bouton rond :: Android demande l’autorisation d’utiliser le service d’accessibilité. BigFont ne lit que lorsque vous touchez le bouton, ignore les mots de passe, n’enregistre et n’envoie rien.
+S: Activez le bouton rond :: Android demande l’autorisation d’utiliser le service d’accessibilité. BigFont ne lit que lorsque vous touchez le bouton, ignore les mots de passe et n’enregistre ni n’envoie rien.
 S: Essayez sur un message :: Ouvrez une discussion et touchez le bouton. Réglez le volume avec les touches sur le côté du téléphone.
 H: Lettres, factures et boîtes de médicaments lues à voix haute
 P: Tout ce qu’il faut lire n’est pas à l’écran. Ouvrez Lire un papier dans l’onglet Outils, prenez la page en photo : BigFont affiche les mots en grand et les lit à voix haute. Une bonne lumière et une feuille bien à plat donnent le meilleur résultat. Pour un médicament, comparez toujours la dose avec la boîte ou demandez à votre pharmacien.
@@ -155,7 +155,7 @@ L: Ouvrez Paramètres, puis Affichage, et activez ou désactivez le Thème sombr
 L: Beaucoup de téléphones proposent une programmation : clair le jour, sombre du coucher au lever du soleil.
 L: Activez la luminosité adaptative pour accorder l’écran à la lumière de la pièce.
 L: Activez le texte à contraste élevé dans Accessibilité si les lettres grises sont difficiles à voir.
-L: BigFont a son propre choix dans ses paramètres : couleurs automatiques, claires ou sombres.
+L: BigFont a son propre réglage dans ses paramètres : couleurs automatiques, claires ou sombres.
 H: Questions fréquentes
 Q: Le mode sombre protège-t-il les yeux ? :: Rien ne le prouve sérieusement. Les écrans n’abîment pas les yeux sains d’un adulte. Le mode sombre est une question de confort.
 Q: Le mode sombre économise-t-il la batterie ? :: Oui, sur les écrans OLED, car les pixels noirs sont éteints. Le gain est important à forte luminosité et faible à basse luminosité. Sur un écran LCD, il est presque nul.

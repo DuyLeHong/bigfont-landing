@@ -41,7 +41,7 @@ L: Ler papeis: para unha carta, unha factura ou un prospecto. Fai unha foto, mos
 L: Ler a pantalla: para texto que xa está no móbil, como unha mensaxe ou unha noticia.
 H: Como conseguir unha imaxe nítida
 L: Mantén o móbil a 10 ou 15 cm do papel e afástao amodo ata que as letras se vexan nítidas.
-L: Apoia os cóbados na mesa ou conxela a imaxe e lea con calma.
+L: Apoia os cóbados na mesa ou conxela a imaxe e le con calma.
 L: Acende a luz, pero con papel brillante inclina un pouco o móbil para que non haxa reflexo.
 L: Limpa a lente da cámara. Unha soa pegada deixa borrosas todas as letras.
 L: Amplía só o necesario. Con menos zoom ves palabras enteiras e non perdes a liña.

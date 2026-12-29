@@ -37,7 +37,7 @@ T: Como aumentar a letra dos sites no Android: Chrome e outros navegadores
 D: Sites com letra minúscula? Saiba ampliar uma página, definir um tamanho maior para todos os sites no Chrome, usar o modo de leitura e resolver páginas teimosas.
 A: No Chrome para Android, abra uma página, toque nos três pontos, depois em Zoom, e mova o controlo. A letra cresce e as linhas continuam a caber no ecrã. Para aumentar todos os sites, abra Definições, Acessibilidade, no Chrome, e aumente o zoom predefinido. Para ter letra grande também nas outras aplicações, mude o tamanho do texto do telemóvel ou use o BigFont, grátis, até 500%.
 H: Ampliar uma página ou todas no Chrome
-P: Ao afastar dois dedos a página cresce, mas depois tem de a empurrar de um lado para o outro para ler cada linha. O zoom do menu do Chrome é melhor para ler, porque o texto se reorganiza à largura do ecrã.
+P: Ao afastar dois dedos a página cresce, mas depois tem de a arrastar de um lado para o outro para ler cada linha. O zoom do menu do Chrome é melhor para ler, porque o texto se reorganiza à largura do ecrã.
 L: Um só site: toque nos três pontos, depois em Zoom, e mova o controlo. O Chrome memoriza o tamanho desse site.
 L: Todos os sites: toque nos três pontos, Definições, Acessibilidade, e aumente o zoom predefinido.
 L: Se não vir Zoom no menu, ative a opção de mostrar o zoom nessa mesma página de Acessibilidade.
@@ -64,14 +64,14 @@ Q: Ampliar gasta mais dados móveis? :: Não. A página já está no telemóvel.
 Q: Há uma forma rápida para uma única palavra pequena? :: Sim. Afaste dois dedos na página para ver de perto e junte-os para voltar.
 ''', '''
 T: Como pôr o telemóvel Android a ler em voz alta: mensagens, sites e cartas
-D: Deixe o telemóvel ler por si: como usar Selecionar para Ouvir no Android, escolher a voz e a velocidade e ouvir mensagens, sites, cartas e caixas de medicamentos.
-A: O Android lê o ecrã em voz alta com Selecionar para Ouvir: abra Definições, Acessibilidade, Selecionar para Ouvir, e ative o atalho. A aplicação gratuita BigFont torna isto mais simples com um botão redondo que lê qualquer ecrã, e com a câmara lê também cartas, contas e caixas de medicamentos.
-H: Selecionar para Ouvir, o leitor incluído
-P: Selecionar para Ouvir só lê quando lhe pede, por isso no resto do tempo o telemóvel funciona como sempre. Se não o encontrar, instale ou atualize as Ferramentas de acessibilidade do Android no Google Play.
-L: Abra Definições, toque em Acessibilidade, depois em Selecionar para Ouvir, e ative o atalho.
+D: Deixe o telemóvel ler por si: como usar Selecionar para falar no Android, escolher a voz e a velocidade e ouvir mensagens, sites, cartas e caixas de medicamentos.
+A: O Android lê o ecrã em voz alta com Selecionar para falar: abra Definições, Acessibilidade, Selecionar para falar, e ative o atalho. A aplicação gratuita BigFont torna isto mais simples com um botão redondo que lê qualquer ecrã, e com a câmara lê também cartas, contas e caixas de medicamentos.
+H: Selecionar para falar, o leitor incluído
+P: Selecionar para falar só lê quando lhe pede, por isso no resto do tempo o telemóvel funciona como sempre. Se não o encontrar, instale ou atualize o Conjunto de acessibilidade do Android no Google Play.
+L: Abra Definições, toque em Acessibilidade, depois em Selecionar para falar, e ative o atalho.
 L: Abra uma mensagem ou uma página e use o atalho, por exemplo o botão de acessibilidade ou deslizar para cima com dois dedos.
 L: Toque num parágrafo para o ouvir, ou toque em Reproduzir para ouvir todo o ecrã.
-L: Para continuar a ouvir noutra aplicação, ative a leitura em segundo plano nas definições de Selecionar para Ouvir.
+L: Para continuar a ouvir noutra aplicação, ative a leitura em segundo plano nas definições de Selecionar para falar.
 P: Não o confunda com o TalkBack. O TalkBack é um leitor de ecrã completo para pessoas cegas e muda a forma de tocar e deslizar. Se o ativar por engano, o telemóvel parece comportar-se de forma estranha até o desativar.
 H: Escolha uma voz e uma velocidade agradáveis
 P: Todas as aplicações de leitura usam a voz do telemóvel. Abra Definições, Acessibilidade, e depois Conversão de texto em voz. Aí pode escolher o idioma, instalar uma voz melhor e tornar a fala mais lenta. Uma voz um pouco mais lenta é muito mais fácil de seguir, sobretudo com nomes, números e moradas.
@@ -122,7 +122,7 @@ H: Manter o tamanho depois de reiniciar
 P: Alguns telemóveis perdem o tamanho da letra sempre que reiniciam. Abra as definições do BigFont e ative Manter o meu tamanho de texto. Se o seu tamanho desaparecer ao ligar, o BigFont repõe-no. Aí também pode adicionar um botão às Definições rápidas que alterna entre letra normal e grande.
 P: Se usa duas aplicações que mudam a letra, remova uma. Caso contrário, uma desfaz o trabalho da outra.
 H: Quando todo o ecrã está ampliado
-P: Se só vê uma parte do ecrã e tem de o empurrar, o problema não é a letra: a ampliação está ligada. Toque três vezes rápidas no ecrã, ou junte dois dedos até tudo caber. Depois abra Definições, Acessibilidade, Ampliação e desligue o atalho.
+P: Se só vê uma parte do ecrã e tem de o arrastar, o problema não é a letra: a ampliação está ligada. Toque três vezes seguidas no ecrã, ou junte dois dedos até tudo caber. Depois abra Definições, Acessibilidade, Ampliação e desligue o atalho.
 H: Perguntas frequentes
 Q: Qual é o tamanho normal da letra num telemóvel? :: O predefinido é 100%. No Android aparece normalmente como Predefinição. Se lê com esforço, experimente primeiro 130% ou 150%.
 Q: Perco alguma coisa se repuser o tamanho? :: Não. Fotografias, mensagens e aplicações ficam como estão. Só muda o tamanho das letras.
@@ -139,11 +139,11 @@ H: Quem pode ler melhor com cada modo
 L: Astigmatismo: letras claras no preto parecem brilhar ou desfocar. Experimente primeiro o modo claro.
 L: Cataratas: um fundo luminoso pode encandear. Muitas pessoas acham o modo escuro mais fácil.
 L: Sensibilidade à luz ou enxaqueca: o modo escuro com pouco brilho costuma ser mais confortável.
-L: Leitura ao sol: o modo claro vê-se claramente melhor.
+L: Leitura ao sol: o modo claro vê-se nitidamente melhor.
 L: Visão normal: modo claro de dia e, à noite, o que preferir.
 P: São apenas pontos de partida. Se a sua visão mudar de repente ou ficar turva, consulte um oftalmologista.
 H: O modo escuro à noite
-P: Num quarto escuro, um ecrã branco brilha muito mais do que tudo à volta e encandeia. O modo escuro ajuda, mas reduzir o brilho ajuda tanto como ele. Branco puro em preto puro também cansa, por isso muitas aplicações usam cinzento-claro em cinzento-escuro. Não espere que o modo escuro dê sono. Largar o telemóvel mais cedo resulta melhor.
+P: Num quarto escuro, um ecrã branco brilha muito mais do que tudo à volta e encandeia. O modo escuro ajuda, mas reduzir o brilho ajuda outro tanto. Branco puro em preto puro também cansa, por isso muitas aplicações usam cinzento-claro em cinzento-escuro. Não espere que o modo escuro dê sono. Largar o telemóvel mais cedo resulta melhor.
 H: O tamanho da letra conta mais do que a cor
 P: Letras pequenas e finas leem-se mal em qualquer cor. No modo escuro é ainda pior, porque os traços claros parecem alargar. Se gosta do modo escuro, aumente a letra um nível e ative o texto a negrito.
 S: Instale o BigFont :: Transfira-o gratuitamente do Google Play.

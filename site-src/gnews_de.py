@@ -2,9 +2,9 @@
 gn('de',
 '''
 T: BigFont 5.50: neues Design, Text bis 500 % und ein Handy, das vorliest
-D: BigFont 5.50 für Android bringt ein einfacheres Design mit großen Tasten, Textgrößen von 50 % bis 500 % mit Rückgängig per Fingertipp und drei neue Werkzeuge: Papiere vorlesen, Bildschirm vorlesen und Familie anrufen. Sehen Sie echte Screenshots der neuen Version.
+D: BigFont 5.50 für Android bringt ein einfacheres Design mit großen Tasten, Textgrößen von 50 % bis 500 % mit Rückgängig per Fingertipp und drei neue Werkzeuge: Papiere vorlesen, Bildschirm vorlesen und Familie anrufen. Mit echten Screenshots der neuen Version.
 A: BigFont 5.50 ist das bisher größte Update der App. Sie hat ein neues, einfacheres Design mit großen Tasten, stellt die Textgröße des ganzen Handys zwischen 50 % und 500 % ein und macht eine Änderung mit einem Fingertipp rückgängig. Drei neue Werkzeuge erleichtern den Alltag: Papiere vorlesen liest Briefe und Rechnungen vor, Bildschirm vorlesen liest jeden Bildschirm vor, und Familie anrufen ruft Ihre Liebsten mit einem Fingertipp an. Das Update ist kostenlos bei Google Play.
-H: Was ist neu in BigFont 5.50
+H: Das ist neu in BigFont 5.50
 L: Ein neues Design: große Tasten, einfache Bildschirme, helle oder dunkle Farben.
 L: Textgrößen von 50 % bis 500 %, mit Vorschau und einer Rückgängig-Taste.
 L: Papiere vorlesen: Die Kamera liest einen Brief, eine Rechnung oder eine Medikamentenpackung vor.
@@ -14,24 +14,24 @@ L: Meine Textgröße behalten: Ihre Größe kommt nach einem Neustart des Handys
 H: Ein einfacherer Bildschirm mit großen Tasten
 P: BigFont hat jetzt nur noch zwei Tabs. Schriftgröße zeigt die Größe, die Sie gerade verwenden, und eine Liste fertiger Größen, jede mit einer Beispielzeile. So sehen Sie, wie groß der Text wird, bevor Sie auf Anwenden tippen. Werkzeuge enthält alles andere. Die Tasten sind groß, die Wörter kurz, und die App bleibt auch dann leicht zu bedienen, wenn der Text des Handys sehr groß ist.
 H: Jede Größe von 50 % bis 500 %, und ein Fingertipp zum Rückgängigmachen
-P: Auf dem Bildschirm Benutzerdefinierte Größe bewegen Sie einen Schieberegler oder tippen auf Plus und Minus, und ein Beispielchat zeigt sofort das Ergebnis. Android selbst endet auf neuen Handys bei 200 % und auf älteren bei etwa 130 %. BigFont geht bis 500 % in allen Apps, die der Systemschriftgröße folgen, und braucht kein Root.
+P: Auf dem Bildschirm Benutzerdefinierte Größe bewegen Sie einen Schieberegler oder tippen auf Plus und Minus, und ein Beispielchat zeigt sofort das Ergebnis. Bei Android selbst ist auf neuen Handys bei 200 % Schluss und auf älteren bei etwa 130 %. BigFont geht bis 500 % in allen Apps, die der Systemschriftgröße folgen, und braucht kein Root.
 P: Nachdem Sie eine Größe angewendet haben, nennt BigFont die neue Größe und zeigt eine Rückgängig-Taste. Ist der Text zu groß oder zu klein, bringt ein Fingertipp die vorherige Größe zurück. Über 200 % können manche Apps Wörter abschneiden, deshalb warnt die App Sie vorher, und Sie können jederzeit zur normalen Größe zurückkehren.
 H: Papiere vorlesen: Briefe, Rechnungen und Medikamentenpackungen vorgelesen
 P: Kleingedrucktes auf Papier ist oft schwerer zu lesen als das Handy. Öffnen Sie Papiere vorlesen, richten Sie die Kamera auf einen Brief, eine Rechnung oder eine Medikamentenpackung und machen Sie ein Foto. BigFont findet die Wörter, zeigt sie in großer Schrift und liest sie vor. Sie können auch ein Foto auswählen, das schon auf dem Handy ist.
 H: Bildschirm vorlesen: eine runde Taste, die jeden Bildschirm vorliest
-P: Schalten Sie Bildschirm vorlesen ein, und eine runde Taste bleibt über Ihren Apps sichtbar. Tippen Sie darauf, und BigFont liest die Wörter auf dem Bildschirm vor, in einer Nachricht, einem Zeitungsartikel oder auf einer Webseite. Tippen Sie erneut zum Stoppen, und ziehen Sie die Taste, um sie zu verschieben. BigFont liest nur, wenn Sie auf die Taste tippen, überspringt Passwörter und speichert oder sendet nichts.
+P: Schalten Sie Bildschirm vorlesen ein, und eine runde Taste bleibt über Ihren Apps sichtbar. Tippen Sie darauf, und BigFont liest die Wörter auf dem Bildschirm vor, in einer Nachricht, einem Zeitungsartikel oder auf einer Webseite. Tippen Sie erneut, um das Vorlesen zu stoppen. Die Taste können Sie durch Ziehen verschieben. BigFont liest nur, wenn Sie auf die Taste tippen, überspringt Passwörter und speichert oder sendet nichts.
 H: Familie anrufen mit einem Fingertipp
 P: Fügen Sie die Menschen hinzu, die Sie am häufigsten anrufen, indem Sie Name und Nummer eingeben oder sie aus Ihren Kontakten wählen. Danach genügt ein Fingertipp für den Anruf, ohne Suchen in einer langen Kontaktliste. Es ist eine schöne Geste, das für Eltern und Großeltern einzurichten, denen ein normales Telefonbuch schwerfällt.
 H: Helle oder dunkle Farben, und eine Größe, die bleibt
-P: In den Einstellungen wählen Sie helle Farben, dunkle Farben oder automatisch. Meine Textgröße behalten stellt Ihre Größe wieder ein, wenn das Handy sie nach einem Neustart verliert, was bei manchen Marken vorkommt. Die Taste in den Schnelleinstellungen, das Widget für den Startbildschirm, die Lupe, der Sehtest und eine eigene Textgröße für jede App sind weiterhin da.
+P: In den Einstellungen wählen Sie helle Farben, dunkle Farben oder automatisch. Meine Textgröße behalten stellt Ihre Größe wieder ein, wenn das Handy sie nach einem Neustart verliert, was bei manchen Marken vorkommt. Die Taste in den Schnelleinstellungen, das Widget für den Startbildschirm, die Lupe, der Sehtest und eine eigene Textgröße für jede App gibt es weiterhin.
 H: So erhalten Sie das Update
-S: Google Play öffnen :: Suchen Sie nach BigFont oder nutzen Sie die Google-Play-Taste auf dieser Seite.
+S: Google Play öffnen :: Suchen Sie nach BigFont oder nutzen Sie die Google-Play-Schaltfläche auf dieser Seite.
 S: Auf Aktualisieren tippen :: Wenn Sie Öffnen statt Aktualisieren sehen, haben Sie die neue Version bereits, oder sie erreicht Ihr Handy in ein paar Tagen.
 S: Größe wählen :: Öffnen Sie BigFont, wählen Sie eine Größe aus der Liste oder nutzen Sie Benutzerdefinierte Größe und tippen Sie auf Anwenden.
 S: Die neuen Werkzeuge ausprobieren :: Öffnen Sie den Tab Werkzeuge und probieren Sie Papiere vorlesen, Bildschirm vorlesen und Familie anrufen aus.
 H: Häufige Fragen
-Q: Ist BigFont 5.50 kostenlos? :: Ja. BigFont ist kostenlos herunterzuladen und zu nutzen.
-Q: Was ist die größte Textgröße in BigFont 5.50? :: 500 % der normalen Größe, die kleinste ist 50 %. Größen über 200 % sind sehr groß, probieren Sie also zuerst 150 % oder 200 %.
+Q: Ist BigFont 5.50 kostenlos? :: Ja. Sie können BigFont kostenlos herunterladen und nutzen.
+Q: Welche ist die größte Textgröße in BigFont 5.50? :: 500 % der normalen Größe, die kleinste ist 50 %. Größen über 200 % sind sehr groß, probieren Sie also zuerst 150 % oder 200 %.
 Q: Sieht Bildschirm vorlesen meine Passwörter? :: Nein. BigFont liest nur, wenn Sie auf die runde Taste tippen, überspringt Passwortfelder und speichert oder sendet nicht, was auf dem Bildschirm steht.
 Q: Welche Handys bekommen das Update? :: Android-Handys und -Tablets mit Android 7.0 oder neuer, darunter Samsung, Xiaomi, OPPO, vivo und Pixel sowie faltbare Handys.
 Q: Verliere ich nach dem Update meine Textgröße? :: Nein. Die Größe, die Sie jetzt verwenden, bleibt nach dem Update gleich.

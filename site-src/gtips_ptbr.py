@@ -11,7 +11,7 @@ L: Toque em Configurações e depois em Conversas.
 L: Toque em Tamanho da fonte e escolha Grande.
 P: A opção Grande é só um pouco maior que a Média. A lista de conversas, os nomes, os menus e o teclado continuam iguais, então para muita gente esse passo sozinho não resolve.
 H: Aumentar tudo no WhatsApp
-P: O WhatsApp acompanha o tamanho do texto do celular. Quando você aumenta, crescem juntas as mensagens, a lista de conversas, os nomes e as configurações. Na maioria dos aparelhos o controle fica em Configurações, Tela, e depois Tamanho da fonte ou Tamanho da tela e texto. O Android 14 e mais novos vão até 200%; as versões antigas param perto de 130%.
+P: O WhatsApp acompanha o tamanho do texto do celular. Quando você aumenta, crescem juntas as mensagens, a lista de conversas, os nomes e as configurações. Na maioria dos aparelhos o controle fica em Configurações, Tela, e depois Tamanho da fonte ou Tamanho da exibição e texto. O Android 14 e mais novos vão até 200%; as versões antigas param perto de 130%.
 P: Antes disso, volte a letra do WhatsApp para Média. Os dois ajustes se somam, e é mais fácil achar um tamanho confortável mexendo em um só.
 H: Passar do limite do Android com o BigFont
 P: Se você ainda aproxima o celular do rosto para ler uma mensagem, a letra está pequena demais para você. O BigFont ajusta a letra do celular inteiro de 50% a 500%, grátis e sem root.
@@ -97,7 +97,7 @@ Q: Por que ele lê com sotaque estranho? :: A voz está em outro idioma. Troque 
 ''', '''
 T: A letra do celular mudou sozinha? Veja como voltar ao tamanho normal
 D: A letra do celular ficou enorme ou minúscula de repente? Descubra por que o tamanho mudou, volte ao normal em um minuto e mantenha o tamanho após atualizar ou reiniciar.
-A: Se a letra do celular ficou grande ou pequena demais de repente, abra Configurações, Tela, e depois Tamanho da fonte ou Tamanho da tela e texto, e leve o controle de volta ao padrão ou toque em Redefinir. Se a tela inteira parece ampliada, desative a ampliação em Acessibilidade. Para o tamanho não mudar de novo, o app gratuito BigFont pode recolocar o seu depois de cada reinício.
+A: Se a letra do celular ficou grande ou pequena demais de repente, abra Configurações, Tela, e depois Tamanho da fonte ou Tamanho da exibição e texto, e leve o controle de volta ao padrão ou toque em Redefinir. Se a tela inteira parece ampliada, desative a ampliação em Acessibilidade. Para o tamanho não mudar de novo, o app gratuito BigFont pode recolocar o seu depois de cada reinício.
 H: Por que o tamanho da letra muda
 P: O celular não muda a letra sem motivo. Estes são os mais comuns:
 L: Uma atualização do sistema ou um reinício redefiniu o ajuste.
@@ -108,9 +108,9 @@ L: A ampliação foi ativada com três toques rápidos ou por um atalho, e a tel
 H: Redefinir a letra no Android
 P: Os nomes mudam um pouco de marca para marca, mas o caminho é quase igual em Samsung, Motorola, Xiaomi, OPPO, realme e Pixel.
 L: Abra Configurações e toque em Tela. Em alguns celulares o item fica em Acessibilidade.
-L: Toque em Tamanho da fonte, ou Tamanho da tela e texto.
+L: Toque em Tamanho da fonte, ou Tamanho da exibição e texto.
 L: Leve o controle da fonte para a posição padrão. Em muitos aparelhos é o segundo ou terceiro passo.
-L: Confira também o controle do tamanho da tela, logo abaixo. Ele muda o tamanho dos ícones e botões.
+L: Confira também o controle do tamanho da exibição, logo abaixo. Ele muda o tamanho dos ícones e botões.
 P: Se a letra está tão grande que você não alcança o controle, vire o celular de lado ou use a busca no alto das Configurações e digite "fonte".
 H: Redefinir com o BigFont em três toques
 P: O BigFont mostra o tamanho atual no alto da primeira tela, então você vê logo o que está errado. Escolha 100% na lista para o visual normal, ou qualquer outro tamanho de 50% a 500%.
@@ -127,7 +127,7 @@ H: Perguntas frequentes
 Q: Qual é o tamanho normal da letra no celular? :: O padrão é 100%. Nas configurações do Android costuma aparecer como Padrão. Se você lê com esforço, comece testando 130% ou 150%.
 Q: Perco alguma coisa se redefinir o tamanho? :: Não. Fotos, mensagens e apps ficam como estão. Só o tamanho das letras muda.
 Q: Por que só um app está com a letra enorme? :: Esse app tem um tamanho próprio. Olhe primeiro nas configurações dele, por exemplo em Conversas ou Aparência, ou confira Tamanhos por aplicativo no BigFont.
-Q: Por que só os ícones cresceram? :: Isso é o tamanho da tela, não o da fonte. Volte o segundo controle da mesma página para o padrão.
+Q: Por que só os ícones cresceram? :: Isso é o tamanho da exibição, não o da fonte. Volte o segundo controle da mesma página para o padrão.
 ''', '''
 T: Modo escuro ou modo claro: qual é melhor para os olhos?
 D: O modo escuro é mesmo melhor para os olhos? O que dizem os estudos, quando ele ajuda, quando o modo claro é mais fácil de ler e como ajustar os dois no Android.
@@ -154,11 +154,11 @@ H: Como ajustar no Android
 L: Abra Configurações, depois Tela, e ligue ou desligue o Tema escuro.
 L: Muitos celulares têm uma programação ali: claro de dia, escuro do pôr ao nascer do sol.
 L: Ative o brilho adaptável para a tela combinar com a luz do ambiente.
-L: Ative o texto de alto contraste em Acessibilidade se as letras cinza forem difíceis de ver.
+L: Ative o texto em alto contraste em Acessibilidade se as letras cinza forem difíceis de ver.
 L: O BigFont tem sua própria opção nas configurações: cores automáticas, claras ou escuras.
 H: Perguntas frequentes
 Q: O modo escuro protege os olhos contra danos? :: Não há boas provas disso. Telas não danificam olhos saudáveis de adultos. O modo escuro é uma questão de conforto.
 Q: O modo escuro economiza bateria? :: Sim, em telas OLED, porque os pixels pretos ficam apagados. A economia é grande com brilho alto e pequena com brilho baixo. Em telas LCD quase não existe.
 Q: Qual modo é melhor para idosos? :: Os estudos mostram vantagem do modo claro também entre leitores mais velhos. Com catarata ou muito ofuscamento, o escuro pode ser melhor. O ideal é a pessoa testar os dois com letra grande.
-Q: Texto cinza em fundo branco é um problema? :: É, o contraste baixo cansa. O texto de alto contraste, nas configurações do Android, escurece essas letras.
+Q: Texto cinza em fundo branco é um problema? :: É, o contraste baixo cansa. O texto em alto contraste, nas configurações do Android, escurece essas letras.
 ''')

@@ -3,7 +3,7 @@ gn('pt-PT',
 '''
 T: BigFont 5.50: novo aspeto, letra até 500% e um telemóvel que lê em voz alta
 D: O BigFont 5.50 para Android traz um aspeto mais simples com botões grandes, tamanhos de letra de 50% a 500% com Anular num toque e três ferramentas novas: Ler papéis, Ler o ecrã e Ligar à família. Veja capturas de ecrã reais da nova versão.
-A: O BigFont 5.50 é a maior atualização da app até hoje. Tem um aspeto novo e mais simples com botões grandes, ajusta o tamanho da letra de todo o telemóvel entre 50% e 500% e anula a alteração com um toque. Três ferramentas novas facilitam o dia a dia: Ler papéis lê cartas e faturas em voz alta, Ler o ecrã lê qualquer ecrã em voz alta e Ligar à família liga a quem mais gosta com um toque. A atualização é gratuita no Google Play.
+A: O BigFont 5.50 é a maior atualização da app até hoje. Tem um aspeto novo e mais simples com botões grandes, ajusta o tamanho da letra de todo o telemóvel entre 50% e 500% e anula a alteração com um toque. Três ferramentas novas facilitam o dia a dia: Ler papéis lê cartas e faturas em voz alta, Ler o ecrã lê qualquer ecrã em voz alta e Ligar à família liga às pessoas de quem mais gosta com um toque. A atualização é gratuita no Google Play.
 H: O que há de novo no BigFont 5.50
 L: Um aspeto novo: botões grandes, ecrãs simples, cores claras ou escuras.
 L: Tamanhos de letra de 50% a 500%, com pré-visualização e botão Anular.

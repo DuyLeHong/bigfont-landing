@@ -13,34 +13,34 @@ L: Letras pequenas ficam mais difíceis com pouca luz, por exemplo num restauran
 L: Os olhos ficam cansados ou a cabeça dói depois de ler por um tempo.
 L: Você tira os óculos de longe para ler uma mensagem.
 L: Você precisa de um instante para focar de novo quando levanta os olhos do celular.
-H: Por que o celular é mais difícil que um livro
-P: O texto do celular costuma ser menor que o impresso, e muitos apps usam letras finas e cinzentas em fundo branco. Também seguramos o celular mais perto que um livro, em geral a 30 ou 40 centímetros dos olhos, exatamente a distância em que a presbiopia aparece primeiro. Some a isso uma tela brilhante num quarto escuro e os olhos trabalham no limite.
+H: Por que ler no celular é mais difícil do que ler um livro
+P: A letra do celular costuma ser menor que a impressa, e muitos apps usam letras finas e cinzentas em fundo branco. Também seguramos o celular mais perto que um livro, em geral a 30 ou 40 centímetros dos olhos, exatamente a distância em que a presbiopia aparece primeiro. Some a isso uma tela brilhante num quarto escuro e os olhos trabalham no limite.
 H: Primeiro, consulte um oftalmologista
-P: Um exame de vista é o primeiro passo certo. Óculos de leitura, lentes bifocais ou multifocais e lentes de contato corrigem a presbiopia, e a consulta também avalia a saúde dos seus olhos. Depois dos 40, faça o exame a cada um ou dois anos, e antes disso se a visão mudar de repente, ficar turva ou distorcida, ou se um olho enxergar muito pior que o outro. Esses não são sinais normais da presbiopia.
+P: O primeiro passo certo é um exame de vista. Óculos de leitura, lentes bifocais ou multifocais e lentes de contato corrigem a presbiopia, e a consulta também avalia a saúde dos seus olhos. Depois dos 40, faça o exame a cada um ou dois anos, e antes disso se a visão mudar de repente, ficar turva ou distorcida, ou se um olho enxergar muito pior que o outro. Esses não são sinais normais da presbiopia.
 H: Configure o celular para ler com facilidade
 P: Os óculos nem sempre estão no rosto e, mesmo com eles, letra pequena cansa. Alguns ajustes fazem muita diferença e levam dois minutos.
 L: Aumente o tamanho da fonte em Configurações, em Tela. É o que mais ajuda.
 L: Ative o texto em negrito e o texto em alto contraste para deixar as letras mais grossas e escuras.
 L: Aumente o tamanho da exibição se for difícil acertar botões e teclas.
-L: Tenha luz suficiente ao redor e evite tela brilhante em ambiente escuro.
+L: Leia em um lugar bem iluminado e evite tela brilhante em ambiente escuro.
 L: Segure o celular um pouco mais longe e pisque com frequência.
 H: Quando o maior tamanho de fonte não basta
 P: O controle de tamanho de fonte do Android para em 200% no Android 14 e posteriores e em cerca de 130% nas versões mais antigas. Para muita gente com mais de 50 anos isso ainda é pequeno, principalmente sem óculos. O BigFont é um app gratuito para Android que define o tamanho da fonte em qualquer valor de 100% a 1000% em todos os apps, sem root.
 S: Instale o BigFont :: Baixe grátis no Google Play e abra o app.
-S: Faça o teste de visão de 30 segundos :: Leia as linhas de exemplo com o braço esticado e o app sugere um tamanho adequado para os seus olhos.
+S: Faça o teste de visão de 30 segundos :: Leia as linhas de exemplo com o braço esticado e o app sugere um tamanho bom para os seus olhos.
 S: Confira a prévia :: Veja como as mensagens e os menus vão ficar antes de mudar qualquer coisa.
 S: Toque em Aplicar :: Permita uma vez que o app altere as configurações do sistema. O novo tamanho aparece na hora em todos os apps.
 P: Você também pode dar a cada app o seu próprio tamanho, por exemplo letra bem grande no chat e tamanho normal nos mapas, e usar a lupa com câmera integrada para cardápios e bulas quando os óculos estiverem em outro cômodo.
 H: Perguntas frequentes
 Q: Com que idade começa a presbiopia? :: Em geral entre os 40 e os 45 anos. Ela avança devagar até por volta dos 65.
 Q: Usar o celular causa presbiopia? :: Não. É um enrijecimento natural do cristalino com a idade. Muito tempo de tela pode cansar os olhos, mas não causa presbiopia.
-Q: Uma fonte maior enfraquece os olhos? :: Não. Uma fonte maior só reduz o esforço de leitura. Ela não muda os seus olhos.
+Q: Letra maior enfraquece os olhos? :: Não. A letra maior só reduz o esforço de leitura. Ela não muda os seus olhos.
 Q: Qual tamanho de fonte é bom para quem tem mais de 50 anos? :: Depende da sua visão e da tela. Muita gente fica confortável entre 130% e 200%. Faça o teste de visão do BigFont e suba mais um nível se ler ainda exigir esforço.
 ''',
 '''
 T: Vista cansada por causa do celular? A regra 20-20-20 e 8 ajustes que ajudam
 D: Olhos secos, ardendo ou cansados depois de muito tempo no celular são sinais de fadiga ocular digital. Conheça a regra 20-20-20, os hábitos que protegem os olhos e os ajustes do Android que deixam a leitura menos cansativa.
-A: A fadiga ocular digital é o cansaço, o ressecamento e a visão embaçada que surgem quando se olha para uma tela por muito tempo. O remédio mais simples é a regra 20-20-20: a cada 20 minutos, olhe para algo a 20 pés (cerca de 6 metros) de distância por 20 segundos. Piscar mais, segurar o celular mais longe e aumentar o texto reduzem ainda mais o esforço. Se a maior fonte do seu Android ainda for pequena, o app gratuito BigFont aumenta até 1000%.
+A: A fadiga ocular digital é o cansaço, o ressecamento e a visão embaçada que aparecem quando você passa muito tempo olhando para uma tela. O remédio mais simples é a regra 20-20-20: a cada 20 minutos, olhe para algo a 20 pés (cerca de 6 metros) de distância por 20 segundos. Piscar mais, segurar o celular mais longe e aumentar a letra reduzem ainda mais o esforço. Se a maior fonte do seu Android ainda for pequena, o app gratuito BigFont aumenta até 1000%.
 H: O que é a fadiga ocular digital
 P: Quando você lê no celular, os olhos mantêm o foco de perto por muito tempo e você pisca bem menos que o normal, muitas vezes a metade. A superfície do olho resseca e os músculos do foco se cansam. Os médicos chamam o resultado de fadiga ocular digital ou síndrome da visão de computador.
 P: É incômoda, mas para a maioria das pessoas é passageira e some com descanso. Se os sintomas continuarem depois de descansar os olhos, procure um oftalmologista, porque a causa real pode ser olho seco, um grau de óculos desatualizado ou outro problema.
@@ -51,7 +51,7 @@ L: Dor de cabeça na testa ou atrás dos olhos.
 L: Dificuldade para mudar o foco de perto para longe.
 L: Pescoço e ombros tensos por se curvar sobre o celular.
 H: A regra 20-20-20
-P: A regra é fácil de lembrar. A cada 20 minutos, tire os olhos da tela, olhe para algo a pelo menos 20 pés, cerca de 6 metros, e continue olhando por 20 segundos. A visão de longe relaxa o músculo do foco, e a pausa dá tempo de piscar direito. Olhar pela janela funciona bem. Um cronômetro ou os lembretes de tempo de uso do celular ajudam até virar hábito.
+P: A regra é fácil de lembrar. A cada 20 minutos, tire os olhos da tela, olhe para algo a pelo menos 20 pés, cerca de 6 metros, e continue olhando por 20 segundos. Olhar para longe relaxa o músculo do foco, e a pausa dá tempo de piscar direito. Olhar pela janela funciona bem. Um cronômetro ou os lembretes de tempo de uso do celular ajudam até virar hábito.
 H: Hábitos que protegem os olhos
 L: Pisque por completo e com frequência, principalmente ao ler textos longos.
 L: Segure o celular a 35 ou 40 centímetros, não colado ao rosto.
@@ -65,11 +65,11 @@ L: Texto em negrito: letras mais grossas são mais fáceis de ver.
 L: Texto em alto contraste: acaba com a letra cinza-clara.
 L: Tamanho da exibição: aumenta botões e teclas.
 L: Brilho adaptável: ajusta a tela à luz ao redor.
-L: Tema escuro: menos ofuscamento à noite.
+L: Tema escuro: a tela ofusca menos à noite.
 L: Modo noturno ou conforto visual: cores mais quentes depois do pôr do sol.
-L: Mais escuro: reduz o brilho abaixo do mínimo normal para ler na cama.
+L: Escurecer ainda mais: reduz o brilho abaixo do mínimo normal para ler na cama.
 H: Deixe a letra do tamanho que você precisa com o BigFont
-P: Se no maior tamanho de fonte você ainda se inclina na direção da tela, o texto está pequeno demais para você. O BigFont define o tamanho da fonte do Android de 100% a 1000% em todos os apps, grátis e sem root, para você ler com o celular a uma distância confortável.
+P: Se no maior tamanho de fonte você ainda se inclina na direção da tela, a letra está pequena demais para você. O BigFont define o tamanho da fonte do Android de 100% a 1000% em todos os apps, grátis e sem root, para você ler com o celular a uma distância confortável.
 S: Instale o BigFont :: Baixe grátis no Google Play.
 S: Descubra o seu tamanho :: Faça o teste de visão de 30 segundos ou escolha um tamanho na lista.
 S: Aplique :: Permita uma vez a alteração das configurações do sistema e toque em Aplicar.
@@ -77,13 +77,13 @@ S: Ajuste cada app :: Dê um tamanho maior aos apps de leitura e deixe mapas ou 
 H: Perguntas frequentes
 Q: O que é a regra 20-20-20? :: A cada 20 minutos, olhe para algo a 20 pés (cerca de 6 metros) de distância por 20 segundos para relaxar os olhos.
 Q: O uso do celular prejudica os olhos para sempre? :: Em adultos, o cansaço visual causado por telas costuma ser passageiro e some com descanso. Se os sintomas continuarem, faça um exame de vista.
-Q: O modo escuro reduz o cansaço visual? :: Ele reduz o ofuscamento em ambientes com pouca luz, e muita gente acha mais confortável. Com muita luz, texto escuro em fundo claro costuma ser mais fácil de ler.
-Q: Fontes maiores ajudam contra o cansaço visual? :: Sim. Um texto maior permite segurar o celular mais longe e ler sem apertar os olhos, o que reduz o esforço.
+Q: O modo escuro reduz o cansaço visual? :: Ele ofusca menos em ambientes com pouca luz, e muita gente acha mais confortável. Com muita luz, texto escuro em fundo claro costuma ser mais fácil de ler.
+Q: Letra maior ajuda contra o cansaço visual? :: Sim. Com a letra maior, dá para segurar o celular mais longe e ler sem apertar os olhos, o que reduz o esforço.
 ''',
 '''
 T: Como enxergar a tela do celular no sol
-D: Não consegue ver o celular na rua? Veja os ajustes e truques simples que deixam a tela do Android legível sob sol direto: brilho, contraste, tema claro, texto maior e em negrito, e mais.
-A: Para ler o celular sob sol forte, aumente o brilho ao máximo ou deixe o brilho adaptável ativado, mude para o tema claro, ative o texto em negrito e em alto contraste e aumente a fonte. Depois vire a tela para longe do sol, procure sombra e limpe o vidro. Letras grandes e grossas continuam legíveis mesmo quando a tela parece desbotada, e o app gratuito BigFont amplia o texto do Android até 1000%.
+D: Não consegue ver o celular na rua? Veja os ajustes e truques simples que deixam a tela do Android legível sob sol direto: brilho, contraste, tema claro, letra maior e em negrito, e mais.
+A: Para ler o celular sob sol forte, aumente o brilho ao máximo ou deixe o brilho adaptável ativado, mude para o tema claro, ative o texto em negrito e em alto contraste e aumente a fonte. Depois vire a tela para o lado contrário ao sol, procure sombra e limpe o vidro. Letras grandes e grossas continuam legíveis mesmo quando a tela parece desbotada, e o app gratuito BigFont aumenta a letra do Android até 1000%.
 H: Por que a tela some no sol
 P: A tela do celular produz a própria luz e, ao ar livre, precisa competir com o sol. A luz solar direta é muitas vezes mais forte que qualquer tela, e o vidro ainda reflete o céu como um espelho. Os dois efeitos reduzem o contraste entre as letras e o fundo, então o texto fino e pequeno é o primeiro a desaparecer.
 H: Soluções rápidas que funcionam em qualquer lugar
@@ -92,27 +92,27 @@ L: Incline o celular até o reflexo do céu sair da tela.
 L: Limpe a tela. Marcas de dedo espalham a luz e pioram o reflexo.
 L: Tire os óculos de sol polarizados se a tela parecer escura ou com cores de arco-íris, ou gire o celular.
 L: Uma película fosca reduz os reflexos se você trabalha muito ao ar livre.
-H: Ajustes para mudar
+H: Ajustes que vale a pena mudar
 P: Estas opções ficam em Configurações, em Tela e Acessibilidade. Os nomes mudam um pouco de uma marca para outra.
-L: Brilho: arraste o controle até o máximo ou deixe o Brilho adaptável ativado. Muitos celulares só atingem o brilho externo mais alto no modo automático.
+L: Brilho: arraste o controle até o máximo ou deixe o Brilho adaptável ativado. Muitos celulares só chegam ao brilho mais forte, o de uso na rua, no modo automático.
 L: Brilho extra: a Samsung e algumas outras marcas têm uma chave separada para isso.
 L: Tema claro: texto escuro em fundo branco é mais fácil de ler no sol do que o tema escuro.
 L: Texto em alto contraste e texto em negrito: as letras ficam mais escuras e grossas.
-L: Tamanho da fonte: letras grandes resistem ao ofuscamento muito melhor que as pequenas.
+L: Tamanho da fonte: letras grandes aguentam a claridade muito melhor que as pequenas.
 L: Tempo limite da tela: um tempo maior evita que a tela escureça enquanto você lê.
-H: Por que texto grande e em negrito é o mais importante ao ar livre
-P: O ofuscamento tira contraste, e o olho precisa de mais contraste para reconhecer detalhes pequenos. É por isso que no sol você ainda lê uma manchete, mas não as letras miúdas embaixo. Deixar o texto maior e mais grosso é a única mudança que funciona em qualquer celular, inclusive nos modelos antigos com tela mais fraca.
+H: Por que letra grande e em negrito é o que mais importa ao ar livre
+P: A claridade tira o contraste, e o olho precisa de mais contraste para reconhecer detalhes pequenos. É por isso que no sol você ainda lê uma manchete, mas não as letras miúdas embaixo. Deixar a letra maior e mais grossa é a única mudança que funciona em qualquer celular, inclusive nos modelos antigos com tela mais fraca.
 P: O Android para em 200% de tamanho de fonte na versão 14 e posteriores e em cerca de 130% nas versões mais antigas. O BigFont chega a 1000% em todos os apps, então você pode preparar um tamanho grande para a rua e voltar ao tamanho normal em casa.
 S: Instale o BigFont :: Baixe grátis no Google Play.
 S: Escolha um tamanho para a rua :: Experimente primeiro de 150% a 200% e confira a prévia.
 S: Toque em Aplicar :: Permita uma vez que o app altere as configurações do sistema. O texto cresce em todos os apps.
 S: Adicione o bloco ou o widget :: Deixe o bloco de Configurações rápidas ou o widget do BigFont à mão para trocar de tamanho com um toque ao sair.
 H: Atenção ao calor e à bateria
-P: O brilho máximo gasta muito mais bateria, e um celular no sol esquenta rápido. Quando fica quente demais, ele reduz o brilho sozinho para proteger a tela e a bateria. Mantenha o celular na sombra, diminua o brilho ao entrar em casa e não o deixe no painel do carro.
+P: O brilho máximo gasta muito mais bateria, e um celular no sol esquenta rápido. Quando fica quente demais, ele reduz o brilho sozinho para proteger a tela e a bateria. Mantenha o celular na sombra, diminua o brilho ao entrar em casa e não deixe o aparelho no painel do carro.
 H: Perguntas frequentes
-Q: Por que não consigo ver a tela do celular no sol? :: A luz do sol é muito mais forte que a tela e o vidro a reflete, então o contraste da imagem cai e o texto pequeno some.
+Q: Por que não consigo ver a tela do celular no sol? :: A luz do sol é muito mais forte que a tela, e o vidro ainda reflete essa luz, então o contraste da imagem cai e o texto pequeno some.
 Q: Modo claro ou escuro: qual é melhor no sol? :: Modo claro. Letras escuras em fundo claro mantêm mais contraste ao ar livre.
-Q: Por que minha tela escurece no sol? :: Provavelmente o celular está quente. Ele reduz o brilho para esfriar. Deixe-o na sombra por alguns minutos.
+Q: Por que minha tela escurece no sol? :: Provavelmente o celular está quente. Ele reduz o brilho para esfriar. Deixe o celular na sombra por alguns minutos.
 Q: Uma fonte maior ajuda ao ar livre? :: Sim. Letras grandes e em negrito continuam legíveis com muito menos contraste que as pequenas.
 ''',
 '''
@@ -126,22 +126,22 @@ P: Em Configurações, em Tela, aumente o tamanho da fonte até o máximo. Isso 
 H: 2. Texto em negrito e texto em alto contraste
 P: Letras mais grossas e escuras ajudam quando a sensibilidade ao contraste está reduzida, o que é típico da catarata e da degeneração macular. As duas chaves ficam no menu Tela ou Acessibilidade.
 H: 3. Tamanho da exibição
-P: O tamanho da exibição aumenta ícones, botões e o teclado junto com o texto, o que facilita usar o celular quando é difícil mirar.
+P: O tamanho da exibição aumenta ícones, botões e o teclado junto com o texto, o que facilita usar o celular quando é difícil acertar o toque.
 H: 4. Ampliação
 P: Ative a Ampliação no menu Acessibilidade. Um botão de atalho ou um toque triplo amplia a tela como uma lupa. Você pode ampliar a tela inteira ou só uma janela móvel, e as versões recentes do Android conseguem acompanhar o texto enquanto você digita.
 H: 5. Tema escuro e inversão de cores
 P: Muitas pessoas com problemas de ofuscamento leem com mais conforto com letras claras em fundo preto. O tema escuro faz isso nos apps compatíveis, e a Inversão de cores força isso em todo lugar.
 H: 6. Correção de cor
-P: Se você confunde certas cores, a Correção de cor as desloca para que fiquem mais fáceis de distinguir. Também existe um modo em escala de cinza.
+P: Se você confunde certas cores, a Correção de cor ajusta as cores para que fiquem mais fáceis de distinguir. Também existe um modo em escala de cinza.
 H: 7. Selecionar para ouvir
 P: Com o Selecionar para ouvir, você toca num texto ou arrasta uma moldura em volta de parte da tela, e o celular lê em voz alta. É ideal quando você ainda enxerga a tela, mas textos longos cansam.
 H: 8. TalkBack
-P: O TalkBack é o leitor de tela completo do Android. Ele fala tudo o que está sob o seu dedo e é controlado por gestos. Exige prática e dá acesso total ao celular a quem enxerga muito pouco.
+P: O TalkBack é o leitor de tela completo do Android. Ele fala tudo o que está sob o seu dedo e é controlado por gestos. Exige prática, mas dá acesso total ao celular a quem enxerga muito pouco.
 H: 9. Controle por voz
-P: O Google Assistente pode ligar, enviar mensagens, definir alarmes e abrir apps por voz. A digitação por voz, a tecla do microfone no teclado, substitui quase toda a digitação.
+P: O Google Assistente pode ligar, enviar mensagens, criar alarmes e abrir apps por voz. A digitação por voz, a tecla do microfone no teclado, substitui quase toda a digitação.
 H: 10. Uma tela inicial mais simples
-P: Remova os apps que você não usa, mantenha uma única página com ícones grandes e coloque os contatos mais importantes na tela inicial. Menos bagunça significa procurar menos.
-H: Vá além dos limites com o BigFont
+P: Remova os apps que você não usa, mantenha uma única página com ícones grandes e coloque os contatos mais importantes na tela inicial. Com menos bagunça, você procura menos.
+H: Passe do limite com o BigFont
 P: Para muitas pessoas com baixa visão, a maior fonte do Android ainda é pequena demais. O BigFont define qualquer valor de 100% a 1000% em todos os apps, grátis e sem root. A lupa usa a câmera para ampliar cartas, rótulos e contas em até 8x, com lanterna, botão de congelar e alto contraste, e pode ler o texto impresso em voz alta.
 S: Instale o BigFont :: Baixe grátis no Google Play. Um familiar também pode configurar para você.
 S: Escolha um tamanho :: Faça o teste de visão de 30 segundos ou digite uma porcentagem e confira a prévia.
@@ -167,7 +167,7 @@ P: Um texto confortável depende de três coisas: a sua visão, a distância at�
 H: Um teste simples para fazer agora
 L: Segure o celular com o braço relaxado, a uns 35 ou 40 centímetros dos olhos.
 L: Abra uma mensagem longa ou um artigo e leia por um minuto.
-L: Se você aperta os olhos, se inclina para a frente ou aproxima o celular, o texto está pequeno demais.
+L: Se você aperta os olhos, se inclina para a frente ou aproxima o celular, a letra está pequena demais.
 L: Aumente o tamanho da fonte em um nível e repita até a leitura ficar sem esforço.
 L: Teste de novo à noite, quando os olhos estão cansados e há menos luz.
 H: Pontos de partida recomendados
@@ -178,14 +178,14 @@ L: De 55 a 70: 130% a 200%.
 L: Mais de 70, ou lendo sem óculos: 150% a 300%.
 L: Baixa visão: 300% ou mais, junto com texto em negrito e alto contraste.
 H: Maior nem sempre é melhor
-P: Texto muito grande tem um preço. Cabem menos palavras por linha, então você rola mais a tela, e alguns apps cortam rótulos ou escondem botões. O objetivo é ler com facilidade, não o maior número. Se um app ficar quebrado no seu tamanho preferido, dê a esse app um tamanho menor e mantenha o grande em todo o resto.
+P: Letra muito grande tem um preço. Cabem menos palavras por linha, então você rola mais a tela, e alguns apps cortam rótulos ou escondem botões. O objetivo é ler com facilidade, não chegar ao maior número. Se um app ficar desconfigurado no seu tamanho preferido, dê a esse app um tamanho menor e mantenha o grande em todo o resto.
 H: O tamanho é só parte da legibilidade
-L: Peso: texto em negrito é mais fácil de ler que texto fino no mesmo tamanho.
+L: Espessura: letra em negrito é mais fácil de ler que letra fina do mesmo tamanho.
 L: Contraste: preto no branco ou branco no preto é melhor que cinza no cinza.
-L: Luz: iguale o brilho da tela ao do ambiente.
-L: Distância: celular perto demais cansa os olhos mesmo com texto grande.
+L: Luz: deixe o brilho da tela parecido com o do ambiente.
+L: Distância: celular perto demais cansa os olhos mesmo com letra grande.
 H: Como mudar o tamanho da fonte no Android
-P: Abra Configurações, entre em Tela e escolha Tamanho da fonte, ou Tamanho e estilo da fonte nos celulares Samsung. Mova o controle e observe o texto de exemplo. A faixa do sistema termina em 200% no Android 14 e posteriores e em cerca de 130% nas versões mais antigas.
+P: Abra Configurações, entre em Tela e escolha Tamanho da fonte, ou Tamanho e estilo da fonte nos celulares Samsung. Mova o controle e observe o texto de exemplo. O controle do sistema vai até 200% no Android 14 e posteriores e até cerca de 130% nas versões mais antigas.
 H: Quando você precisa de mais que o máximo
 P: O BigFont é um app gratuito para Android que define o tamanho da fonte do sistema de 100% a 1000% em todos os apps, sem root. Ele sugere um tamanho com um teste de visão de 30 segundos e mostra uma prévia antes de aplicar.
 S: Instale o BigFont :: Baixe grátis no Google Play.
@@ -195,6 +195,6 @@ S: Defina tamanhos por app :: Use um tamanho maior nos apps de chat e leitura e 
 H: Perguntas frequentes
 Q: Qual é o tamanho de fonte padrão no Android? :: O padrão é 100%. O controle em Configurações vai até 200% no Android 14 e posteriores e até cerca de 130% nas versões mais antigas.
 Q: Qual tamanho de fonte é melhor para idosos? :: Muitos idosos leem com conforto entre 130% e 200%, e alguns precisam de mais. Use o teste de um minuto ou o teste de visão do BigFont para achar o seu tamanho.
-Q: Fonte grande faz mal aos olhos? :: Não. Texto maior reduz o esforço. Não enfraquece a visão.
+Q: Letra grande faz mal aos olhos? :: Não. Letra maior reduz o esforço. Não enfraquece a visão.
 Q: Posso usar tamanhos diferentes em apps diferentes? :: O Android tem um único tamanho para o celular inteiro. Com o tamanho de texto por app do BigFont, cada app pode ter o seu.
 ''')

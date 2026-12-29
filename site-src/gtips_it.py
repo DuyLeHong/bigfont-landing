@@ -11,7 +11,7 @@ L: Tocca Impostazioni, poi Chat.
 L: Tocca Dimensione carattere e scegli Grande.
 P: Grande è solo un po' più grande di Medio. L'elenco delle chat, i nomi, i menu e la tastiera restano com'erano, quindi per molte persone questo passo da solo non basta.
 H: Ingrandire tutto in WhatsApp
-P: WhatsApp segue la dimensione del testo del telefono. Se la aumenti, crescono insieme i messaggi, l'elenco delle chat, i nomi e le impostazioni. Su quasi tutti i telefoni il cursore è in Impostazioni, Display, poi Dimensioni carattere o Dimensioni testo e visualizzazione. Android 14 e successivi arrivano al 200%, le versioni più vecchie si fermano intorno al 130%.
+P: WhatsApp segue la dimensione del testo del telefono. Se la aumenti, crescono insieme i messaggi, l'elenco delle chat, i nomi e le impostazioni. Su quasi tutti i telefoni il cursore è in Impostazioni, Schermo, poi Dimensioni carattere o Dimensioni di visualizzazione e testo. Android 14 e successivi arrivano al 200%, le versioni più vecchie si fermano intorno al 130%.
 P: Prima riporta il carattere di WhatsApp su Medio. Le due impostazioni si sommano, ed è più facile trovare la misura giusta cambiandone una sola.
 H: Oltre il massimo di Android con BigFont
 P: Se per leggere un messaggio avvicini ancora il telefono al viso, il testo è troppo piccolo per te. BigFont regola il testo di tutto il telefono dal 50% al 500%, gratis e senza root.
@@ -25,7 +25,7 @@ H: Altri piccoli aiuti per chattare
 L: Chiedi ai familiari di mandarti messaggi vocali quando hai gli occhi stanchi.
 L: Tocca il microfono della tastiera e parla invece di scrivere.
 L: Tocca una foto per aprirla, poi allarga due dita per ingrandirla.
-L: Togli lo sfondo delle chat o scegline uno a tinta unita. Su uno sfondo calmo le lettere si vedono meglio.
+L: Togli lo sfondo delle chat o scegline uno a tinta unita. Su uno sfondo uniforme le lettere si vedono meglio.
 L: Fissa in alto le tre chat più importanti.
 H: Domande frequenti
 Q: Perché il testo di WhatsApp è diventato piccolo all'improvviso? :: Di solito la dimensione del testo del telefono è stata reimpostata da un aggiornamento o da un riavvio, oppure qualcuno ha cambiato il carattere in WhatsApp. Controlla entrambi. Mantieni la mia dimensione, in BigFont, la ripristina da sola.
@@ -35,15 +35,15 @@ Q: Con il testo molto grande alcune parole sono tagliate. Che cosa faccio? :: Sc
 ''', '''
 T: Come ingrandire le scritte delle pagine web su Android: Chrome e altri browser
 D: Siti con scritte minuscole? Come fare zoom su una pagina, ingrandire tutti i siti in Chrome su Android, usare la modalità lettura e sbloccare le pagine ostinate.
-A: In Chrome su Android apri una pagina, tocca i tre puntini, poi Zoom, e sposta il cursore. Il testo cresce e le righe entrano sempre nello schermo. Per ingrandire tutti i siti apri Impostazioni, Accessibilità in Chrome e aumenta lo zoom predefinito. Per avere testo grande anche nelle altre app, cambia la dimensione del testo del telefono o usa BigFont, gratis, fino al 500%.
+A: In Chrome su Android apri una pagina, tocca i tre puntini, poi Zoom, e sposta il cursore. Il testo cresce e le righe entrano sempre nello schermo. Per ingrandire tutti i siti apri Impostazioni e poi Accessibilità in Chrome, e aumenta lo zoom predefinito. Per avere testo grande anche nelle altre app, cambia la dimensione del testo del telefono o usa BigFont, gratis, fino al 500%.
 H: Zoom su una pagina o su tutte in Chrome
-P: Allargando due dita la pagina cresce, ma poi devi spostarla a destra e a sinistra per leggere ogni riga. Lo zoom del menu di Chrome è migliore per leggere, perché il testo si ridispone nella larghezza dello schermo.
+P: Allargando due dita la pagina si ingrandisce, ma poi devi spostarla a destra e a sinistra per leggere ogni riga. Lo zoom del menu di Chrome è migliore per leggere, perché il testo si adatta alla larghezza dello schermo.
 L: Un solo sito: tocca i tre puntini, poi Zoom, e sposta il cursore. Chrome ricorda la dimensione per quel sito.
 L: Tutti i siti: tocca i tre puntini, Impostazioni, Accessibilità, e aumenta lo zoom predefinito.
 L: Se nel menu non vedi Zoom, attiva l'opzione per mostrarlo nella stessa pagina Accessibilità.
 H: Altri browser
-P: Samsung Internet, Firefox, Opera, Edge e quasi tutti gli altri hanno un'impostazione simile. Apri le impostazioni del browser e cerca Accessibilità, Dimensione testo o Zoom. In Firefox apri Accessibilità e disattiva la dimensione automatica dei caratteri; dopo puoi spostare il cursore da te.
-H: Quando una pagina non vuole crescere
+P: Samsung Internet, Firefox, Opera, Edge e quasi tutti gli altri hanno un'impostazione simile. Apri le impostazioni del browser e cerca Accessibilità, Dimensione testo o Zoom. In Firefox apri Accessibilità e disattiva la dimensione automatica dei caratteri; poi puoi spostare il cursore a mano.
+H: Quando una pagina non vuole ingrandirsi
 P: Alcuni siti bloccano lo zoom, altri mostrano il testo come immagine. Questi trucchi di solito aiutano:
 L: Attiva l'opzione che forza lo zoom nelle impostazioni di accessibilità del browser.
 L: Usa la modalità lettura, se c'è. Nasconde i menu e lascia solo l'articolo, ben leggibile.
@@ -61,7 +61,7 @@ H: Domande frequenti
 Q: Perché alcuni siti sono ancora piccoli se ho cambiato il testo del telefono? :: Alcuni browser e siti usano una dimensione propria e ignorano l'impostazione del telefono. Aumenta anche lo zoom del browser.
 Q: Come torno alla dimensione normale? :: Riporta lo zoom del browser al 100%. In BigFont tocca Annulla o scegli 100% nell'elenco.
 Q: Lo zoom consuma più dati mobili? :: No. La pagina è già sul telefono. Cambia solo il modo in cui viene mostrata.
-Q: C'è un modo veloce per una sola parola piccola? :: Sì. Allarga due dita sulla pagina per vedere da vicino, poi avvicinale per tornare indietro.
+Q: C'è un modo veloce per leggere una sola parola piccola? :: Sì. Allarga due dita sulla pagina per vedere da vicino, poi avvicinale per tornare indietro.
 ''', '''
 T: Come far leggere il testo ad alta voce al telefono Android: messaggi, siti, lettere
 D: Fatti leggere dal telefono: come usare Seleziona per ascoltare su Android, scegliere voce e velocità e ascoltare messaggi, siti, lettere e scatole di medicine.
@@ -97,7 +97,7 @@ Q: Perché legge con un accento strano? :: La voce è impostata su un'altra ling
 ''', '''
 T: I caratteri del telefono sono cambiati da soli? Come tornare alla dimensione normale
 D: Lettere del telefono enormi o minuscole all'improvviso? Scopri perché, torna alla dimensione normale in un minuto e mantienila dopo aggiornamenti e riavvii.
-A: Se il testo del telefono è diventato di colpo troppo grande o troppo piccolo, apri Impostazioni, Display, poi Dimensioni carattere o Dimensioni testo e visualizzazione, e riporta il cursore alla posizione predefinita o tocca Reimposta. Se tutto lo schermo sembra ingrandito, disattiva l'ingrandimento in Accessibilità. Perché non succeda più, l'app gratuita BigFont può rimettere la tua dimensione dopo ogni riavvio.
+A: Se il testo del telefono è diventato di colpo troppo grande o troppo piccolo, apri Impostazioni, Schermo, poi Dimensioni carattere o Dimensioni di visualizzazione e testo, e riporta il cursore alla posizione predefinita o tocca Reimposta. Se tutto lo schermo sembra ingrandito, disattiva l'ingrandimento in Accessibilità. Perché non succeda più, l'app gratuita BigFont può rimettere la tua dimensione dopo ogni riavvio.
 H: Perché la dimensione del testo cambia
 P: Un telefono non cambia il testo senza motivo. Ecco quelli più comuni:
 L: Un aggiornamento o un riavvio ha reimpostato la dimensione.
@@ -107,8 +107,8 @@ L: È stata attivata o disattivata una modalità semplice, che ha dimensioni pro
 L: L'ingrandimento è partito con tre tocchi rapidi o con una scorciatoia, e tutto lo schermo è ingrandito.
 H: Reimpostare il testo in Android
 P: I nomi cambiano un po' da marca a marca, ma il percorso è quasi uguale su Samsung, Xiaomi, OPPO, vivo, Motorola e Pixel.
-L: Apri Impostazioni e tocca Display. Su alcuni telefoni la voce è in Accessibilità.
-L: Tocca Dimensioni carattere, oppure Dimensioni testo e visualizzazione.
+L: Apri Impostazioni e tocca Schermo, che su alcuni telefoni si chiama Display. A volte la voce è in Accessibilità.
+L: Tocca Dimensioni carattere, oppure Dimensioni di visualizzazione e testo.
 L: Riporta il cursore del carattere alla posizione predefinita. Su molti telefoni è il secondo o terzo livello.
 L: Controlla anche il cursore delle dimensioni di visualizzazione, subito sotto. Cambia icone e pulsanti.
 P: Se le lettere sono così grandi che non arrivi al cursore, gira il telefono in orizzontale o scrivi "carattere" nella ricerca in cima alle Impostazioni.
@@ -131,7 +131,7 @@ Q: Perché sono cresciute solo le icone? :: Quella è la dimensione di visualizz
 ''', '''
 T: Tema scuro o tema chiaro: qual è meglio per gli occhi?
 D: Il tema scuro fa davvero bene agli occhi? Che cosa dicono gli studi, quando aiuta, quando il tema chiaro si legge meglio e come impostarli entrambi su Android.
-A: Per la maggior parte delle persone il tema chiaro, lettere scure su sfondo chiaro, si legge meglio, soprattutto con testo piccolo e di giorno. Il tema scuro è più comodo al buio, e alcune persone con cataratta o sensibilità alla luce leggono meglio così. Nessuno dei due danneggia occhi sani. La grandezza delle lettere conta più del colore, e con l'app gratuita BigFont puoi arrivare al 500%.
+A: Per la maggior parte delle persone il tema chiaro, lettere scure su sfondo chiaro, si legge meglio, soprattutto con testo piccolo e di giorno. Il tema scuro è più comodo al buio, e alcune persone con cataratta o sensibilità alla luce leggono meglio così. Nessuno dei due danneggia gli occhi sani. La grandezza delle lettere conta più del colore, e con l'app gratuita BigFont puoi arrivare al 500%.
 H: Che cosa dicono gli studi
 P: I ricercatori confrontano i due temi da decenni. Le persone con vista normale, giovani e anziane, di solito leggono più in fretta e con meno errori lettere scure su sfondo chiaro. Uno sfondo luminoso restringe la pupilla, e una pupilla piccola dà un'immagine più nitida. Più il testo è piccolo, più il vantaggio è grande.
 P: Negli stessi studi molte persone non notavano la differenza. Per questo a qualcuno può piacere il tema scuro e leggere comunque un po' più lentamente. La stanchezza degli occhi era simile nei due casi.
@@ -151,7 +151,7 @@ S: Fai l'Esame della vista :: Tieni il telefono alla distanza abituale e trova l
 S: Tocca Applica :: La dimensione, dal 50% al 500%, vale in tutte le app, con tema chiaro e scuro.
 S: Confronta i due temi :: Leggi lo stesso messaggio in chiaro e in scuro e tieni quello che ti affatica meno.
 H: Come impostarlo su Android
-L: Apri Impostazioni, poi Display, e attiva o disattiva il Tema scuro.
+L: Apri Impostazioni, poi Schermo, e attiva o disattiva il Tema scuro.
 L: Molti telefoni hanno lì una programmazione: chiaro di giorno, scuro dal tramonto all'alba.
 L: Attiva la luminosità adattiva, così lo schermo si adegua alla luce della stanza.
 L: Attiva il testo ad alto contrasto in Accessibilità se le lettere grigie si vedono male.

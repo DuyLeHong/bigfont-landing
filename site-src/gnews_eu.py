@@ -23,7 +23,7 @@ P: Aktibatu Irakurri pantaila eta botoi biribil bat zure aplikazioen gainean ger
 H: Deitu familiari ukitu batekin
 P: Gehitu gehien deitzen diezun pertsonak, izena eta zenbakia idatziz edo zure kontaktuetatik aukeratuz. Horren ondoren, ukitu batek deitzen die, kontaktu-zerrenda luze batean bilatu gabe. Keinu polita da hau prestatzea ohiko agenda erabiltzea zaila egiten zaien guraso eta aitona-amonentzat.
 H: Kolore argiak edo ilunak, eta mantentzen den tamaina
-P: Ezarpenetan kolore argiak, kolore ilunak edo automatikoa aukeratzen duzu. Mantendu nire testu-tamaina aukerak zure tamaina berriro ezartzen du telefonoak berrabiarazi ondoren galtzen badu, marka batzuetan gertatzen den bezala. Ezarpen bizkorretako botoia, hasierako pantailako widgeta, lupa, ikusmen-azterketa eta aplikazio bakoitzerako letra-tamaina desberdina hor daude oraindik.
+P: Ezarpenetan kolore argiak, kolore ilunak edo automatikoa aukeratzen duzu. Mantendu nire testu-tamaina aukerak zure tamaina berriro ezartzen du telefonoak berrabiarazi ondoren galtzen badu, marka batzuetan gertatzen den bezala. Ezarpen bizkorretako botoia, hasierako pantailako widgeta, lupa, ikusmen-proba eta aplikazio bakoitzerako letra-tamaina desberdina hor daude oraindik.
 H: Nola lortu eguneratzea
 S: Ireki Google Play :: Bilatu BigFont, edo erabili orri honetako Google Play botoia.
 S: Ukitu Eguneratu :: Eguneratu ordez Ireki ikusten baduzu, bertsio berria baduzu dagoeneko, edo egun gutxi barru iritsiko da zure telefonora.

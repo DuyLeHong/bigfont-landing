@@ -9,21 +9,21 @@ L: Un design nou: butoane mari, ecrane simple, culori deschise sau închise.
 L: Dimensiuni ale textului de la 50% la 500%, cu previzualizare și buton Anulează.
 L: Citește hârtii: camera citește cu voce tare o scrisoare, o factură sau o cutie de medicamente.
 L: Citește ecranul: un buton rotund citește cu voce tare cuvintele de pe orice ecran.
-L: Sună familia: o atingere îi sună pe oamenii pe care îi suni cel mai des.
+L: Sună familia: suni dintr-o atingere persoanele cu care vorbești cel mai des.
 L: Păstrează dimensiunea textului: dimensiunea ta revine după repornirea telefonului.
 H: Un ecran mai simplu cu butoane mari
 P: BigFont are acum doar două file. Mărimea textului arată dimensiunea pe care o folosești acum și o listă de dimensiuni gata făcute, fiecare cu un rând de exemplu, ca să vezi cât de mare este înainte să atingi Aplicați. Instrumente conține tot restul. Butoanele sunt mari, cuvintele sunt scurte, iar aplicația rămâne ușor de folosit chiar și atunci când textul telefonului este foarte mare.
 H: Orice dimensiune de la 50% la 500% și o atingere pentru anulare
-P: Pe ecranul Dimensiune personalizată muți un glisor sau atingi plus și minus, iar o conversație de exemplu arată imediat rezultatul. Android se oprește singur la 200% pe telefoanele noi și la aproximativ 130% pe cele mai vechi. BigFont ajunge până la 500% în toate aplicațiile care respectă dimensiunea textului din sistem și nu are nevoie de root.
+P: Pe ecranul Dimensiune personalizată muți un glisor sau atingi plus și minus, iar o conversație de exemplu arată imediat rezultatul. De unul singur, Android se oprește la 200% pe telefoanele noi și la aproximativ 130% pe cele mai vechi. BigFont ajunge până la 500% în toate aplicațiile care respectă dimensiunea textului din sistem și nu are nevoie de root.
 P: După ce aplici o dimensiune, BigFont îți spune noua dimensiune și afișează un buton Anulează. Dacă textul este prea mare sau prea mic, o atingere readuce dimensiunea de dinainte. Peste 200% unele aplicații pot tăia cuvinte, așa că aplicația te avertizează mai întâi și poți reveni oricând la dimensiunea normală.
 H: Citește hârtii: scrisori, facturi și cutii de medicamente citite cu voce tare
-P: Scrisul mărunt de pe hârtie este adesea mai greu de citit decât cel de pe telefon. Deschide Citește hârtii, îndreaptă camera spre o scrisoare, o factură sau o cutie de medicamente și fă o fotografie. BigFont găsește cuvintele, le afișează cu text mare și le citește cu voce tare. Poți alege și o fotografie care se află deja în telefon.
+P: Scrisul mărunt de pe hârtie este adesea mai greu de citit decât cel de pe telefon. Deschide Citește hârtii, îndreaptă camera spre o scrisoare, o factură sau o cutie de medicamente și fă o fotografie. BigFont găsește cuvintele, le afișează cu litere mari și le citește cu voce tare. Poți alege și o fotografie care se află deja în telefon.
 H: Citește ecranul: un buton rotund care citește cu voce tare orice ecran
 P: Activează Citește ecranul și un buton rotund rămâne deasupra aplicațiilor tale. Atinge-l și BigFont citește cu voce tare cuvintele de pe ecran, într-un mesaj, într-un articol de știri sau pe o pagină web. Atinge din nou pentru a opri și trage butonul pentru a-l muta. BigFont citește doar când atingi butonul, sare peste parole și nu salvează și nu trimite nimic.
 H: Sună familia dintr-o atingere
-P: Adaugă oamenii pe care îi suni cel mai des, tastând un nume și un număr sau alegându-i din contacte. După aceea, o atingere îi sună, fără să cauți într-o listă lungă de contacte. Este un gest frumos să pregătești asta pentru părinți și bunici cărora agenda obișnuită li se pare greu de folosit.
+P: Adaugă oamenii pe care îi suni cel mai des, tastând un nume și un număr sau alegându-i din contacte. După aceea, îi suni dintr-o atingere, fără să cauți într-o listă lungă de contacte. Este un gest frumos să pregătești asta pentru părinți și bunici cărora agenda obișnuită li se pare greu de folosit.
 H: Culori deschise sau închise și o dimensiune care rămâne
-P: În Setări alegi culori deschise, culori închise sau automat. Păstrează dimensiunea textului setează din nou dimensiunea ta dacă telefonul o pierde după o repornire, lucru care se întâmplă la unele mărci. Butonul din Setări rapide, widgetul de pe ecranul de pornire, lupa, testul de vedere și o dimensiune diferită a textului pentru fiecare aplicație sunt în continuare acolo.
+P: În Setări alegi culori deschise, culori închise sau automat. Păstrează dimensiunea textului setează din nou dimensiunea ta dacă telefonul o pierde după o repornire, lucru care se întâmplă la unele mărci. Butonul din Setări rapide, widgetul de pe ecranul de pornire, lupa, testul de vedere și o dimensiune diferită a textului pentru fiecare aplicație au rămas la locul lor.
 H: Cum primești actualizarea
 S: Deschide Google Play :: Caută BigFont sau folosește butonul Google Play de pe această pagină.
 S: Atinge Actualizează :: Dacă vezi Deschide în loc de Actualizează, ai deja noua versiune sau ea va ajunge pe telefonul tău în câteva zile.

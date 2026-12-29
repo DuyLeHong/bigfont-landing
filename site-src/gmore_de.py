@@ -18,7 +18,7 @@ Q: Ist es besser, die Schriftgröße oder die Anzeigegröße zu erhöhen? :: Zue
 H: Vorher: Schauen Sie zu, wie Ihre Eltern das Handy benutzen
 P: Bitten Sie Ihre Mutter oder Ihren Vater, eine Nachricht zu öffnen und vorzulesen. Wird das Handy weggehalten, gekippt oder werden Wörter geraten, ist die Schrift zu klein. Notieren Sie die drei oder vier Apps, die täglich geöffnet werden. Diese sollten gut eingestellt sein, der Rest kann bis zum nächsten Besuch warten.
 H: Eine Größe wählen, die ohne Mühe lesbar ist
-P: Machen Sie gemeinsam den Sehtest, bei dem Licht am Lieblingsplatz und mit der gewohnten Brille. Übernehmen Sie die vorgeschlagene Größe und öffnen Sie einen echten Chat. Die richtige Größe erlaubt es, eine ganze Nachricht ohne Stocken laut vorzulesen. Bei vielen Menschen über 70 liegt sie zwischen 150 % und 250 %. Bei Zögern gehen Sie eine Stufe höher.
+P: Machen Sie gemeinsam den Sehtest, bei dem Licht am Lieblingsplatz und mit der gewohnten Brille. Übernehmen Sie die vorgeschlagene Größe und öffnen Sie einen echten Chat. Die richtige Größe erlaubt es, eine ganze Nachricht ohne Stocken laut vorzulesen. Bei vielen Menschen über 70 liegt sie zwischen 150 % und 250 %. Stockt das Vorlesen, gehen Sie eine Stufe höher.
 H: Die Familie mit einem Tippen erreichen
 P: Eine lange Kontaktliste ist schwierig, wenn man schlecht sieht oder Namen vergisst. Öffnen Sie im Tab Werkzeuge von BigFont Familie anrufen und fügen Sie die wichtigsten Personen hinzu, mit Name und Nummer oder aus den Kontakten. Danach genügt ein Tippen für den Anruf. Setzen Sie sich selbst an die erste Stelle.
 H: Das Handy vorlesen lassen

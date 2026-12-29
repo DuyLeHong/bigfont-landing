@@ -14,7 +14,7 @@ L: Ögonen blir trötta eller du får huvudvärk efter en kort stunds läsning.
 L: Du tar av dig avståndsglasögonen för att läsa ett meddelande.
 L: När du tittar upp från mobilen tar det en stund att fokusera om.
 H: Varför mobilen är svårare än en bok
-P: Text på mobilen är ofta mindre än tryckt text, och många appar använder tunna grå bokstäver på vit bakgrund. Vi håller också mobilen närmare än en bok, oftast 30 till 40 centimeter från ögonen, precis det avstånd där ålderssynthet märks först. Lägg till en ljus skärm i ett mörkt rum, så måste ögonen arbeta på gränsen.
+P: Text på mobilen är ofta mindre än tryckt text, och många appar använder tunna grå bokstäver på vit bakgrund. Vi håller också mobilen närmare än en bok, oftast 30 till 40 centimeter från ögonen, precis det avstånd där ålderssynthet märks först. Lägg till en ljus skärm i ett mörkt rum, så får ögonen arbeta på gränsen av vad de klarar.
 H: Gå till en optiker eller ögonläkare först
 P: En synundersökning är rätt första steg. Läsglasögon, bifokala eller progressiva glas och kontaktlinser korrigerar ålderssynthet, och undersökningen kontrollerar också ögonens hälsa. Efter 40 bör du undersöka synen vartannat år eller oftare, och tidigare om synen förändras plötsligt, om du ser suddigt eller förvrängt eller om ett öga ser mycket sämre än det andra. Det är inte normala tecken på ålderssynthet.
 H: Ställ in mobilen så att den är lätt att läsa
@@ -40,7 +40,7 @@ Q: Vilken teckenstorlek är bra för personer över 50? :: Det beror på din syn
 '''
 T: Blir ögonen trötta av mobilen? 20-20-20-regeln och 8 inställningar som hjälper
 D: Torra, svidande eller trötta ögon efter lång tid med mobilen är tecken på digital ögontrötthet. Läs om 20-20-20-regeln, vanor som skyddar ögonen och de Android-inställningar som gör läsningen mindre tröttsam.
-A: Digital ögontrötthet är den trötthet, torrhet och suddiga syn som kommer av att titta länge på en skärm. Den enklaste lösningen är 20-20-20-regeln: titta var 20:e minut i 20 sekunder på något 20 fot bort, alltså ungefär 6 meter. Att blinka oftare, hålla mobilen längre bort och förstora texten minskar belastningen ytterligare. Om det största teckensnittet på din Android-mobil fortfarande är litet förstorar gratisappen BigFont det upp till 1000 %.
+A: Digital ögontrötthet är den trötthet, torrhet och suddiga syn som kommer av att titta länge på en skärm. Den enklaste lösningen är 20-20-20-regeln: titta var 20:e minut i 20 sekunder på något 20 fot bort, alltså ungefär 6 meter. Att blinka oftare, hålla mobilen längre bort och förstora texten minskar belastningen ytterligare. Om den största teckenstorleken på din Android-mobil fortfarande är för liten höjer gratisappen BigFont den upp till 1000 %.
 H: Vad digital ögontrötthet är
 P: När du läser på mobilen håller ögonen fokus på nära håll länge och du blinkar mycket mindre än vanligt, ofta ungefär hälften så mycket. Ögats yta torkar ut och musklerna som fokuserar blir trötta. Läkare kallar det digital ögontrötthet eller computer vision syndrome.
 P: Det är obehagligt men hos de flesta tillfälligt, och det går över med vila. Om besvären finns kvar även efter att du har vilat ögonen bör du gå till en optiker eller ögonläkare, eftersom den verkliga orsaken kan vara torra ögon, glasögon med fel styrka eller något annat.
@@ -51,11 +51,11 @@ L: Huvudvärk kring pannan eller bakom ögonen.
 L: Svårt att växla fokus från nära till långt håll.
 L: Stel nacke och stela axlar av att sitta böjd över mobilen.
 H: 20-20-20-regeln
-P: Regeln är lätt att komma ihåg. Titta var 20:e minut upp från skärmen på något minst 20 fot bort, vilket är ungefär 6 meter, och fortsätt titta i 20 sekunder. Att titta långt bort slappnar av fokuseringsmuskeln, och pausen ger dig tid att blinka ordentligt. Att titta ut genom fönstret fungerar bra. En timer eller mobilens påminnelser om skärmtid hjälper tills det har blivit en vana.
+P: Regeln är lätt att komma ihåg. Titta var 20:e minut upp från skärmen på något minst 20 fot bort, vilket är ungefär 6 meter, och fortsätt titta i 20 sekunder. När du tittar långt bort slappnar fokuseringsmuskeln av, och pausen ger dig tid att blinka ordentligt. Att titta ut genom fönstret fungerar bra. En timer eller mobilens påminnelser om skärmtid hjälper tills det har blivit en vana.
 H: Vanor som skyddar ögonen
 L: Blinka helt och ofta, särskilt när du läser långa texter.
 L: Håll mobilen 35 till 40 centimeter bort, inte precis framför ansiktet.
-L: Håll skärmens ljusstyrka nära rummets. En ljus skärm i ett mörkt rum är det tyngsta för ögonen.
+L: Håll skärmens ljusstyrka nära rummets. En ljus skärm i ett mörkt rum är det som tröttar ögonen mest.
 L: Undvik att läsa i ett fordon i rörelse eller i direkt bländning från ett fönster eller en lampa.
 L: Ta en längre paus varje timme och rör på nacke och axlar.
 H: 8 Android-inställningar som minskar belastningen
@@ -136,13 +136,13 @@ P: Om du förväxlar vissa färger förskjuter färgkorrigering dem så att de b
 H: 7. Textuppläsning
 P: Med Textuppläsning trycker du på en text eller drar en ram runt en del av skärmen, och mobilen läser upp den. Det passar bra när du kan se skärmen men lång text är tröttsam.
 H: 8. TalkBack
-P: TalkBack är Androids fullständiga skärmläsare. Den läser upp allt som finns under fingret och styrs med gester. Det kräver övning och ger personer som ser mycket lite full tillgång till mobilen.
+P: TalkBack är Androids fullständiga skärmläsare. Den läser upp allt som finns under fingret och styrs med gester. Det kräver övning men ger personer som ser mycket lite full tillgång till mobilen.
 H: 9. Röststyrning
 P: Google Assistent kan ringa, skicka meddelanden, ställa alarm och öppna appar med rösten. Röstinmatning, alltså mikrofonknappen på tangentbordet, ersätter det mesta av skrivandet.
 H: 10. En enkel startskärm
 P: Ta bort appar du inte använder, behåll en sida med stora ikoner och lägg de viktigaste kontakterna på startskärmen. Mindre röra betyder mindre letande.
 H: Gå förbi gränserna med BigFont
-P: För många med synnedsättning är Androids största teckensnitt fortfarande för litet. BigFont ställer in det på valfritt värde mellan 100 % och 1000 % i alla appar, gratis och utan root. Förstoringsglaset använder kameran för att förstora brev, etiketter och räkningar upp till 8x, med ficklampa, frysknapp och hög kontrast, och det kan läsa upp tryckt text.
+P: För många med synnedsättning är Androids största teckenstorlek fortfarande för liten. BigFont ställer in den på valfritt värde mellan 100 % och 1000 % i alla appar, gratis och utan root. Förstoringsglaset använder kameran för att förstora brev, etiketter och räkningar upp till 8x, med ficklampa, frysknapp och hög kontrast, och det kan läsa upp tryckt text.
 S: Installera BigFont :: Ladda ner den gratis från Google Play. En anhörig kan också ställa in den åt dig.
 S: Välj en storlek :: Gör syntestet på 30 sekunder eller skriv en procentsats och titta sedan på förhandsvisningen.
 S: Tryck på Använd :: Tillåt en gång att systeminställningar ändras. Alla appar använder den nya storleken.
@@ -178,7 +178,7 @@ L: 55 till 70 år: 130 % till 200 %.
 L: Över 70, eller läsning utan glasögon: 150 % till 300 %.
 L: Synnedsättning: 300 % och uppåt, tillsammans med fet text och hög kontrast.
 H: Större är inte alltid bättre
-P: Mycket stor text har ett pris. Färre ord får plats på en rad, så du rullar mer, och vissa appar klipper av etiketter eller döljer knappar. Målet är att läsa lätt, inte att nå den högsta siffran. Om en app går sönder vid den storlek du gillar ger du bara den appen en mindre storlek och behåller stor text överallt annars.
+P: Mycket stor text har ett pris. Färre ord får plats på en rad, så du rullar mer, och vissa appar klipper av etiketter eller döljer knappar. Målet är att läsa lätt, inte att nå den högsta siffran. Om en app ser trasig ut i den storlek du gillar ger du bara den appen en mindre storlek och behåller stor text i alla andra.
 H: Storlek är bara en del av läsbarheten
 L: Tjocklek: fet text är lättare att läsa än tunn text i samma storlek.
 L: Kontrast: svart på vitt eller vitt på svart är bättre än grått på grått.

@@ -6,9 +6,9 @@ L: 180% tot 200%: je houdt de telefoon ver weg of zoekt je bril om een bericht t
 L: 250% tot 300%: ook met bril blijven kleine letters wazig.
 L: 400% tot 500%: je bent slechtziend en ziet liever een paar heel grote woorden op het scherm.
 H: Bekijk het voorbeeld en pas dan toe
-P: Open Aangepaste grootte in BigFont en verschuif de regelaar of tik op plus en min. Een voorbeeldchat groeit en krimpt mee, dus je ziet het resultaat voordat er iets op de telefoon verandert. Nadat je op Toepassen tikt, blijft de knop Ongedaan maken op het scherm staan. Is de tekst te groot, dan zet één tik de vorige grootte terug.
-H: Wat te doen als een app er niet goed uitziet
-P: Tekst die drie keer zo groot is, heeft drie keer zoveel ruimte nodig, en niet elke app is daarop voorbereid. Een knop kan afgesneden zijn of een regel kan te vroeg stoppen. Daarvoor hoef je niet de hele telefoon kleiner te zetten. Open Grootte per app op het tabblad Tools, kies de app en geef die een kleinere grootte. BigFont schakelt om als je de app opent en gaat terug naar grote tekst als je hem verlaat.
+P: Open Aangepaste grootte in BigFont en verschuif de regelaar of tik op plus en min. Een voorbeeldchat groeit en krimpt mee, dus je ziet het resultaat voordat er iets op de telefoon verandert. Nadat je op Toepassen hebt getikt, blijft de knop Ongedaan maken op het scherm staan. Is de tekst te groot, dan zet één tik de vorige grootte terug.
+H: Wat doe je als een app er niet goed uitziet?
+P: Tekst die drie keer zo groot is, heeft drie keer zoveel ruimte nodig, en niet elke app is daarop voorbereid. Een knop kan afgekapt zijn of een regel kan te vroeg stoppen. Daarvoor hoef je niet de hele telefoon kleiner te zetten. Open Grootte per app op het tabblad Tools, kies de app en geef die een kleinere grootte. BigFont schakelt om als je de app opent en gaat terug naar grote tekst als je hem verlaat.
 H: Houd je grootte vast en wissel snel
 P: Sommige telefoons vergeten de tekstgrootte na een herstart of update. Zet Mijn tekstgrootte behouden aan in de instellingen van BigFont en de app zet je grootte terug. Daar kun je ook een knop aan de Snelle instellingen toevoegen, die wisselt tussen normale en grote tekst als je omlaag veegt, en een widget met de knoppen A− en A+ op het startscherm.
 Q: Kan heel grote tekst mijn telefoon of apps beschadigen? :: Nee. BigFont wijzigt dezelfde instelling die Android zelf voor de tekstgrootte gebruikt. Je foto's, berichten en apps blijven zoals ze zijn, en met 100% ziet alles er weer normaal uit.
@@ -16,11 +16,11 @@ Q: Waarom blijft de tekst in sommige apps klein? :: Sommige spellen en enkele an
 Q: Kan ik beter de tekstgrootte of de weergavegrootte verhogen? :: Eerst de tekstgrootte, want dan groeit alleen de tekst. Verhoog ook de weergavegrootte als knoppen en pictogrammen moeilijk te raken zijn.
 ''', '''
 H: Kijk eerst hoe ze de telefoon gebruiken
-P: Vraag je vader of moeder een bericht te openen en voor te lezen. Houdt hij of zij de telefoon ver weg, schuin, of worden woorden geraden, dan is de tekst te klein. Noteer de drie of vier apps die elke dag open gaan. Die moeten goed staan; de rest kan wachten tot een volgend bezoek.
+P: Vraag je vader of moeder een bericht te openen en voor te lezen. Houdt hij of zij de telefoon ver weg, schuin, of worden woorden geraden, dan is de tekst te klein. Noteer de drie of vier apps die elke dag opengaan. Die moeten goed staan; de rest kan wachten tot een volgend bezoek.
 H: Kies een grootte die ze zonder moeite lezen
-P: Doe samen de Oogtest, bij het licht op de vaste plek en met de gewone bril. Neem de voorgestelde grootte en open een echte chat. Bij een goede grootte lezen ze een heel bericht hardop voor zonder te stoppen. Voor veel mensen boven de 70 ligt dat tussen 150% en 250%. Bij twijfel ga je een stap hoger.
+P: Doe samen de Oogtest, bij het licht op hun vaste plek en met de gewone bril. Neem de voorgestelde grootte en open een echte chat. Bij een goede grootte lezen ze een heel bericht hardop voor zonder te stoppen. Voor veel mensen boven de 70 ligt dat tussen 150% en 250%. Bij twijfel ga je een stap hoger.
 H: Familie met één tik bellen
-P: Een lange lijst met contacten is lastig voor wie slecht ziet of namen vergeet. Open op het tabblad Tools van BigFont Familie bellen en voeg de mensen toe die ze het vaakst bellen, met naam en nummer of uit de contacten. Daarna is één tik genoeg om te bellen. Zet uzelf bovenaan.
+P: Een lange lijst met contacten is lastig voor wie slecht ziet of namen vergeet. Open op het tabblad Tools van BigFont Familie bellen en voeg de mensen toe die ze het vaakst bellen, met naam en nummer of uit de contacten. Daarna is één tik genoeg om te bellen. Zet jezelf bovenaan.
 H: Laat de telefoon voorlezen
 P: Als de ogen moe zijn, is luisteren makkelijker. Scherm voorlezen voegt een ronde knop toe die boven de apps blijft staan: één tik leest het scherm voor, nog een tik stopt. Papieren voorlezen doet hetzelfde met brieven, rekeningen en medicijndoosjes via de camera. Laat beide één keer rustig zien en laat ze het daarna zelf proberen.
 H: Checklist voordat je de telefoon teruggeeft
@@ -30,7 +30,7 @@ L: Het scherm blijft minstens één minuut aan.
 L: Op het startscherm staan alleen de apps die ze gebruiken, met telefoon en berichten onderaan.
 L: Je nummer staat bovenaan in Familie bellen.
 P: Verander op één dag niet te veel. Een knop op een nieuwe plek is verwarrender dan kleine tekst. Kom na een week terug, vraag wat nog moeilijk is en pas één ding tegelijk aan.
-Q: De tekst op de telefoon van mijn moeder is weer klein. Hoe komt dat? :: Sommige telefoons zetten de tekstgrootte terug na een herstart of update. Open de instellingen van BigFont en zet Mijn tekstgrootte behouden aan, dan wordt je grootte hersteld.
+Q: De tekst op de telefoon van mijn moeder is weer klein. Hoe komt dat? :: Sommige telefoons zetten de tekstgrootte terug na een herstart of update. Open de instellingen van BigFont en zet Mijn tekstgrootte behouden aan, dan wordt de grootte hersteld.
 Q: Kunnen ze de grootte per ongeluk veranderen? :: De grootte verandert alleen als iemand op Toepassen of op de widget tikt. Gebeurt dat, dan helpt Ongedaan maken of een tik op de gewone grootte in de lijst.
 Q: Is een speciale seniorentelefoon nodig? :: Meestal niet. Een gewone Android-telefoon met grote tekst, weinig pictogrammen en bellen met één tik is voor de meesten genoeg, en ze houden de apps die de rest van de familie gebruikt.
 ''', '''

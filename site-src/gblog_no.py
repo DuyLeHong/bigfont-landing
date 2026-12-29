@@ -14,7 +14,7 @@ L: Øynene blir slitne, eller du får hodepine etter kort tids lesing.
 L: Du tar av avstandsbrillene for å lese en melding.
 L: Når du ser opp fra telefonen, tar det et øyeblikk å fokusere på nytt.
 H: Hvorfor en telefon er vanskeligere enn en bok
-P: Tekst på telefonen er ofte mindre enn trykt tekst, og mange apper bruker tynne grå bokstaver på hvit bakgrunn. Vi holder også telefonen nærmere enn en bok, vanligvis 30 til 40 centimeter fra øynene, nettopp den avstanden der alderssyn merkes først. Legg til en lys skjerm i et mørkt rom, så må øynene jobbe på grensen.
+P: Tekst på telefonen er ofte mindre enn trykt tekst, og mange apper bruker tynne grå bokstaver på hvit bakgrunn. Vi holder også telefonen nærmere enn en bok, vanligvis 30 til 40 centimeter fra øynene, nettopp den avstanden der alderssyn merkes først. Legg til en lys skjerm i et mørkt rom, så jobber øynene på grensen av hva de klarer.
 H: Gå til optiker eller øyelege først
 P: En synsundersøkelse er riktig første skritt. Lesebriller, bifokale eller progressive glass og kontaktlinser korrigerer alderssyn, og undersøkelsen sjekker også øyehelsen. Etter 40 bør du sjekke synet hvert eller annethvert år, og tidligere hvis synet endrer seg plutselig, hvis du ser uskarpt eller forvrengt, eller hvis det ene øyet ser mye dårligere enn det andre. Det er ikke vanlige tegn på alderssyn.
 H: Still inn telefonen så den er lett å lese
@@ -40,7 +40,7 @@ Q: Hvilken skriftstørrelse passer for personer over 50? :: Det kommer an på sy
 '''
 T: Blir øynene slitne av telefonen? 20-20-20-regelen og 8 innstillinger som hjelper
 D: Tørre, sviende eller slitne øyne etter lang tid på telefonen er tegn på digital øyebelastning. Les om 20-20-20-regelen, vaner som beskytter øynene, og Android-innstillingene som gjør lesing mindre slitsomt.
-A: Digital øyebelastning er trettheten, tørrheten og det uskarpe synet som kommer av å se lenge på en skjerm. Den enkleste løsningen er 20-20-20-regelen: Se hvert 20. minutt i 20 sekunder på noe 20 fot unna, altså omtrent 6 meter. Å blunke mer, holde telefonen lenger unna og gjøre teksten større reduserer belastningen ytterligere. Hvis den største skriften på Android-telefonen din fortsatt er liten, forstørrer gratisappen BigFont den opptil 1000 %.
+A: Digital øyebelastning er trettheten, tørrheten og det uskarpe synet som kommer av å se lenge på en skjerm. Den enkleste løsningen er 20-20-20-regelen: Se hvert 20. minutt i 20 sekunder på noe 20 fot unna, altså omtrent 6 meter. Å blunke mer, holde telefonen lenger unna og gjøre teksten større reduserer belastningen ytterligere. Hvis den største skriften på Android-telefonen din fortsatt er for liten, forstørrer gratisappen BigFont den opptil 1000 %.
 H: Hva digital øyebelastning er
 P: Når du leser på telefonen, holder øynene fokus på nært hold lenge, og du blunker mye mindre enn vanlig, ofte omtrent halvparten så mye. Overflaten på øyet tørker ut, og musklene som fokuserer, blir slitne. Leger kaller det digital øyebelastning eller computer vision syndrome.
 P: Det er ubehagelig, men hos de fleste forbigående, og det går over med hvile. Hvis plagene varer selv etter at du har hvilt øynene, bør du gå til optiker eller øyelege, for den egentlige årsaken kan være tørre øyne, briller med feil styrke eller noe annet.
@@ -51,11 +51,11 @@ L: Hodepine rundt pannen eller bak øynene.
 L: Vansker med å skifte fokus fra nært til fjernt.
 L: Stiv nakke og stive skuldre av å sitte bøyd over telefonen.
 H: 20-20-20-regelen
-P: Regelen er lett å huske. Se hvert 20. minutt opp fra skjermen på noe minst 20 fot unna, som er omtrent 6 meter, og fortsett å se på det i 20 sekunder. Å se langt bort slapper av fokuseringsmuskelen, og pausen gir deg tid til å blunke ordentlig. Å se ut av vinduet fungerer fint. En tidtaker eller telefonens påminnelser om skjermtid hjelper til det har blitt en vane.
+P: Regelen er lett å huske. Se hvert 20. minutt opp fra skjermen på noe minst 20 fot unna, som er omtrent 6 meter, og fortsett å se på det i 20 sekunder. Når du ser langt bort, slapper fokuseringsmuskelen av, og pausen gir deg tid til å blunke ordentlig. Å se ut av vinduet fungerer fint. En tidtaker eller telefonens påminnelser om skjermtid hjelper til det har blitt en vane.
 H: Vaner som beskytter øynene
 L: Blunk helt og ofte, særlig når du leser lang tekst.
 L: Hold telefonen 35 til 40 centimeter unna, ikke rett foran ansiktet.
-L: Hold lysstyrken på skjermen nær lysstyrken i rommet. En lys skjerm i et mørkt rom er det tyngste for øynene.
+L: Hold lysstyrken på skjermen nær lysstyrken i rommet. En lys skjerm i et mørkt rom er det som sliter mest på øynene.
 L: Unngå å lese i et kjøretøy i bevegelse eller i direkte gjenskinn fra et vindu eller en lampe.
 L: Ta en lengre pause hver time, og beveg nakke og skuldre.
 H: 8 Android-innstillinger som reduserer belastningen
@@ -70,7 +70,7 @@ L: Nattlys eller Øyekomfort: Varmere farger etter solnedgang.
 L: Ekstra dempet: Senker lysstyrken under det vanlige minimumet for lesing i sengen.
 H: Gjør teksten så stor som du trenger med BigFont
 P: Hvis du lener deg mot skjermen selv med den største skriftstørrelsen, er teksten for liten for deg. BigFont stiller inn Androids skriftstørrelse fra 100 % til 1000 % i alle apper, gratis og uten root, slik at du kan lese med telefonen på behagelig avstand.
-S: Installer BigFont :: Hent den gratis på Google Play.
+S: Installer BigFont :: Last den ned gratis fra Google Play.
 S: Finn størrelsen din :: Ta synstesten på 30 sekunder, eller velg en størrelse fra listen.
 S: Ta den i bruk :: Gi tillatelse til å endre systeminnstillinger én gang, og trykk på Bruk.
 S: Tilpass hver app :: Gi leseapper en større størrelse, og la kart eller bankapper være mindre.
@@ -106,7 +106,7 @@ P: Android stopper på 200 % skriftstørrelse fra versjon 14 og på omtrent 130 
 S: Installer BigFont :: Last den ned gratis fra Google Play.
 S: Velg en størrelse for utebruk :: Prøv først 150 % til 200 %, og se forhåndsvisningen.
 S: Trykk på Bruk :: Gi appen tillatelse til å endre systeminnstillinger én gang. Teksten blir større i alle apper.
-S: Legg til ruten eller modulen :: Ha BigFonts rute i Hurtiginnstillinger eller modulen lett tilgjengelig, så bytter du størrelse med ett trykk når du går ut.
+S: Legg til ruten eller widgeten :: Ha BigFonts rute i Hurtiginnstillinger eller widgeten lett tilgjengelig, så bytter du størrelse med ett trykk når du går ut.
 H: Pass på varme og batteri
 P: Full lysstyrke bruker mye batteri, og en telefon i solen blir fort varm. Når den blir for varm, demper den skjermen selv for å beskytte skjerm og batteri. Hold telefonen i skyggen, skru ned lysstyrken igjen når du går inn, og ikke la den ligge på dashbordet i bilen.
 H: Vanlige spørsmål
@@ -136,7 +136,7 @@ P: Hvis du forveksler enkelte farger, forskyver fargekorrigering dem slik at de 
 H: 7. Tekstopplesing
 P: Med Tekstopplesing trykker du på en tekst eller tegner en ramme rundt en del av skjermen, og telefonen leser den høyt. Det passer godt når du kan se skjermen, men lang tekst er slitsomt.
 H: 8. TalkBack
-P: TalkBack er Androids fullstendige skjermleser. Den sier alt som er under fingeren din, og styres med bevegelser. Det krever øvelse og gir personer som ser svært lite, full tilgang til telefonen.
+P: TalkBack er Androids fullstendige skjermleser. Den sier alt som er under fingeren din, og styres med bevegelser. Det krever øvelse, men gir personer som ser svært lite, full tilgang til telefonen.
 H: 9. Stemmestyring
 P: Google-assistenten kan ringe, sende meldinger, stille alarmer og åpne apper med stemmen. Taleskriving, altså mikrofontasten på tastaturet, erstatter det meste av skrivingen.
 H: 10. En enkel startskjerm
@@ -144,7 +144,7 @@ P: Fjern apper du ikke bruker, behold én side med store ikoner, og legg de vikt
 H: Gå forbi grensene med BigFont
 P: For mange med nedsatt syn er Androids største skrift fortsatt for liten. BigFont stiller den inn til en hvilken som helst verdi mellom 100 % og 1000 % i alle apper, gratis og uten root. Lupen bruker kameraet til å forstørre brev, etiketter og regninger opptil 8x, med lommelykt, fryseknapp og høy kontrast, og den kan lese trykt tekst høyt.
 S: Installer BigFont :: Last den ned gratis fra Google Play. En pårørende kan også sette den opp for deg.
-S: Velg en størrelse :: Ta synstesten på 30 sekunder, eller skriv inn en prosent, og se deretter forhåndsvisningen.
+S: Velg en størrelse :: Ta synstesten på 30 sekunder, eller skriv inn en prosentverdi, og se deretter forhåndsvisningen.
 S: Trykk på Bruk :: Gi tillatelse til å endre systeminnstillinger én gang. Alle apper bruker den nye størrelsen.
 S: Åpne lupen :: Rett kameraet mot trykt tekst, zoom inn, frys bildet, eller la appen lese det høyt.
 H: Tips til pårørende
@@ -178,7 +178,7 @@ L: 55 til 70 år: 130 % til 200 %.
 L: Over 70, eller lesing uten briller: 150 % til 300 %.
 L: Nedsatt syn: 300 % og mer, sammen med fet tekst og høy kontrast.
 H: Større er ikke alltid bedre
-P: Veldig stor tekst har en pris. Det blir plass til færre ord på en linje, så du ruller mer, og noen apper kutter etiketter eller skjuler knapper. Målet er å lese lett, ikke å nå det høyeste tallet. Hvis én app blir ødelagt ved størrelsen du liker, gir du bare den appen en mindre størrelse og beholder stor tekst alle andre steder.
+P: Veldig stor tekst har en pris. Det blir plass til færre ord på en linje, så du ruller mer, og noen apper kutter etiketter eller skjuler knapper. Målet er å lese lett, ikke å nå det høyeste tallet. Hvis én app ser feil ut i størrelsen du liker, gir du bare den appen en mindre størrelse og beholder stor tekst alle andre steder.
 H: Størrelse er bare en del av lesbarheten
 L: Tykkelse: Fet tekst er lettere å lese enn tynn tekst i samme størrelse.
 L: Kontrast: Svart på hvitt eller hvitt på svart er bedre enn grått på grått.
