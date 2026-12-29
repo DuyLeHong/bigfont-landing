@@ -13,7 +13,7 @@ H: Boyutunuzu koruyun ve hızla değiştirin
 P: Bazı telefonlar yeniden başlatma veya güncelleme sonrası yazı boyutunu unutur. BigFont ayarlarında Yazı boyutumu koru'yu açın, uygulama boyutunuzu geri getirir. Oradan Hızlı Ayarlar'a, aşağı kaydırınca normal ve büyük yazı arasında geçiş yapan bir düğme, ana ekrana da A− ve A+ düğmeli bir widget ekleyebilirsiniz.
 Q: Çok büyük yazı telefonuma ya da uygulamalarıma zarar verir mi? :: Hayır. BigFont, Android'in yazı boyutu için kullandığı ayarın aynısını değiştirir. Fotoğraflarınız, mesajlarınız ve uygulamalarınız olduğu gibi kalır, %100 her zamanki görünümü geri getirir.
 Q: Bazı uygulamalarda yazı neden küçük kalıyor? :: Bazı oyunlar ve birkaç başka uygulama sabit yazı boyutu kullanır ve Android ayarını dikkate almaz. Bunlarda Android erişilebilirlik ayarlarındaki büyütme hareketini kullanın.
-Q: Yazı boyutunu mu, ekran boyutunu mu büyütmek daha iyi? :: Önce yazı boyutunu, çünkü yalnızca yazı büyür. Düğmelere ve simgelere dokunmak zorsa ekran boyutunu da büyütün.
+Q: Yazı boyutunu mu, görüntü boyutunu mu büyütmek daha iyi? :: Önce yazı boyutunu, çünkü yalnızca yazı büyür. Düğmelere ve simgelere dokunmak zorsa görüntü boyutunu da büyütün.
 ''', '''
 H: Başlamadan önce: telefonu nasıl kullandıklarını izleyin
 P: Annenizden ya da babanızdan bir mesaj açıp size okumasını isteyin. Telefonu uzaklaştırıyor, eğiyor ya da kelimeleri tahmin ediyorsa yazı çok küçüktür. Her gün açtığı üç dört uygulamayı not edin. Asıl iyi ayarlanması gerekenler bunlardır; gerisi bir sonraki ziyareti bekleyebilir.

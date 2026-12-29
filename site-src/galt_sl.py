@@ -83,7 +83,6 @@ L: Veliko besedilo v vsaki aplikaciji: BigFont, od 50 % do 500 %. BIG Launcher p
 L: Klic družini z enim dotikom: obe.
 L: Branje zaslona in papirnatih pisem na glas: BigFont.
 L: Nastavitev z vašega telefona s povezavo ali kodo QR: BigFont.
-L: Gumb SOS in povsem prilagojen začetni zaslon: BIG Launcher, če ju potrebujete.
 L: Cena: BigFont je brezplačen. BIG Launcher ima omejeno brezplačno in plačljivo polno različico.
 P: Podatki o drugi aplikaciji so z njene strani v Google Play iz decembra 2026 in se lahko spremenijo.
 H: Nastavite ga staršem s svojega telefona
@@ -95,7 +94,6 @@ S: Dodajte družino v Pokliči družino :: Odprite Orodja, nato Pokliči družin
 S: Pokažite okrogel gumb :: Vklopite Beri zaslon in pokažite, kako en dotik prebere sporočilo na glas.
 H: Pogosta vprašanja
 Q: Je BigFont zaganjalnik? :: Ne. BigFont ohrani običajni začetni zaslon in olajša branje in uporabo telefona. Če želite oboje, ga lahko uporabljate skupaj z zaganjalnikom.
-Q: Ali ima BigFont gumb SOS? :: Ne. BigFont se osredotoča na branje, veliko besedilo in klice družini z enim dotikom. Če je gumb SOS nujen, je zaganjalnik za starejše morda prava izbira.
 Q: Ali lahko BigFont mami nastavim na daljavo? :: Da. Izberite velikost na svojem telefonu in jo pošljite kot povezavo. Ko mama odpre BigFont s povezave, je velikost pripravljena.
 Q: Je BigFont brezplačen? :: Da. BigFont je brezplačen za prenos in uporabo.
 ''')
