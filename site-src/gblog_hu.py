@@ -142,7 +142,7 @@ P: A Google Segéd hanggal tud hívást indítani, üzenetet küldeni, ébreszt�
 H: 10. Egyszerű kezdőképernyő
 P: Távolítsa el a nem használt alkalmazásokat, hagyjon egyetlen oldalt nagy ikonokkal, és tegye a legfontosabb névjegyeket a kezdőképernyőre. A kevesebb zsúfoltság kevesebb keresgélést jelent.
 H: Lépje túl a korlátokat a BigFonttal
-P: Sok gyengénlátó számára az Android legnagyobb betűje is túl kicsi. A BigFont minden alkalmazásban 100% és 1000% között bármilyen értékre beállítja, ingyen és root nélkül. Nagyítója a kamerával akár 8-szorosára nagyítja a leveleket, címkéket és számlákat, van benne zseblámpa, kimerevítés gomb és nagy kontraszt, és fel tudja olvasni a nyomtatott szöveget.
+P: Sok gyengénlátó számára az Android legnagyobb betűje is túl kicsi. A BigFont minden alkalmazásban 100% és 1000% között bármilyen értékre beállítja, ingyen és root nélkül. Nagyítója a kamerával akár 10-szeresére nagyítja a leveleket, címkéket és számlákat, van benne zseblámpa, kimerevítés gomb és nagy kontraszt, és fel tudja olvasni a nyomtatott szöveget.
 S: Telepítse a BigFontot :: Töltse le ingyen a Google Playről. Egy családtag is beállíthatja Önnek.
 S: Válasszon méretet :: Végezze el a 30 másodperces látástesztet, vagy írjon be egy százalékot, majd nézze meg az előnézetet.
 S: Koppintson az Alkalmaz gombra :: Egyszer engedélyezze a rendszerbeállítások módosítását. Minden alkalmazás az új méretet használja.

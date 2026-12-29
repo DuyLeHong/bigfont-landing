@@ -15,7 +15,7 @@ H: Jednostavniji zaslon s velikim gumbima
 P: BigFont sada ima samo dvije kartice. Veličina teksta prikazuje veličinu koju sada koristite i popis gotovih veličina, svaku s oglednim retkom, pa vidite koliko je tekst velik prije nego što dodirnete Primijeni. Alati sadrže sve ostalo. Gumbi su veliki, riječi kratke, a aplikacija ostaje jednostavna za korištenje čak i kad je tekst na telefonu vrlo velik.
 H: Bilo koja veličina od 50 % do 500 % i jedan dodir za poništavanje
 P: Na zaslonu Prilagođena veličina pomičete klizač ili dodirujete plus i minus, a ogledni razgovor odmah pokazuje rezultat. Sam Android staje na 200 % na novim telefonima i na oko 130 % na starijima. BigFont ide do 500 % u svim aplikacijama koje slijede veličinu teksta sustava i ne treba root.
-P: Nakon što primijenite veličinu, BigFont vam kaže novu veličinu i prikaže gumb Poništi. Ako je tekst prevelik ili premalen, jedan dodir vraća prethodnu veličinu. Iznad 200 % neke aplikacije mogu odrezati riječi, pa vas aplikacija najprije upozori, a uvijek se možete vratiti na normalnu veličinu.
+P: Nakon što primijenite veličinu, BigFont vam kaže novu veličinu i prikaže gumb Poništi. Ako je tekst prevelik ili premalen, jedan dodir vraća prethodnu veličinu.
 H: Čitaj papire: pisma, računi i kutije lijekova naglas
 P: Sitna slova na papiru često je teže pročitati nego na telefonu. Otvorite Čitaj papire, usmjerite kameru prema pismu, računu ili kutiji lijeka i snimite fotografiju. BigFont pronalazi riječi, prikazuje ih velikim tekstom i čita ih naglas. Možete odabrati i fotografiju koja je već na telefonu.
 H: Čitaj zaslon: okrugli gumb koji naglas čita bilo koji zaslon

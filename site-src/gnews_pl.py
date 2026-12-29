@@ -15,7 +15,7 @@ H: Prostszy ekran z dużymi przyciskami
 P: BigFont ma teraz tylko dwie karty. Rozmiar tekstu pokazuje rozmiar, którego teraz używasz, oraz listę gotowych rozmiarów, każdy z przykładową linijką, więc widzisz, jak duży będzie tekst, zanim dotkniesz Zastosuj. Narzędzia zawierają całą resztę. Przyciski są duże, napisy krótkie, a aplikacja pozostaje łatwa w obsłudze nawet wtedy, gdy tekst w telefonie jest bardzo duży.
 H: Dowolny rozmiar od 50% do 500% i cofanie jednym dotknięciem
 P: Na ekranie Niestandardowy rozmiar przesuwasz suwak albo dotykasz plusa i minusa, a przykładowa rozmowa od razu pokazuje efekt. Sam Android kończy na 200% w nowych telefonach i na około 130% w starszych. BigFont dochodzi do 500% we wszystkich aplikacjach, które korzystają z systemowego rozmiaru tekstu, i nie wymaga roota.
-P: Po zastosowaniu rozmiaru BigFont podaje nowy rozmiar i pokazuje przycisk Cofnij. Jeśli tekst jest za duży lub za mały, jedno dotknięcie przywraca poprzedni rozmiar. Powyżej 200% niektóre aplikacje mogą ucinać słowa, dlatego aplikacja najpierw Cię ostrzega, a Ty zawsze możesz wrócić do normalnego rozmiaru.
+P: Po zastosowaniu rozmiaru BigFont podaje nowy rozmiar i pokazuje przycisk Cofnij. Jeśli tekst jest za duży lub za mały, jedno dotknięcie przywraca poprzedni rozmiar.
 H: Czytaj dokumenty: listy, rachunki i opakowania leków czytane na głos
 P: Drobny druk na papierze często jest trudniejszy do odczytania niż w telefonie. Otwórz Czytaj dokumenty, skieruj aparat na list, rachunek lub opakowanie leku i zrób zdjęcie. BigFont znajduje słowa, pokazuje je dużą czcionką i czyta na głos. Możesz też wybrać zdjęcie, które już jest w telefonie.
 H: Czytaj ekran: okrągły przycisk, który czyta na głos dowolny ekran

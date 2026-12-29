@@ -33,7 +33,7 @@ H: How BigFont goes further
 P: BigFont is a free Android app that sets the system font size to any value from 50% to 500%, works in all apps that follow the system font size and needs no root. You can also give each app its own size, for example very large text in your messaging app and normal text in maps.
 S: Install BigFont :: Download it free from Google Play and open it.
 S: Allow it to change system settings :: Android asks once. Turn on the switch and return to the app.
-S: Pick a size and tap Apply :: Choose a size or type your own percentage, check the preview, then tap Apply.
+S: Pick a size and tap Apply :: Choose a size on the list or use Custom size, check the preview, then tap Apply.
 I: samsung-4 :: BigFont: pick 300% and tap Apply. Each app can also have its own size.
 H: Frequently asked questions
 Q: Why did my Samsung font size go back to normal? :: Some updates and theme changes reset the font size. Open Settings, Display, Font size and style and set it again, or reapply your size in BigFont.
@@ -64,7 +64,7 @@ H: How BigFont goes further
 P: BigFont is a free Android app that sets the system font size to any value from 50% to 500% in all apps that follow the system size. It needs no root, and you can give each app its own size.
 S: Install BigFont :: Download it free from Google Play and open it.
 S: Allow it to change system settings :: Android asks once. Turn on the switch and return to the app.
-S: Pick a size and tap Apply :: Choose a size or type your own percentage, check the preview, then tap Apply.
+S: Pick a size and tap Apply :: Choose a size on the list or use Custom size, check the preview, then tap Apply.
 I: xiaomi-3 :: BigFont: pick 300% and tap Apply. Each app can also have its own size.
 H: Frequently asked questions
 Q: Why does my Xiaomi theme change the font size? :: Some themes come with their own font. If text looks smaller after a theme change, set the text size again in Settings or in BigFont.
@@ -95,7 +95,7 @@ H: How BigFont goes further
 P: BigFont is a free Android app that sets the system font size to any value from 50% to 500% in all apps that follow the system size. It needs no root, and you can give each app its own size.
 S: Install BigFont :: Download it free from Google Play and open it.
 S: Allow it to change system settings :: Android asks once. Turn on the switch and return to the app.
-S: Pick a size and tap Apply :: Choose a size or type your own percentage, check the preview, then tap Apply.
+S: Pick a size and tap Apply :: Choose a size on the list or use Custom size, check the preview, then tap Apply.
 I: oppo-3 :: BigFont: pick 300% and tap Apply. Each app can also have its own size.
 H: Frequently asked questions
 Q: Is realme the same as OPPO for font size? :: realme UI is built on the same base as ColorOS, so the font size setting sits in a similar place. Use the Settings search if the menu name differs.
@@ -126,7 +126,7 @@ H: How BigFont goes further
 P: BigFont is a free Android app that sets the system font size to any value from 50% to 500% in all apps that follow the system size. It needs no root, and you can give each app its own size.
 S: Install BigFont :: Download it free from Google Play and open it.
 S: Allow it to change system settings :: Android asks once. Turn on the switch and return to the app.
-S: Pick a size and tap Apply :: Choose a size or type your own percentage, check the preview, then tap Apply.
+S: Pick a size and tap Apply :: Choose a size on the list or use Custom size, check the preview, then tap Apply.
 I: vivo-3 :: BigFont: pick 300% and tap Apply. Each app can also have its own size.
 H: Frequently asked questions
 Q: I cannot find Font size on my vivo phone. What now? :: Use the search bar at the top of Settings. Menu names change between Funtouch OS and OriginOS versions, but the search always finds the setting.
@@ -157,7 +157,7 @@ H: How BigFont goes further
 P: BigFont is a free Android app that sets the system font size to any value from 50% to 500% in all apps that follow the system size. It needs no root, and you can give each app its own size.
 S: Install BigFont :: Download it free from Google Play and open it.
 S: Allow it to change system settings :: Android asks once. Turn on the switch and return to the app.
-S: Pick a size and tap Apply :: Choose a size or type your own percentage, check the preview, then tap Apply.
+S: Pick a size and tap Apply :: Choose a size on the list or use Custom size, check the preview, then tap Apply.
 I: pixel-3 :: BigFont: pick 300% and tap Apply. Each app can also have its own size.
 H: Frequently asked questions
 Q: What is the largest font size on a Pixel? :: 200% on Android 14 and later. BigFont can go further, up to 500%.

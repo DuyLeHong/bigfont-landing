@@ -15,7 +15,7 @@ H: Paprastesnis ekranas su dideliais mygtukais
 P: „BigFont“ dabar turi tik du skirtukus. Teksto dydis rodo dydį, kurį naudojate dabar, ir paruoštų dydžių sąrašą, kiekvieną su pavyzdine eilute, todėl matote, kokio dydžio bus tekstas, dar prieš bakstelėdami Taikyti. Įrankiai talpina visa kita. Mygtukai dideli, žodžiai trumpi, ir programėle lengva naudotis net tada, kai telefono tekstas labai didelis.
 H: Bet koks dydis nuo 50 % iki 500 % ir vienas bakstelėjimas anuliuoti
 P: Ekrane Pasirinktinis dydis stumiate slankiklį arba bakstelite pliusą ir minusą, o pavyzdinis pokalbis iškart parodo rezultatą. Pati „Android“ sustoja ties 200 % naujuose telefonuose ir maždaug ties 130 % senesniuose. „BigFont“ pasiekia 500 % visose programėlėse, kurios laikosi sistemos teksto dydžio, ir jai nereikia „root“ teisių.
-P: Kai pritaikote dydį, „BigFont“ praneša naują dydį ir parodo mygtuką Anuliuoti. Jei tekstas per didelis arba per mažas, vienas bakstelėjimas grąžina ankstesnį dydį. Virš 200 % kai kurios programėlės gali nukirpti žodžius, todėl programėlė jus iš anksto įspėja, ir visada galite grįžti prie įprasto dydžio.
+P: Kai pritaikote dydį, „BigFont“ praneša naują dydį ir parodo mygtuką Anuliuoti. Jei tekstas per didelis arba per mažas, vienas bakstelėjimas grąžina ankstesnį dydį.
 H: Skaityti popierius: laiškai, sąskaitos ir vaistų dėžutės balsu
 P: Smulkų šriftą popieriuje dažnai skaityti sunkiau nei telefone. Atidarykite Skaityti popierius, nukreipkite kamerą į laišką, sąskaitą ar vaistų dėžutę ir nufotografuokite. „BigFont“ suranda žodžius, parodo juos dideliu tekstu ir perskaito balsu. Taip pat galite pasirinkti nuotrauką, kuri jau yra telefone.
 H: Skaityti ekraną: apvalus mygtukas, kuris balsu perskaito bet kurį ekraną

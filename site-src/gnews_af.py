@@ -15,7 +15,7 @@ H: 'n Eenvoudiger skerm met groot knoppies
 P: BigFont het nou net twee oortjies. Teksgrootte wys die grootte wat jy nou gebruik en 'n lys gereed groottes, elkeen met 'n voorbeeldreël, sodat jy sien hoe groot dit is voordat jy op Pas toe tik. Gereedskap bevat alles anders. Die knoppies is groot, die woorde is kort, en die toepassing bly maklik om te gebruik, selfs wanneer die foon se teks baie groot is.
 H: Enige grootte van 50% tot 500%, en een tik om te ontdoen
 P: Op die skerm Pasgemaakte grootte skuif jy 'n skuifbalk of tik jy op plus en minus, en 'n voorbeeldklets wys die resultaat dadelik. Android self stop by 200% op nuwe fone en by ongeveer 130% op ouer fone. BigFont gaan tot 500% in alle toepassings wat die stelsel se teksgrootte volg, en dit het geen root nodig nie.
-P: Nadat jy 'n grootte toegepas het, sê BigFont vir jou die nuwe grootte en wys 'n Ontdoen-knoppie. As die teks te groot of te klein is, bring een tik die vorige grootte terug. Bo 200% kan sommige toepassings woorde afsny, daarom waarsku die toepassing jou eers, en jy kan altyd teruggaan na die normale grootte.
+P: Nadat jy 'n grootte toegepas het, sê BigFont vir jou die nuwe grootte en wys 'n Ontdoen-knoppie. As die teks te groot of te klein is, bring een tik die vorige grootte terug.
 H: Lees papiere: briewe, rekeninge en medisyneboksies hardop gelees
 P: Fyn druk op papier is dikwels moeiliker om te lees as die foon. Maak Lees papiere oop, rig die kamera op 'n brief, 'n rekening of 'n medisyneboksie en neem 'n foto. BigFont vind die woorde, wys hulle in groot teks en lees hulle hardop. Jy kan ook 'n foto kies wat reeds op die foon is.
 H: Lees skerm: 'n ronde knoppie wat enige skerm hardop lees

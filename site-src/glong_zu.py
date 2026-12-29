@@ -27,7 +27,7 @@ S: Faka i-BigFont :: Yilande mahhala ku-Google Play bese uyayivula.
 S: Vumela ukushintsha izilungiselelo zesistimu :: I-Android ibuza lokhu kanye kuphela. Vula iswishi bese ubuyela kuhlelo lokusebenza.
 S: Khetha usayizi :: Yenza ukuhlolwa kwamehlo, khetha izinga ohlwini noma ufake iphesenti lakho, bese ubuka ukubuka kuqala.
 S: Thepha okuthi Sebenzisa :: Usayizi omusha uvela ngokushesha kuzo zonke izinhlelo zokusebenza ezihlonipha usayizi wefonti yesistimu.
-P: Qala ngenani elimaphakathi, njengo-150% noma u-200%, bese ulisebenzisa usuku olulodwa. Osayizi abakhulu kakhulu bangasika umbhalo kwezinye izinhlelo zokusebenza, ngakho yandisa kancane kancane bese usetha usayizi omncane kulezo zinhlelo zokusebenza kuphela.
+P: Qala ngenani elimaphakathi, njengo-150% noma u-200%, bese ulisebenzisa usuku olulodwa.
 H: Imibuzo evame ukubuzwa
 Q: Ingabe usayizi wefonti nosayizi wesibonisi kuyinto efanayo? :: Cha. Usayizi wefonti ushintsha umbhalo kuphela. Usayizi wesibonisi ushintsha isixhumi esibonakalayo sonke, kuhlanganise nezithonjana nezinkinobho.
 Q: Kungani ezinye izinhlelo zokusebenza zingawunaki usayizi wefonti yami? :: Ezinye izinhlelo zokusebenza, ikakhulukazi imidlalo nezinhlelo ezinomklamo wazo, zisebenzisa osayizi bombhalo abangashintshi futhi azisilandeli isilungiselelo sesistimu. Kuzo, usayizi wesibonisi noma ukukhulisa kusasebenza.
@@ -89,7 +89,7 @@ P: Vula ukukhulisa kuzilungiselelo, esigabeni esithi Ukufinyeleleka. Isinqamulel
 H: 8. Vumela ifoni ikufundele
 P: Uma amehlo ekhathele, ukulalela kulula kunokufunda. Isici esithi Khetha ukuze ukhulume esigabeni esithi Ukufinyeleleka sifunda ngokuzwakalayo noma yini oyithephayo esikrinini. I-TalkBack iya phambili futhi ichaza konke, okusiza abantu abacishe bangasiboni isikrini.
 H: 9. Sebenzisa ikhamera njengesibuko sokukhulisa sephepha
-P: Umbhalo omncane awukho efonini kuphela. Isibuko sokukhulisa se-BigFont sisebenzisa ikhamera ukukhulisa amalebula emithi, ama-akhawunti namamenyu kuze kube izikhathi ezingu-8, sinethoshi, inkinobho yokumisa isithombe nokugqama okuphezulu, futhi singafunda nombhalo ophrintiwe ngokuzwakalayo.
+P: Umbhalo omncane awukho efonini kuphela. Isibuko sokukhulisa se-BigFont sisebenzisa ikhamera ukukhulisa amalebula emithi, ama-akhawunti namamenyu kuze kube izikhathi ezingu-10, sinethoshi, inkinobho yokumisa isithombe nokugqama okuphezulu, futhi singafunda nombhalo ophrintiwe ngokuzwakalayo.
 H: Ukusetha okusheshayo ngemizuzu emibili
 S: Yandisa usayizi wefonti :: Kuzilungiselelo, esigabeni esithi Isibonisi, khuphula isilayida sosayizi wefonti, noma usebenzise i-BigFont uma udinga okungaphezu kwezinga eliphezulu.
 S: Vula umbhalo ogqamile :: Kuyo leyo menyu, vula umbhalo ogqamile nombhalo onokugqama okuphezulu.

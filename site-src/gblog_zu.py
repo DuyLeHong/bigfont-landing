@@ -142,7 +142,7 @@ P: I-Google Assistant ingashaya ucingo, ithumele imilayezo, isethe ama-alamu fut
 H: 10. Isikrini sasekhaya esilula
 P: Susa izinhlelo zokusebenza ongazisebenzisi, ugcine ikhasi elilodwa elinezithonjana ezinkulu, bese ubeka othintana nabo ababaluleke kakhulu esikrinini sasekhaya. Ukuminyana okuncane kusho ukufuna okuncane.
 H: Dlula umkhawulo nge-BigFont
-P: Kubantu abaningi abanokubona okubuthaka, ifonti enkulu kunazo zonke ye-Android isencane. I-BigFont iyisetha kunoma yiliphi inani elisuka ku-100% liye ku-1000% kuzo zonke izinhlelo zokusebenza, mahhala futhi ngaphandle kwe-root. Isibuko sayo sokukhulisa sisebenzisa ikhamera ukukhulisa izincwadi, amalebula nama-akhawunti kuze kube izikhathi ezingu-8, sinethoshi, inkinobho yokumisa isithombe nokugqama okuphezulu, futhi singafunda umbhalo ophrintiwe ngokuzwakalayo.
+P: Kubantu abaningi abanokubona okubuthaka, ifonti enkulu kunazo zonke ye-Android isencane. I-BigFont iyisetha kunoma yiliphi inani elisuka ku-100% liye ku-1000% kuzo zonke izinhlelo zokusebenza, mahhala futhi ngaphandle kwe-root. Isibuko sayo sokukhulisa sisebenzisa ikhamera ukukhulisa izincwadi, amalebula nama-akhawunti kuze kube izikhathi ezingu-10, sinethoshi, inkinobho yokumisa isithombe nokugqama okuphezulu, futhi singafunda umbhalo ophrintiwe ngokuzwakalayo.
 S: Faka i-BigFont :: Yilande mahhala ku-Google Play. Ilungu lomndeni lingakusethela yona.
 S: Khetha usayizi :: Yenza ukuhlolwa kwamehlo kwemizuzwana engu-30 noma uthayiphe iphesenti bese ubuka ukubuka kuqala.
 S: Thepha okuthi Sebenzisa :: Vumela kanye ukushintsha izilungiselelo zesistimu. Zonke izinhlelo zokusebenza zisebenzisa usayizi omusha.

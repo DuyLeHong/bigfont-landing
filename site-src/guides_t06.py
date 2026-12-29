@@ -21,10 +21,10 @@ g('lt', 'Vadovai',
 |Koks šrifto dydis geriausias senjorams?|Vieno visiems tinkančio dydžio nėra: jis priklauso nuo regos ir ekrano. Pradėkite nuo regos testo programėlėje „BigFont“, o jei vis dar tenka prisimerkti, padidinkite vienu žingsniu.
 |Ar galiu tai padaryti neturėdamas jų telefono rankose?|Taip. Nusiųskite jiems nuorodą arba QR kodą iš „BigFont“. Kai jie įdiegs ir atidarys programėlę, jūsų pasirinktas dydis bus paruoštas.''',
 '''Kaip naudoti telefoną kaip didinamąjį stiklą, kuris skaito tekstą balsu
-|Paverskite „Android“ telefoną didinamuoju stiklu: iki 8 kartų priartinkite vaistų etiketes, meniu ir sąskaitas, pridėkite šviesos ir kontrasto, o tekstą išklausykite balsu.
-|„Android“ telefono kamerą galite naudoti kaip didinamąjį stiklą. Nemokamos programėlės „BigFont“ didinamasis stiklas priartina iki 8 kartų, apšviečia puslapį žibintuvėliu, sustabdo vaizdą ir skaito tekstą balsu.
+|Paverskite „Android“ telefoną didinamuoju stiklu: iki 10 kartų priartinkite vaistų etiketes, meniu ir sąskaitas, pridėkite šviesos ir kontrasto, o tekstą išklausykite balsu.
+|„Android“ telefono kamerą galite naudoti kaip didinamąjį stiklą. Nemokamos programėlės „BigFont“ didinamasis stiklas priartina iki 10 kartų, apšviečia puslapį žibintuvėliu, sustabdo vaizdą ir skaito tekstą balsu.
 |Atidarykite didinamąjį stiklą|Įdiekite „BigFont“ iš „Google Play“, atidarykite ją ir bakstelėkite didinamąjį stiklą. Leiskite naudoti kamerą, kai „Android“ paklaus.
-|Nukreipkite ir priartinkite|Laikykite telefoną virš teksto ir priartinkite iki 8 kartų. Esant silpnam apšvietimui įjunkite žibintuvėlį.
+|Nukreipkite ir priartinkite|Laikykite telefoną virš teksto ir priartinkite iki 10 kartų. Esant silpnam apšvietimui įjunkite žibintuvėlį.
 |Sustabdykite vaizdą|Sustabdykite vaizdą, kad galėtumėte skaityti nelaikydami telefono nejudamai, ir įjunkite didelį kontrastą, jei spauda blanki.
 |Klausykitės teksto|Bakstelėkite skaitymo balsu mygtuką ir telefonas ištars matomą tekstą.
 |Patogu skaitant vaistų etiketes, restoranų meniu, sąskaitas, kainų etiketes ir smulkiu šriftu parašytas instrukcijas.
@@ -53,10 +53,10 @@ g('lv', 'Pamācības',
 |Kāds fonta lielums ir vislabākais senioriem?|Viena lieluma visiem nav: tas atkarīgs no redzes un ekrāna. Sāciet ar redzes testu lietotnē BigFont un palieliniet par vienu soli, ja viņiem joprojām jāmiedz acis.
 |Vai varu to izdarīt, neturot viņu tālruni rokās?|Jā. Nosūtiet viņiem saiti vai QR kodu no BigFont. Kad viņi instalēs un atvērs lietotni, jūsu izvēlētais lielums būs gatavs.''',
 '''Kā izmantot tālruni kā lupu, kas nolasa tekstu skaļi
-|Pārvērtiet Android tālruni par lupu: tuviniet līdz 8x zāļu etiķetes, ēdienkartes un rēķinus, pievienojiet gaismu un kontrastu un klausieties tekstu skaļi.
-|Android tālruņa kameru var izmantot kā lupu. Lupa bezmaksas lietotnē BigFont tuvina līdz 8x, apgaismo lapu ar lukturīti, apstādina attēlu un nolasa tekstu skaļi.
+|Pārvērtiet Android tālruni par lupu: tuviniet līdz 10x zāļu etiķetes, ēdienkartes un rēķinus, pievienojiet gaismu un kontrastu un klausieties tekstu skaļi.
+|Android tālruņa kameru var izmantot kā lupu. Lupa bezmaksas lietotnē BigFont tuvina līdz 10x, apgaismo lapu ar lukturīti, apstādina attēlu un nolasa tekstu skaļi.
 |Atveriet lupu|Instalējiet BigFont no Google Play, atveriet to un pieskarieties lupai. Atļaujiet piekļuvi kamerai, kad Android jautā.
-|Tēmējiet un tuviniet|Turiet tālruni virs teksta un tuviniet līdz 8x. Vājā apgaismojumā ieslēdziet lukturīti.
+|Tēmējiet un tuviniet|Turiet tālruni virs teksta un tuviniet līdz 10x. Vājā apgaismojumā ieslēdziet lukturīti.
 |Apstādiniet attēlu|Apstādiniet attēlu, lai varētu lasīt, neturot tālruni nekustīgi, un ieslēdziet augstu kontrastu, ja druka ir bāla.
 |Klausieties tekstu|Pieskarieties skaļās lasīšanas pogai, un tālrunis izrunās redzamo tekstu.
 |Noderīgi zāļu etiķetēm, restorānu ēdienkartēm, rēķiniem, cenu zīmēm un instrukcijām sīkā drukā.
@@ -85,10 +85,10 @@ g('et', 'Juhendid',
 |Milline fondi suurus on eakatele parim?|Ühte kõigile sobivat suurust ei ole: see sõltub nägemisest ja ekraanist. Alusta BigFont silmatestist ja suurenda ühe astme võrra, kui nad peavad ikka veel silmi kissitama.
 |Kas saan seda teha ilma nende telefoni käes hoidmata?|Jah. Saada neile BigFontist link või QR-kood. Kui nad rakenduse installivad ja avavad, on sinu valitud suurus valmis.''',
 '''Kuidas kasutada telefoni suurendusklaasina, mis loeb teksti ette
-|Muuda Android-telefon suurendusklaasiks: suumi kuni 8x ravimisiltidele, menüüdele ja arvetele, lisa valgust ja kontrasti ning lase tekst ette lugeda.
-|Android-telefoni kaamerat saab kasutada suurendusklaasina. Tasuta rakenduse BigFont suurendusklaas suumib kuni 8x, valgustab lehte taskulambiga, külmutab pildi ja loeb teksti ette.
+|Muuda Android-telefon suurendusklaasiks: suumi kuni 10x ravimisiltidele, menüüdele ja arvetele, lisa valgust ja kontrasti ning lase tekst ette lugeda.
+|Android-telefoni kaamerat saab kasutada suurendusklaasina. Tasuta rakenduse BigFont suurendusklaas suumib kuni 10x, valgustab lehte taskulambiga, külmutab pildi ja loeb teksti ette.
 |Ava suurendusklaas|Installi BigFont Google Playst, ava see ja puuduta suurendusklaasi. Luba juurdepääs kaamerale, kui Android küsib.
-|Suuna ja suumi|Hoia telefoni teksti kohal ja suumi kuni 8x. Hämaras lülita sisse taskulamp.
+|Suuna ja suumi|Hoia telefoni teksti kohal ja suumi kuni 10x. Hämaras lülita sisse taskulamp.
 |Külmuta pilt|Külmuta pilt, et saaksid lugeda ilma telefoni paigal hoidmata, ja lülita sisse suur kontrast, kui trükk on kahvatu.
 |Kuula teksti|Puuduta ettelugemise nuppu ja telefon loeb nähtava teksti ette.
 |Mugav ravimisiltide, restoranimenüüde, arvete, hinnasiltide ja väikeses kirjas juhendite lugemiseks.
@@ -117,10 +117,10 @@ g('af', 'Gidse',
 |Wat is die beste lettergrootte vir bejaardes?|Daar is nie een grootte vir almal nie: dit hang af van hul sig en die skerm. Begin met die oogtoets in BigFont, en gaan een stap groter as hulle steeds moet loer.
 |Kan ek dit doen sonder om hul foon in my hande te hê?|Ja. Stuur vir hulle die skakel of QR-kode uit BigFont. Wanneer hulle die program installeer en oopmaak, is die grootte wat jy gekies het gereed.''',
 '''Hoe om jou foon as 'n vergrootglas te gebruik wat teks hardop lees
-|Maak van 'n Android-foon 'n vergrootglas: zoem tot 8x in op medisyne-etikette, spyskaarte en rekeninge, voeg lig en kontras by, en laat die teks hardop lees.
-|Jy kan die kamera van 'n Android-foon as 'n vergrootglas gebruik. Die vergrootglas in die gratis BigFont-program zoem tot 8x, verlig die bladsy met die flitslig, vries die beeld en lees die teks hardop.
+|Maak van 'n Android-foon 'n vergrootglas: zoem tot 10x in op medisyne-etikette, spyskaarte en rekeninge, voeg lig en kontras by, en laat die teks hardop lees.
+|Jy kan die kamera van 'n Android-foon as 'n vergrootglas gebruik. Die vergrootglas in die gratis BigFont-program zoem tot 10x, verlig die bladsy met die flitslig, vries die beeld en lees die teks hardop.
 |Maak die vergrootglas oop|Installeer BigFont vanaf Google Play, maak dit oop en tik op die vergrootglas. Laat kameratoegang toe wanneer Android vra.
-|Mik en zoem|Hou die foon oor die teks en zoem tot 8x in. Skakel die flitslig aan in swak lig.
+|Mik en zoem|Hou die foon oor die teks en zoem tot 10x in. Skakel die flitslig aan in swak lig.
 |Vries die beeld|Vries die prent sodat jy kan lees sonder om die foon stil te hou, en skakel hoë kontras aan as die druk dof is.
 |Luister na die teks|Tik op die hardop-lees-knoppie en die foon spreek die teks uit wat dit sien.
 |Handig vir medisyne-etikette, restaurantspyskaarte, rekeninge, pryskaartjies en instruksies in fyn skrif.
@@ -149,10 +149,10 @@ g('sw', 'Miongozo',
 |Ukubwa bora wa fonti kwa wazee ni upi?|Hakuna ukubwa mmoja kwa wote: inategemea uwezo wao wa kuona na skrini. Anza na kipimo cha macho katika BigFont, kisha ongeza hatua moja ikiwa bado wanalazimika kukaza macho.
 |Je, naweza kufanya hivyo bila kuwa na simu yao mkononi?|Ndiyo. Watumie kiungo au msimbo wa QR kutoka BigFont. Watakaposakinisha na kufungua programu, ukubwa uliochagua utakuwa tayari.''',
 '''Jinsi ya kutumia simu yako kama kikuzalenzi kinachosoma maandishi kwa sauti
-|Geuza simu ya Android kuwa kikuzalenzi: kuza hadi mara 8 kwenye lebo za dawa, menyu na bili, ongeza mwanga na utofautishaji, na usikilize maandishi yakisomwa kwa sauti.
-|Unaweza kutumia kamera ya simu ya Android kama kikuzalenzi. Kikuzalenzi katika programu ya bila malipo ya BigFont kinakuza hadi mara 8, kinaangaza ukurasa kwa tochi, kinagandisha picha na kinasoma maandishi kwa sauti.
+|Geuza simu ya Android kuwa kikuzalenzi: kuza hadi mara 10 kwenye lebo za dawa, menyu na bili, ongeza mwanga na utofautishaji, na usikilize maandishi yakisomwa kwa sauti.
+|Unaweza kutumia kamera ya simu ya Android kama kikuzalenzi. Kikuzalenzi katika programu ya bila malipo ya BigFont kinakuza hadi mara 10, kinaangaza ukurasa kwa tochi, kinagandisha picha na kinasoma maandishi kwa sauti.
 |Fungua kikuzalenzi|Sakinisha BigFont kutoka Google Play, ifungue kisha gusa kikuzalenzi. Ruhusu ufikiaji wa kamera Android inapouliza.
-|Elekeza na ukuze|Shikilia simu juu ya maandishi na ukuze hadi mara 8. Washa tochi kwenye mwanga hafifu.
+|Elekeza na ukuze|Shikilia simu juu ya maandishi na ukuze hadi mara 10. Washa tochi kwenye mwanga hafifu.
 |Gandisha picha|Gandisha picha ili usome bila kulazimika kushikilia simu bila kutikisika, na uwashe utofautishaji wa juu ikiwa chapa imefifia.
 |Sikiliza maandishi|Gusa kitufe cha kusoma kwa sauti na simu itatamka maandishi inayoyaona.
 |Inafaa kwa lebo za dawa, menyu za mikahawa, bili, lebo za bei na maelekezo yaliyoandikwa kwa herufi ndogo.
@@ -213,10 +213,10 @@ g('sq', 'Udhëzues',
 |Cila është madhësia më e mirë e shkronjave për të moshuarit?|Nuk ka një madhësi për të gjithë: varet nga shikimi dhe ekrani. Filloni me testin e shikimit te BigFont, pastaj rriteni një shkallë nëse ende duhet t'i picërrojnë sytë.
 |A mund ta bëj pa e pasur telefonin e tyre në dorë?|Po. Dërgojuni lidhjen ose kodin QR nga BigFont. Kur ta instalojnë dhe ta hapin aplikacionin, madhësia që keni zgjedhur është gati.''',
 '''Si ta përdorni telefonin si zmadhues që e lexon tekstin me zë
-|Kthejeni telefonin Android në zmadhues: zmadhim deri në 8x për etiketat e ilaçeve, menytë dhe faturat, me dritë dhe kontrast, dhe lexim të tekstit me zë.
-|Kamerën e një telefoni Android mund ta përdorni si zmadhues. Zmadhuesi në aplikacionin falas BigFont zmadhon deri në 8x, e ndriçon faqen me elektrik dore, e ngrin pamjen dhe e lexon tekstin me zë.
+|Kthejeni telefonin Android në zmadhues: zmadhim deri në 10x për etiketat e ilaçeve, menytë dhe faturat, me dritë dhe kontrast, dhe lexim të tekstit me zë.
+|Kamerën e një telefoni Android mund ta përdorni si zmadhues. Zmadhuesi në aplikacionin falas BigFont zmadhon deri në 10x, e ndriçon faqen me elektrik dore, e ngrin pamjen dhe e lexon tekstin me zë.
 |Hapni zmadhuesin|Instaloni BigFont nga Google Play, hapeni dhe prekni zmadhuesin. Lejoni qasjen te kamera kur Android-i pyet.
-|Drejtojeni dhe zmadhoni|Mbajeni telefonin mbi tekst dhe zmadhoni deri në 8x. Ndizni elektrikun e dorës kur drita është e dobët.
+|Drejtojeni dhe zmadhoni|Mbajeni telefonin mbi tekst dhe zmadhoni deri në 10x. Ndizni elektrikun e dorës kur drita është e dobët.
 |Ngrini pamjen|Ngrini pamjen që të lexoni pa e mbajtur telefonin të palëvizur dhe aktivizoni kontrastin e lartë nëse shtypi është i zbehtë.
 |Dëgjoni tekstin|Prekni butonin e leximit me zë dhe telefoni e shqipton tekstin që sheh.
 |I dobishëm për etiketat e ilaçeve, menytë e restoranteve, faturat, etiketat e çmimeve dhe udhëzimet me shkronja të vogla.
@@ -245,10 +245,10 @@ g('az', 'Bələdçilər',
 |Yaşlılar üçün ən yaxşı şrift ölçüsü hansıdır?|Hamı üçün tək bir ölçü yoxdur: bu, görmə qabiliyyətindən və ekrandan asılıdır. BigFont-dakı göz testi ilə başlayın, hələ də gözlərini qıymalı olurlarsa, bir pillə böyüdün.
 |Telefonları əlimdə olmadan bunu edə bilərəm?|Bəli. BigFont-dan onlara keçid və ya QR kod göndərin. Onlar tətbiqi quraşdırıb açanda seçdiyiniz ölçü hazır olacaq.''',
 '''Telefonu mətni səsli oxuyan böyüdücü kimi necə istifadə etmək olar
-|Android telefonu böyüdücüyə çevirin: dərman etiketlərini, menyuları və hesabları 8x-ə qədər yaxınlaşdırın, işıq və kontrast əlavə edin, mətni səsli dinləyin.
-|Android telefonun kamerasını böyüdücü kimi istifadə edə bilərsiniz. Pulsuz BigFont tətbiqindəki böyüdücü 8x-ə qədər yaxınlaşdırır, səhifəni fənərlə işıqlandırır, təsviri dondurur və mətni səsli oxuyur.
+|Android telefonu böyüdücüyə çevirin: dərman etiketlərini, menyuları və hesabları 10x-a qədər yaxınlaşdırın, işıq və kontrast əlavə edin, mətni səsli dinləyin.
+|Android telefonun kamerasını böyüdücü kimi istifadə edə bilərsiniz. Pulsuz BigFont tətbiqindəki böyüdücü 10x-a qədər yaxınlaşdırır, səhifəni fənərlə işıqlandırır, təsviri dondurur və mətni səsli oxuyur.
 |Böyüdücünü açın|BigFont-u Google Play-dən quraşdırın, açın və böyüdücüyə toxunun. Android soruşanda kameraya girişə icazə verin.
-|Yönəldin və yaxınlaşdırın|Telefonu mətnin üzərində tutun və 8x-ə qədər yaxınlaşdırın. Zəif işıqda fənəri yandırın.
+|Yönəldin və yaxınlaşdırın|Telefonu mətnin üzərində tutun və 10x-a qədər yaxınlaşdırın. Zəif işıqda fənəri yandırın.
 |Təsviri dondurun|Telefonu tərpətmədən tutmağa ehtiyac olmadan oxumaq üçün təsviri dondurun, çap solğundursa, yüksək kontrastı yandırın.
 |Mətni dinləyin|Səsli oxu düyməsinə toxunun və telefon gördüyü mətni səsləndirəcək.
 |Dərman etiketləri, restoran menyuları, hesablar, qiymət etiketləri və xırda yazılmış təlimatlar üçün əlverişlidir.

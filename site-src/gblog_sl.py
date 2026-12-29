@@ -142,7 +142,7 @@ P: Google Pomočnik lahko z glasom kliče, pošilja sporočila, nastavlja alarme
 H: 10. Preprostejši začetni zaslon
 P: Odstranite aplikacije, ki jih ne uporabljate, pustite eno stran z velikimi ikonami in najpomembnejše stike postavite na začetni zaslon. Manj nereda pomeni manj iskanja.
 H: Prek omejitev z aplikacijo BigFont
-P: Za številne slabovidne je največja pisava Androida še vedno premajhna. BigFont jo nastavi na poljubno vrednost od 100 % do 1000 % v vseh aplikacijah, brezplačno in brez root dostopa. Njeno povečevalno steklo s kamero poveča pisma, nalepke in račune do 8-krat, ima svetilko, gumb za zamrznitev in visok kontrast ter lahko tiskano besedilo prebere na glas.
+P: Za številne slabovidne je največja pisava Androida še vedno premajhna. BigFont jo nastavi na poljubno vrednost od 100 % do 1000 % v vseh aplikacijah, brezplačno in brez root dostopa. Njeno povečevalno steklo s kamero poveča pisma, nalepke in račune do 10-krat, ima svetilko, gumb za zamrznitev in visok kontrast ter lahko tiskano besedilo prebere na glas.
 S: Namestite BigFont :: Prenesite jo brezplačno iz Googla Play. Nastavi vam jo lahko tudi družinski član.
 S: Izberite velikost :: Opravite 30-sekundni test vida ali vnesite odstotek in si oglejte predogled.
 S: Tapnite Uporabi :: Enkrat dovolite spreminjanje sistemskih nastavitev. Vse aplikacije bodo uporabljale novo velikost.

@@ -142,7 +142,7 @@ P: Google asistents ar balsi var zvanīt, sūtīt ziņas, iestatīt modinātāju
 H: 10. Vienkāršāks sākuma ekrāns
 P: Noņemiet lietotnes, kuras neizmantojat, atstājiet vienu lapu ar lielām ikonām un svarīgākās kontaktpersonas novietojiet sākuma ekrānā. Mazāk nekārtības nozīmē mazāk meklēšanas.
 H: Pāri ierobežojumiem ar BigFont
-P: Daudziem vājredzīgajiem lielākais Android fonts joprojām ir par mazu. BigFont to iestata uz jebkuru vērtību no 100% līdz 1000% visās lietotnēs, bez maksas un bez root piekļuves. Tās lupa ar kameru palielina vēstules, etiķetes un rēķinus līdz 8 reizēm, tai ir lukturītis, attēla sastindzināšanas poga un augsts kontrasts, un tā var nolasīt drukātu tekstu balsī.
+P: Daudziem vājredzīgajiem lielākais Android fonts joprojām ir par mazu. BigFont to iestata uz jebkuru vērtību no 100% līdz 1000% visās lietotnēs, bez maksas un bez root piekļuves. Tās lupa ar kameru palielina vēstules, etiķetes un rēķinus līdz 10 reizēm, tai ir lukturītis, attēla sastindzināšanas poga un augsts kontrasts, un tā var nolasīt drukātu tekstu balsī.
 S: Instalējiet BigFont :: Lejupielādējiet to bez maksas no Google Play. To jums var iestatīt arī ģimenes loceklis.
 S: Izvēlieties lielumu :: Veiciet 30 sekunžu redzes pārbaudi vai ievadiet procentus un apskatiet priekšskatījumu.
 S: Pieskarieties Lietot :: Vienreiz atļaujiet mainīt sistēmas iestatījumus. Visas lietotnes izmantos jauno lielumu.

@@ -27,7 +27,7 @@ S: Zainstaluj BigFont :: Pobierz aplikację bezpłatnie z Google Play i otwórz 
 S: Zezwól na modyfikowanie ustawień systemu :: Android pyta o to tylko raz. Włącz przełącznik i wróć do aplikacji.
 S: Wybierz rozmiar :: Zrób badanie wzroku, wybierz poziom z listy albo wpisz własną wartość procentową, a potem zobacz podgląd.
 S: Dotknij Zastosuj :: Nowy rozmiar pojawia się od razu we wszystkich aplikacjach, które stosują się do systemowego rozmiaru czcionki.
-P: Zacznij od umiarkowanej wartości, na przykład 150% lub 200%, i używaj jej przez jeden dzień. Bardzo duże rozmiary mogą ucinać tekst w niektórych aplikacjach, więc zwiększaj stopniowo i tylko dla tych aplikacji ustaw mniejszy rozmiar.
+P: Zacznij od umiarkowanej wartości, na przykład 150% lub 200%, i używaj jej przez jeden dzień.
 H: Najczęstsze pytania
 Q: Czy rozmiar czcionki to to samo co rozmiar wyświetlania? :: Nie. Rozmiar czcionki skaluje tylko tekst. Rozmiar wyświetlania skaluje cały interfejs, razem z ikonami i przyciskami.
 Q: Dlaczego niektóre aplikacje ignorują mój rozmiar czcionki? :: Niektóre aplikacje, głównie gry i aplikacje z własnym wyglądem, używają stałych rozmiarów tekstu i nie stosują się do ustawienia systemowego. Rozmiar wyświetlania i powiększenie nadal w nich działają.
@@ -89,7 +89,7 @@ P: Włącz Powiększenie w Ustawieniach, w sekcji Ułatwienia dostępu. Skrót l
 H: 8. Niech telefon czyta za Ciebie
 P: Gdy oczy są zmęczone, łatwiej słuchać niż czytać. Funkcja Przeczytaj na głos w sekcji Ułatwienia dostępu czyta na głos wszystko, czego dotkniesz na ekranie. TalkBack idzie dalej i opisuje wszystko na ekranie, co pomaga osobom, które prawie go nie widzą.
 H: 9. Lupa w telefonie: aparat powiększy drobny druk
-P: Drobny druk jest nie tylko w telefonie. Lupa w BigFont używa aparatu, by powiększyć etykiety leków, rachunki i menu nawet 8 razy, ma latarkę, przycisk zatrzymania obrazu i wysoki kontrast oraz potrafi czytać drukowany tekst na głos.
+P: Drobny druk jest nie tylko w telefonie. Lupa w BigFont używa aparatu, by powiększyć etykiety leków, rachunki i menu nawet 10 razy, ma latarkę, przycisk zatrzymania obrazu i wysoki kontrast oraz potrafi czytać drukowany tekst na głos.
 H: Szybka konfiguracja w dwie minuty
 S: Zwiększ rozmiar czcionki :: W Ustawieniach, w sekcji Wyświetlacz, zwiększ rozmiar czcionki suwakiem albo użyj BigFont, jeśli potrzebujesz więcej niż maksimum.
 S: Włącz pogrubiony tekst :: W tym samym menu włącz pogrubiony tekst i tekst o wysokim kontraście.

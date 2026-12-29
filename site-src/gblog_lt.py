@@ -142,7 +142,7 @@ P: „Google“ padėjėjas gali balsu skambinti, siųsti žinutes, nustatyti ž
 H: 10. Paprastesnis pagrindinis ekranas
 P: Pašalinkite nenaudojamas programėles, palikite vieną puslapį su didelėmis piktogramomis ir svarbiausius kontaktus padėkite pagrindiniame ekrane. Mažiau netvarkos reiškia mažiau ieškojimo.
 H: Peržengkite ribas su „BigFont“
-P: Daugeliui silpnaregių didžiausias „Android“ šriftas vis dar per mažas. „BigFont“ nustato jį į bet kurią reikšmę nuo 100 % iki 1000 % visose programėlėse, nemokamai ir be „root“ teisių. Jos didintuvas kamera padidina laiškus, etiketes ir sąskaitas iki 8 kartų, turi žibintuvėlį, vaizdo sustabdymo mygtuką ir didelį kontrastą, taip pat gali spausdintą tekstą perskaityti balsu.
+P: Daugeliui silpnaregių didžiausias „Android“ šriftas vis dar per mažas. „BigFont“ nustato jį į bet kurią reikšmę nuo 100 % iki 1000 % visose programėlėse, nemokamai ir be „root“ teisių. Jos didintuvas kamera padidina laiškus, etiketes ir sąskaitas iki 10 kartų, turi žibintuvėlį, vaizdo sustabdymo mygtuką ir didelį kontrastą, taip pat gali spausdintą tekstą perskaityti balsu.
 S: Įdiekite „BigFont“ :: Atsisiųskite ją nemokamai iš „Google Play“. Ją jums gali nustatyti ir šeimos narys.
 S: Pasirinkite dydį :: Atlikite 30 sekundžių regėjimo patikrą arba įveskite procentus ir peržiūrėkite rezultatą.
 S: Palieskite Taikyti :: Vieną kartą leiskite keisti sistemos nustatymus. Visos programėlės naudos naują dydį.

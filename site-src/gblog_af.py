@@ -142,7 +142,7 @@ P: Google Assistent kan met jou stem bel, boodskappe stuur, wekkers stel en apps
 H: 10. 'n Eenvoudiger tuisskerm
 P: Verwyder apps wat jy nie gebruik nie, hou een bladsy met groot ikone en sit die belangrikste kontakte op die tuisskerm. Minder rommel beteken minder soek.
 H: Verby die perke met BigFont
-P: Vir baie mense met swak sig is Android se grootste lettertipe steeds te klein. BigFont stel dit op enige waarde van 100% tot 1000% in alle apps, gratis en sonder root. Die vergrootglas gebruik die kamera om briewe, etikette en rekeninge tot 8 keer te vergroot, het 'n flitslig, 'n vriesknoppie en hoë kontras, en kan gedrukte teks hardop voorlees.
+P: Vir baie mense met swak sig is Android se grootste lettertipe steeds te klein. BigFont stel dit op enige waarde van 100% tot 1000% in alle apps, gratis en sonder root. Die vergrootglas gebruik die kamera om briewe, etikette en rekeninge tot 10 keer te vergroot, het 'n flitslig, 'n vriesknoppie en hoë kontras, en kan gedrukte teks hardop voorlees.
 S: Installeer BigFont :: Laai dit gratis van Google Play af. 'n Familielid kan dit vir jou opstel.
 S: Kies 'n grootte :: Doen die oogtoets van 30 sekondes of tik 'n persentasie in en kyk na die voorskou.
 S: Tik op Pas toe :: Laat een keer toe dat stelselinstellings verander word. Alle apps sal die nuwe grootte gebruik.

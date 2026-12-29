@@ -15,7 +15,7 @@ H: Böyük düymələri olan daha sadə ekran
 P: BigFont-da indi cəmi iki tab var. Yazı ölçüsü tabı hazırda istifadə etdiyiniz ölçünü və hazır ölçülərin siyahısını göstərir. Hər ölçünün yanında bir nümunə sətri var, beləliklə Tətbiq et düyməsinə toxunmazdan əvvəl yazının nə qədər böyük olacağını görürsünüz. Alətlər tabında qalan hər şey var. Düymələr böyük, sözlər qısadır və telefonun yazısı çox böyük olsa belə, tətbiqdən istifadə etmək asandır.
 H: 50%-dən 500%-ə qədər istənilən ölçü və geri qaytarmaq üçün bir toxunuş
 P: Xüsusi ölçü ekranında sürgünü hərəkət etdirir və ya artı və mənfiyə toxunursunuz, nümunə söhbət nəticəni dərhal göstərir. Android özü yeni telefonlarda 200%-də, köhnə telefonlarda isə təxminən 130%-də dayanır. BigFont sistemin yazı ölçüsünə uyğun işləyən bütün tətbiqlərdə 500%-ə qədər çıxır və root tələb etmir.
-P: Ölçünü tətbiq etdikdən sonra BigFont yeni ölçünü bildirir və Geri qaytar düyməsini göstərir. Yazı çox böyük və ya çox kiçikdirsə, bir toxunuş əvvəlki ölçünü qaytarır. 200%-dən yuxarı bəzi tətbiqlər sözləri kəsə bilər, buna görə tətbiq sizi əvvəlcədən xəbərdar edir və həmişə adi ölçüyə qayıda bilərsiniz.
+P: Ölçünü tətbiq etdikdən sonra BigFont yeni ölçünü bildirir və Geri qaytar düyməsini göstərir. Yazı çox böyük və ya çox kiçikdirsə, bir toxunuş əvvəlki ölçünü qaytarır.
 H: Kağızları oxu: məktublar, hesablar və dərman qutuları səsli oxunur
 P: Kağız üzərindəki xırda yazını oxumaq çox vaxt telefondan daha çətindir. Kağızları oxu alətini açın, kameranı məktuba, hesaba və ya dərman qutusuna tutun və şəkil çəkin. BigFont sözləri tapır, böyük yazı ilə göstərir və səsli oxuyur. Telefonda artıq olan şəkli də seçə bilərsiniz.
 H: Ekranı oxu: istənilən ekranı səsli oxuyan dairəvi düymə

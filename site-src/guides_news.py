@@ -63,7 +63,7 @@ H: A simpler screen with big buttons
 P: BigFont now has only two tabs. Text size shows the size you use now and a list of ready sizes, each with a sample line, so you see how big it is before you tap Apply. Tools holds everything else. The buttons are large, the words are short, and the app stays easy to use even when the text of the phone is very large.
 H: Any size from 50% to 500%, and one tap to undo
 P: On the Custom size screen you move a slider or tap plus and minus, and a sample chat shows the result at once. Android itself stops at 200% on new phones and at about 130% on older ones. BigFont goes up to 500% in all apps that follow the system text size, and it needs no root.
-P: After you apply a size, BigFont tells you the new size and shows an Undo button. If the text is too big or too small, one tap brings back the size you had before. Above 200% some apps may cut off words, so the app warns you first, and you can always go back to the normal size.
+P: After you apply a size, BigFont tells you the new size and shows an Undo button. If the text is too big or too small, one tap brings back the size you had before.
 H: Read papers: letters, bills and medicine boxes read aloud
 P: Small print on paper is often harder to read than the phone. Open Read papers, point the camera at a letter, a bill or a medicine box and take a picture. BigFont finds the words, shows them in large text and reads them aloud. You can also choose a photo that is already on the phone.
 H: Read screen: a round button that reads any screen aloud

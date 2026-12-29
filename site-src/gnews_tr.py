@@ -15,7 +15,7 @@ H: Büyük düğmeli daha sade bir ekran
 P: BigFont'ta artık yalnızca iki sekme var. Yazı boyutu sekmesi şu an kullandığınız boyutu ve hazır boyutların listesini gösterir. Her boyutun yanında bir örnek satır bulunur, böylece Uygula'ya dokunmadan önce ne kadar büyük olduğunu görürsünüz. Araçlar sekmesinde geri kalan her şey yer alır. Düğmeler büyük, kelimeler kısadır ve telefonun yazısı çok büyük olsa bile uygulama kolay kullanılır.
 H: %50 ile %500 arasında istediğiniz boyut, geri almak için tek dokunuş
 P: Özel boyut ekranında kaydırıcıyı hareket ettirir veya artı ve eksiye dokunursunuz, örnek bir sohbet sonucu hemen gösterir. Android'in kendisi yeni telefonlarda %200'de, eski telefonlarda yaklaşık %130'da durur. BigFont, sistem yazı boyutunu izleyen tüm uygulamalarda %500'e kadar çıkar ve root gerektirmez.
-P: Bir boyut uyguladıktan sonra BigFont yeni boyutu söyler ve bir Geri al düğmesi gösterir. Yazı çok büyük veya çok küçük olduysa tek dokunuş önceki boyutu geri getirir. %200'ün üzerinde bazı uygulamalar kelimeleri kesebilir, bu yüzden uygulama sizi önceden uyarır ve her zaman normal boyuta dönebilirsiniz.
+P: Bir boyut uyguladıktan sonra BigFont yeni boyutu söyler ve bir Geri al düğmesi gösterir. Yazı çok büyük veya çok küçük olduysa tek dokunuş önceki boyutu geri getirir.
 H: Kâğıtları oku: mektuplar, faturalar ve ilaç kutuları sesli okunur
 P: Kâğıt üzerindeki küçük yazıları okumak çoğu zaman telefondan daha zordur. Kâğıtları oku'yu açın, kamerayı bir mektuba, faturaya veya ilaç kutusuna tutun ve fotoğraf çekin. BigFont kelimeleri bulur, büyük yazıyla gösterir ve sesli okur. Telefonda zaten bulunan bir fotoğrafı da seçebilirsiniz.
 H: Ekranı oku: her ekranı sesli okuyan yuvarlak bir düğme

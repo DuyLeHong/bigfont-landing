@@ -27,7 +27,7 @@ S: Installige BigFont :: Laadige see Google Playst tasuta alla ja avage.
 S: Lubage süsteemi seadete muutmine :: Android küsib seda ainult üks kord. Lülitage lüliti sisse ja minge rakendusse tagasi.
 S: Valige suurus :: Tehke nägemistest, valige loendist tase või sisestage oma protsent ja vaadake eelvaadet.
 S: Puudutage nuppu Rakenda :: Uus suurus ilmub kohe igas rakenduses, mis järgib süsteemi fondi suurust.
-P: Alustage mõõdukast väärtusest, näiteks 150 % või 200 %, ja kasutage seda ühe päeva. Väga suured suurused võivad mõnes rakenduses teksti ära lõigata, seega suurendage järk-järgult ja määrake väiksem suurus ainult nendele rakendustele.
+P: Alustage mõõdukast väärtusest, näiteks 150 % või 200 %, ja kasutage seda ühe päeva.
 H: Korduma kippuvad küsimused
 Q: Kas fondi suurus on sama mis kuvamissuurus? :: Ei. Fondi suurus muudab ainult teksti. Kuvamissuurus muudab kogu liidest, sealhulgas ikoone ja nuppe.
 Q: Miks mõni rakendus minu fondi suurust eirab? :: Mõned rakendused, peamiselt mängud ja oma kujundusega rakendused, kasutavad fikseeritud tekstisuurusi ega järgi süsteemi seadet. Kuvamissuurus või suurendus töötavad neis siiski.
@@ -89,7 +89,7 @@ P: Lülitage Seadetes jaotises Juurdepääsetavus sisse Suurendus. Otsetee või 
 H: 8. Laske telefonil endale ette lugeda
 P: Kui silmad on väsinud, on kuulata lihtsam kui lugeda. Funktsioon Vali ja kuula jaotises Juurdepääsetavus loeb ette kõik, mida ekraanil puudutate. TalkBack läheb kaugemale ja kirjeldab kõike, mis aitab inimesi, kes ekraani peaaegu ei näe.
 H: 9. Kasutage kaamerat paberi jaoks suurendusklaasina
-P: Väike kiri pole ainult telefonis. BigFont luup kasutab kaamerat, et suurendada ravimisilte, arveid ja menüüsid kuni 8 korda, sellel on taskulamp, pildi külmutamise nupp ja suur kontrastsus ning see suudab trükitud teksti ette lugeda.
+P: Väike kiri pole ainult telefonis. BigFont luup kasutab kaamerat, et suurendada ravimisilte, arveid ja menüüsid kuni 10 korda, sellel on taskulamp, pildi külmutamise nupp ja suur kontrastsus ning see suudab trükitud teksti ette lugeda.
 H: Kiire seadistus kahe minutiga
 S: Suurendage fondi suurust :: Seadetes jaotises Ekraan tõstke fondi suuruse liugurit või kasutage BigFont, kui vajate maksimumist rohkem.
 S: Lülitage sisse paks tekst :: Samas menüüs lülitage sisse paks tekst ja suure kontrastsusega tekst.

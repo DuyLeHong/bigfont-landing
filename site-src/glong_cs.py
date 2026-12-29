@@ -27,7 +27,7 @@ S: Nainstalujte BigFont :: Stáhněte si ji zdarma z Google Play a otevřete ji.
 S: Povolte změnu nastavení systému :: Android se na to zeptá jen jednou. Zapněte přepínač a vraťte se do aplikace.
 S: Vyberte velikost :: Udělejte si test zraku, vyberte stupeň ze seznamu nebo zadejte vlastní procento a podívejte se na náhled.
 S: Klepněte na Použít :: Nová velikost se okamžitě projeví ve všech aplikacích, které respektují systémovou velikost písma.
-P: Začněte s mírnou hodnotou, například 150 % nebo 200 %, a používejte ji jeden den. Velmi velké velikosti mohou v některých aplikacích text oříznout, proto zvyšujte postupně a menší velikost nastavte jen pro tyto aplikace.
+P: Začněte s mírnou hodnotou, například 150 % nebo 200 %, a používejte ji jeden den.
 H: Časté dotazy
 Q: Je velikost písma totéž co velikost zobrazení? :: Ne. Velikost písma mění jen text. Velikost zobrazení mění celé rozhraní včetně ikon a tlačítek.
 Q: Proč některé aplikace moji velikost písma ignorují? :: Některé aplikace, hlavně hry a aplikace s vlastním vzhledem, používají pevné velikosti textu a neřídí se systémovým nastavením. Velikost zobrazení nebo zvětšení v nich přesto funguje.
@@ -89,7 +89,7 @@ P: Zapněte Zvětšení v Nastavení v části Přístupnost. Zkratka nebo troji
 H: 8. Nechte telefon, ať vám čte
 P: Když jsou oči unavené, poslouchat je snazší než číst. Poslech vybraného textu v části Přístupnost přečte nahlas vše, na co na obrazovce klepnete. TalkBack jde dál a popisuje všechno, což pomáhá lidem, kteří obrazovku téměř nevidí.
 H: 9. Použijte fotoaparát jako lupu na papír
-P: Drobné písmo není jen v telefonu. Lupa v BigFont pomocí fotoaparátu zvětší štítky léků, účty a jídelní lístky až osmkrát, má svítilnu, tlačítko pro zmrazení obrazu a vysoký kontrast a umí číst tištěný text nahlas.
+P: Drobné písmo není jen v telefonu. Lupa v BigFont pomocí fotoaparátu zvětší štítky léků, účty a jídelní lístky až desetkrát, má svítilnu, tlačítko pro zmrazení obrazu a vysoký kontrast a umí číst tištěný text nahlas.
 H: Rychlé nastavení za dvě minuty
 S: Zvyšte velikost písma :: V Nastavení v části Displej posuňte posuvník velikosti písma nahoru, nebo použijte BigFont, pokud potřebujete víc než maximum.
 S: Zapněte tučný text :: Ve stejné nabídce zapněte tučný text a text s vysokým kontrastem.

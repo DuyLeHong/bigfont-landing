@@ -27,7 +27,7 @@ S: BigFont'u yükleyin :: Google Play'den ücretsiz indirin ve açın.
 S: Sistem ayarlarını değiştirme izni verin :: Android bunu yalnızca bir kez sorar. Anahtarı açın ve uygulamaya dönün.
 S: Bir boyut seçin :: Göz testini yapın, listeden bir boyut seçin veya Özel boyut'u kullanın, sonra önizlemeye bakın.
 S: Uygula'ya dokunun :: Yeni boyut, sistem yazı boyutuna uyan tüm uygulamalarda hemen görünür.
-P: %150 veya %200 gibi ölçülü bir değerle başlayın ve bir gün kullanın. Sonra adım adım büyütün; bir uygulamada yazılar ekrana sığmazsa yalnızca o uygulamaya daha küçük bir boyut verin.
+P: %150 veya %200 gibi ölçülü bir değerle başlayın ve bir gün kullanın.
 H: Sık sorulan sorular
 Q: Yazı tipi boyutu ile görüntü boyutu aynı şey mi? :: Hayır. Yazı tipi boyutu yalnızca yazıyı büyütür. Görüntü boyutu ise simgeler ve düğmeler dahil tüm arayüzü büyütür.
 Q: Bazı uygulamalarda yazı neden büyümüyor? :: Çoğunlukla oyunlar ve kendine özgü tasarımı olan birkaç uygulama sabit yazı boyutu kullanır ve sistem ayarına uymaz. Bunlarda görüntü boyutu veya büyütme yine de işe yarar.
@@ -89,7 +89,7 @@ P: Ayarlar'da Erişilebilirlik bölümünden Büyütme'yi açın. Bir kısayolla
 H: 8. Telefon size sesli okusun
 P: Gözleriniz yorgunken dinlemek okumaktan kolaydır. Erişilebilirlik bölümündeki Seç ve Dinle, ekranda dokunduğunuz her şeyi sesli okur. TalkBack daha da ileri gider ve ekrandaki her şeyi seslendirir; ekranı neredeyse hiç göremeyenlere yardımcı olur.
 H: 9. Kamerayı kâğıttaki yazılar için büyüteç yapın
-P: Küçük yazılar yalnızca telefonda değildir. BigFont'taki büyüteç, kamerayı kullanarak ilaç kutularını, faturaları ve menüleri 8 kata kadar büyütür; el feneri, görüntü dondurma ve yüksek kontrast sunar, basılı yazıyı sesli de okuyabilir.
+P: Küçük yazılar yalnızca telefonda değildir. BigFont'taki büyüteç, kamerayı kullanarak ilaç kutularını, faturaları ve menüleri 10 kata kadar büyütür; el feneri, görüntü dondurma ve yüksek kontrast sunar, basılı yazıyı sesli de okuyabilir.
 H: İki dakikada hızlı kurulum
 S: Yazı boyutunu büyütün :: Ayarlar'da Ekran bölümünden yazı tipi boyutu kaydırıcısını yükseltin; sınır yetmiyorsa BigFont'u kullanın.
 S: Kalın metni açın :: Aynı menüde kalın metni ve yüksek kontrastlı metni açın.

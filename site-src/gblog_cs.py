@@ -142,7 +142,7 @@ P: Asistent Google umí hlasem volat, posílat zprávy, nastavovat budíky a ote
 H: 10. Jednoduchá plocha
 P: Odstraňte aplikace, které nepoužíváte, nechte si jednu stránku s velkými ikonami a nejdůležitější kontakty dejte na plochu. Méně nepořádku znamená méně hledání.
 H: Překročte limity s BigFont
-P: Pro mnoho slabozrakých je největší písmo Androidu stále příliš malé. BigFont ho nastaví na libovolnou hodnotu od 100 % do 1000 % ve všech aplikacích, zdarma a bez rootu. Její lupa pomocí fotoaparátu zvětší dopisy, etikety a účty až 8x, má svítilnu, tlačítko zmrazení a vysoký kontrast a umí číst tištěný text nahlas.
+P: Pro mnoho slabozrakých je největší písmo Androidu stále příliš malé. BigFont ho nastaví na libovolnou hodnotu od 100 % do 1000 % ve všech aplikacích, zdarma a bez rootu. Její lupa pomocí fotoaparátu zvětší dopisy, etikety a účty až 10x, má svítilnu, tlačítko zmrazení a vysoký kontrast a umí číst tištěný text nahlas.
 S: Nainstalujte BigFont :: Stáhněte si ji zdarma z Google Play. Nastavit vám ji může i někdo z rodiny.
 S: Vyberte velikost :: Udělejte si 30sekundový test zraku nebo zadejte procenta a podívejte se na náhled.
 S: Klepněte na Použít :: Jednou povolte úpravu nastavení systému. Všechny aplikace budou používat novou velikost.

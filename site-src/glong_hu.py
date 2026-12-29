@@ -27,7 +27,7 @@ S: Telepítse a BigFontot :: Töltse le ingyen a Google Playről, és nyissa meg
 S: Engedélyezze a rendszerbeállítások módosítását :: Az Android ezt csak egyszer kéri. Kapcsolja be a kapcsolót, és térjen vissza az alkalmazásba.
 S: Válasszon méretet :: Végezze el a látástesztet, válasszon szintet a listából, vagy írja be a saját százalékát, majd nézze meg az előnézetet.
 S: Koppintson az Alkalmaz gombra :: Az új méret azonnal megjelenik minden alkalmazásban, amely követi a rendszer betűméretét.
-P: Kezdje mérsékelt értékkel, például 150%-kal vagy 200%-kal, és használja egy napig. A nagyon nagy méretek egyes alkalmazásokban levághatják a szöveget, ezért fokozatosan növelje, és csak azokhoz az alkalmazásokhoz állítson be kisebb méretet.
+P: Kezdje mérsékelt értékkel, például 150%-kal vagy 200%-kal, és használja egy napig.
 H: Gyakori kérdések
 Q: A betűméret ugyanaz, mint a megjelenítési méret? :: Nem. A betűméret csak a szöveget méretezi. A megjelenítési méret a teljes felületet méretezi, az ikonokkal és a gombokkal együtt.
 Q: Miért hagyja figyelmen kívül néhány alkalmazás a betűméretemet? :: Néhány alkalmazás, főleg játékok és saját megjelenésű alkalmazások, rögzített szövegméretet használ, és nem követi a rendszerbeállítást. A megjelenítési méret vagy a nagyítás ezekben is működik.
@@ -89,7 +89,7 @@ P: Kapcsolja be a Nagyítást a Beállítások Kisegítő lehetőségek részéb
 H: 8. Hagyja, hogy a telefon felolvasson
 P: Amikor fáradt a szeme, hallgatni könnyebb, mint olvasni. A Kisegítő lehetőségek Felolvasás funkciója hangosan felolvas mindent, amit a képernyőn megérint. A TalkBack ennél tovább megy, és mindent leír, ami azoknak segít, akik alig látják a képernyőt.
 H: 9. Használja a kamerát nagyítóként a papírhoz
-P: Apró betű nem csak a telefonon van. A BigFont nagyítója a kamerával akár 8-szorosára nagyítja a gyógyszercímkéket, számlákat és étlapokat, zseblámpával, kimerevítő gombbal és nagy kontraszttal, és fel is tudja olvasni a nyomtatott szöveget.
+P: Apró betű nem csak a telefonon van. A BigFont nagyítója a kamerával akár 10-szeresére nagyítja a gyógyszercímkéket, számlákat és étlapokat, zseblámpával, kimerevítő gombbal és nagy kontraszttal, és fel is tudja olvasni a nyomtatott szöveget.
 H: Gyors beállítás két perc alatt
 S: Növelje a betűméretet :: A Beállítások Kijelző részében húzza feljebb a betűméret csúszkáját, vagy használja a BigFontot, ha a maximumnál többre van szüksége.
 S: Kapcsolja be a félkövér szöveget :: Ugyanabban a menüben kapcsolja be a félkövér szöveget és a nagy kontrasztú szöveget.

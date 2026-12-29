@@ -31,7 +31,7 @@ P: Mund t'i mbani të dyja aplikacionet, por lëreni vetëm njërin të ndryshoj
 H: Pyetje të shpeshta
 Q: A është BigFont vërtet falas në 300%, 400% dhe 500%? :: Po. Çdo madhësi nga 50% deri në 500% është falas në BigFont.
 Q: A funksionon BigFont në telefonat Samsung, Xiaomi, Honor dhe Motorola? :: Po. BigFont funksionon në Android 7.0 e lart, në telefona, tableta dhe telefona të palosshëm të të gjitha markave kryesore, pa root.
-Q: A do të duken keq aplikacionet me tekst shumë të madh? :: Mbi 200% disa aplikacione mund t'i presin fjalët, prandaj BigFont ju paralajmëron më parë. Provoni fillimisht 150% ose 200% dhe përdorni Zhbëj nëse është tepër.
+Q: A do të duken keq aplikacionet me tekst shumë të madh? :: Provoni fillimisht 150% ose 200% dhe përdorni Zhbëj nëse është tepër.
 Q: A mund ta përdor BigFont së bashku me Big Font (change font size)? :: Mund t'i instaloni të dyja, por lëreni vetëm njërin të caktojë madhësinë e tekstit. Përndryshe një aplikacion mund ta ndryshojë madhësinë e caktuar nga tjetri.
 ''', '''
 T: Një aplikacion zmadhues më i mirë për shkrimin e imët: BigFont e lexon me zë

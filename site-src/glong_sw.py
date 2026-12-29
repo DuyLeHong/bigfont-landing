@@ -27,7 +27,7 @@ S: Sakinisha BigFont :: Ipakue bila malipo kutoka Google Play na uifungue.
 S: Ruhusu kubadilisha mipangilio ya mfumo :: Android huuliza mara moja tu. Washa swichi kisha urudi kwenye programu.
 S: Chagua ukubwa :: Fanya kipimo cha macho, chagua ngazi kwenye orodha au andika asilimia yako mwenyewe, kisha angalia onyesho la kukagua.
 S: Gusa Tumia :: Ukubwa mpya huonekana mara moja kwenye kila programu inayoheshimu ukubwa wa fonti ya mfumo.
-P: Anza na thamani ya wastani kama 150% au 200% na uitumie kwa siku moja. Ukubwa mkubwa sana unaweza kukata maandishi kwenye baadhi ya programu, kwa hiyo ongeza taratibu na uweke ukubwa mdogo kwa programu hizo pekee.
+P: Anza na thamani ya wastani kama 150% au 200% na uitumie kwa siku moja.
 H: Maswali yanayoulizwa mara kwa mara
 Q: Je, ukubwa wa fonti ni sawa na ukubwa wa onyesho? :: Hapana. Ukubwa wa fonti hubadilisha maandishi pekee. Ukubwa wa onyesho hubadilisha kiolesura chote, pamoja na aikoni na vitufe.
 Q: Kwa nini baadhi ya programu hupuuza ukubwa wa fonti yangu? :: Programu chache, hasa michezo na programu zenye muundo wake, hutumia ukubwa wa maandishi usiobadilika na hazifuati mpangilio wa mfumo. Ukubwa wa onyesho au ukuzaji bado hufanya kazi ndani yake.
@@ -89,7 +89,7 @@ P: Washa Ukuzaji kwenye Mipangilio, chini ya Ufikivu. Njia ya mkato au kugusa ma
 H: 8. Acha simu ikusomee
 P: Macho yakichoka, kusikiliza ni rahisi kuliko kusoma. Chagua ili Izungumze, chini ya Ufikivu, husoma kwa sauti chochote unachogusa kwenye skrini. TalkBack huenda mbali zaidi na hueleza kila kitu, jambo linalowasaidia watu wasioweza kuiona skrini vizuri.
 H: 9. Tumia kamera kama kioo cha kukuza kwa karatasi
-P: Maandishi madogo hayako kwenye simu pekee. Kikuzaji cha BigFont hutumia kamera kukuza lebo za dawa, bili na menyu hadi mara 8, kina tochi, kitufe cha kugandisha picha na utofautishaji wa juu, na kinaweza kusoma kwa sauti maandishi yaliyochapishwa.
+P: Maandishi madogo hayako kwenye simu pekee. Kikuzaji cha BigFont hutumia kamera kukuza lebo za dawa, bili na menyu hadi mara 10, kina tochi, kitufe cha kugandisha picha na utofautishaji wa juu, na kinaweza kusoma kwa sauti maandishi yaliyochapishwa.
 H: Usanidi wa haraka ndani ya dakika mbili
 S: Ongeza ukubwa wa fonti :: Kwenye Mipangilio, chini ya Skrini, pandisha kitelezi cha ukubwa wa fonti, au tumia BigFont ikiwa unahitaji zaidi ya kiwango cha juu.
 S: Washa maandishi mazito :: Kwenye menyu ileile, washa maandishi mazito na maandishi yenye utofautishaji wa juu.

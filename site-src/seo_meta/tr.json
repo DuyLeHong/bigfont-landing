@@ -1,7 +1,7 @@
 {
 "bigger-text-than-android-maximum": {"t": "Android'de yazı boyutu en büyükten fazla nasıl büyütülür", "d": "Android'in en büyük yazı boyutu yetmiyor mu? Ücretsiz BigFont ile tüm uygulamalarda yazıyı %500'e kadar büyütün. Root gerekmez, bir dakikada hazır."},
 "set-up-phone-for-elderly-parents": {"t": "Yaşlılar için telefon ayarları: büyük yazı", "d": "Anne babanızın Android telefonunu 4 adımda ayarlayın: tüm uygulamalarda büyük yazı, her uygulamaya uygun boyut ve küçük yazılar için büyüteç."},
-"phone-camera-magnifier-read-aloud": {"t": "Telefonu büyüteç yapma: yazıyı büyütür, sesli okur", "d": "Android telefonu büyütece çevirin: ilaç prospektüsü, menü ve faturalarda 8 kata kadar yakınlaştırma, ışık, kontrast ve sesli okuma."},
+"phone-camera-magnifier-read-aloud": {"t": "Telefonu büyüteç yapma: yazıyı büyütür, sesli okur", "d": "Android telefonu büyütece çevirin: ilaç prospektüsü, menü ve faturalarda 10 kata kadar yakınlaştırma, ışık, kontrast ve sesli okuma."},
 "make-android-phone-easier-to-read": {"t": "Telefonda yazılar küçük mü? Yazı büyütmenin 9 yolu", "d": "Android telefonu daha rahat okunur yapın: daha büyük ve kalın yazı, büyük düğmeler, kontrast, koyu tema, yakınlaştırma, sesli okuma ve büyüteç."},
 "font-size-vs-display-size-android": {"t": "Android yazı tipi boyutu ve görüntü boyutu farkı", "d": "Yazı tipi boyutu, görüntü boyutu, kalın yazı ve büyütme farklı şeyler yapar. Android'de her ayarın neyi değiştirdiğini ve hangisinden başlayacağınızı görün."},
 "different-font-size-for-each-app-android": {"t": "Android'de her uygulamaya ayrı yazı boyutu", "d": "Android'de tek bir yazı boyutu vardır. Her uygulamaya ayrı boyut verin: sohbet uygulamasında büyük, haritada normal. Ücretsiz BigFont ile."},
