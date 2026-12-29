@@ -1,0 +1,62 @@
+{
+"android-accessibility-settings-for-low-vision": {
+"t": "Zəif görənlər üçün Android: 10 əlçatımlılıq ayarı"
+},
+"android-read-text-aloud": {
+"t": "Android-də mətni səsli oxutmaq: necə aktiv edilir"
+},
+"best-font-size-for-reading-on-phone": {
+"t": "Telefonda oxumaq üçün ən yaxşı şrift ölçüsü hansıdır?"
+},
+"big-font-change-font-size-alternative": {
+"t": "Big Font (change font size) üçün pulsuz alternativ"
+},
+"big-launcher-alternative-seniors": {
+"t": "BIG Launcher-ə alternativ: yaşlılar üçün asan telefon"
+},
+"bigger-text-than-android-maximum": {
+"t": "Android-də şrifti maksimumdan necə böyütmək olar"
+},
+"biggy-5-50-new-design-read-aloud-call-family": {
+"t": "BigFont 5.50: yeni görünüş, 500%-ə qədər mətn"
+},
+"dark-mode-or-light-mode-for-eyes": {
+"t": "Tünd rejim, yoxsa açıq rejim: gözlər üçün hansı yaxşıdır?"
+},
+"different-font-size-for-each-app-android": {
+"t": "Android-də hər tətbiq üçün ayrı şrift ölçüsü"
+},
+"font-size-vs-display-size-android": {
+"t": "Şrift ölçüsü və ekran ölçüsü: fərq nədir?"
+},
+"magnifier-app-alternative-reads-aloud": {
+"t": "Xırda yazılar üçün səsli oxuyan böyüdücü tətbiqi"
+},
+"make-android-phone-easier-to-read": {
+"t": "Telefonda yazılar kiçikdir? Şrifti böyütməyin 9 yolu"
+},
+"make-web-pages-bigger-android-browser": {
+"t": "Android-də Chrome-da şrifti necə böyütmək olar"
+},
+"make-whatsapp-text-bigger": {
+"t": "Android-də WhatsApp şriftini necə böyütmək olar"
+},
+"phone-camera-magnifier-read-aloud": {
+"t": "Telefonda böyüdücü: mətni böyüdür və səsli oxuyur"
+},
+"phone-eye-strain-20-20-20-rule": {
+"t": "Telefondan gözlər yorulur? 20-20-20 qaydası"
+},
+"phone-text-size-changed-by-itself-reset": {
+"t": "Telefonda şrift özü dəyişdi? Necə qaytarmaq olar"
+},
+"read-phone-screen-in-sunlight": {
+"t": "Günəşdə telefon ekranı görünmür? Nə etməli"
+},
+"set-up-phone-for-elderly-parents": {
+"t": "Yaşlı valideynlər üçün telefonu necə qurmaq olar"
+},
+"why-phone-text-is-harder-to-read-after-40": {
+"t": "40 yaşdan sonra telefonda oxumaq niyə çətinləşir"
+}
+}

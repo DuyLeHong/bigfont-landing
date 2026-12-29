@@ -176,6 +176,10 @@ def blog_photo(i, title, slugs=None, photos=None):
     return (f'{BASE}img/blog/{slug}.jpg',
             f'<figure class="gfig wide photo"><img src="/img/blog/{slug}.webp" width="{w}" height="{h}" alt="{e(title)}" fetchpriority="high">'
             f'<figcaption>📷 <a href="{link}" rel="nofollow noopener">{e(who)} / Unsplash</a></figcaption></figure>\n')
+from guides_photos import GUIDE_PHOTOS
+def guide_photo(slug, title):   # real photo under the answer of a how-to guide; not the sharing picture (that stays the phone screen)
+    if slug not in GUIDE_PHOTOS: return ''
+    return blog_photo(0, title, [slug], [GUIDE_PHOTOS[slug]])[1].replace(' fetchpriority="high"', ' loading="lazy"')
 # only release article pages carry this CSS (same reason as PHOTO_CSS)
 NEWS_CSS = ('.shots3{display:flex;gap:12px;justify-content:center;margin:0 auto 26px;max-width:720px}.shots3 img{width:100%;height:auto;border-radius:16px;border:1px solid var(--line)}'
             '.shots3 a{flex:1 1 0;min-width:0}.nfigs{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin:8px 0 24px}'
@@ -202,6 +206,17 @@ def news_shots(i, k):
 def news_img(i, lang, sizes, n_, alt, lazy=True):
     w, h = sizes[n_]
     return f'<img src="/img/news/{NW.NEWS_VER[i]}/{lang}/{NW.SHOT_URL.get(n_, n_)}.webp" width="{w}" height="{h}" {"loading=\"lazy\" decoding=\"async\"" if lazy else "fetchpriority=\"high\""} alt="{e(alt)}">'
+# ---- search titles and descriptions: seo_meta/<lang>.json = {slug: {"t": title, "d": description}} (both optional) ----
+# The <title>, meta description and social cards use them; the h1 and the article text stay as written.
+# A title here is short and starts with the words people type into a search engine in that language.
+SM = {}
+_smd = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'seo_meta')
+if os.path.isdir(_smd):
+    for f_ in sorted(os.listdir(_smd)):
+        if f_.endswith('.json'): SM[f_[:-5]] = cap500(json.load(open(os.path.join(_smd, f_), encoding='utf-8')))
+def seo(k, slug, g_):
+    m = SM.get(k, {}).get(slug, {})
+    return m.get('t') or g_['title'], m.get('d') or g_['desc']
 def HT(k,c): return {'es':'es','zh-TW':'zh-TW'}.get(k, c['html_lang'])
 def url(c): return BASE + c['path']
 def gpath(c,n): return f'{c["path"]}guides/{SLUGS[n]}/'
@@ -342,6 +357,7 @@ for k, c in C.items():
     # ---- guide articles ----
     for n, g_ in enumerate(G[k]['arts']):
         u = gurl(c, n)
+        mt_, md_ = seo(k, SLUGS[n], g_)
         galts = ''.join(f'<link rel="alternate" hreflang="{HT(kk,o)}" href="{gurl(o,n)}">\n' for kk,o in C.items()) + f'<link rel="alternate" hreflang="x-default" href="{gurl(C["en"],n)}">\n'
         glangs = ''.join(f'<a href="/{gpath(o,n)}" hreflang="{HT(kk,o)}" lang="{o["html_lang"]}"{" aria-current=\"page\"" if kk==k else ""}>{e(o["lname"])}</a>' for kk,o in C.items())
         ogimg = f"{BASE}img/{c['shots']}/og.jpg"
@@ -359,7 +375,7 @@ for k, c in C.items():
         if ul: xb.append('</ul>')
         xbody = ''.join(xb); xtoc = '<nav class="toc"><ul>' + ''.join(f'<li><a href="#s{i}">{e(h)}</a></li>' for i, h in enumerate(heads, 1)) + '</ul></nav>\n' if heads else ''
         gtxt = ' '.join([g_['answer']] + [x for s_ in g_['steps'] for x in s_] + [g_['tip']] + [v for kd, v in more_els if kd != 'Q'])
-        l_art = {"@context":"https://schema.org","@type":"Article","headline":g_['title'],"description":g_['desc'],"inLanguage":c['html_lang'],"datePublished":"2026-12-12","dateModified":TODAY,"image":[figurl, ogimg],"mainEntityOfPage":u,"wordCount":len(gtxt.split()),"articleBody":gtxt,"author":{"@id":BASE+"#org"},"publisher":{"@id":BASE+"#org"},"about":{"@id":BASE+"#app"}}
+        l_art = {"@context":"https://schema.org","@type":"Article","headline":g_['title'],"description":md_,"inLanguage":c['html_lang'],"datePublished":"2026-12-12","dateModified":TODAY,"image":[figurl, ogimg],"mainEntityOfPage":u,"wordCount":len(gtxt.split()),"articleBody":gtxt,"author":{"@id":BASE+"#org"},"publisher":{"@id":BASE+"#org"},"about":{"@id":BASE+"#app"}}
         l_vid = vld(g_['title']+" – "+c['app'],g_['desc'],c['html_lang'])
         l_how = {"@context":"https://schema.org","@type":"HowTo","name":g_['title'],"description":g_['answer'],"inLanguage":c['html_lang'],"totalTime":"PT2M","tool":[{"@type":"HowToTool","name":c['app']}],"step":[{"@type":"HowToStep","position":i,"name":t,"text":p_,"url":f"{u}#step{i}"} for i,(t,p_) in enumerate(g_['steps'],1)]}
         l_faq = {"@context":"https://schema.org","@type":"FAQPage","inLanguage":c['html_lang'],"mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":x}} for q,x in faqs]}
@@ -374,16 +390,16 @@ for k, c in C.items():
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{e(g_['title'])} | {e(c['app'])}</title>
-<meta name="description" content="{e(g_['desc'])}">
+<title>{e(mt_)} | BigFont</title>
+<meta name="description" content="{e(md_)}">
 <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1">
 <link rel="canonical" href="{u}">
 {galts}<meta name="google-play-app" content="app-id={PKG}">
 <meta name="theme-color" content="#14213d">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="BigFont">
-<meta property="og:title" content="{e(g_['title'])}">
-<meta property="og:description" content="{e(g_['desc'])}">
+<meta property="og:title" content="{e(mt_)}">
+<meta property="og:description" content="{e(md_)}">
 <meta property="og:url" content="{u}">
 <meta property="og:image" content="{ogimg}">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
@@ -392,15 +408,15 @@ for k, c in C.items():
 <meta property="article:published_time" content="2026-12-12">
 <meta property="article:modified_time" content="{TODAY}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{e(g_['title'])}">
-<meta name="twitter:description" content="{e(g_['desc'])}">
+<meta name="twitter:title" content="{e(mt_)}">
+<meta name="twitter:description" content="{e(md_)}">
 <meta name="twitter:image" content="{ogimg}">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM summary">
 <meta name="author" content="FAVAS Group">
 <meta name="msvalidate.01" content="CFE8EEFEFA3812BCB5A4E65E6F46AE80">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-{FS_HEAD}<style>{CSS}{PIC_CSS}</style>
+{FS_HEAD}<style>{CSS}{PHOTO_CSS if SLUGS[n] in GUIDE_PHOTOS else ''}{PIC_CSS}</style>
 {glds}</head>
 <body>
 <header class="top"><div class="wrap"><a class="brand" href="/{c['path']}"><img src="/icon-96.webp" width="40" height="40" alt="">{e(c['app'])}</a>
@@ -410,7 +426,7 @@ for k, c in C.items():
 <nav class="crumb"><a href="/{c['path']}">{e(c['app'])}</a> {c['sep']} <a href="/{c['path']}#guides">{e(G[k]['label'])}</a></nav>
 <h1>{e(g_['title'])}</h1>
 <p class="answer">{e(g_['answer'])}</p>
-<div class="video"><iframe src="{vsrc(k,c)}" title="{e(g_['title'])}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+{guide_photo(SLUGS[n], g_['title'])}<div class="video"><iframe src="{vsrc(k,c)}" title="{e(g_['title'])}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
 {xtoc}{fig}
 <ol class="steps">{gsteps}</ol>
 <p class="tip"><span aria-hidden="true">💡</span> {e(g_['tip'])}</p>
@@ -433,6 +449,7 @@ for k, c in C.items():
     # ---- long guide articles ----
     for n, g_ in enumerate(GL.get(k, [])):
         u = lurl(c, n)
+        mt_, md_ = seo(k, LSLUGS[n], g_)
         LK = [(kk,o) for kk,o in C.items() if len(GL.get(kk,[])) > n]
         galts = ''.join(f'<link rel="alternate" hreflang="{HT(kk,o)}" href="{lurl(o,n)}">\n' for kk,o in LK) + (f'<link rel="alternate" hreflang="x-default" href="{lurl(C["en"],n)}">\n' if n < MF else '')
         glangs = ''.join(f'<a href="/{lpath(o,n)}" hreflang="{HT(kk,o)}" lang="{o["html_lang"]}"{" aria-current=\"page\"" if kk==k else ""}>{e(o["lname"])}</a>' for kk,o in LK)
@@ -457,9 +474,10 @@ for k, c in C.items():
             ogimg, photo = blog_photo(n - MF, g_['title'], MK.MARKET_SLUGS, MK.MARKET_PHOTOS) if market else blog_photo(n - TF, g_['title'], TP.TIPS_SLUGS, TP.TIPS_PHOTOS)
         else:
             fig, figurl = gfig('l', n, g_['title'])
+            photo = guide_photo(LSLUGS[n], g_['title'])
         if blog:
             ogimg, photo = blog_photo(n - 3, g_['title'])
-        l_art = {"@context":"https://schema.org","@type":"Article","headline":g_['title'],"description":g_['desc'],"inLanguage":c['html_lang'],"datePublished":pub,"dateModified":TODAY,"image":([ogimg, figurl] if blog or alt or tips or market else [figurl, ogimg]),"mainEntityOfPage":u,"wordCount":words,"articleBody":body_txt,"author":{"@id":BASE+"#org"},"publisher":{"@id":BASE+"#org"},"about":{"@id":BASE+"#app"},"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer"]}}
+        l_art = {"@context":"https://schema.org","@type":"Article","headline":g_['title'],"description":md_,"inLanguage":c['html_lang'],"datePublished":pub,"dateModified":TODAY,"image":([ogimg, figurl] if blog or alt or tips or market else [figurl, ogimg]),"mainEntityOfPage":u,"wordCount":words,"articleBody":body_txt,"author":{"@id":BASE+"#org"},"publisher":{"@id":BASE+"#org"},"about":{"@id":BASE+"#app"},"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer"]}}
         l_vid = vld(g_['title']+" – "+c['app'],g_['desc'],c['html_lang'])
         l_how = {"@context":"https://schema.org","@type":"HowTo","name":g_['title'],"description":g_['answer'],"inLanguage":c['html_lang'],"totalTime":"PT2M","tool":[{"@type":"HowToTool","name":c['app']}],"step":[{"@type":"HowToStep","position":i,"name":t,"text":p_,"url":f"{u}#step{i}"} for i,(t,p_) in enumerate(g_['steps'],1)]}
         l_faq = {"@context":"https://schema.org","@type":"FAQPage","inLanguage":c['html_lang'],"mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":x}} for q,x in g_['faq']]}
@@ -495,16 +513,16 @@ for k, c in C.items():
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{e(g_['title'])} | {e(c['app'])}</title>
-<meta name="description" content="{e(g_['desc'])}">
+<title>{e(mt_)} | BigFont</title>
+<meta name="description" content="{e(md_)}">
 <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1">
 <link rel="canonical" href="{u}">
 {galts}<meta name="google-play-app" content="app-id={PKG}">
 <meta name="theme-color" content="#14213d">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="BigFont">
-<meta property="og:title" content="{e(g_['title'])}">
-<meta property="og:description" content="{e(g_['desc'])}">
+<meta property="og:title" content="{e(mt_)}">
+<meta property="og:description" content="{e(md_)}">
 <meta property="og:url" content="{u}">
 <meta property="og:image" content="{ogimg}">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
@@ -513,15 +531,15 @@ for k, c in C.items():
 <meta property="article:published_time" content="{pub}">
 <meta property="article:modified_time" content="{TODAY}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{e(g_['title'])}">
-<meta name="twitter:description" content="{e(g_['desc'])}">
+<meta name="twitter:title" content="{e(mt_)}">
+<meta name="twitter:description" content="{e(md_)}">
 <meta name="twitter:image" content="{ogimg}">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM summary">
 <meta name="author" content="FAVAS Group">
 <meta name="msvalidate.01" content="CFE8EEFEFA3812BCB5A4E65E6F46AE80">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-{FS_HEAD}<style>{CSS}{PHOTO_CSS + PIC_CSS if blog or tips or market else NEWS_CSS if news else PHOTO_CSS + NEWS_CSS if alt else PIC_CSS}</style>
+{FS_HEAD}<style>{CSS}{PHOTO_CSS + PIC_CSS if blog or tips or market else NEWS_CSS if news else PHOTO_CSS + NEWS_CSS if alt else (PHOTO_CSS if LSLUGS[n] in GUIDE_PHOTOS else '') + PIC_CSS}</style>
 {glds}</head>
 <body>
 <header class="top"><div class="wrap"><a class="brand" href="/{c['path']}"><img src="/icon-96.webp" width="40" height="40" alt="">{e(c['app'])}</a>
