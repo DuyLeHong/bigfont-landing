@@ -83,7 +83,6 @@ L: Große Schrift in allen Apps: BigFont, von 50 % bis 500 %. BIG Launcher vergr
 L: Familie mit einem Fingertipp anrufen: beide.
 L: Bildschirm und Papiere vorlesen: BigFont.
 L: Einrichten vom eigenen Handy per Link oder QR-Code: BigFont.
-L: SOS-Taste und ein frei gestaltbarer Startbildschirm: BIG Launcher, falls Sie das brauchen.
 L: Preis: BigFont ist kostenlos. BIG Launcher hat eine eingeschränkte Gratisversion und eine kostenpflichtige Vollversion.
 P: Die Angaben zur anderen App stammen von ihrer Google-Play-Seite im Dezember 2026 und können sich ändern.
 H: Für die Eltern einrichten, vom eigenen Handy aus
@@ -95,7 +94,6 @@ S: Die Familie in Familie anrufen eintragen :: Öffnen Sie Werkzeuge, dann Famil
 S: Die runde Taste zeigen :: Schalten Sie Bildschirm vorlesen ein und zeigen Sie, wie ein Fingertipp genügt, um eine Nachricht vorlesen zu lassen.
 H: Häufige Fragen
 Q: Ist BigFont ein Launcher? :: Nein. BigFont lässt den normalen Startbildschirm, wie er ist, und macht das Handy leichter zu lesen und zu bedienen. Sie können es zusammen mit einem Launcher nutzen, wenn Sie beides wollen.
-Q: Hat BigFont eine SOS-Taste? :: Nein. BigFont konzentriert sich aufs Lesen, auf große Schrift und auf Anrufe bei der Familie mit einem Fingertipp. Ist eine SOS-Taste unverzichtbar, ist ein Senioren-Launcher vielleicht die bessere Wahl.
 Q: Kann ich BigFont für meine Mutter aus der Ferne einrichten? :: Ja. Wählen Sie die Größe auf Ihrem Handy und schicken Sie sie als Link. Öffnet sie BigFont über den Link, ist die Größe schon fertig.
 Q: Ist BigFont kostenlos? :: Ja. Sie können BigFont kostenlos herunterladen und nutzen.
 ''')

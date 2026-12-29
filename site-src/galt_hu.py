@@ -83,7 +83,6 @@ L: Nagy betű minden alkalmazásban: BigFont, 50% és 500% között. A BIG Launc
 L: Családhívás egy koppintással: mindkettő.
 L: A képernyő és a papírlevelek felolvasása: BigFont.
 L: Beállítás a saját telefonjáról linkkel vagy QR-kóddal: BigFont.
-L: SOS gomb és teljesen testre szabható kezdőképernyő: BIG Launcher, ha szüksége van rájuk.
 L: Ár: a BigFont ingyenes. A BIG Launchernek korlátozott ingyenes és fizetős teljes verziója van.
 P: A másik alkalmazás adatai a Google Play-oldaláról származnak 2026 decemberéből, és változhatnak.
 H: Állítsa be a szülőnek a saját telefonjáról
@@ -95,7 +94,6 @@ S: Adja hozzá a családot a Család hívásához :: Nyissa meg az Eszközöket,
 S: Mutassa meg a kerek gombot :: Kapcsolja be a Képernyő felolvasása funkciót, és mutassa meg, hogyan olvas fel egy koppintás egy üzenetet.
 H: Gyakori kérdések
 Q: Launcher a BigFont? :: Nem. A BigFont megtartja a megszokott kezdőképernyőt, és könnyebben olvashatóvá és használhatóvá teszi a telefont. Ha mindkettőt szeretné, launcherrel együtt is használhatja.
-Q: Van SOS gomb a BigFontban? :: Nincs. A BigFont az olvasásra, a nagy betűre és az egy koppintásos családhívásra összpontosít. Ha az SOS gomb nélkülözhetetlen, egy idősbarát launcher lehet a jó választás.
 Q: Beállíthatom a BigFontot távolról az édesanyámnak? :: Igen. Válassza ki a méretet a telefonján, és küldje el linkként. Amikor ő a linkről nyitja meg a BigFontot, a méret már készen áll.
 Q: Ingyenes a BigFont? :: Igen. A BigFont ingyen letölthető és használható.
 ''')

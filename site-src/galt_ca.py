@@ -83,7 +83,6 @@ L: Lletra gran a totes les aplicacions: BigFont, del 50 % al 500 %. BIG Launcher
 L: Trucades a la família amb un toc: totes dues.
 L: Llegir en veu alta la pantalla i les cartes en paper: BigFont.
 L: Configuració des del teu mòbil amb un enllaç o un codi QR: BigFont.
-L: Botó SOS i una pantalla d'inici totalment personalitzada: BIG Launcher, si els necessites.
 L: Preu: BigFont és gratis. BIG Launcher té una versió gratuïta limitada i una versió completa de pagament.
 P: Les dades de l'altra aplicació provenen de la seva pàgina de Google Play del desembre de 2026 i poden canviar.
 H: Configura-ho per als teus pares, des del teu mòbil
@@ -95,7 +94,6 @@ S: Afegeix la família a Trucar a la família :: Obre Eines, després Trucar a l
 S: Ensenya el botó rodó :: Activa Llegir la pantalla i ensenya'ls com un toc llegeix un missatge en veu alta.
 H: Preguntes freqüents
 Q: BigFont és un launcher? :: No. BigFont manté la pantalla d'inici normal i fa que el mòbil sigui més fàcil de llegir i de fer servir. El pots fer servir amb un launcher si vols totes dues coses.
-Q: BigFont té botó SOS? :: No. BigFont se centra en la lectura, la lletra gran i les trucades a la família amb un toc. Si un botó SOS és imprescindible, un launcher per a gent gran pot ser l'opció encertada.
 Q: Puc configurar BigFont per a la meva mare a distància? :: Sí. Tria la mida al teu mòbil i envia-la com a enllaç. Quan ella obri BigFont des de l'enllaç, la mida ja estarà a punt.
 Q: BigFont és gratis? :: Sí. BigFont es descarrega i es fa servir gratis.
 ''')

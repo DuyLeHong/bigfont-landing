@@ -31,7 +31,7 @@ S: Boyutunuzu seçin :: BigFont'u açın, listeden bir boyut seçin veya Özel b
 S: Yeni araçları deneyin :: Araçlar sekmesini açın ve Kâğıtları oku, Ekranı oku ve Aileyi ara'yı deneyin.
 H: Sık sorulan sorular
 Q: BigFont 5.50 ücretsiz mi? :: Evet. BigFont'u indirmek ve kullanmak ücretsizdir.
-Q: BigFont 5.50'de en büyük yazı boyutu nedir? :: Normal boyutun %500'ü, en küçüğü ise %50'dir. %200'ün üzerindeki boyutlar çok büyüktür, bu yüzden önce %150 veya %200'ü deneyin.
+Q: BigFont 5.50'de en büyük yazı boyutu nedir? :: En büyüğü normal boyutun %500'ü, en küçüğü %50'sidir. %200'ün üzerindeki boyutlar çok büyüktür, bu yüzden önce %150 veya %200'ü deneyin.
 Q: Ekranı oku şifrelerimi görür mü? :: Hayır. BigFont yalnızca yuvarlak düğmeye dokunduğunuzda okur, şifre alanlarını atlar ve ekrandakileri kaydetmez veya göndermez.
 Q: Güncellemeyi hangi telefonlar alır? :: Android 7.0 veya üzeri sürüme sahip Android telefonlar ve tabletler; Samsung, Xiaomi, OPPO, vivo ve Pixel ile katlanabilir telefonlar dahil.
 Q: Güncellemeden sonra yazı boyutumu kaybeder miyim? :: Hayır. Şu an kullandığınız boyut güncellemeden sonra aynı kalır.

@@ -83,7 +83,6 @@ L: Maandishi makubwa katika kila programu: BigFont, kuanzia 50% hadi 500%. BIG L
 L: Pigia familia kwa mguso mmoja: zote mbili.
 L: Kusoma skrini na barua kwa sauti: BigFont.
 L: Kuweka kutoka kwenye simu yako kwa kiungo au msimbo wa QR: BigFont.
-L: Kitufe cha SOS na skrini ya mwanzo iliyobinafsishwa kabisa: BIG Launcher, ikiwa unavihitaji.
 L: Bei: BigFont ni bure. BIG Launcher ina toleo la bure lenye mipaka na toleo kamili la kulipia.
 P: Taarifa kuhusu programu nyingine zinatoka kwenye ukurasa wake wa Google Play mnamo Desemba 2026 na zinaweza kubadilika.
 H: Iweke kwa ajili ya mzazi kutoka kwenye simu yako
@@ -95,7 +94,6 @@ S: Ongeza familia katika Pigia familia :: Fungua Zana, kisha Pigia familia, na u
 S: Waonyeshe kitufe cha duara :: Washa Soma skrini na uwaonyeshe jinsi mguso mmoja unavyosoma ujumbe kwa sauti.
 H: Maswali yanayoulizwa mara kwa mara
 Q: Je, BigFont ni launcher? :: Hapana. BigFont hubaki na skrini ya kawaida ya mwanzo na kufanya simu iwe rahisi kusoma na kutumia. Unaweza kuitumia pamoja na launcher ikiwa unataka zote mbili.
-Q: Je, BigFont ina kitufe cha SOS? :: Hapana. BigFont inalenga kusoma, maandishi makubwa na kupigia familia kwa mguso mmoja. Ikiwa kitufe cha SOS ni lazima, launcher ya wazee inaweza kuwa chaguo sahihi.
 Q: Je, ninaweza kumwekea mama yangu BigFont nikiwa mbali? :: Ndiyo. Chagua ukubwa kwenye simu yako na utume kama kiungo. Mama yako akifungua BigFont kutoka kwenye kiungo, ukubwa utakuwa tayari.
 Q: Je, BigFont ni bure? :: Ndiyo. BigFont ni bure kupakua na kutumia.
 ''')

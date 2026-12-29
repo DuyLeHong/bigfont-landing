@@ -83,7 +83,6 @@ L: Letra grande em todos os apps: BigFont, de 50% a 500%. O BIG Launcher aumenta
 L: Ligação para a família com um toque: os dois.
 L: Ler a tela e papéis em voz alta: BigFont.
 L: Configurar pelo seu próprio celular com um link ou QR code: BigFont.
-L: Botão SOS e uma tela inicial totalmente personalizada: BIG Launcher, se você precisar.
 L: Preço: o BigFont é grátis. O BIG Launcher tem uma versão grátis limitada e uma versão completa paga.
 P: As informações sobre o outro app vêm da página dele no Google Play em dezembro de 2026 e podem mudar.
 H: Configure para os seus pais pelo seu próprio celular
@@ -95,7 +94,6 @@ S: Adicione a família em Ligar para a família :: Abra Ferramentas, depois Liga
 S: Mostre o botão redondo :: Ative Ler a tela e mostre como um toque lê uma mensagem em voz alta.
 H: Perguntas frequentes
 Q: O BigFont é um launcher? :: Não. O BigFont mantém a tela inicial normal e deixa o celular mais fácil de ler e de usar. Você pode usá-lo junto com um launcher se quiser os dois.
-Q: O BigFont tem botão SOS? :: Não. O BigFont foca em leitura, letra grande e ligação para a família com um toque. Se um botão SOS é essencial, um launcher para idosos pode ser a melhor escolha.
 Q: Posso configurar o BigFont para a minha mãe de longe? :: Sim. Escolha o tamanho no seu celular e envie como link. Quando ela abrir o BigFont pelo link, o tamanho já estará pronto.
 Q: O BigFont é grátis? :: Sim. O BigFont é grátis para baixar e usar.
 ''')

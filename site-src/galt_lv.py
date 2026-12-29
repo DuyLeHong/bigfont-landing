@@ -83,7 +83,6 @@ L: Liels teksts katrā lietotnē: BigFont, no 50 % līdz 500 %. BIG Launcher pal
 L: Zvans ģimenei ar vienu pieskārienu: abas.
 L: Ekrāna un papīra vēstuļu lasīšana balsī: BigFont.
 L: Iestatīšana no jūsu tālruņa ar saiti vai QR kodu: BigFont.
-L: SOS poga un pilnībā pielāgojams sākuma ekrāns: BIG Launcher, ja tie vajadzīgi.
 L: Cena: BigFont ir bez maksas. BIG Launcher ir ierobežota bezmaksas un maksas pilnā versija.
 P: Dati par otru lietotni ņemti no tās Google Play lapas 2026. gada decembrī un var mainīties.
 H: Iestatiet to vecākiem no sava tālruņa
@@ -95,7 +94,6 @@ S: Pievienojiet ģimeni sadaļā Zvanīt ģimenei :: Atveriet Rīkus, tad Zvanī
 S: Parādiet apaļo pogu :: Ieslēdziet Lasīt ekrānu un parādiet, kā viens pieskāriens nolasa ziņu balsī.
 H: Bieži uzdotie jautājumi
 Q: Vai BigFont ir palaidējs? :: Nē. BigFont patur parasto sākuma ekrānu un atvieglo tālruņa lasīšanu un lietošanu. Ja vēlaties abus, varat to lietot kopā ar palaidēju.
-Q: Vai BigFont ir SOS poga? :: Nē. BigFont pievēršas lasīšanai, lielam tekstam un zvaniem ģimenei ar vienu pieskārienu. Ja SOS poga ir obligāta, pareizā izvēle var būt senioru palaidējs.
 Q: Vai varu iestatīt BigFont mammai no attāluma? :: Jā. Izvēlieties izmēru savā tālrunī un nosūtiet to kā saiti. Kad mamma atvērs BigFont no saites, izmērs būs gatavs.
 Q: Vai BigFont ir bez maksas? :: Jā. BigFont var bez maksas lejupielādēt un lietot.
 ''')

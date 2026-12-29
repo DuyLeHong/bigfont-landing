@@ -83,7 +83,6 @@ L: Groot teks in elke toepassing: BigFont, van 50% tot 500%. BIG Launcher maak s
 L: Bel familie met een tik: albei.
 L: Lees die skerm en briewe hardop: BigFont.
 L: Opstelling vanaf jou foon met 'n skakel of QR-kode: BigFont.
-L: SOS-knoppie en 'n volledig pasgemaakte tuisskerm: BIG Launcher, as jy dit nodig het.
 L: Prys: BigFont is gratis. BIG Launcher het 'n beperkte gratis weergawe en 'n betaalde volle weergawe.
 P: Feite oor die ander toepassing kom van sy Google Play-bladsy in Desember 2026 en kan verander.
 H: Stel dit vanaf jou eie foon vir jou ouer op
@@ -95,7 +94,6 @@ S: Voeg familie by in Bel familie :: Maak Gereedskap oop, dan Bel familie, en vo
 S: Wys hulle die ronde knoppie :: Skakel Lees skerm aan en wys hulle hoe een tik 'n boodskap hardop lees.
 H: Algemene vrae
 Q: Is BigFont 'n launcher? :: Nee. BigFont hou die normale tuisskerm en maak die foon makliker om te lees en te gebruik. Jy kan dit saam met 'n launcher gebruik as jy albei wil hê.
-Q: Het BigFont 'n SOS-knoppie? :: Nee. BigFont fokus op lees, groot teks en om familie met een tik te bel. As 'n SOS-knoppie noodsaaklik is, kan 'n launcher vir seniors die regte keuse wees.
 Q: Kan ek BigFont van ver af vir my ma opstel? :: Ja. Kies die grootte op jou foon en stuur dit as 'n skakel. Wanneer jou ma BigFont vanaf die skakel oopmaak, is die grootte gereed.
 Q: Is BigFont gratis? :: Ja. BigFont is gratis om af te laai en te gebruik.
 ''')

@@ -83,7 +83,6 @@ L: Stor tekst i alle apper: BigFont, fra 50 % til 500 %. BIG Launcher forstørre
 L: Samtaler til familien med ett trykk: begge.
 L: Lese opp skjermen og papirbrev: BigFont.
 L: Oppsett fra din egen telefon med en lenke eller en QR-kode: BigFont.
-L: SOS-knapp og en helt tilpasset startskjerm: BIG Launcher, hvis du trenger dem.
 L: Pris: BigFont er gratis. BIG Launcher har en begrenset gratisversjon og en betalt fullversjon.
 P: Opplysningene om den andre appen kommer fra siden på Google Play i desember 2026 og kan endre seg.
 H: Sett den opp for en forelder, fra din egen telefon
@@ -95,7 +94,6 @@ S: Legg til familien i Ring familien :: Åpne Verktøy og deretter Ring familien
 S: Vis den runde knappen :: Slå på Les opp skjermen, og vis hvordan ett trykk leser opp en melding.
 H: Vanlige spørsmål
 Q: Er BigFont en launcher? :: Nei. BigFont beholder den vanlige startskjermen og gjør telefonen lettere å lese og bruke. Du kan bruke den sammen med en launcher hvis du vil ha begge.
-Q: Har BigFont en SOS-knapp? :: Nei. BigFont fokuserer på lesing, stor tekst og samtaler til familien med ett trykk. Hvis en SOS-knapp er nødvendig, kan en launcher for eldre være riktig valg.
 Q: Kan jeg sette opp BigFont for moren min på avstand? :: Ja. Velg størrelsen på telefonen din og send den som en lenke. Når hun åpner BigFont fra lenken, er størrelsen klar.
 Q: Er BigFont gratis? :: Ja. BigFont er gratis å laste ned og bruke.
 ''')

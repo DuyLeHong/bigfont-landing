@@ -83,7 +83,6 @@ L: Stór texti í öllum forritum: BigFont, frá 50% upp í 500%. BIG Launcher s
 L: Hringja í fjölskyldu með einni snertingu: bæði.
 L: Les skjáinn og bréf upphátt: BigFont.
 L: Uppsetning úr þínum síma með tengli eða QR-kóða: BigFont.
-L: SOS-hnappur og alsérsniðinn heimaskjár: BIG Launcher, ef þú þarft á þeim að halda.
 L: Verð: BigFont er ókeypis. BIG Launcher er með takmarkaða ókeypis útgáfu og greidda fulla útgáfu.
 P: Upplýsingar um hitt forritið eru af síðu þess á Google Play í desember 2026 og geta breyst.
 H: Settu það upp fyrir foreldrið úr þínum síma
@@ -95,7 +94,6 @@ S: Bættu fjölskyldunni við í Hringja í fjölskyldu :: Opnaðu Verkfæri, sv
 S: Sýndu þeim kringlótta hnappinn :: Kveiktu á Lesa skjáinn og sýndu þeim hvernig ein snerting les skilaboð upphátt.
 H: Algengar spurningar
 Q: Er BigFont ræsiforrit? :: Nei. BigFont heldur venjulega heimaskjánum og gerir símann auðveldari að lesa og nota. Þú getur notað það með ræsiforriti ef þú vilt hvort tveggja.
-Q: Er BigFont með SOS-hnapp? :: Nei. BigFont einbeitir sér að lestri, stórum texta og því að hringja í fjölskylduna með einni snertingu. Ef SOS-hnappur er nauðsynlegur gæti ræsiforrit fyrir eldri borgara verið rétta valið.
 Q: Get ég sett BigFont upp fyrir mömmu mína úr fjarlægð? :: Já. Veldu stærðina í símanum þínum og sendu hana sem tengil. Þegar mamma þín opnar BigFont úr tenglinum er stærðin tilbúin.
 Q: Er BigFont ókeypis? :: Já. BigFont er ókeypis að sækja og nota.
 ''')
