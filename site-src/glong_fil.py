@@ -27,7 +27,7 @@ S: I-install ang BigFont :: I-download ito nang libre sa Google Play at buksan.
 S: Payagan ang pagbabago ng mga setting ng system :: Isang beses lang itong hinihingi ng Android. I-on ang switch at bumalik sa app.
 S: Pumili ng laki :: Gawin ang pagsusuri ng paningin, pumili ng antas sa listahan, saka tingnan ang preview.
 S: I-tap ang Ilapat :: Agad na lalabas ang bagong laki sa bawat app na sumusunod sa laki ng font ng system.
-P: Magsimula sa katamtamang halaga gaya ng 150% o 200% at gamitin ito nang isang araw. Maaaring maputol ang text sa ilang app kapag napakalaki ng laki, kaya unti-unting taasan at magtakda ng mas maliit na laki para lang sa mga app na iyon.
+P: Magsimula sa katamtamang halaga gaya ng 150% o 200% at gamitin ito nang isang araw. Pagkatapos, unti-unti itong taasan, at bigyan ng sariling laki ang ilang app kung gusto mo.
 H: Mga madalas itanong
 Q: Pareho ba ang laki ng font at laki ng display? :: Hindi. Text lang ang binabago ng laki ng font. Binabago ng laki ng display ang buong interface, kasama ang mga icon at button.
 Q: Bakit hindi sinusunod ng ilang app ang laki ng font ko? :: May ilang app, kadalasan mga laro at app na may sariling disenyo, na gumagamit ng nakapirming laki ng text at hindi sumusunod sa setting ng system. Gumagana pa rin sa mga iyon ang laki ng display o magnification.

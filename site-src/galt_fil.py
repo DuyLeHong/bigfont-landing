@@ -31,7 +31,7 @@ P: Puwede mong panatilihin ang dalawang app, pero isa lang dapat ang magbago ng 
 H: Mga madalas itanong
 Q: Libre ba talaga ang BigFont sa 300%, 400% at 500%? :: Oo. Libre sa BigFont ang bawat laki mula 50% hanggang 500%.
 Q: Gumagana ba ang BigFont sa Samsung, realme, OPPO at vivo? :: Oo. Gumagana ang BigFont sa Android 7.0 pataas, sa mga telepono, tablet at foldable ng lahat ng malalaking brand, at hindi kailangan ng root.
-Q: Magmumukha bang sira ang mga app sa napakalaking text? :: Lampas 200%, maaaring maputol ng ilang app ang mga salita, kaya nagbababala muna ang BigFont. Subukan muna ang 150% o 200%, at gamitin ang I-undo kung masyadong malaki.
+Q: Magmumukha bang sira ang mga app sa napakalaking text? :: Subukan muna ang 150% o 200%, at gamitin ang I-undo kung masyadong malaki.
 Q: Puwede ko bang gamitin nang sabay ang BigFont at Big Font (change font size)? :: Puwede mong i-install ang dalawa, pero isa lang ang hayaang magtakda ng text size. Kung hindi, puwedeng baguhin ng bawat app ang laking itinakda ng isa.
 ''', '''
 T: Mas magandang magnifier app para sa maliliit na letra: binabasa ito ng BigFont nang malakas

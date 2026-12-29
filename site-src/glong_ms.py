@@ -27,7 +27,7 @@ S: Pasang BigFont :: Muat turun secara percuma dari Google Play dan bukanya.
 S: Benarkan pengubahsuaian tetapan sistem :: Android hanya bertanya sekali. Hidupkan suis dan kembali ke aplikasi.
 S: Pilih saiz :: Buat ujian mata atau pilih saiz daripada senarai, kemudian lihat pratonton.
 S: Ketik Mohon :: Saiz baharu muncul serta-merta dalam semua aplikasi yang mematuhi saiz fon sistem.
-P: Mulakan dengan nilai sederhana seperti 150% atau 200% dan gunakannya selama sehari. Saiz yang sangat besar boleh memotong teks dalam sesetengah aplikasi, jadi naikkan sedikit demi sedikit dan tetapkan saiz lebih kecil untuk aplikasi itu sahaja.
+P: Mulakan dengan nilai sederhana seperti 150% atau 200% dan gunakannya selama sehari. Selepas itu naikkan sedikit demi sedikit, dan beri aplikasi tertentu saiznya sendiri jika perlu.
 H: Soalan lazim
 Q: Adakah saiz fon sama dengan saiz paparan? :: Tidak. Saiz fon hanya mengubah skala teks. Saiz paparan mengubah skala seluruh antara muka, termasuk ikon dan butang.
 Q: Mengapa sesetengah aplikasi mengabaikan saiz fon saya? :: Beberapa aplikasi, kebanyakannya permainan dan aplikasi dengan reka bentuk sendiri, menggunakan saiz teks tetap dan tidak mengikut tetapan sistem. Saiz paparan atau pembesaran masih berfungsi dalamnya.

@@ -15,7 +15,7 @@ H: Màn hình đơn giản hơn với nút bấm lớn
 P: BigFont giờ chỉ còn hai thẻ. Thẻ Cỡ chữ cho biết cỡ bạn đang dùng và danh sách các cỡ có sẵn, mỗi cỡ kèm một dòng chữ mẫu, nên bạn thấy chữ to cỡ nào trước khi bấm Áp dụng. Thẻ Công cụ chứa mọi thứ còn lại. Nút bấm lớn, câu chữ ngắn gọn, và ứng dụng vẫn dễ dùng ngay cả khi chữ trên điện thoại rất to.
 H: Cỡ nào cũng được, từ 50% đến 500%, và hoàn tác bằng một lần chạm
 P: Ở màn hình Tùy chỉnh kích thước, bạn kéo thanh trượt hoặc bấm dấu cộng, dấu trừ, và đoạn tin nhắn mẫu cho thấy kết quả ngay. Bản thân Android dừng ở 200% trên máy mới và khoảng 130% trên máy cũ. BigFont lên tới 500% trong mọi ứng dụng dùng cỡ chữ hệ thống, và không cần root.
-P: Sau khi bạn áp dụng một cỡ, BigFont báo cỡ chữ mới và hiện nút Hoàn tác. Nếu chữ quá to hoặc quá nhỏ, một lần chạm là trở về cỡ trước đó. Trên 200%, một số ứng dụng có thể bị cắt chữ, nên ứng dụng báo trước cho bạn, và bạn luôn có thể quay về cỡ bình thường.
+P: Sau khi bạn áp dụng một cỡ, BigFont báo cỡ chữ mới và hiện nút Hoàn tác. Nếu chữ quá to hoặc quá nhỏ, một lần chạm là trở về cỡ trước đó. Bạn cũng luôn có thể quay về cỡ bình thường.
 H: Đọc giấy tờ: thư, hóa đơn và hộp thuốc được đọc thành tiếng
 P: Chữ nhỏ trên giấy thường còn khó đọc hơn trên điện thoại. Mở Đọc giấy tờ, hướng camera vào lá thư, hóa đơn hay hộp thuốc rồi chụp ảnh. BigFont tìm chữ, hiện lại bằng chữ to và đọc thành tiếng. Bạn cũng có thể chọn một ảnh đã có sẵn trong máy.
 H: Đọc màn hình: nút tròn đọc to bất kỳ màn hình nào

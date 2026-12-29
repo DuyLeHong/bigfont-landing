@@ -31,7 +31,7 @@ P: Anda boleh menyimpan kedua-dua aplikasi, tetapi hanya satu yang patut menukar
 H: Soalan lazim
 Q: Adakah BigFont benar-benar percuma pada 300%, 400% dan 500%? :: Ya. Setiap saiz dari 50% hingga 500% adalah percuma dalam BigFont.
 Q: Adakah BigFont berfungsi pada telefon Samsung, Xiaomi, OPPO dan vivo? :: Ya. BigFont berfungsi pada Android 7.0 dan ke atas, pada telefon, tablet dan telefon lipat semua jenama utama, dan tidak memerlukan root.
-Q: Adakah aplikasi akan kelihatan rosak pada saiz yang sangat besar? :: Sesetengah aplikasi mungkin memotong perkataan melebihi 200%, jadi BigFont memberi amaran dahulu. Cuba 150% atau 200% dahulu, dan gunakan Buat asal jika terlalu besar.
+Q: Adakah aplikasi akan kelihatan rosak pada saiz yang sangat besar? :: Cuba 150% atau 200% dahulu, dan gunakan Buat asal jika terlalu besar.
 Q: Bolehkah saya menggunakan BigFont dan Big Font (ubah ukuran font) bersama? :: Anda boleh memasang kedua-duanya, tetapi biarkan hanya satu yang menetapkan saiz teks. Jika tidak, setiap aplikasi mungkin menukar saiz yang ditetapkan oleh yang lain.
 ''', '''
 T: Aplikasi kanta pembesar yang lebih baik untuk cetakan kecil: BigFont membacanya dengan kuat
