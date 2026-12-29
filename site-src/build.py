@@ -22,6 +22,13 @@ for k, c in C.items():
         if i >= 0: ab = ab[:i+1] + OLDNAME + ', ' + ab[i+1:]
         elif j >= 0: ab = ab[:j+1] + OLDNAME + '，' + ab[j+1:]
         A[k]['about'] = ab
+# ---- per-language home page overrides (h1, desc, kw, lead...: any key of C[lang]); each review thread adds its own languages ----
+try:
+    from home_over import HOME
+except ImportError:
+    HOME = {}
+for k, o in HOME.items():
+    C[k].update(o); C[k]['title'] = f"{C[k]['app']} | {C[k]['h1']}"
 from social import S as SOC
 from guides import G, SLUGS, ICONS
 from guides_long import GL, LSLUGS, LICONS
@@ -47,6 +54,7 @@ def vld(name,desc,lang):
 import re
 import datetime
 HDP_ORG = {"@type":"Organization","name":"HDP Solutions Group","url":"https://hdpsolutions.com/"}  # app studio that makes BigFont (Duy, 21/12/2026)
+APPVER = '5.54'   # version live on Google Play (checked 29/12/2026; 5.55 is in review): update when a new one is released
 TODAY = os.environ.get('BUILD_DATE') or datetime.date.today().isoformat()
 RX = re.compile(r'4\s*[.,٫]\s*4|৪\.৪|४\.४|۴٫۴|٤[.,٫]٤|３\.６|\b3[.,\u00a0\u202f ]?6\d\d')
 def unrate(k, s):
@@ -61,14 +69,17 @@ def unrate(k, s):
     assert not RX.search(out), (k, out)
     return out
 # BigFont 5.50 sets 50%-500% (older versions went to 1000%): keep the guides true for the version people install
-_K = re.compile(r'(?<!\d)1000(?!\d)|(?<!\d)১০০০(?!\d)')
+_K = re.compile(r'(?<!\d)1000(?!\d)|(?<!\d)১০০০(?!\d)|(?<!\d)۱۰۰۰(?!\d)|(?<!\d)١٠٠٠(?!\d)|(?<!\d)१०००(?!\d)')
+_K5 = {'1':'500','১':'৫০০','۱':'۵۰۰','١':'٥٠٠','१':'५००'}
 def cap500(v):
-    if isinstance(v, str): return _K.sub(lambda m: '500' if m.group()[0] == '1' else '৫০০', v)
+    if isinstance(v, str): return _K.sub(lambda m: _K5[m.group()[0]], v)
     if isinstance(v, dict): return {a: cap500(b) for a, b in v.items()}
     if isinstance(v, (list, tuple)): return type(v)(cap500(b) for b in v)
     return v
 for k in list(G): G[k] = cap500(G[k])
 for k in list(GL): GL[k] = cap500(GL[k])
+for k in list(C): C[k] = cap500(C[k])   # home pages, FAQ, JSON-LD and llms too (store texts still said 1000%)
+for k in list(A): A[k] = cap500(A[k])
 for k, s_ in PICK.items():   # step 'choose a size' in three articles; the old text told people to type a percentage
     a_ = G[k]['arts'][0]; a_['steps'] = [(t, s_ if i == 2 else p) for i, (t, p) in enumerate(a_['steps'])]
     for n_, j in ((0, 2), (6, 0)):
@@ -83,7 +94,7 @@ for k in C:
     if 'imgs' not in C[k]: C[k]['imgs'] = None
 # ---- localisation pass: meta description, language label, % style, native digits ----
 for k in C:
-    if k in NEW and k != 'zh-HK' and len(C[k]['desc']) < 100:
+    if k in NEW and k != 'zh-HK' and len(C[k]['desc']) < 100 and 'desc' not in HOME.get(k, {}):
         C[k]['desc'] = LX.rich_desc(k, C[k]['desc'], A[k]['about'])
     if C[k]['lang_label'] == '🌐': C[k]['lang_label'] = LX.LANGW[k]
     C[k] = LX.norm_tree(k, C[k]); A[k] = LX.norm_tree(k, A[k]); G[k] = LX.norm_tree(k, G[k])
@@ -216,7 +227,7 @@ GFOLD = {'s': [1, 2, 0], 'l': [3, 0, 4]}
 CSS = scale_css(open(os.path.join(os.path.dirname(__file__),'style.css')).read()) + LX.script_css()
 for k, c in C.items():
     rtl = c['dir']=='rtl'
-    ld_app = {"@context":"https://schema.org","@type":"MobileApplication","@id":BASE+"#app","applicationSubCategory":"Accessibility","softwareVersion":"5.39","operatingSystem":"Android 7.0+","dateModified":TODAY,"keywords":c["kw"],"sameAs":[f"https://play.google.com/store/apps/details?id={PKG}"],"author":{"@id":BASE+"#org"},"name":c['app'],"alternateName":["BigFont","Big Font","Biggy"],"applicationCategory":"UtilitiesApplication","url":url(c),"downloadUrl":f"https://play.google.com/store/apps/details?id={PKG}","installUrl":f"https://play.google.com/store/apps/details?id={PKG}","image":BASE+'icon-512.png',"screenshot":[f"{BASE}img/{c['shots']}/{i}.webp" for i,_,_ in c['imglist']],"inLanguage":c['html_lang'],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":HDP_ORG,"description":A[k]["about"],"featureList":[f[1] for f in c['feats']],"interactionStatistic":{"@type":"InteractionCounter","interactionType":"https://schema.org/DownloadAction","userInteractionCount":100000}}
+    ld_app = {"@context":"https://schema.org","@type":"MobileApplication","@id":BASE+"#app","applicationSubCategory":"Accessibility","softwareVersion":APPVER,"operatingSystem":"Android 7.0+","dateModified":TODAY,"keywords":c["kw"],"sameAs":[f"https://play.google.com/store/apps/details?id={PKG}"],"author":{"@id":BASE+"#org"},"name":c['app'],"alternateName":["BigFont","Big Font","Biggy"],"applicationCategory":"UtilitiesApplication","url":url(c),"downloadUrl":f"https://play.google.com/store/apps/details?id={PKG}","installUrl":f"https://play.google.com/store/apps/details?id={PKG}","image":BASE+'icon-512.png',"screenshot":[f"{BASE}img/{c['shots']}/{i}.webp" for i,_,_ in c['imglist']],"inLanguage":c['html_lang'],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":HDP_ORG,"description":A[k]["about"],"featureList":[f[1] for f in c['feats']],"interactionStatistic":{"@type":"InteractionCounter","interactionType":"https://schema.org/DownloadAction","userInteractionCount":100000}}
     ld_faq = {"@context":"https://schema.org","@type":"FAQPage","inLanguage":c["html_lang"],"mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":x}} for q,x in A[k]["faq_extra"]+c["faq"]]}
     ld_how = {"@context":"https://schema.org","@type":"HowTo","name":c["how_h"]+" – "+c["app"],"inLanguage":c["html_lang"],"totalTime":"PT1M","step":[{"@type":"HowToStep","position":i,"name":t,"text":p} for i,(t,p) in enumerate(c["how"],1)]}
     ld_page = {"@context":"https://schema.org","@type":"WebPage","name":c["title"],"url":url(c),"inLanguage":c["html_lang"],"description":A[k]["about"],"dateModified":TODAY,"about":{"@id":BASE+"#app"},"publisher":{"@id":BASE+"#org"}}
