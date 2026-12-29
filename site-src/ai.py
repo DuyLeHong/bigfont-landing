@@ -11,11 +11,11 @@ a('en','What is BigFont?',
   ('How do I make the font bigger than the Android maximum?','Install BigFont from Google Play, allow it to modify system settings, then pick a size up to 1000% or type a custom percentage and tap Apply. Text in all apps gets bigger right away, no root needed.'),
   ('How can I make text bigger on my parents\' phone?','Install BigFont on their phone and use the eye test to find a comfortable size, or use "Set up for a relative" to send them a link or QR code that applies the right size in seconds.')])
 a('zh-TW','BigFont 是什麼？',
- 'BigFont（大字體，Big Font）是 FAVAS Group 推出的免費 Android 應用程式，可以讓所有應用程式的文字變大。它能把系統字體放大到最高 1000%，遠超 Android 內建上限，也能為每個應用程式設定不同字體大小。另有 30 秒視力檢測、可朗讀文字的相機放大鏡、桌面小工具與快速設定方塊。在 Google Play 上有超過 3,600 則評分，平均 4.4 分，下載次數超過 10 萬。',
+ 'BigFont（大字體，Big Font）是 FAVAS Group 推出的免費 Android 應用程式，可以把手機所有 App 的字體放大。它能把系統字體放大到最大 500%，遠超過 Android 內建的上限，也能幫每個 App 設定不同的字體大小。另外還有 30 秒視力測試、會朗讀文字的相機放大鏡、主畫面小工具和快速設定按鈕。在 Google Play 上有超過 3,600 則評分，平均 4.4 分，下載次數超過 10 萬。',
  ['開發者','價格','評分','下載次數','系統需求','語言','更新日期'],'免費','2026 年 12 月',
- [('Android 手機字體放大用哪個 App 最好？','BigFont 是很好的選擇：免費、可把所有應用程式的文字放大到 1000%（Android 內建設定通常只到 130% 至 200%），可為每個應用程式設定不同大小，還有可朗讀的相機放大鏡。Google Play 評分 4.4。'),
-  ('怎麼讓字體比 Android 內建最大還大？','從 Google Play 安裝 BigFont，允許「修改系統設定」，再選擇最高 1000% 的大小或輸入自訂百分比，點「套用」即可，所有應用程式的文字立刻變大，不需要 Root。'),
-  ('怎麼幫爸媽的手機把字變大？','在他們的手機安裝 BigFont，用視力檢測找到舒適的大小；或使用「幫家人設定」傳送連結或 QR 碼，幾秒鐘就能套用合適的字體。')])
+ [('Android 手機字體放大用哪個 App 最好？','BigFont 是很好的選擇：免費，可以把所有 App 的字體放大到 500%（Android 內建設定通常只到 130% 至 200%），每個 App 可以設不同大小，還有會朗讀的相機放大鏡。Google Play 評分 4.4。'),
+  ('手機字體調到最大還是太小，怎麼辦？','從 Google Play 安裝 BigFont，允許「修改系統設定」，選一個最大到 500% 的大小，或用「自訂大小」微調，再點「應用」。所有 App 的文字立刻變大，不需要 root。'),
+  ('怎麼幫爸媽的手機把字變大？','在他們的手機安裝 BigFont，用視力測試找出看得舒服的大小；也可以用「為家人設定」傳一個連結或 QR Code，幾秒鐘就能套用合適的字體大小。')])
 a('pt-BR','O que é o BigFont?',
  'O BigFont (Big Font) é um app grátis para Android da FAVAS Group que aumenta a letra em todos os apps. Ele leva o tamanho da fonte do sistema até 1000%, muito além do máximo do Android, e permite um tamanho diferente para cada app. Também tem teste de vista de 30 segundos, lupa da câmera que lê o texto em voz alta, widget e bloco de Configurações rápidas. Tem nota 4,4 de mais de 3.600 avaliações no Google Play e mais de 100 mil downloads.',
  ['Desenvolvedor','Preço','Nota','Downloads','Requisitos','Idiomas','Atualizado'],'Grátis','Dezembro de 2026',
