@@ -34,7 +34,7 @@ Q: Yalnızca okuduğum mesajı büyütebilir miyim? :: WhatsApp'ta olmaz. Androi
 Q: Büyük boyutta bazı kelimeler kesiliyor. Ne yapmalıyım? :: Bir kademe küçültün ya da telefonu kendi boyutunuzda bırakıp yalnızca o uygulamaya daha küçük bir boyut verin.
 ''', '''
 T: Android'de web sayfalarını büyütme: Chrome ve diğer tarayıcılar
-D: Siteler minicik mi yazıyor? Bir sayfayı yakınlaştırma, Chrome'da bütün siteleri büyütme, okuma modu ve büyümeyen sayfalar için çözümler.
+D: Sitelerdeki yazılar minicik mi? Bir sayfayı yakınlaştırma, Chrome'da bütün siteleri büyütme, okuma modu ve büyümeyen sayfalar için çözümler.
 A: Android'de Chrome'da bir sayfa açın, üç noktaya, sonra Yakınlaştır'a dokunun ve kaydırıcıyı oynatın. Yazı büyür, satırlar yine ekrana sığar. Bütün siteleri büyütmek için Chrome'da Ayarlar, Erişilebilirlik bölümünden varsayılan yakınlaştırmayı artırın. Diğer uygulamalarda da büyük yazı istiyorsanız telefonun yazı boyutunu değiştirin ya da ücretsiz BigFont'u kullanın; %500'e kadar çıkar.
 H: Chrome'da tek sayfayı ya da bütün sayfaları büyütme
 P: İki parmağınızı ayırınca sayfa büyür ama her satır için sağa sola kaydırmanız gerekir. Chrome menüsündeki yakınlaştırma okumak için daha iyidir, çünkü metin ekran genişliğine göre yeniden dizilir.
@@ -134,7 +134,7 @@ D: Koyu mod gözler için gerçekten daha mı iyi? Araştırmalar ne diyor, ne z
 A: Çoğu kişi için açık mod, yani açık zeminde koyu harfler daha kolay okunur; özellikle küçük yazıda ve gündüz. Koyu mod karanlık odada daha rahattır, kataraktı olan ya da ışığa duyarlı bazı kişiler de onunla daha iyi okur. İkisi de sağlıklı göze zarar vermez. Harflerin boyutu renkten daha önemlidir ve ücretsiz BigFont ile %500'e kadar çıkabilir.
 H: Araştırmalar ne diyor
 P: Araştırmacılar iki modu onlarca yıldır karşılaştırıyor. Görmesi normal olan kişiler, genç ya da yaşlı, açık zemindeki koyu harfleri genellikle daha hızlı ve daha az hatayla okuyor. Parlak zemin göz bebeğini küçültür, küçük göz bebeği de daha net görüntü verir. Yazı küçüldükçe bu üstünlük artar.
-P: Aynı araştırmalarda pek çok kişi farkı fark etmedi. Yani biri koyu modu sevip yine de biraz daha yavaş okuyabilir. Göz yorgunluğu iki modda da benzerdi.
+P: Aynı araştırmalarda pek çok kişi aradaki farkı hissetmedi. Yani biri koyu modu sevip yine de biraz daha yavaş okuyabilir. Göz yorgunluğu iki modda da benzerdi.
 H: Kim hangi modla daha iyi okuyabilir
 L: Astigmat: siyah üzerindeki açık harfler parlıyor ya da bulanıklaşıyor gibi görünür. Önce açık modu deneyin.
 L: Katarakt: parlak zemin göz kamaştırabilir. Birçok kişi koyu modu daha kolay bulur.
@@ -157,7 +157,7 @@ L: Uyarlanabilir parlaklığı açın, ekran odanın ışığına uysun.
 L: Gri harfleri görmek zorsa Erişilebilirlik'ten yüksek kontrastlı metni açın.
 L: BigFont'un ayarlarında kendi seçimi vardır: otomatik, açık ya da koyu renkler.
 H: Sık sorulan sorular
-Q: Koyu mod gözleri hasardan korur mu? :: Bunun sağlam bir kanıtı yok. Ekranlar sağlıklı yetişkin gözüne zarar vermez. Koyu mod bir rahatlık meselesidir.
+Q: Koyu mod gözleri zarar görmekten korur mu? :: Bunun sağlam bir kanıtı yok. Ekranlar sağlıklı yetişkin gözüne zarar vermez. Koyu mod bir rahatlık meselesidir.
 Q: Koyu mod pil tasarrufu sağlar mı? :: OLED ekranlarda evet, çünkü siyah pikseller kapalıdır. Yüksek parlaklıkta tasarruf büyük, düşükte küçüktür. LCD ekranlarda neredeyse hiç yoktur.
 Q: Yaşlılar için hangi mod daha iyi? :: Araştırmalar açık modun yaşlı okurlarda da üstün olduğunu gösteriyor. Katarakt ya da güçlü kamaşma varsa koyu mod daha iyi olabilir. Büyük yazıyla ikisini de denesinler.
 Q: Beyaz zeminde gri yazı sorun mu? :: Evet, düşük kontrast yorar. Android ayarlarındaki yüksek kontrastlı metin bu harfleri koyulaştırır.

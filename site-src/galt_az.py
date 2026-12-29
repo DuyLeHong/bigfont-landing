@@ -83,7 +83,6 @@ L: Hər tətbiqdə böyük yazı: BigFont, 50%-dən 500%-ə qədər. BIG Launche
 L: Bir toxunuşla Ailəyə zəng et: hər ikisində.
 L: Ekranı və məktubları səsli oxumaq: BigFont.
 L: Öz telefonunuzdan keçid və ya QR kodla quraşdırma: BigFont.
-L: SOS düyməsi və tam fərdiləşdirilmiş ana ekran: BIG Launcher, lazımdırsa.
 L: Qiymət: BigFont pulsuzdur. BIG Launcher-in məhdud pulsuz versiyası və ödənişli tam versiyası var.
 P: Digər tətbiq haqqında məlumatlar 2026-cı ilin dekabrında onun Google Play səhifəsindən götürülüb və dəyişə bilər.
 H: Öz telefonunuzdan valideyniniz üçün qurun
@@ -95,7 +94,6 @@ S: Ailəyə zəng et bölməsinə ailəni əlavə edin :: Alətləri, sonra Ail�
 S: Dairəvi düyməni göstərin :: Ekranı oxu funksiyasını aktiv edin və bir toxunuşla mesajın necə səsli oxunduğunu göstərin.
 H: Tez-tez verilən suallar
 Q: BigFont launcher-dirmi? :: Xeyr. BigFont adi ana ekranı saxlayır və telefonu oxumağı və istifadə etməyi asanlaşdırır. Hər ikisini istəyirsinizsə, onu launcher ilə birlikdə istifadə edə bilərsiniz.
-Q: BigFont-da SOS düyməsi varmı? :: Xeyr. BigFont oxumağa, böyük yazıya və bir toxunuşla ailəyə zəngə fokuslanır. SOS düyməsi vacibdirsə, yaşlılar üçün launcher doğru seçim ola bilər.
 Q: BigFont-u uzaqdan anam üçün qura bilərəmmi? :: Bəli. Telefonunuzda ölçünü seçin və keçid kimi göndərin. Ananız BigFont-u keçiddən açanda ölçü hazır olacaq.
 Q: BigFont pulsuzdurmu? :: Bəli. BigFont-u yükləmək və istifadə etmək pulsuzdur.
 ''')

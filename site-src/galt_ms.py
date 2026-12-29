@@ -83,7 +83,6 @@ L: Teks besar dalam setiap aplikasi: BigFont, dari 50% hingga 500%. BIG Launcher
 L: Panggilan keluarga satu ketikan: kedua-duanya.
 L: Membacakan skrin dan surat kertas dengan kuat: BigFont.
 L: Persediaan dari telefon anda sendiri dengan pautan atau kod QR: BigFont.
-L: Butang SOS dan skrin utama yang boleh disesuaikan sepenuhnya: BIG Launcher, jika anda memerlukannya.
 L: Harga: BigFont percuma. BIG Launcher ada versi percuma terhad dan versi penuh berbayar.
 P: Maklumat tentang aplikasi lain diambil daripada halaman Google Playnya pada Disember 2026 dan mungkin berubah.
 H: Sediakan untuk ibu bapa, dari telefon anda sendiri
@@ -95,7 +94,6 @@ S: Tambah keluarga dalam Telefon keluarga :: Buka Alat, kemudian Telefon keluarg
 S: Tunjukkan butang bulat :: Hidupkan Baca skrin dan tunjukkan bagaimana satu ketikan membacakan mesej.
 H: Soalan lazim
 Q: Adakah BigFont sebuah pelancar? :: Tidak. BigFont mengekalkan skrin utama biasa dan menjadikan telefon lebih mudah dibaca dan digunakan. Anda boleh menggunakannya bersama pelancar jika mahukan kedua-duanya.
-Q: Adakah BigFont ada butang SOS? :: Tidak. BigFont memberi tumpuan kepada bacaan, teks besar dan panggilan keluarga satu ketikan. Jika butang SOS penting, pelancar warga emas mungkin pilihan yang betul.
 Q: Bolehkah saya menyediakan BigFont untuk ibu saya dari jauh? :: Ya. Pilih saiz pada telefon anda dan hantar sebagai pautan. Apabila dia membuka BigFont dari pautan, saiz sudah sedia.
 Q: Adakah BigFont percuma? :: Ya. BigFont percuma untuk dimuat turun dan digunakan.
 ''')

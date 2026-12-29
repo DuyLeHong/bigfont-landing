@@ -83,7 +83,6 @@ L: Text grond en mintga app: BigFont, da 50% fin 500%. BIG Launcher engrondescha
 L: Telefonar a la famiglia cun in tip: omaduas.
 L: Leger il visur e brevs ad auta vusch: BigFont.
 L: Installaziun da tes telefonin cun ina colliaziun u in code QR: BigFont.
-L: Buttun SOS e visur da partenza cumplettamain individual: BIG Launcher, sche ti als dovras.
 L: Pretsch: BigFont è gratuit. BIG Launcher ha ina versiun gratuita limitada ed ina versiun cumpletta a pajament.
 P: Las indicaziuns davart l'autra app derivan da sia pagina sin Google Play dal december 2026 e pon sa midar.
 H: Installescha per tes genitur da tes telefonin
@@ -95,7 +94,6 @@ S: Agiunta la famiglia en Telefonar a la famiglia :: Avra Utensils, alura Telefo
 S: Mussa il buttun radund :: Activescha Leger il visur e mussa co che in tip legia in messadi ad auta vusch.
 H: Dumondas frequentas
 Q: È BigFont in launcher? :: Na. BigFont mantegna il visur da partenza normal e renda il telefonin pli simpel da leger e da duvrar. Ti la pos duvrar cun in launcher sche ti vuls omadus.
-Q: Ha BigFont in buttun SOS? :: Na. BigFont sa concentrescha sin leger, text grond e clamar la famiglia cun in tip. Sch'in buttun SOS è indispensabel, po in launcher per persunas attempadas esser la dretga tscherna.
 Q: Poss jau installar BigFont per mia mamma da lunsch? :: Gea. Tscherna la grondezza sin tes telefonin e la trametta sco colliaziun. Cura che tia mamma avra BigFont da la colliaziun, è la grondezza pronta.
 Q: È BigFont gratuit? :: Gea. BigFont è gratuit da chargiar giu e da duvrar.
 ''')

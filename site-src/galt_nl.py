@@ -83,7 +83,6 @@ L: Grote tekst in elke app: BigFont, van 50% tot 500%. BIG Launcher vergroot zij
 L: Familie bellen met één tik: beide.
 L: Het scherm en papieren brieven voorlezen: BigFont.
 L: Instellen vanaf je eigen telefoon met een link of QR-code: BigFont.
-L: SOS-knop en een volledig eigen startscherm: BIG Launcher, als je die nodig hebt.
 L: Prijs: BigFont is gratis. BIG Launcher heeft een beperkte gratis versie en een betaalde volledige versie.
 P: De gegevens over de andere app komen van de Google Play-pagina in december 2026 en kunnen veranderen.
 H: Stel het in voor je vader of moeder, vanaf je eigen telefoon
@@ -95,7 +94,6 @@ S: Voeg familie toe aan Familie bellen :: Open Tools en dan Familie bellen, en v
 S: Laat de ronde knop zien :: Zet Scherm voorlezen aan en laat zien hoe één tik een bericht voorleest.
 H: Veelgestelde vragen
 Q: Is BigFont een launcher? :: Nee. BigFont laat het gewone startscherm staan en maakt de telefoon makkelijker te lezen en te gebruiken. Je kunt het samen met een launcher gebruiken als je allebei wilt.
-Q: Heeft BigFont een SOS-knop? :: Nee. BigFont richt zich op lezen, grote tekst en familie bellen met één tik. Is een SOS-knop onmisbaar, dan kan een seniorenlauncher de juiste keuze zijn.
 Q: Kan ik BigFont op afstand voor mijn moeder instellen? :: Ja. Kies de grootte op je telefoon en stuur die als link. Als zij BigFont via de link opent, staat de grootte klaar.
 Q: Is BigFont gratis? :: Ja. BigFont is gratis te downloaden en te gebruiken.
 ''')

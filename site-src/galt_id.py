@@ -83,7 +83,6 @@ L: Huruf besar di semua aplikasi: BigFont, dari 50% sampai 500%. BIG Launcher me
 L: Telepon keluarga sekali ketuk: keduanya.
 L: Membacakan layar dan kertas: BigFont.
 L: Diatur dari HP Anda sendiri lewat link atau kode QR: BigFont.
-L: Tombol SOS dan layar utama yang sepenuhnya bisa diatur: BIG Launcher, kalau Anda membutuhkannya.
 L: Harga: BigFont gratis. BIG Launcher punya versi gratis yang terbatas dan versi lengkap berbayar.
 P: Informasi tentang aplikasi lain diambil dari halaman Google Play-nya pada Desember 2026 dan bisa berubah.
 H: Atur untuk orang tua dari HP Anda sendiri
@@ -95,7 +94,6 @@ S: Tambahkan keluarga di Telepon keluarga :: Buka Alat, lalu Telepon keluarga, d
 S: Tunjukkan tombol bulat :: Aktifkan Baca layar dan tunjukkan bagaimana satu ketukan membacakan pesan.
 H: Pertanyaan yang sering diajukan
 Q: Apakah BigFont sebuah launcher? :: Bukan. BigFont mempertahankan layar utama biasa dan membuat HP lebih mudah dibaca dan dipakai. Anda bisa memakainya bersama launcher kalau ingin keduanya.
-Q: Apakah BigFont punya tombol SOS? :: Tidak. BigFont fokus pada membaca, huruf besar, dan telepon keluarga sekali ketuk. Kalau tombol SOS wajib ada, launcher untuk lansia mungkin pilihan yang lebih tepat.
 Q: Bisakah saya mengatur BigFont untuk ibu saya dari jauh? :: Bisa. Pilih ukuran di HP Anda dan kirim sebagai link. Saat ibu membuka BigFont dari link itu, ukurannya sudah siap.
 Q: Apakah BigFont gratis? :: Ya. BigFont gratis diunduh dan dipakai.
 ''')

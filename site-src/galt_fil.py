@@ -83,7 +83,6 @@ L: Malaking text sa bawat app: BigFont, mula 50% hanggang 500%. Pinalalaki ng BI
 L: Tawag sa pamilya sa isang tap: pareho.
 L: Pagbasa nang malakas ng screen at mga sulat na papel: BigFont.
 L: Setup mula sa sarili mong telepono gamit ang link o QR code: BigFont.
-L: SOS button at ganap na customized na home screen: BIG Launcher, kung kailangan mo.
 L: Presyo: libre ang BigFont. May limitadong libreng version at bayad na full version ang BIG Launcher.
 P: Ang impormasyon tungkol sa kabilang app ay mula sa Google Play page nito noong Disyembre 2026 at maaaring magbago.
 H: I-set up para sa magulang, mula sa sarili mong telepono
@@ -95,7 +94,6 @@ S: Idagdag ang pamilya sa Tawagan ang pamilya :: Buksan ang Mga Tool, tapos ang 
 S: Ipakita ang bilog na button :: I-on ang Basahin ang screen at ipakita kung paano binabasa nang malakas ng isang tap ang isang mensahe.
 H: Mga madalas itanong
 Q: Launcher ba ang BigFont? :: Hindi. Pinananatili ng BigFont ang normal na home screen at ginagawang mas madaling basahin at gamitin ang telepono. Puwede mo itong gamitin kasabay ng launcher kung gusto mo pareho.
-Q: May SOS button ba ang BigFont? :: Wala. Nakatuon ang BigFont sa pagbasa, malaking text at tawag sa pamilya sa isang tap. Kung kailangang-kailangan ang SOS button, maaaring senior launcher ang tamang pili.
 Q: Puwede ko bang i-set up ang BigFont para kay Nanay mula sa malayo? :: Oo. Piliin ang laki sa telepono mo at ipadala bilang link. Kapag binuksan niya ang BigFont mula sa link, handa na ang laki.
 Q: Libre ba ang BigFont? :: Oo. Libreng i-download at gamitin ang BigFont.
 ''')

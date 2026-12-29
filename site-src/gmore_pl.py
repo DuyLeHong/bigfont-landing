@@ -1,6 +1,6 @@
 gm('pl', 'Zrób 30-sekundowe badanie wzroku, wybierz rozmiar z listy lub użyj opcji Niestandardowy rozmiar i sprawdź podgląd.', '''
 H: Od jakiego rozmiaru zacząć?
-P: Większość osób potrzebuje mniej, niż myśli. Zwiększaj stopniowo, przy każdym rozmiarze przeczytaj kilka prawdziwych wiadomości i przestań, gdy nie musisz już mrużyć oczu. Te punkty wyjścia sprawdzają się u większości:
+P: Większość osób potrzebuje mniej, niż myśli. Zwiększaj stopniowo, przy każdym rozmiarze przeczytaj kilka prawdziwych wiadomości i przestań, gdy nie musisz już mrużyć oczu. Na początek u większości osób sprawdzają się te wartości:
 L: 130% do 150%: czytasz z telefonu, ale wieczorem oczy są zmęczone.
 L: 180% do 200%: odsuwasz telefon albo szukasz okularów, żeby przeczytać wiadomość.
 L: 250% do 300%: nawet w okularach małe litery są rozmazane.
@@ -10,16 +10,16 @@ P: Otwórz Niestandardowy rozmiar w BigFont i przesuń suwak albo dotykaj plusa 
 H: Co zrobić, gdy jedna aplikacja źle wygląda
 P: Trzy razy większy tekst potrzebuje trzy razy więcej miejsca, a nie każda aplikacja jest na to gotowa. Przycisk może być ucięty, a wiersz może kończyć się za wcześnie. Nie trzeba z tego powodu zmniejszać tekstu w całym telefonie. Otwórz Rozmiary dla aplikacji na karcie Narzędzia, wybierz aplikację i nadaj jej mniejszy rozmiar. BigFont zmienia go po otwarciu aplikacji i wraca do dużego tekstu po wyjściu.
 H: Zachowaj rozmiar i szybko go przełączaj
-P: Niektóre telefony zapominają rozmiar tekstu po ponownym uruchomieniu lub aktualizacji. Włącz Zachowaj mój rozmiar tekstu w ustawieniach BigFont, a aplikacja go przywróci. Możesz tam też dodać przycisk do Szybkich ustawień, który po przesunięciu w dół przełącza zwykły i duży tekst, oraz widżet z przyciskami A− i A+ na ekran główny.
+P: Niektóre telefony zapominają rozmiar tekstu po ponownym uruchomieniu lub aktualizacji. Włącz Zachowaj mój rozmiar tekstu w ustawieniach BigFont, a aplikacja go przywróci. Możesz tam też dodać do Szybkich ustawień przycisk, który po rozwinięciu panelu z góry ekranu przełącza zwykły i duży tekst, oraz widżet z przyciskami A− i A+ na ekran główny.
 Q: Czy bardzo duży tekst może uszkodzić telefon lub aplikacje? :: Nie. BigFont zmienia to samo ustawienie, którego Android używa dla rozmiaru tekstu. Zdjęcia, wiadomości i aplikacje pozostają bez zmian, a 100% przywraca zwykły wygląd.
-Q: Dlaczego w niektórych aplikacjach tekst nadal jest mały? :: Część gier i nieliczne aplikacje używają stałego rozmiaru tekstu i ignorują ustawienie Androida. W nich użyj gestu powiększania z ustawień ułatwień dostępu Androida.
-Q: Lepiej zwiększyć rozmiar tekstu czy rozmiar wyświetlacza? :: Najpierw rozmiar tekstu, bo rośnie tylko tekst. Zwiększ też rozmiar wyświetlacza, jeśli trudno trafić w przyciski i ikony.
+Q: Dlaczego w niektórych aplikacjach tekst nadal jest mały? :: Część gier i nieliczne aplikacje używają stałego rozmiaru tekstu i ignorują ustawienie Androida. W nich użyj gestu powiększenia z ustawień ułatwień dostępu Androida.
+Q: Lepiej zwiększyć rozmiar tekstu czy rozmiar wyświetlania? :: Najpierw rozmiar tekstu, bo rośnie tylko tekst. Zwiększ też rozmiar wyświetlania, jeśli trudno trafić w przyciski i ikony.
 ''', '''
 H: Zanim zaczniesz: zobacz, jak rodzice używają telefonu
 P: Poproś mamę lub tatę, by otworzyli wiadomość i przeczytali ją na głos. Jeśli odsuwają telefon, przechylają go albo zgadują słowa, tekst jest za mały. Zapisz trzy lub cztery aplikacje, które otwierają codziennie. To one muszą działać dobrze; reszta może poczekać do następnej wizyty.
 H: Wybierz rozmiar, który czytają bez wysiłku
 P: Zróbcie razem Badanie wzroku, przy świetle tam, gdzie zwykle siedzą, i w ich codziennych okularach. Przyjmij proponowany rozmiar i otwórz prawdziwy czat. Dobry rozmiar pozwala przeczytać całą wiadomość na głos bez zatrzymywania się. Dla wielu osób po siedemdziesiątce to od 150% do 250%. Jeśli się wahają, zwiększ o jeden stopień.
-H: Rodzina o jedno dotknięcie
+H: Telefon do rodziny jednym dotknięciem
 P: Długa lista kontaktów jest trudna dla kogoś, kto słabo widzi lub zapomina imion. Na karcie Narzędzia w BigFont otwórz Zadzwoń do rodziny i dodaj osoby, do których rodzice dzwonią najczęściej, podając imię i numer lub wybierając z kontaktów. Potem wystarczy jedno dotknięcie, by zadzwonić. Siebie ustaw na pierwszym miejscu.
 H: Niech telefon czyta na głos
 P: Gdy oczy są zmęczone, łatwiej słuchać. Czytaj ekran dodaje okrągły przycisk, który zostaje nad aplikacjami: jedno dotknięcie czyta ekran na głos, drugie zatrzymuje. Czytaj dokumenty robi to samo z listami, rachunkami i opakowaniami leków za pomocą aparatu. Pokaż obie funkcje raz, powoli, a potem pozwól spróbować samodzielnie.
