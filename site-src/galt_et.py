@@ -83,7 +83,6 @@ L: Suur tekst igas rakenduses: BigFont, 50%-st 500%-ni. BIG Launcher suurendab o
 L: Kõne perele ühe puudutusega: mõlemad.
 L: Ekraani ja paberkirjade ettelugemine: BigFont.
 L: Seadistamine sinu telefonist lingi või QR-koodiga: BigFont.
-L: SOS-nupp ja täielikult kohandatav avaekraan: BIG Launcher, kui neid vajad.
 L: Hind: BigFont on tasuta. BIG Launcheril on piiratud tasuta ja tasuline täisversioon.
 P: Teave teise rakenduse kohta pärineb selle Google Play lehelt 2026. aasta detsembrist ja võib muutuda.
 H: Seadista see vanemale oma telefonist
@@ -95,7 +94,6 @@ S: Lisa pere valikusse Helista perele :: Ava Tööriistad, siis Helista perele, 
 S: Näita ümmargust nuppu :: Lülita sisse Loe ekraani ja näita, kuidas üks puudutus loeb sõnumi ette.
 H: Korduma kippuvad küsimused
 Q: Kas BigFont on käivitaja? :: Ei. BigFont jätab alles tavalise avaekraani ja teeb telefoni lugemise ja kasutamise lihtsamaks. Kui tahad mõlemat, saad seda kasutada koos käivitajaga.
-Q: Kas BigFontil on SOS-nupp? :: Ei. BigFont keskendub lugemisele, suurele tekstile ja ühe puudutusega kõnedele perele. Kui SOS-nupp on hädavajalik, võib õige valik olla eakate käivitaja.
 Q: Kas saan BigFont emale eemalt seadistada? :: Jah. Vali suurus oma telefonis ja saada see lingina. Kui ema avab BigFont lingist, on suurus valmis.
 Q: Kas BigFont on tasuta? :: Jah. BigFonti saab tasuta alla laadida ja kasutada.
 ''')

@@ -83,7 +83,6 @@ L: Didelis tekstas kiekvienoje programoje: BigFont, nuo 50 % iki 500 %. BIG Laun
 L: Skambutis šeimai vienu bakstelėjimu: abi.
 L: Ekrano ir popierinių laiškų skaitymas balsu: BigFont.
 L: Nustatymas iš jūsų telefono nuoroda ar QR kodu: BigFont.
-L: SOS mygtukas ir visiškai pritaikomas pagrindinis ekranas: BIG Launcher, jei jų reikia.
 L: Kaina: BigFont nemokama. BIG Launcher turi ribotą nemokamą ir mokamą pilną versiją.
 P: Duomenys apie kitą programą paimti iš jos Google Play puslapio 2026 m. gruodį ir gali pasikeisti.
 H: Nustatykite tėvams iš savo telefono
@@ -95,7 +94,6 @@ S: Pridėkite šeimą į Skambinti šeimai :: Atidarykite Įrankius, tada Skambi
 S: Parodykite apvalų mygtuką :: Įjunkite Skaityti ekraną ir parodykite, kaip vienas bakstelėjimas perskaito žinutę balsu.
 H: Dažni klausimai
 Q: Ar BigFont yra paleidimo programa? :: Ne. BigFont palieka įprastą pagrindinį ekraną ir palengvina telefono skaitymą bei naudojimą. Jei norite abiejų, galite ją naudoti kartu su paleidimo programa.
-Q: Ar BigFont turi SOS mygtuką? :: Ne. BigFont sutelkta į skaitymą, didelį tekstą ir skambučius šeimai vienu bakstelėjimu. Jei SOS mygtukas būtinas, senjorų paleidimo programa gali būti tinkamas pasirinkimas.
 Q: Ar galiu nustatyti BigFont mamai per atstumą? :: Taip. Pasirinkite dydį savo telefone ir išsiųskite jį nuoroda. Kai mama atidarys BigFont iš nuorodos, dydis bus paruoštas.
 Q: Ar BigFont nemokama? :: Taip. BigFont galima nemokamai atsisiųsti ir naudoti.
 ''')

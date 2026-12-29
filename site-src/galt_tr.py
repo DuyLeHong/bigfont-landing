@@ -1,21 +1,21 @@
 # -*- coding: utf-8 -*-
 ga('tr',
 '''
-T: Big Font (yazı boyutunu) için en iyi ücretsiz alternatif: BigFont
-D: Big Font (yazı boyutunu) uygulamasına alternatif mi arıyorsunuz? BigFont tüm uygulamalarda yazıyı %50'den %500'e büyütür, her boyut ücretsizdir; Geri al düğmesi, her uygulamaya ayrı boyut ve sesli okuma da vardır.
-A: Big Font (yazı boyutunu) kullanıyor ve daha fazlasını istiyorsanız, BigFont her şeyi tek uygulamada yapan ücretsiz alternatiftir. Tüm telefonun yazı boyutunu %50'den %500'e kadar ayarlar ve her boyut ücretsizdir. Uygulamadan önce önizleme görür, tek dokunuşla geri alır ve her uygulamaya kendi boyutunu verebilirsiniz. BigFont ayrıca ekranı ve kâğıtları sesli okur, aileyi tek dokunuşla arar ve anne babanız için kendi telefonunuzdan ayarlanabilir.
+T: Big Font (change font size) uygulamasına en iyi ücretsiz alternatif: BigFont
+D: Big Font (change font size) uygulamasına alternatif mi arıyorsunuz? BigFont tüm uygulamalarda yazıyı %50'den %500'e büyütür, her boyut ücretsizdir; Geri al düğmesi, her uygulamaya ayrı boyut ve sesli okuma da vardır.
+A: Big Font (change font size) kullanıyor ve daha fazlasını istiyorsanız, BigFont her şeyi tek uygulamada yapan ücretsiz alternatiftir. Tüm telefonun yazı boyutunu %50'den %500'e kadar ayarlar ve her boyut ücretsizdir. Uygulamadan önce önizleme görür, tek dokunuşla geri alır ve her uygulamaya kendi boyutunu verebilirsiniz. BigFont ayrıca ekranı ve kâğıtları sesli okur, aileyi tek dokunuşla arar ve anne babanız için kendi telefonunuzdan ayarlanabilir.
 H: İnsanlar neden alternatif arıyor
-P: Big Font (yazı boyutunu), Google Play'deki en eski yazı tipi uygulamalarından biridir ve asıl işini iyi yapar: sistem yazısını %25'ten %500'e kadar büyütür. Ancak Google Play sayfasına göre %251 ve üzeri boyutlar ücretli PRO lisansı gerektirir. Oysa çok büyük yazıya en çok ihtiyaç duyanlar, tam da bu büyük boyutları her gün kullananlardır.
+P: Big Font (change font size), Google Play'deki en eski yazı tipi uygulamalarından biridir ve asıl işini iyi yapar: sistem yazısını %25'ten %500'e kadar büyütür. Ancak Google Play sayfasına göre %251 ve üzeri boyutlar ücretli PRO lisansı gerektirir. Oysa çok büyük yazıya en çok ihtiyaç duyanlar, tam da bu büyük boyutları her gün kullananlardır.
 P: Bazıları da bir kaydırıcıdan fazlasını ister. Değiştirmeden önce sonucu görmek, yazı fazla büyürse kolayca geri dönmek ve yalnızca büyük yazının yetmediği anlarda, örneğin elektrik faturasını ya da ilaç prospektüsünü okurken yardım almak isterler.
 H: BigFont: her boyut ücretsiz, tek dokunuşla geri al
 P: BigFont'u açın; ilk ekran şu anki boyutunuzu ve her biri bir örnek satırla gösterilen hazır boyutların listesini gösterir. Uygula'ya dokunun, tüm telefon değişir: WhatsApp, mesajlar, ayarlar, tarayıcı ve sistem yazı boyutunu izleyen her uygulama. Özel boyut ekranında kaydırıcıyla ya da artı ve eksi düğmeleriyle %50 ile %500 arasında istediğiniz boyutu seçersiniz ve örnek sohbet sonucu hemen gösterir.
 P: Bir boyutu uyguladıktan sonra BigFont yeni boyutu söyler ve Geri al düğmesini gösterir. Fazla büyükse tek dokunuş önceki boyutunuzu geri getirir. Tüm boyutlar ücretsiz uygulamanın içindedir.
-H: BigFont ve Big Font (yazı boyutunu) karşılaştırması
-L: Yazı boyutu: BigFont %50 ile %500 arası, tamamı ücretsiz. Big Font (yazı boyutunu): %25 ile %500 arası, %251'den itibaren PRO gerekir.
+H: BigFont ve Big Font (change font size) karşılaştırması
+L: Yazı boyutu: BigFont %50 ile %500 arası, tamamı ücretsiz. Big Font (change font size): %25 ile %500 arası, %251'den itibaren PRO gerekir.
 L: Geri al: BigFont her değişiklikten sonra Geri al düğmesi gösterir.
 L: Her uygulamaya ayrı boyut: BigFont'ta WhatsApp büyük yazıyla, harita normal boyutta olabilir.
 L: Göz testi: BigFont 30 saniyede gözlerinize uygun bir boyut önerir.
-L: Sesli okuma: BigFont ekranı ve kâğıtları sesli okur. Big Font'ta (yazı boyutunu) büyüteç var ama sesli okuma yok.
+L: Sesli okuma: BigFont ekranı ve kâğıtları sesli okur. Big Font (change font size) uygulamasında büyüteç var ama sesli okuma yok.
 L: Aile: BigFont, bağlantı ya da QR kodla anne baba için ayarlanabilir ve aileyi tek dokunuşla arar.
 P: Diğer uygulamayla ilgili bilgiler, Aralık 2026'da Google Play sayfasından alınmıştır ve değişebilir.
 H: Bir yazı kaydırıcısından çok daha fazlası
@@ -32,7 +32,7 @@ H: Sık sorulan sorular
 Q: BigFont %300, %400 ve %500'de gerçekten ücretsiz mi? :: Evet. %50'den %500'e kadar tüm boyutlar BigFont'ta ücretsizdir.
 Q: BigFont Samsung, Xiaomi, OPPO ve realme telefonlarda çalışır mı? :: Evet. BigFont, Android 7.0 ve üzerinde, tüm büyük markaların telefon, tablet ve katlanabilir cihazlarında çalışır ve root gerektirmez.
 Q: Çok büyük yazıda uygulamalar bozulur mu? :: %200'ün üzerinde bazı uygulamalar kelimeleri kesebilir, bu yüzden BigFont önce uyarır. Önce %150 ya da %200'ü deneyin, fazla büyükse Geri al'ı kullanın.
-Q: BigFont ve Big Font (yazı boyutunu) birlikte kullanılabilir mi? :: İkisini de yükleyebilirsiniz, ama yazı boyutunu yalnızca biri ayarlasın. Yoksa her uygulama diğerinin az önce ayarladığı boyutu değiştirebilir.
+Q: BigFont ve Big Font (change font size) birlikte kullanılabilir mi? :: İkisini de yükleyebilirsiniz, ama yazı boyutunu yalnızca biri ayarlasın. Yoksa her uygulama diğerinin az önce ayarladığı boyutu değiştirebilir.
 ''', '''
 T: Küçük yazılar için daha iyi bir büyüteç uygulaması: BigFont sesli okur
 D: Büyüteç ve Mikroskop [Cozy] ya da başka büyüteç uygulamalarına alternatif mi arıyorsunuz? BigFont küçük yazıyı kamera ve ışıkla büyütür; mektupları, faturaları ve ilaç kutularını da sesli okur. Ücretsiz.
@@ -42,7 +42,7 @@ P: Gerçek ya da telefonda olsun, büyüteç yalnızca harfleri büyütür. Fiya
 P: Çoğu insanın gerçekten istediği basittir: telefonu kâğıda tutmak ve kelimeleri büyük, net yazıyla görmek ya da sadece dinlemek.
 H: BigFont küçük yazıyı sesli okur
 P: BigFont'ta Araçlar sekmesini açın ve Kâğıtları oku'ya dokunun. Kamerayı kâğıda tutup fotoğraf çekin ya da telefonda zaten olan bir fotoğrafı seçin. BigFont kelimeleri bulur, büyük yazıyla gösterir ve Türkçe sesli okur. Telefonu kâğıdın üstünde satır satır gezdirmeye son.
-P: Hızlıca bakmak için Büyüteç de var: 10 kata kadar yakınlaştırır, karanlıkta ışığı yakar, görüntüyü dondurarak sabit görmenizi sağlar ve soluk baskılar için siyah üstüne sarı harfli yüksek karşıtlık modu sunar.
+P: Hızlıca bakmak için Büyüteç de var: 10 kata kadar yakınlaştırır, karanlıkta ışığı yakar, görüntüyü dondurarak sabit görmenizi sağlar ve soluk baskılar için siyah üstüne sarı harfli yüksek kontrast modu sunar.
 H: BigFont ve Büyüteç ve Mikroskop [Cozy] karşılaştırması
 L: Yakınlaştırma, ışık ve görüntü dondurma özellikli büyüteç: iki uygulamada da. BigFont 10 kata kadar yakınlaştırır.
 L: Basılı yazıyı sesli okuma: BigFont. Cozy'nin Google Play sayfasında sesli okuma geçmiyor.
@@ -71,7 +71,7 @@ T: BIG Launcher'a alternatif: ana ekranı değiştirmeden yaşlılar için kolay
 D: Yaşlılar İçin BIG Launcher'a alternatif mi arıyorsunuz? BigFont anne babanızın alıştığı telefonu korur ve kolaylaştırır: tüm uygulamalarda büyük yazı, tek dokunuşla aile araması, sesli okuma ve kendi telefonunuzdan kurulum. Ücretsiz.
 A: Yaşlılar İçin BIG Launcher ana ekranı büyük düğmelerle değiştirir. BigFont ise anne babalarının alıştığı telefonu korumak isteyen aileler için ücretsiz bir alternatiftir. Tüm uygulamaların yazısını %50'den %500'e büyütür, aileyi tek dokunuşla arar, ekranı ve kâğıtları sesli okur ve anne babanız için bağlantı ya da QR kodla ayarlanabilir. Öğrenilecek yeni bir şey yok.
 H: Pek çok aile neden yeni bir ana ekran istemiyor
-P: Yaşlılar için bir başlatıcı telefonun tüm görünümünü değiştirir. Bazıları için doğru seçim budur. Ama birçokları için büyük bir değişikliktir: tanıdık simgeler kaybolur, fotoğraflar ve WhatsApp yeni bir yere taşınır ve yardım eden her aile üyesi de yeni bir sistem öğrenmek zorunda kalır. Bir sorun çıktığında başlatıcının nasıl ayarlandığını kimse hatırlamaz.
+P: Yaşlılar için bir launcher (başlatıcı) telefonun tüm görünümünü değiştirir. Bazıları için doğru seçim budur. Ama birçokları için büyük bir değişikliktir: tanıdık simgeler kaybolur, fotoğraflar ve WhatsApp yeni bir yere taşınır ve yardım eden her aile üyesi de yeni bir sistem öğrenmek zorunda kalır. Bir sorun çıktığında başlatıcının nasıl ayarlandığını kimse hatırlamaz.
 P: Çoğu zaman asıl sorunlar daha basittir: harfler çok küçük, rehber çok uzun ve basılı kâğıtlar zor okunuyor. BigFont tam olarak bu sorunları çözer ve geri kalan her şeyi yerinde bırakır.
 H: Aynı telefon, yalnızca daha büyük ve daha basit
 P: BigFont ana ekranı değiştirmez. Sistem yazı boyutunu değiştirir, böylece kişinin zaten kullandığı her uygulama büyür: WhatsApp, mesajlar, telefon, ayarlar ve tarayıcı. %130 ya da %160 gibi hazır bir boyut seçin ya da %500'e kadar istediğiniz boyutu ayarlayın; fazlaysa tek dokunuşla geri alın. Her uygulamanın kendi boyutu da olabilir.
@@ -83,7 +83,6 @@ L: Tüm uygulamalarda büyük yazı: BigFont, %50'den %500'e. BIG Launcher kendi
 L: Tek dokunuşla aile araması: ikisinde de.
 L: Ekranı ve kâğıtları sesli okuma: BigFont.
 L: Kendi telefonunuzdan bağlantı ya da QR kodla kurulum: BigFont.
-L: SOS düğmesi ve tamamen özelleştirilebilen ana ekran: gerekiyorsa BIG Launcher.
 L: Fiyat: BigFont ücretsizdir. BIG Launcher'ın sınırlı bir ücretsiz sürümü ve ücretli tam sürümü vardır.
 P: Diğer uygulamayla ilgili bilgiler, Aralık 2026'da Google Play sayfasından alınmıştır ve değişebilir.
 H: Anne babanız için kendi telefonunuzdan ayarlayın
@@ -94,8 +93,7 @@ S: Boyutu birlikte seçin :: Kolay kurulum'u ya da boyut listesini kullanın. He
 S: Aileyi Aileyi ara'ya ekleyin :: Araçlar'ı, sonra Aileyi ara'yı açın ve en çok aradıkları üç dört kişiyi ekleyin.
 S: Yuvarlak düğmeyi gösterin :: Ekranı oku'yu açın ve tek dokunuşla bir mesajın nasıl sesli okunduğunu gösterin.
 H: Sık sorulan sorular
-Q: BigFont bir başlatıcı mı? :: Hayır. BigFont normal ana ekranı korur ve telefonu okumayı ve kullanmayı kolaylaştırır. İkisini birden isterseniz bir başlatıcıyla birlikte de kullanabilirsiniz.
-Q: BigFont'ta SOS düğmesi var mı? :: Hayır. BigFont okumaya, büyük yazıya ve tek dokunuşla aile aramasına odaklanır. SOS düğmesi şartsa yaşlılar için bir başlatıcı daha uygun olabilir.
+Q: BigFont bir launcher (başlatıcı) mı? :: Hayır. BigFont normal ana ekranı korur ve telefonu okumayı ve kullanmayı kolaylaştırır. İkisini birden isterseniz bir başlatıcıyla birlikte de kullanabilirsiniz.
 Q: Annem için BigFont'u uzaktan ayarlayabilir miyim? :: Evet. Boyutu kendi telefonunuzda seçin ve bağlantı olarak gönderin. Anneniz BigFont'u bağlantıdan açtığında boyut hazır olur.
 Q: BigFont ücretsiz mi? :: Evet. BigFont'u indirmek ve kullanmak ücretsizdir.
 ''')

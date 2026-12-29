@@ -136,7 +136,6 @@ L: Big text in every app: BigFont, from 50% to 500%. BIG Launcher enlarges its o
 L: Calls to family with one tap: both.
 L: Read the screen and paper letters aloud: BigFont.
 L: Set up from your own phone with a link or a QR code: BigFont.
-L: SOS button and a fully custom home screen: BIG Launcher, if you need them.
 L: Price: BigFont is free. BIG Launcher has a limited free version and a paid full version.
 P: Facts about the other app come from its Google Play page in December 2026 and may change.
 H: Set it up for a parent, from your own phone
@@ -148,7 +147,6 @@ S: Add family to Call family :: Open Tools, then Call family, and add the three 
 S: Show the round button :: Turn on Read screen and show them how one tap reads a message aloud.
 H: Frequently asked questions
 Q: Is BigFont a launcher? :: No. BigFont keeps the normal home screen and makes the phone easier to read and use. You can use it together with a launcher if you want both.
-Q: Does BigFont have an SOS button? :: No. BigFont focuses on reading, big text and one-tap calls to family. If an SOS button is essential, a senior launcher may be the right choice.
 Q: Can I set up BigFont for my mother from far away? :: Yes. Choose the size on your phone and send it as a link. When she opens BigFont from the link, the size is ready.
 Q: Is BigFont free? :: Yes. BigFont is free to download and use.
 ''']

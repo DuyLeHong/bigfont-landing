@@ -83,7 +83,6 @@ L: Tekst i madh në çdo aplikacion: BigFont, nga 50% deri në 500%. BIG Launche
 L: Telefono familjen me një prekje: të dyja.
 L: Lexim me zë i ekranit dhe i letrave: BigFont.
 L: Përgatitje nga telefoni juaj me një lidhje ose kod QR: BigFont.
-L: Buton SOS dhe ekran kryesor plotësisht i personalizuar: BIG Launcher, nëse ju duhen.
 L: Çmimi: BigFont është falas. BIG Launcher ka një version falas të kufizuar dhe një version të plotë me pagesë.
 P: Të dhënat për aplikacionin tjetër vijnë nga faqja e tij në Google Play në dhjetor 2026 dhe mund të ndryshojnë.
 H: Përgatiteni për prindin nga telefoni juaj
@@ -95,7 +94,6 @@ S: Shtoni familjen te Telefono familjen :: Hapni Veglat, pastaj Telefono familje
 S: Tregojuni butonin e rrumbullakët :: Aktivizoni Lexo ekranin dhe tregojuni si lexohet me zë një mesazh me një prekje.
 H: Pyetje të shpeshta
 Q: A është BigFont një launcher? :: Jo. BigFont e mban ekranin kryesor normal dhe e bën telefonin më të lehtë për t'u lexuar e përdorur. Mund ta përdorni me një launcher nëse doni të dyja.
-Q: A ka BigFont buton SOS? :: Jo. BigFont përqendrohet te leximi, teksti i madh dhe thirrja e familjes me një prekje. Nëse butoni SOS është i domosdoshëm, një launcher për të moshuar mund të jetë zgjedhja e duhur.
 Q: A mund ta përgatis BigFont për nënën time nga larg? :: Po. Zgjidhni madhësinë në telefonin tuaj dhe dërgojeni si lidhje. Kur nëna juaj e hap BigFont nga lidhja, madhësia është gati.
 Q: A është BigFont falas? :: Po. BigFont shkarkohet dhe përdoret falas.
 ''')

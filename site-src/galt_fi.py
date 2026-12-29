@@ -83,7 +83,6 @@ L: Suuri teksti jokaisessa sovelluksessa: BigFont, 50 %:sta 500 %:iin. BIG Launc
 L: Soitot perheelle yhdellä napautuksella: molemmat.
 L: Näytön ja paperikirjeiden lukeminen ääneen: BigFont.
 L: Määritys omasta puhelimesta linkillä tai QR-koodilla: BigFont.
-L: SOS-painike ja täysin muokattava aloitusnäyttö: BIG Launcher, jos tarvitset niitä.
 L: Hinta: BigFont on ilmainen. BIG Launcherissa on rajoitettu ilmaisversio ja maksullinen täysversio.
 P: Toisen sovelluksen tiedot ovat sen Google Play -sivulta joulukuulta 2026 ja voivat muuttua.
 H: Määritä se vanhemmalle omasta puhelimestasi
@@ -95,7 +94,6 @@ S: Lisää perhe Soita perheelle -kohtaan :: Avaa Työkalut ja sitten Soita perh
 S: Näytä pyöreä painike :: Ota Lue näyttö käyttöön ja näytä, miten yksi napautus lukee viestin ääneen.
 H: Usein kysytyt kysymykset
 Q: Onko BigFont käynnistin? :: Ei. BigFont säilyttää tavallisen aloitusnäytön ja tekee puhelimesta helppolukuisemman ja helppokäyttöisemmän. Voit käyttää sitä käynnistimen kanssa, jos haluat molemmat.
-Q: Onko BigFontissa SOS-painiketta? :: Ei. BigFont keskittyy lukemiseen, suureen tekstiin ja perheelle soittamiseen yhdellä napautuksella. Jos SOS-painike on välttämätön, seniorikäynnistin voi olla oikea valinta.
 Q: Voinko määrittää BigFontin äidilleni etäältä? :: Kyllä. Valitse koko puhelimessasi ja lähetä se linkkinä. Kun hän avaa BigFontin linkistä, koko on valmiina.
 Q: Onko BigFont ilmainen? :: Kyllä. BigFontin voi ladata ja sitä voi käyttää ilmaiseksi.
 ''')
