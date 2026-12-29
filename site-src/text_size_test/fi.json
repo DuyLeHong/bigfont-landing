@@ -1,8 +1,8 @@
 {
  "title": "Tekstin koon testi: katso, miltä suuri teksti näyttää puhelimessa",
- "meta": "Ilmainen tekstin koon testi verkossa. Siirrä liukusäädintä 100 %:sta 1000 %:iin ja katso, miltä viestit, ilmoitus ja asetukset näyttäisivät Android-puhelimessa. Mitään ei tarvitse asentaa.",
+ "meta": "Ilmainen tekstin koon testi verkossa. Siirrä liukusäädintä 100 %:sta 500 %:iin ja katso, miltä viestit, ilmoitus ja asetukset näyttäisivät Android-puhelimessa. Mitään ei tarvitse asentaa.",
  "h1": "Tekstin koon testi: kuinka suurta tekstin pitäisi olla puhelimessasi?",
- "answer": "Siirrä liukusäädintä ja katso, miltä viestit, ilmoitus ja asetusnäyttö näyttävät kussakin koossa. Androidin omat asetukset päättyvät 200 %:iin (vanhemmissa puhelimissa noin 130 %:iin). BigFont yltää 1000 %:iin kaikissa sovelluksissa.",
+ "answer": "Siirrä liukusäädintä ja katso, miltä viestit, ilmoitus ja asetusnäyttö näyttävät kussakin koossa. Androidin omat asetukset päättyvät 200 %:iin (vanhemmissa puhelimissa noin 130 %:iin). BigFont yltää 500 %:iin kaikissa sovelluksissa.",
  "crumb": "Tekstin koon testi",
  "size_label": "Tekstin koko",
  "chip_normal": "Normaali",
@@ -34,6 +34,6 @@
  "q3": "Onko esikatselu tarkka?",
  "a3": "Se on lähellä, mutta jokainen puhelin ja sovellus näyttää tekstin hieman eri tavalla. Käytä sitä kokojen vertailuun ja hienosäädä sitten BigFontissa, joka näyttää reaaliaikaisen esikatselun ennen kuin napautat Käytä.",
  "card_title": "Tekstin koon testi: katso, miltä suuri teksti näyttää puhelimessa",
- "card_desc": "Kokeile kokoja 100 %:sta 1000 %:iin malliksi tehdyllä puhelimen näytöllä, ennen kuin muutat mitään puhelimessasi.",
+ "card_desc": "Kokeile kokoja 100 %:sta 500 %:iin malliksi tehdyllä puhelimen näytöllä, ennen kuin muutat mitään puhelimessasi.",
  "guide_link": "Etkö ole varma, minkä koon tarvitset? Kokeile tekstin koon testiä."
 }

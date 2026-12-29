@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 gb('pt-PT',
 '''
-T: Porque é que o texto do telemóvel se torna mais difícil de ler depois dos 40 e o que fazer
+T: Porque é que custa mais ler no telemóvel depois dos 40 e o que fazer
 D: Depois dos quarenta, as letras pequenas do telemóvel ficaram de repente desfocadas? É a presbiopia, uma alteração normal do olho. Saiba porque acontece, como a reconhecer e como configurar o telemóvel Android para voltar a ler com conforto.
 A: A partir dos 40 anos, mais ou menos, o cristalino do olho vai perdendo flexibilidade, pelo que se torna mais difícil focar objetos próximos, como o ecrã do telemóvel. Chama-se presbiopia, ou vista cansada, e acontece a quase toda a gente. Os óculos de leitura corrigem-na, e um texto maior e mais carregado no telemóvel elimina a maior parte do esforço diário. Se o maior tamanho de letra do Android ainda for pequeno, a aplicação gratuita BigFont aumenta-o até 1000%.
 H: O que muda nos olhos depois dos 40
@@ -38,7 +38,7 @@ Q: Uma letra maior enfraquece os olhos? :: Não. Uma letra maior apenas reduz o 
 Q: Que tamanho de letra é bom para quem tem mais de 50 anos? :: Depende da sua visão e do ecrã. Muitas pessoas sentem-se confortáveis entre 130% e 200%. Faça o teste de visão no BigFont e suba mais um nível se ler ainda exigir esforço.
 ''',
 '''
-T: O telemóvel cansa-lhe os olhos? A regra 20-20-20 e 8 definições que ajudam
+T: Vista cansada por causa do telemóvel? A regra 20-20-20 e 8 definições que ajudam
 D: Olhos secos, a arder ou cansados depois de muito tempo ao telemóvel são sinais de fadiga ocular digital. Conheça a regra 20-20-20, os hábitos que protegem os olhos e as definições do Android que tornam a leitura menos cansativa.
 A: A fadiga ocular digital é o cansaço, a secura e a visão turva que surgem por olhar muito tempo para um ecrã. O remédio mais simples é a regra 20-20-20: a cada 20 minutos, olhe durante 20 segundos para algo a 20 pés de distância, cerca de 6 metros. Pestanejar mais, segurar o telemóvel mais longe e aumentar o texto reduzem ainda mais o esforço. Se a maior letra do seu telemóvel Android ainda for pequena, a aplicação gratuita BigFont aumenta-a até 1000%.
 H: O que é a fadiga ocular digital
@@ -81,7 +81,7 @@ Q: O modo escuro reduz a fadiga ocular? :: Reduz o encandeamento em divisões co
 Q: As letras maiores ajudam na fadiga ocular? :: Sim. Um texto maior permite segurar o telemóvel mais longe e ler sem semicerrar os olhos, o que reduz o esforço.
 ''',
 '''
-T: Como ler o ecrã do telemóvel com sol forte
+T: Como ver o ecrã do telemóvel ao sol
 D: Não consegue ver o ecrã do telemóvel na rua? Estas são as definições e os truques simples que tornam um ecrã Android legível sob luz solar direta: brilho, contraste, tema claro, texto maior e a negrito, e mais.
 A: Para ler o telemóvel com sol forte, ponha o brilho no máximo ou deixe o brilho adaptável ativado, mude para o tema claro, ative o texto a negrito e de alto contraste e aumente a letra. Depois vire o ecrã para longe do sol, procure sombra e limpe o vidro. As letras grandes e grossas continuam legíveis mesmo quando o ecrã parece desbotado, e a aplicação gratuita BigFont aumenta o texto do Android até 1000%.
 H: Porque é que o ecrã desbota ao sol
@@ -116,7 +116,7 @@ Q: Porque é que o meu ecrã escurece ao sol? :: O telemóvel está provavelment
 Q: Uma letra maior ajuda na rua? :: Sim. As letras grandes e grossas continuam legíveis com muito menos contraste do que as pequenas.
 ''',
 '''
-T: Baixa visão e Android: 10 definições de acessibilidade que tornam o telemóvel utilizável de novo
+T: Baixa visão no Android: 10 definições de acessibilidade que facilitam o uso do telemóvel
 D: Um guia prático do Android para pessoas com baixa visão, cataratas, degenerescência macular ou glaucoma e para as suas famílias: texto maior, ampliação, contraste, opções de cor, leitura em voz alta e controlo por voz.
 A: O Android tem boas ferramentas para a baixa visão: texto maior e a negrito, alto contraste, ampliação, correção de cor, Selecionar para ouvir, o leitor de ecrã TalkBack e controlo por voz com o Assistente Google. Comece pelo tamanho do texto e pelo contraste e depois acrescente a ampliação e a leitura em voz alta. Quando o máximo de letra do sistema é demasiado pequeno, a aplicação gratuita BigFont aumenta-o até 1000% e acrescenta uma lupa com câmara que lê em voz alta o texto impresso.
 H: O que significa baixa visão

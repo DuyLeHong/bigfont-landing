@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 gt('fr',
 '''
-T: Agrandir le texte de WhatsApp sur Android (et des autres messageries)
+T: Agrandir l'écriture de WhatsApp sur Android (et des autres messageries)
 D: Messages WhatsApp trop petits ? Changez la taille de police dans WhatsApp, puis agrandissez toute l’application avec Android ou BigFont, gratuite, jusqu’à 500 %.
 A: Pour agrandir le texte de WhatsApp, ouvrez WhatsApp, touchez les trois points, puis Paramètres, Discussions, Taille de la police, et choisissez Grande. Cela ne change que les messages. Pour agrandir aussi la liste des discussions, les noms et les menus, augmentez la taille du texte du téléphone. Si le maximum d’Android reste trop petit, l’application gratuite BigFont va jusqu’à 500 %.
 H: Changer la taille de police dans WhatsApp
@@ -33,7 +33,7 @@ Q: Les autres voient-ils mon grand texte ? :: Non. La taille ne change que sur v
 Q: Puis-je agrandir seulement le message que je lis ? :: Pas dans WhatsApp. Le geste d’agrandissement des paramètres d’accessibilité d’Android permet d’agrandir un instant une partie de l’écran.
 Q: Des mots sont coupés en très grande taille. Que faire ? :: Descendez d’un cran, ou gardez votre taille sur le téléphone et réduisez seulement cette application dans Tailles par application.
 ''', '''
-T: Agrandir les pages web sur Android : Chrome et les autres navigateurs
+T: Agrandir le texte des pages web sur Android : Chrome et les autres navigateurs
 D: Des sites écrits tout petit ? Zoomez sur une page, réglez une taille plus grande pour tous les sites dans Chrome, utilisez le mode lecture et débloquez les pages figées.
 A: Dans Chrome sur Android, ouvrez une page, touchez les trois points, puis Zoom, et déplacez le curseur. Le texte grandit et les lignes tiennent toujours dans l’écran. Pour agrandir tous les sites, ouvrez Paramètres, puis Accessibilité dans Chrome, et augmentez le zoom par défaut. Pour un grand texte dans les autres applications aussi, changez la taille du texte du téléphone ou utilisez BigFont, gratuite, jusqu’à 500 %.
 H: Zoomer sur une page ou sur toutes dans Chrome
@@ -63,7 +63,7 @@ Q: Comment revenir à la taille normale ? :: Remettez le zoom du navigateur à 1
 Q: Zoomer consomme-t-il plus de données mobiles ? :: Non. La page est déjà sur votre téléphone. Seul l’affichage change.
 Q: Y a-t-il un moyen rapide pour un seul petit mot ? :: Oui. Écartez deux doigts sur la page pour voir de plus près, puis rapprochez-les pour revenir.
 ''', '''
-T: Faire lire du texte à voix haute par Android : messages, sites et courrier
+T: Faire lire un texte à voix haute par son téléphone Android : messages, sites et courrier
 D: Laissez votre téléphone lire pour vous : Sélectionner pour prononcer, choix de la voix et de la vitesse, lecture des messages, sites, lettres et boîtes de médicaments.
 A: Android peut lire l’écran à voix haute avec Sélectionner pour prononcer : ouvrez Paramètres, Accessibilité, Sélectionner pour prononcer, et activez le raccourci. L’application gratuite BigFont rend cela plus simple avec un bouton rond qui lit n’importe quel écran, et elle lit aussi les lettres, les factures et les boîtes de médicaments avec l’appareil photo.
 H: Sélectionner pour prononcer, le lecteur intégré
@@ -95,7 +95,7 @@ Q: Quelles langues le téléphone peut-il lire ? :: Lire l’écran parle toutes
 Q: Les autres peuvent-ils entendre ? :: Oui, le son sort du haut-parleur. Utilisez des écouteurs pour les messages privés.
 Q: Pourquoi la voix a-t-elle un drôle d’accent ? :: La voix est réglée sur une autre langue. Changez la langue dans Synthèse vocale, dans les paramètres d’Android.
 ''', '''
-T: Le texte du téléphone a changé de taille tout seul ? Revenir à la normale
+T: La police du téléphone a changé de taille toute seule ? Revenir à la normale
 D: Lettres soudain énormes ou minuscules sur votre téléphone ? Voyez pourquoi la taille a changé, revenez à la normale en une minute et gardez-la après un redémarrage.
 A: Si le texte du téléphone est soudain trop grand ou trop petit, ouvrez Paramètres, Affichage, puis Taille de la police ou Taille d’affichage et du texte, et ramenez le curseur à la valeur par défaut ou touchez Réinitialiser. Si tout l’écran semble zoomé, désactivez l’agrandissement dans Accessibilité. Pour que la taille ne change plus, l’application gratuite BigFont peut rétablir la vôtre après chaque redémarrage.
 H: Pourquoi la taille du texte change

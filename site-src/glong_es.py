@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 gl('es',
 '''
-T: Tamaño de fuente y tamaño de pantalla en Android: en qué se diferencian y cuál conviene cambiar
+T: Tamaño de letra y tamaño de pantalla en Android: en qué se diferencian y cuál conviene cambiar
 D: El tamaño de fuente, el tamaño de pantalla, el texto en negrita y la ampliación hacen que un teléfono Android sea más fácil de leer, pero cada uno hace algo distinto. Esta guía explica qué cambia cada ajuste, cuándo usarlo y cómo superar el límite integrado.
 A: El tamaño de fuente solo cambia el texto. El tamaño de pantalla lo agranda todo: texto, iconos, botones e imágenes. La ampliación acerca una parte de la pantalla por un momento. Si cuesta leer las palabras, sube primero el tamaño de fuente. Si además cuesta tocar los botones, sube también el tamaño de pantalla. Si el tamaño de fuente máximo sigue siendo pequeño, la aplicación gratuita BigFont lo eleva hasta el 1000%.
 H: Qué cambia el tamaño de fuente
@@ -35,7 +35,7 @@ Q: ¿Una fuente más grande hace el teléfono más lento o gasta más batería? 
 Q: ¿Puedo deshacer el cambio? :: Sí. Devuelve el control deslizante a su sitio en Ajustes, o toca restablecer en BigFont para volver al 100% al instante.
 ''',
 '''
-T: Cómo poner un tamaño de fuente distinto en cada aplicación en Android
+T: Cómo poner un tamaño de letra distinto en cada aplicación en Android
 D: Android solo tiene un tamaño de fuente para todo el teléfono. Esta guía muestra cómo dar a cada aplicación su propio tamaño, por ejemplo texto grande en la mensajería y texto normal en los mapas, con la aplicación gratuita BigFont.
 A: Android por sí solo no puede fijar el tamaño de fuente por aplicación: el ajuste del sistema se aplica a todo el teléfono. Para usar tamaños distintos, instala la aplicación gratuita BigFont, activa la función de tamaño por aplicación y elige un porcentaje para cada aplicación que quieras. Después BigFont cambia el tamaño automáticamente cada vez que abres una de ellas.
 H: Por qué un solo tamaño no sirve para todas las aplicaciones
@@ -69,8 +69,8 @@ Q: ¿Funciona en Samsung, Xiaomi, OPPO y otras marcas? :: Sí. Funciona en telé
 Q: ¿Es seguro activar el servicio de accesibilidad? :: BigFont lo usa solo para detectar la aplicación abierta para esta función y no recopila ni comparte el contenido de la pantalla. Puedes desactivarlo cuando quieras.
 ''',
 '''
-T: ¿El texto del teléfono es demasiado pequeño? 9 formas de hacer un Android más fácil de leer
-D: Una guía completa para que un teléfono Android canse menos la vista: texto más grande y más grueso, botones más grandes, mejor contraste, tema oscuro, zoom, lectura en voz alta y una lupa para la letra pequeña impresa.
+T: ¿La letra del celular es muy pequeña? 9 formas de leer mejor en Android
+D: ¿La letra del celular se ve muy pequeña? Una guía completa para que Android canse menos la vista: letra más grande y en negrita, botones más grandes, mejor contraste, tema oscuro, zoom, lectura en voz alta y una lupa para la letra pequeña impresa.
 A: Para que un teléfono Android se lea mejor, sube primero el tamaño de fuente, luego activa el texto en negrita y el alto contraste, aumenta el tamaño de pantalla si cuesta tocar los botones y usa el tema oscuro con un brillo cómodo para reducir el deslumbramiento. Si el tamaño de fuente máximo integrado sigue siendo pequeño, la aplicación gratuita BigFont lo eleva hasta el 1000% y añade una lupa con cámara que lee en voz alta el texto impreso.
 H: 1. Sube el tamaño de fuente
 P: Es el cambio que más ayuda. Abre Ajustes, entra en Pantalla y mueve el control de Tamaño de fuente hacia la derecha. El texto de los mensajes, los contactos, el correo y la mayoría de las aplicaciones crece al instante. Android se detiene en el 200% en la versión 14 y posteriores, y en torno al 130% en las anteriores.

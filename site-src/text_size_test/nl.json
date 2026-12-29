@@ -1,8 +1,8 @@
 {
  "title": "Tekstgroottetest: zie hoe grote tekst eruitziet op een telefoon",
- "meta": "Gratis online tekstgroottetest. Schuif de schuifregelaar van 100% naar 1000% en zie hoe berichten, een melding en de instellingen eruit zouden zien op een Android-telefoon. Niets te installeren.",
+ "meta": "Gratis online tekstgroottetest. Schuif de schuifregelaar van 100% naar 500% en zie hoe berichten, een melding en de instellingen eruit zouden zien op een Android-telefoon. Niets te installeren.",
  "h1": "Tekstgroottetest: hoe groot moet de tekst op je telefoon zijn?",
- "answer": "Schuif de schuifregelaar en zie hoe berichten, een melding en het instellingenscherm er bij elke grootte uitzien. De eigen instellingen van Android stoppen bij 200% (ongeveer 130% op oudere telefoons). BigFont gaat tot 1000% in elke app.",
+ "answer": "Schuif de schuifregelaar en zie hoe berichten, een melding en het instellingenscherm er bij elke grootte uitzien. De eigen instellingen van Android stoppen bij 200% (ongeveer 130% op oudere telefoons). BigFont gaat tot 500% in elke app.",
  "crumb": "Tekstgroottetest",
  "size_label": "Tekstgrootte",
  "chip_normal": "Normaal",
@@ -34,6 +34,6 @@
  "q3": "Is het voorbeeld precies?",
  "a3": "Het komt in de buurt, maar elke telefoon en app toont tekst net iets anders. Gebruik het om groottes te vergelijken en stel het daarna precies in met BigFont, dat een live voorbeeld laat zien voordat je op Toepassen tikt.",
  "card_title": "Tekstgroottetest: zie hoe grote tekst eruitziet op een telefoon",
- "card_desc": "Probeer groottes van 100% tot 1000% op een voorbeeld van een telefoonscherm voordat je iets op je telefoon verandert.",
+ "card_desc": "Probeer groottes van 100% tot 500% op een voorbeeld van een telefoonscherm voordat je iets op je telefoon verandert.",
  "guide_link": "Weet je niet welke grootte je nodig hebt? Doe de tekstgroottetest."
 }

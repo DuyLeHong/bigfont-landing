@@ -33,7 +33,7 @@ Q: Văd ceilalți scrisul meu mare? :: Nu. Dimensiunea se schimbă doar pe telef
 Q: Pot mări doar mesajul pe care îl citesc? :: Nu în WhatsApp. Cu gestul de mărire din setările de accesibilitate Android poți mări pentru scurt timp o parte din ecran.
 Q: La dimensiune mare, unele cuvinte sunt tăiate. Ce fac? :: Coboară cu o treaptă sau lasă telefonul la dimensiunea ta și dă doar acelei aplicații una mai mică.
 ''', '''
-T: Cum mărești paginile web pe Android: Chrome și alte browsere
+T: Cum mărești scrisul paginilor web pe Android: Chrome și alte browsere
 D: Textul de pe site-uri e minuscul? Mărește o pagină sau toate site-urile în Chrome pe Android, folosește modul de citire și repară paginile care nu se măresc.
 A: În Chrome pe Android, deschide o pagină, atinge cele trei puncte, apoi Zoom, și mută glisorul. Textul crește, iar rândurile încap în continuare pe ecran. Pentru toate site-urile, deschide în Chrome Setări, Accesibilitate și crește zoomul prestabilit. Dacă vrei text mare și în alte aplicații, schimbă dimensiunea fontului din telefon sau folosește BigFont, gratuit, până la 500%.
 H: Mărește o pagină sau toate paginile în Chrome

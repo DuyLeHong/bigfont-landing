@@ -1,8 +1,8 @@
 {
  "title": "Test af tekststørrelse: se, hvordan stor tekst ser ud på en telefon",
- "meta": "Gratis online test af tekststørrelse. Træk skyderen fra 100 % til 1000 %, og se, hvordan beskeder, en notifikation og indstillinger ville se ud på en Android-telefon. Intet at installere.",
+ "meta": "Gratis online test af tekststørrelse. Træk skyderen fra 100 % til 500 %, og se, hvordan beskeder, en notifikation og indstillinger ville se ud på en Android-telefon. Intet at installere.",
  "h1": "Test af tekststørrelse: hvor stor skal teksten på din telefon være?",
- "answer": "Træk skyderen, og se, hvordan beskeder, en notifikation og indstillingsskærmen ser ud i hver størrelse. Androids egne indstillinger stopper ved 200 % (ca. 130 % på ældre telefoner). BigFont går op til 1000 % i alle apps.",
+ "answer": "Træk skyderen, og se, hvordan beskeder, en notifikation og indstillingsskærmen ser ud i hver størrelse. Androids egne indstillinger stopper ved 200 % (ca. 130 % på ældre telefoner). BigFont går op til 500 % i alle apps.",
  "crumb": "Test af tekststørrelse",
  "size_label": "Tekststørrelse",
  "chip_normal": "Normal",
@@ -34,6 +34,6 @@
  "q3": "Er forhåndsvisningen præcis?",
  "a3": "Den er tæt på, men hver telefon og app viser tekst lidt forskelligt. Brug den til at sammenligne størrelser, og finjuster derefter i BigFont, som viser en live forhåndsvisning, før du trykker på Anvend.",
  "card_title": "Test af tekststørrelse: se, hvordan stor tekst ser ud på en telefon",
- "card_desc": "Prøv størrelser fra 100 % til 1000 % på en eksempelskærm, før du ændrer noget på din telefon.",
+ "card_desc": "Prøv størrelser fra 100 % til 500 % på en eksempelskærm, før du ændrer noget på din telefon.",
  "guide_link": "Ikke sikker på, hvilken størrelse du har brug for? Tag testen af tekststørrelse."
 }

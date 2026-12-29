@@ -35,7 +35,7 @@ Q: Uma letra maior torna o telemóvel mais lento ou gasta mais bateria? :: Não.
 Q: Posso anular a alteração? :: Sim. Volte a deslizar o controlo em Definições, ou toque em repor no BigFont para regressar de imediato a 100%.
 ''',
 '''
-T: Como definir um tamanho de letra diferente para cada aplicação no Android
+T: Como pôr um tamanho de letra diferente em cada aplicação no Android
 D: O Android tem apenas um tamanho de letra para todo o telemóvel. Este guia mostra como dar a cada aplicação o seu próprio tamanho, por exemplo texto grande nas mensagens e texto normal nos mapas, com a aplicação gratuita BigFont.
 A: O Android, por si só, não consegue definir o tamanho de letra por aplicação: a definição do sistema aplica-se a todo o telemóvel. Para usar tamanhos diferentes, instale a aplicação gratuita BigFont, ative a funcionalidade de tamanho por aplicação e escolha uma percentagem para cada aplicação que quiser. Depois disso, o BigFont muda o tamanho automaticamente sempre que abre uma delas.
 H: Porque é que um único tamanho não serve para todas as aplicações
@@ -69,8 +69,8 @@ Q: Funciona em Samsung, Xiaomi, OPPO e outras marcas? :: Sim. Funciona em telem�
 Q: É seguro ativar o serviço de acessibilidade? :: O BigFont usa o serviço apenas para detetar a aplicação aberta para esta funcionalidade e não recolhe nem partilha o conteúdo do ecrã. Pode desativá-lo quando quiser.
 ''',
 '''
-T: Texto do telemóvel demasiado pequeno? 9 formas de tornar um telemóvel Android mais fácil de ler
-D: Um guia completo para tornar um telemóvel Android mais confortável para os olhos: texto maior e mais carregado, botões maiores, melhor contraste, tema escuro, zoom, leitura em voz alta e uma lupa para letras miúdas impressas.
+T: Letra do telemóvel demasiado pequena? 9 formas de tornar o Android mais fácil de ler
+D: A letra do telemóvel é demasiado pequena? Um guia completo para tornar o Android mais confortável para os olhos: letra maior e a negrito, botões maiores, melhor contraste, tema escuro, zoom, leitura em voz alta e uma lupa para letras miúdas impressas.
 A: Para tornar um telemóvel Android mais fácil de ler, aumente primeiro o tamanho do tipo de letra, depois ative o texto a negrito e o alto contraste, aumente o tamanho de visualização se for difícil tocar nos botões e use o tema escuro com um brilho confortável para reduzir o encandeamento. Se o maior tamanho de letra incorporado ainda for pequeno, a aplicação gratuita BigFont eleva-o até 1000% e acrescenta uma lupa com câmara que lê em voz alta o texto impresso.
 H: 1. Aumente o tamanho do tipo de letra
 P: Esta é a alteração que mais ajuda. Abra Definições, vá a Ecrã e mova o controlo Tamanho do tipo de letra para a direita. O texto nas mensagens, nos contactos, no email e na maioria das aplicações cresce de imediato. O Android para nos 200% na versão 14 e posteriores, e em cerca de 130% nas versões mais antigas.

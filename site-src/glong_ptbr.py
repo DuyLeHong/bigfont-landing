@@ -5,11 +5,11 @@ T: Tamanho da fonte e tamanho da exibição no Android: qual é a diferença e q
 D: Tamanho da fonte, tamanho da exibição, texto em negrito e ampliação deixam o celular Android mais fácil de ler, mas cada um faz uma coisa diferente. Este guia explica o que cada ajuste muda, quando usar e como passar do limite padrão.
 A: O tamanho da fonte muda apenas o texto. O tamanho da exibição aumenta tudo: texto, ícones, botões e imagens. A ampliação aproxima uma parte da tela por um momento. Se está difícil ler as palavras, aumente primeiro o tamanho da fonte. Se também está difícil tocar nos botões, aumente o tamanho da exibição. Se o maior tamanho de fonte ainda for pequeno, o aplicativo gratuito BigFont leva a fonte até 1000%.
 H: O que o tamanho da fonte muda
-P: O tamanho da fonte é o ajuste de que a maioria das pessoas precisa. Ele aumenta as letras em mensagens, contatos, e-mail, configurações e em todos os aplicativos que respeitam a configuração do sistema, enquanto ícones e imagens continuam iguais. Como só o texto cresce, o layout dos aplicativos permanece o mesmo, apenas mais confortável de ler.
-P: Você o encontra em Configurações, em Tela, geralmente com o nome Tamanho da fonte ou Tamanho e estilo da fonte. O controle deslizante para em um máximo definido pelo Android: 200% no Android 14 e versões mais novas, e cerca de 130% nas mais antigas. Alguns fabricantes acrescentam um ou dois níveis, mas para muita gente com baixa visão o teto continua baixo.
+P: O tamanho da fonte é o ajuste de que a maioria das pessoas precisa. Ele aumenta as letras em mensagens, contatos, e-mail, configurações e em todos os aplicativos que respeitam a configuração do sistema, enquanto ícones e imagens continuam iguais. Como só o texto cresce, os aplicativos continuam com a mesma cara, só que mais fáceis de ler.
+P: Ele fica em Configurações, em Tela, geralmente com o nome Tamanho da fonte ou Tamanho e estilo da fonte. O controle deslizante para em um máximo definido pelo Android: 200% no Android 14 e versões mais novas, e cerca de 130% nas mais antigas. Alguns fabricantes acrescentam um ou dois níveis, mas para muita gente com baixa visão o teto continua baixo.
 H: O que o tamanho da exibição muda
-P: O tamanho da exibição, chamado Zoom da tela nos aparelhos Samsung, redimensiona toda a interface. O texto fica maior, e também os ícones, os botões, o teclado e as imagens. Ajuda quando o problema são áreas de toque pequenas, por exemplo quando você costuma apertar a tecla errada.
-P: O preço é o espaço. Com um tamanho de exibição grande, cabe menos conteúdo na tela, então você rola mais, e alguns aplicativos passam a usar um layout apertado. A maioria dos celulares oferece só três ou quatro níveis, por isso ele não substitui uma fonte realmente maior.
+P: O tamanho da exibição, chamado Zoom da tela nos aparelhos Samsung, aumenta a interface inteira. O texto fica maior, e também os ícones, os botões, o teclado e as imagens. Ajuda quando o problema são áreas de toque pequenas, por exemplo quando você costuma apertar a tecla errada.
+P: O custo é o espaço. Com um tamanho de exibição grande, cabe menos conteúdo na tela, então você rola mais, e alguns aplicativos passam a usar um layout apertado. A maioria dos celulares oferece só três ou quatro níveis, por isso ele não substitui uma fonte realmente maior.
 H: O que o texto em negrito e o alto contraste fazem
 P: O texto em negrito engrossa cada letra, e o texto em alto contraste adiciona um contorno ou uma cor mais forte ao redor das palavras. Nenhum dos dois aumenta o texto, mas letras finas e cinzentas ficam muito mais nítidas, principalmente ao ar livre. Eles não ocupam espaço na tela, então vale a pena ativá-los junto com uma fonte maior.
 H: O que a ampliação faz
@@ -29,24 +29,24 @@ S: Escolha um tamanho :: Faça o teste de visão, escolha um nível da lista ou 
 S: Toque em Aplicar :: O novo tamanho aparece na hora em todos os aplicativos que seguem o tamanho da fonte do sistema.
 P: Comece com um valor moderado, como 150% ou 200%, e use por um dia. Tamanhos muito grandes podem cortar o texto em alguns aplicativos, então aumente aos poucos e defina um tamanho menor só para esses aplicativos.
 H: Perguntas frequentes
-Q: Tamanho da fonte é a mesma coisa que tamanho da exibição? :: Não. O tamanho da fonte redimensiona apenas o texto. O tamanho da exibição redimensiona toda a interface, incluindo ícones e botões.
+Q: Tamanho da fonte é a mesma coisa que tamanho da exibição? :: Não. O tamanho da fonte aumenta só o texto. O tamanho da exibição aumenta a interface inteira, incluindo ícones e botões.
 Q: Por que alguns aplicativos ignoram meu tamanho de fonte? :: Alguns aplicativos, principalmente jogos e aplicativos com design próprio, usam tamanhos de texto fixos e não seguem a configuração do sistema. O tamanho da exibição ou a ampliação ainda funcionam neles.
 Q: Uma fonte maior deixa o celular mais lento ou gasta mais bateria? :: Não. O tamanho da fonte é apenas uma configuração de exibição. Não afeta a velocidade nem a bateria.
 Q: Posso desfazer a mudança? :: Sim. Volte o controle deslizante em Configurações ou toque em redefinir no BigFont para voltar a 100% na hora.
 ''',
 '''
-T: Como definir um tamanho de fonte diferente para cada aplicativo no Android
+T: Como colocar um tamanho de letra diferente em cada aplicativo no Android
 D: O Android tem apenas um tamanho de fonte para o celular inteiro. Este guia mostra como dar a cada aplicativo o seu próprio tamanho, por exemplo texto grande nas mensagens e texto normal nos mapas, com o aplicativo gratuito BigFont.
 A: O Android sozinho não consegue definir o tamanho da fonte por aplicativo: a configuração do sistema vale para o celular inteiro. Para usar tamanhos diferentes, instale o aplicativo gratuito BigFont, ative o recurso de tamanho por aplicativo e escolha uma porcentagem para cada aplicativo que quiser. Depois disso, o BigFont troca o tamanho automaticamente sempre que você abre um deles.
 H: Por que um único tamanho não serve para todos os aplicativos
 P: Os aplicativos são projetados de formas muito diferentes. Um aplicativo de mensagens é quase todo texto, então uma fonte grande deixa a leitura confortável. Um aplicativo de banco, de mapas ou de compras coloca muitos números e botões em uma única tela, e a mesma fonte grande pode empurrar o texto para fora da borda ou esconder botões.
-P: Por isso quem precisa de texto grande costuma acabar cedendo: uma fonte pequena demais para ler mensagens, porque uma maior quebra um ou dois aplicativos. Um tamanho próprio para cada aplicativo acaba com esse dilema.
+P: Por isso quem precisa de letra grande acaba cedendo: fica com uma letra pequena demais para ler mensagens, porque uma maior bagunça um ou dois aplicativos. Com um tamanho próprio para cada aplicativo, esse problema acaba.
 H: O que o Android oferece sozinho
 P: Em Configurações você pode mudar o tamanho da fonte e o tamanho da exibição, mas ambos valem para tudo. As versões recentes do Android permitem escolher um idioma por aplicativo, mas não existe uma opção equivalente para o tamanho do texto. Alguns aplicativos têm ajuste próprio, como o tamanho da fonte no WhatsApp ou o zoom de texto no Chrome, mas cada um só funciona dentro daquele aplicativo e precisa ser configurado um por um.
-H: Como definir o tamanho por aplicativo com o BigFont
+H: Como colocar um tamanho de letra em cada aplicativo com o BigFont
 S: Instale o BigFont :: Baixe grátis no Google Play. Funciona no Android 7.0 ou mais recente e não precisa de root.
 S: Escolha seu tamanho geral :: Selecione o tamanho de fonte que você quer para o celular inteiro e toque em Aplicar. Permita que o aplicativo modifique as configurações do sistema quando o Android pedir.
-S: Ative o tamanho por aplicativo :: Abra o recurso por aplicativo e ative o serviço de acessibilidade do BigFont quando solicitado. O aplicativo o usa apenas para saber qual aplicativo está aberto.
+S: Ative o tamanho por aplicativo :: Abra o recurso por aplicativo e ative o serviço de acessibilidade do BigFont quando o app pedir. O BigFont usa esse serviço só para saber qual aplicativo está aberto.
 S: Escolha um aplicativo e um tamanho :: Selecione um aplicativo na lista e defina a porcentagem dele. Repita para cada aplicativo que precise de um tamanho diferente.
 S: Use o celular normalmente :: Ao abrir um desses aplicativos, o texto muda para o tamanho dele. Ao sair, seu tamanho geral volta.
 H: Tamanhos que funcionam bem na prática
@@ -56,11 +56,11 @@ L: Aplicativos de e-mail e de leitura: um tamanho médio a grande, por exemplo d
 L: Navegadores: um tamanho médio, por exemplo de 120% a 140%, porque as páginas também têm zoom próprio.
 L: Aplicativos de banco, mapas e compras: um tamanho menor, por exemplo de 100% a 120%, para que tabelas e botões continuem cabendo.
 H: Por que o BigFont precisa do serviço de acessibilidade
-P: Para trocar o tamanho no momento certo, o BigFont precisa saber qual aplicativo está em primeiro plano. No Android, a forma confiável de saber isso é um serviço de acessibilidade. O BigFont o usa somente para este recurso opcional. Ele não coleta nem compartilha o que você vê ou digita, e você pode desativar o serviço quando quiser em Configurações, em Acessibilidade. Todos os outros recursos do aplicativo funcionam sem ele.
+P: Para trocar o tamanho no momento certo, o BigFont precisa saber qual aplicativo está em primeiro plano. No Android, a forma confiável de saber isso é um serviço de acessibilidade. O BigFont usa esse serviço só para este recurso opcional. Ele não coleta nem compartilha o que você vê ou digita, e você pode desativar o serviço quando quiser em Configurações, em Acessibilidade. Todos os outros recursos do aplicativo funcionam sem ele.
 H: Dicas e solução de problemas
-L: Se o tamanho não mudar ao abrir um aplicativo, verifique se o serviço de acessibilidade continua ativado. Alguns celulares o desligam depois de uma atualização ou reinicialização.
+L: Se o tamanho não mudar ao abrir um aplicativo, verifique se o serviço de acessibilidade continua ativado. Alguns celulares desligam o serviço depois de uma atualização ou de reiniciar.
 L: Em celulares com economia de bateria agressiva, permita que o BigFont funcione em segundo plano para que a troca seja imediata.
-L: Se uma tela de um aplicativo ficar desarrumada, diminua o tamanho só para esse aplicativo e mantenha os outros como estão.
+L: Se a tela de um aplicativo ficar bagunçada, diminua o tamanho só para esse aplicativo e mantenha os outros como estão.
 L: Para voltar a um único tamanho, desative o recurso por aplicativo. Seu tamanho geral é mantido.
 H: Perguntas frequentes
 Q: O Android consegue definir o tamanho da fonte por aplicativo sem um aplicativo extra? :: Não. O tamanho da fonte do sistema vale para todos os aplicativos. Só alguns têm ajuste de texto próprio.
@@ -69,10 +69,10 @@ Q: Funciona em Samsung, Xiaomi, OPPO e outras marcas? :: Sim. Funciona em celula
 Q: É seguro ativar o serviço de acessibilidade? :: O BigFont usa o serviço apenas para detectar o aplicativo aberto para este recurso e não coleta nem compartilha o conteúdo da tela. Você pode desativá-lo quando quiser.
 ''',
 '''
-T: Texto do celular pequeno demais? 9 maneiras de deixar o Android mais fácil de ler
-D: Um guia completo para deixar o celular Android mais confortável para os olhos: texto maior e mais grosso, botões maiores, melhor contraste, tema escuro, zoom, leitura em voz alta e uma lupa para letras miúdas impressas.
+T: Letra do celular muito pequena? 9 jeitos de deixar o Android mais fácil de ler
+D: A letra do celular está pequena demais? Um guia completo para deixar o Android mais confortável para os olhos: letra maior e em negrito, botões maiores, melhor contraste, tema escuro, zoom, leitura em voz alta e uma lupa para letras miúdas impressas.
 A: Para deixar o celular Android mais fácil de ler, primeiro aumente o tamanho da fonte, depois ative o texto em negrito e o alto contraste, aumente o tamanho da exibição se estiver difícil tocar nos botões e use o tema escuro com um brilho confortável para reduzir o ofuscamento. Se o maior tamanho de fonte padrão ainda for pequeno, o aplicativo gratuito BigFont leva a fonte até 1000% e traz uma lupa com câmera que lê em voz alta o texto impresso.
-H: 1. Aumente o tamanho da fonte
+H: 1. Aumente a letra do celular
 P: Esta é a mudança que mais ajuda. Abra Configurações, vá em Tela e mova o controle de Tamanho da fonte para a direita. O texto de mensagens, contatos, e-mail e da maioria dos aplicativos cresce na hora. O Android para em 200% na versão 14 e mais novas, e em cerca de 130% nas mais antigas.
 H: 2. Passe do máximo padrão
 P: Se o último nível do controle não for suficiente, instale o BigFont pelo Google Play. Ele define o tamanho da fonte em qualquer valor de 100% a 1000% em todos os aplicativos, sem root, e o teste de visão de 30 segundos sugere um tamanho adequado para seus olhos. Muitos idosos e pessoas com baixa visão acham o máximo padrão pequeno, e esta é a forma mais simples de ir além dele.
@@ -81,7 +81,7 @@ P: No mesmo menu de Tela ou de Acessibilidade, ative Texto em negrito e Texto em
 H: 4. Aumente o tamanho da exibição
 P: O tamanho da exibição, ou Zoom da tela na Samsung, aumenta ícones, botões e o teclado junto com o texto. Use quando você erra com frequência a tecla ou o botão que queria tocar. Aumente um nível por vez, porque cada tela vai mostrar menos conteúdo.
 H: 5. Reduza o ofuscamento com tema escuro e brilho
-P: Uma tela branca e brilhante cansa a vista, principalmente à noite. O tema escuro mostra texto claro sobre fundo escuro, e muitas pessoas com olhos sensíveis o acham mais suave. Deixe o brilho adaptável ligado para a tela se ajustar à luz do ambiente e experimente o modo de luz noturna ou de conforto visual depois que escurecer.
+P: Uma tela branca e brilhante cansa a vista, principalmente à noite. O tema escuro mostra texto claro sobre fundo escuro, e muita gente com olhos sensíveis acha esse tema mais suave. Deixe o brilho adaptável ligado para a tela se ajustar à luz do ambiente e experimente o modo de luz noturna ou de conforto visual depois que escurecer.
 H: 6. Dê a cada aplicativo o seu próprio tamanho
 P: Um tamanho perfeito no aplicativo de mensagens pode ser grande demais para os mapas ou para o banco. Com o recurso de tamanho por aplicativo do BigFont, você lê as mensagens em 180% e mantém o resto em 120%. O aplicativo troca sozinho quando você abre cada um.
 H: 7. Aproxime quando precisar ver de perto

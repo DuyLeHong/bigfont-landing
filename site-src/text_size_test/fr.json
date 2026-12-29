@@ -1,8 +1,8 @@
 {
  "title": "Test de taille du texte : voyez à quoi ressemble un grand texte sur un téléphone",
- "meta": "Test de taille du texte gratuit en ligne. Déplacez le curseur de 100 % à 1000 % et voyez à quoi ressembleraient des messages, une notification et les paramètres sur un téléphone Android. Rien à installer.",
+ "meta": "Test de taille du texte gratuit en ligne. Déplacez le curseur de 100 % à 500 % et voyez à quoi ressembleraient des messages, une notification et les paramètres sur un téléphone Android. Rien à installer.",
  "h1": "Test de taille du texte : quelle taille de texte choisir sur votre téléphone ?",
- "answer": "Déplacez le curseur et voyez à quoi ressemblent des messages, une notification et l'écran des paramètres à chaque taille. Les réglages d'Android s'arrêtent à 200 % (environ 130 % sur les téléphones plus anciens). BigFont va jusqu'à 1000 % dans toutes les applications.",
+ "answer": "Déplacez le curseur et voyez à quoi ressemblent des messages, une notification et l'écran des paramètres à chaque taille. Les réglages d'Android s'arrêtent à 200 % (environ 130 % sur les téléphones plus anciens). BigFont va jusqu'à 500 % dans toutes les applications.",
  "crumb": "Test de taille du texte",
  "size_label": "Taille du texte",
  "chip_normal": "Normale",
@@ -34,6 +34,6 @@
  "q3": "L'aperçu est-il exact ?",
  "a3": "Il est proche, mais chaque téléphone et chaque application affichent le texte un peu différemment. Servez-vous-en pour comparer les tailles, puis affinez dans BigFont, qui montre un aperçu en direct avant que vous appuyiez sur Appliquer.",
  "card_title": "Test de taille du texte : voyez à quoi ressemble un grand texte sur un téléphone",
- "card_desc": "Essayez des tailles de 100 % à 1000 % sur un exemple d'écran de téléphone avant de modifier quoi que ce soit sur votre téléphone.",
+ "card_desc": "Essayez des tailles de 100 % à 500 % sur un exemple d'écran de téléphone avant de modifier quoi que ce soit sur votre téléphone.",
  "guide_link": "Vous ne savez pas quelle taille il vous faut ? Faites le test de taille du texte."
 }

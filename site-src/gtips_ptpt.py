@@ -33,7 +33,7 @@ Q: As outras pessoas veem a minha letra grande? :: Não. O tamanho muda só no s
 Q: Posso aumentar só a mensagem que estou a ler? :: No WhatsApp não. Pode usar o gesto de ampliação das definições de acessibilidade do Android para ampliar por momentos uma parte do ecrã.
 Q: Com letra muito grande há palavras cortadas. O que faço? :: Desça um nível, ou mantenha o telemóvel no seu tamanho e reduza só essa aplicação em Tamanhos por aplicação.
 ''', '''
-T: Como aumentar as páginas Web no Android: Chrome e outros navegadores
+T: Como aumentar a letra dos sites no Android: Chrome e outros navegadores
 D: Sites com letra minúscula? Saiba ampliar uma página, definir um tamanho maior para todos os sites no Chrome, usar o modo de leitura e resolver páginas teimosas.
 A: No Chrome para Android, abra uma página, toque nos três pontos, depois em Zoom, e mova o controlo. A letra cresce e as linhas continuam a caber no ecrã. Para aumentar todos os sites, abra Definições, Acessibilidade, no Chrome, e aumente o zoom predefinido. Para ter letra grande também nas outras aplicações, mude o tamanho do texto do telemóvel ou use o BigFont, grátis, até 500%.
 H: Ampliar uma página ou todas no Chrome
@@ -63,7 +63,7 @@ Q: Como volto ao tamanho normal? :: Ponha o zoom do navegador de novo em 100%. N
 Q: Ampliar gasta mais dados móveis? :: Não. A página já está no telemóvel. Só muda a forma como é mostrada.
 Q: Há uma forma rápida para uma única palavra pequena? :: Sim. Afaste dois dedos na página para ver de perto e junte-os para voltar.
 ''', '''
-T: Como pôr o Android a ler em voz alta: mensagens, sites e cartas
+T: Como pôr o telemóvel Android a ler em voz alta: mensagens, sites e cartas
 D: Deixe o telemóvel ler por si: como usar Selecionar para Ouvir no Android, escolher a voz e a velocidade e ouvir mensagens, sites, cartas e caixas de medicamentos.
 A: O Android lê o ecrã em voz alta com Selecionar para Ouvir: abra Definições, Acessibilidade, Selecionar para Ouvir, e ative o atalho. A aplicação gratuita BigFont torna isto mais simples com um botão redondo que lê qualquer ecrã, e com a câmara lê também cartas, contas e caixas de medicamentos.
 H: Selecionar para Ouvir, o leitor incluído

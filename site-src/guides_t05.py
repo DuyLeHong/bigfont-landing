@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 g('ca', 'Guies',
-'''Com fer el text més gran que el màxim d'Android
-|El control de mida de lletra d'Android es queda curt? Així pots arribar fins al 1000 % a totes les aplicacions amb l'aplicació gratuïta BigFont, sense root.
+'''Com fer la lletra del mòbil més gran que el màxim d'Android
+|Ja tens la lletra del mòbil al màxim i encara és petita? Així la pots fer més gran, fins al 500 %, a totes les aplicacions amb l'aplicació gratuïta BigFont, sense root.
 |La configuració d'Android s'atura en un màxim fix: 200 % a Android 14 i posteriors, menys en telèfons més antics. Per anar més enllà, instal·la l'aplicació gratuïta BigFont: augmenta la mida de la lletra fins al 1000 % a totes les aplicacions, sense root.
 |Instal·la BigFont|Baixa-la gratis de Google Play al telèfon o a la tauleta.
 |Permet modificar la configuració del sistema|Android ho demana només una vegada. Activa l'interruptor i torna a l'aplicació.
@@ -10,7 +10,7 @@ g('ca', 'Guies',
 |Les mides molt grans poden tallar el text en algunes aplicacions. Dona a aquestes aplicacions una mida més petita amb l'ajust per aplicació, o torna al 100 % amb un toc.
 |Quina és la mida de lletra màxima a Android?|A la configuració d'Android és del 200 % a Android 14 i posteriors i d'un 130 % aproximadament en versions anteriors. Amb BigFont pots arribar fins al 1000 %.
 |Cal fer root al telèfon?|No. BigFont només necessita el permís per modificar la configuració del sistema, que concedeixes amb un interruptor.''',
-'''Com configurar un telèfon per a pares grans: lletra gran i fàcil de llegir
+'''Com configurar un mòbil per a la gent gran: lletra gran i fàcil de fer servir
 |Una configuració senzilla en 4 passos per al telèfon Android dels pares o dels avis: text més gran a totes les aplicacions, la mida adequada per a cada aplicació i una lupa per a la lletra petita.
 |La manera més ràpida de fer que un telèfon Android sigui fàcil de llegir per als pares o els avis és engrandir el text a totes les aplicacions. Amb l'aplicació gratuïta BigFont ho pots fer al seu telèfon en un minut, o triar la mida al teu i enviar-la amb un enllaç o un codi QR.
 |Instal·la BigFont al seu telèfon|És gratuïta a Google Play i funciona a Android 7.0 i posteriors.
@@ -20,7 +20,7 @@ g('ca', 'Guies',
 |Ensenya'ls també la lupa amb càmera: amplia etiquetes de medicaments, factures i cartes de restaurant i pot llegir el text en veu alta.
 |Quina és la millor mida de lletra per a la gent gran?|No hi ha una mida única: depèn de la vista i de la pantalla. Comença amb la prova de visió de BigFont i puja un nivell si encara han d'arrufar els ulls.
 |Ho puc fer sense tenir el seu telèfon a les mans?|Sí. Envia'ls l'enllaç o el codi QR des de BigFont. Quan instal·lin i obrin l'aplicació, la mida que has triat estarà a punt.''',
-'''Com fer servir el telèfon com una lupa que llegeix el text en veu alta
+'''Lupa al mòbil: com ampliar la lletra petita i escoltar-la en veu alta
 |Converteix un telèfon Android en una lupa: zoom de fins a 8x en etiquetes de medicaments, cartes i factures, amb llum i contrast, i lectura del text en veu alta.
 |Pots fer servir la càmera d'un telèfon Android com a lupa. La lupa de l'aplicació gratuïta BigFont amplia fins a 8x, il·lumina la pàgina amb la llanterna, congela la imatge i llegeix el text en veu alta.
 |Obre la lupa|Instal·la BigFont des de Google Play, obre-la i toca la lupa. Permet l'accés a la càmera quan Android ho demani.
@@ -32,8 +32,8 @@ g('ca', 'Guies',
 |La lupa és gratuïta?|Sí. Forma part de BigFont, que es baixa gratis.''')
 
 g('gl', 'Guías',
-'''Como facer o texto máis grande que o máximo de Android
-|O control de tamaño de letra de Android queda curto? Así podes chegar ata o 1000 % en todas as aplicacións coa aplicación gratuíta BigFont, sen root.
+'''Como facer a letra do móbil máis grande que o máximo de Android
+|Xa tes a letra do móbil ao máximo e segue pequena? Así podes facela máis grande, ata o 500 %, en todas as aplicacións coa aplicación gratuíta BigFont, sen root.
 |Os axustes de Android detéñense nun máximo fixo: 200 % en Android 14 e posteriores, menos en teléfonos máis antigos. Para ir máis alá, instala a aplicación gratuíta BigFont: aumenta o tamaño da letra ata o 1000 % en todas as aplicacións, sen root.
 |Instala BigFont|Descárgaa gratis desde Google Play no teléfono ou na tableta.
 |Permite modificar os axustes do sistema|Android pídeo unha soa vez. Activa o interruptor e volve á aplicación.
@@ -42,7 +42,7 @@ g('gl', 'Guías',
 |Os tamaños moi grandes poden cortar o texto nalgunhas aplicacións. Dálles a esas aplicacións un tamaño menor co axuste por aplicación, ou volve ao 100 % cun toque.
 |Cal é o tamaño de letra máximo en Android?|Nos axustes de Android é do 200 % en Android 14 e posteriores e arredor do 130 % en versións anteriores. Con BigFont podes chegar ata o 1000 %.
 |Hai que facer root ao teléfono?|Non. BigFont só precisa o permiso para modificar os axustes do sistema, que concedes cun interruptor.''',
-'''Como configurar un teléfono para pais maiores: letra grande e doada de ler
+'''Como configurar un móbil para persoas maiores: letra grande e doado de usar
 |Unha configuración sinxela en 4 pasos para o teléfono Android dos pais ou dos avós: texto máis grande en todas as aplicacións, o tamaño axeitado para cada aplicación e unha lupa para a letra pequena.
 |O xeito máis rápido de que un teléfono Android sexa doado de ler para os pais ou os avós é agrandar o texto en todas as aplicacións. Coa aplicación gratuíta BigFont podes facelo no seu teléfono nun minuto, ou escoller o tamaño no teu e enviárllelo cunha ligazón ou un código QR.
 |Instala BigFont no seu teléfono|É gratuíta en Google Play e funciona en Android 7.0 e posteriores.
@@ -52,7 +52,7 @@ g('gl', 'Guías',
 |Amósalles tamén a lupa con cámara: amplía etiquetas de medicamentos, facturas e menús e pode ler o texto en voz alta.
 |Cal é o mellor tamaño de letra para as persoas maiores?|Non hai un tamaño único: depende da vista e da pantalla. Comeza coa proba de visión de BigFont e sube un nivel se aínda teñen que entornar os ollos.
 |Podo facelo sen ter o seu teléfono na man?|Si. Envíalles a ligazón ou o código QR desde BigFont. Cando instalen e abran a aplicación, o tamaño que escolliches estará listo.''',
-'''Como usar o teléfono como lupa que le o texto en voz alta
+'''Lupa no móbil: como ampliar a letra pequena e escoitala en voz alta
 |Converte un teléfono Android nunha lupa: zoom de ata 8x en etiquetas de medicamentos, menús e facturas, con luz e contraste, e lectura do texto en voz alta.
 |Podes usar a cámara dun teléfono Android como lupa. A lupa da aplicación gratuíta BigFont amplía ata 8x, ilumina a páxina coa lanterna, conxela a imaxe e le o texto en voz alta.
 |Abre a lupa|Instala BigFont desde Google Play, ábrea e toca a lupa. Permite o acceso á cámara cando Android o pida.
