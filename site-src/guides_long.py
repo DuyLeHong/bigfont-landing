@@ -39,7 +39,7 @@ gl('en',
 '''
 T: Font size vs display size on Android: what is the difference and which one should you change?
 D: Font size, display size, bold text and magnification all make an Android phone easier to read, but they do different things. Here is what each one changes, when to use it and how to go beyond the built-in limit.
-A: Font size changes only the text. Display size makes everything bigger: text, icons, buttons and images. Magnification zooms into part of the screen for a moment. If words are hard to read, raise the font size first. If buttons are also hard to tap, raise the display size too. If the largest font size is still too small, the free BigFont app lifts it up to 1000%.
+A: Font size changes only the text. Display size makes everything bigger: text, icons, buttons and images. Magnification zooms into part of the screen for a moment. If words are hard to read, raise the font size first. If buttons are also hard to tap, raise the display size too. If the largest font size is still too small, the free BigFont app lifts it up to 500%.
 H: What font size changes
 P: Font size is the setting most people need. It scales the letters in messages, contacts, email, settings and every app that follows the system setting, while icons and pictures stay the same. Because only the words grow, you keep the normal layout of your apps and simply read them more comfortably.
 P: You find it in Settings under Display, usually called Font size or Font size and style. The slider stops at a maximum fixed by Android: 200% on Android 14 and later and about 130% on older versions. Some brands add one or two extra steps, but the ceiling is still low for many people with weak eyesight.
@@ -58,7 +58,7 @@ L: Letters look thin or pale: turn on bold text and high contrast text.
 L: Only a small detail needs a closer look: use magnification.
 L: The maximum font size is still not enough: use BigFont to go beyond it.
 H: How to go beyond the maximum font size
-P: BigFont is a free Android app that sets the system font size to any value from 100% to 1000%. It works in all apps, needs no root and shows a preview before you apply. It also includes a 30-second eye test that suggests a comfortable size.
+P: BigFont is a free Android app that sets the system font size to any value from 50% to 500%. It works in all apps, needs no root and shows a preview before you apply. It also includes a 30-second eye test that suggests a comfortable size.
 S: Install BigFont :: Download it free from Google Play and open it.
 S: Allow it to change system settings :: Android asks once. Turn on the switch and return to the app.
 S: Pick a size :: Take the eye test, choose a size on the list or use Custom size, then check the preview.
@@ -107,11 +107,11 @@ Q: Is it safe to enable the accessibility service? :: BigFont uses it only to de
 '''
 T: Phone text too small? 9 ways to make an Android phone easier to read
 D: A complete guide to making an Android phone easier on the eyes: bigger and bolder text, larger buttons, better contrast, dark theme, zoom, read-aloud and a magnifier for printed small print.
-A: To make an Android phone easier to read, raise the font size first, then add bold text and high contrast, enlarge the display size if buttons are hard to tap, and use dark theme and comfortable brightness to reduce glare. If the largest built-in font is still too small, the free BigFont app raises it up to 1000% and adds a camera magnifier that reads printed text aloud.
+A: To make an Android phone easier to read, raise the font size first, then add bold text and high contrast, enlarge the display size if buttons are hard to tap, and use dark theme and comfortable brightness to reduce glare. If the largest built-in font is still too small, the free BigFont app raises it up to 500% and adds a camera magnifier that reads printed text aloud.
 H: 1. Raise the font size
 P: This is the change that helps most. Open Settings, go to Display and move the Font size slider to the right. Text in messages, contacts, email and most apps grows at once. Android stops at 200% on version 14 and later and at about 130% on older versions.
 H: 2. Go beyond the built-in maximum
-P: If the last step of the slider is still not enough, install BigFont from Google Play. It sets the font size anywhere from 100% to 1000% in all apps, without root, and its 30-second eye test suggests a size that suits your eyes. Many older users and people with low vision find the built-in maximum too small, and this is the simplest way past it.
+P: If the last step of the slider is still not enough, install BigFont from Google Play. It sets the font size anywhere from 50% to 500% in all apps, without root, and its 30-second eye test suggests a size that suits your eyes. Many older users and people with low vision find the built-in maximum too small, and this is the simplest way past it.
 H: 3. Turn on bold text and high contrast
 P: In the same Display or Accessibility menu, switch on Bold text and High contrast text. Letters become thicker and darker, which helps a lot with thin grey writing on a white background. These options take no extra space on the screen.
 H: 4. Enlarge the display size
@@ -132,7 +132,7 @@ S: Switch on bold text :: In the same menu, turn on bold text and high contrast 
 S: Choose dark theme :: Turn on dark theme and automatic brightness.
 S: Add a shortcut :: Put the BigFont widget or Quick Settings tile where you can reach it, so you can change the size with one tap.
 H: Frequently asked questions
-Q: What is the fastest way to make text bigger on Android? :: Open Settings, go to Display and raise the font size. For more than the maximum, install BigFont and choose a size up to 1000%.
+Q: What is the fastest way to make text bigger on Android? :: Open Settings, go to Display and raise the font size. For more than the maximum, install BigFont and choose a size up to 500%.
 Q: What font size is best for seniors? :: It depends on eyesight and screen size. Start with the eye test in BigFont and go one step bigger if reading still takes effort.
 Q: Does dark theme really help the eyes? :: It reduces glare in dim rooms, and many people find it more comfortable. In bright daylight, dark text on a light background can be easier to read, so use what feels best.
 Q: Do these settings work on every Android phone? :: Yes, although the menu names differ slightly between brands. Searching for font size in the Settings app takes you to the right place.

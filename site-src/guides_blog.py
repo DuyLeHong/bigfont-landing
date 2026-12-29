@@ -46,7 +46,7 @@ def load(parse):
 EN = ['''
 T: Why phone text gets harder to read after 40, and what to do about it
 D: Small text on your phone suddenly looks blurry in your forties? That is presbyopia, a normal change of the eye. Here is why it happens, how to tell, and how to set up an Android phone so you can read comfortably again.
-A: From about the age of 40 the lens inside the eye slowly loses its flexibility, so focusing on near things such as a phone screen gets harder. This is called presbyopia and it happens to almost everyone. Reading glasses correct it, and a larger, bolder font on your phone removes most of the daily effort. If the largest Android font size is still too small, the free BigFont app raises it up to 1000%.
+A: From about the age of 40 the lens inside the eye slowly loses its flexibility, so focusing on near things such as a phone screen gets harder. This is called presbyopia and it happens to almost everyone. Reading glasses correct it, and a larger, bolder font on your phone removes most of the daily effort. If the largest Android font size is still too small, the free BigFont app raises it up to 500%.
 H: What changes in your eyes after 40
 P: To focus on something close, a small muscle inside the eye bends the lens into a rounder shape. In a young eye the lens is soft and this happens instantly. With age the lens becomes stiffer, so it can no longer bend enough, and the nearest point you can see clearly moves further away. Eye doctors call this presbyopia. It is not a disease, and it is not caused by using a phone.
 P: Most people first notice it between 40 and 45. It keeps progressing slowly until about 65 and then settles. People who have had perfect eyesight all their life are often the most surprised, because they have never needed glasses before.
@@ -68,7 +68,7 @@ L: Increase the display size if buttons and keys are hard to hit.
 L: Use enough light around you and avoid a bright screen in a dark room.
 L: Hold the phone a little further away and blink often.
 H: When the largest font size is not enough
-P: The font size slider in Android stops at 200% on Android 14 and later and at about 130% on older versions. For many people over 50 that is still too small, especially without glasses. BigFont is a free Android app that sets the font size anywhere from 100% to 1000% in all apps, with no root.
+P: The font size slider in Android stops at 200% on Android 14 and later and at about 130% on older versions. For many people over 50 that is still too small, especially without glasses. BigFont is a free Android app that sets the font size anywhere from 50% to 500% in all apps, with no root.
 S: Install BigFont :: Download it free from Google Play and open it.
 S: Take the 30-second eye test :: Read the sample lines at arm's length and the app suggests a size that suits your eyes.
 S: Check the preview :: See how messages and menus will look before you change anything.
@@ -83,7 +83,7 @@ Q: What font size is good for people over 50? :: It depends on your eyesight and
 '''
 T: Tired eyes from your phone? The 20-20-20 rule and 8 settings that help
 D: Dry, burning or tired eyes after a long time on the phone are signs of digital eye strain. Learn the 20-20-20 rule, the habits that protect your eyes and the Android settings that make reading less tiring.
-A: Digital eye strain is the tiredness, dryness and blurred vision that come from looking at a screen for a long time. The simplest remedy is the 20-20-20 rule: every 20 minutes, look at something 20 feet (about 6 metres) away for 20 seconds. Blinking more, holding the phone further away and making the text bigger reduce the strain further. If the largest font on your Android phone is still small, the free BigFont app raises it up to 1000%.
+A: Digital eye strain is the tiredness, dryness and blurred vision that come from looking at a screen for a long time. The simplest remedy is the 20-20-20 rule: every 20 minutes, look at something 20 feet (about 6 metres) away for 20 seconds. Blinking more, holding the phone further away and making the text bigger reduce the strain further. If the largest font on your Android phone is still small, the free BigFont app raises it up to 500%.
 H: What digital eye strain is
 P: When you read on a phone, your eyes hold a close focus for a long time and you blink much less than usual, often about half as often. The surface of the eye dries out and the focusing muscles get tired. Doctors call the result digital eye strain or computer vision syndrome.
 P: It is uncomfortable, but for most people it is temporary and goes away with rest. If the symptoms stay after you rest your eyes, see an eye doctor, because dry eye, an old glasses prescription or another condition may be the real cause.
@@ -112,7 +112,7 @@ L: Dark theme: less glare in the evening.
 L: Night light or eye comfort: warmer colours after sunset.
 L: Extra dim: lowers the brightness below the normal minimum for reading in bed.
 H: Make the text as big as you need with BigFont
-P: If you still lean towards the screen at the largest font size, the text is too small for you. BigFont sets the Android font size from 100% to 1000% in all apps, free and without root, so you can read with the phone at a relaxed distance.
+P: If you still lean towards the screen at the largest font size, the text is too small for you. BigFont sets the Android font size from 50% to 500% in all apps, free and without root, so you can read with the phone at a relaxed distance.
 S: Install BigFont :: Get it free from Google Play.
 S: Find your size :: Take the 30-second eye test or pick a size from the list.
 S: Apply :: Allow the change of system settings once and tap Apply.
@@ -126,7 +126,7 @@ Q: Do bigger fonts help with eye strain? :: Yes. Larger text lets you hold the p
 '''
 T: How to read your phone screen in bright sunlight
 D: Can't see your phone outdoors? Here are the settings and simple tricks that make an Android screen readable in direct sunlight: brightness, contrast, light theme, bigger and bolder text, and more.
-A: To read a phone in bright sunlight, raise the brightness to the maximum or keep adaptive brightness on, switch to the light theme, turn on bold and high contrast text and make the font bigger. Then turn the screen away from the sun, find shade and clean the glass. Large, thick letters stay readable even when the screen looks washed out, and the free BigFont app enlarges Android text up to 1000%.
+A: To read a phone in bright sunlight, raise the brightness to the maximum or keep adaptive brightness on, switch to the light theme, turn on bold and high contrast text and make the font bigger. Then turn the screen away from the sun, find shade and clean the glass. Large, thick letters stay readable even when the screen looks washed out, and the free BigFont app enlarges Android text up to 500%.
 H: Why the screen fades in the sun
 P: A phone screen makes its own light, and outdoors it has to compete with the sun. Direct sunlight is many times brighter than any phone display, and the glass also reflects the sky like a mirror. Both effects lower the contrast between the letters and the background, so thin, small text is the first thing to disappear.
 H: Quick fixes that work everywhere
@@ -145,7 +145,7 @@ L: Font size: bigger letters survive glare much better than small ones.
 L: Screen timeout: a longer timeout stops the screen from dimming while you read.
 H: Why big, bold text matters most outdoors
 P: Glare takes away contrast, and the eye needs more contrast to recognise small details. That is why you can still read a headline in the sun but not the small print below it. Making the text larger and bolder is the one change that works on every phone, including older models with a weaker display.
-P: Android stops at 200% font size on version 14 and later and at about 130% on older versions. BigFont goes up to 1000% in all apps, so you can prepare a large outdoor size and return to your normal size at home.
+P: Android stops at 200% font size on version 14 and later and at about 130% on older versions. BigFont goes up to 500% in all apps, so you can prepare a large outdoor size and return to your normal size at home.
 S: Install BigFont :: Download it free from Google Play.
 S: Pick an outdoor size :: Try 150% to 200% first and check the preview.
 S: Tap Apply :: Allow the app to change system settings once. The text grows in all apps.
@@ -161,7 +161,7 @@ Q: Does a bigger font help outdoors? :: Yes. Large, bold letters remain readable
 '''
 T: Low vision and Android: 10 accessibility settings that make a phone usable again
 D: A practical guide to Android for people with low vision, cataract, macular degeneration or glaucoma, and for their families: large text, magnification, contrast, colour options, read-aloud and voice control.
-A: Android has strong tools for low vision: large and bold text, high contrast, magnification, colour correction, Select to Speak, the TalkBack screen reader and voice control with Google Assistant. Start with text size and contrast, then add magnification and read-aloud. When the built-in maximum font is too small, the free BigFont app raises it up to 1000% and adds a camera magnifier that reads printed text aloud.
+A: Android has strong tools for low vision: large and bold text, high contrast, magnification, colour correction, Select to Speak, the TalkBack screen reader and voice control with Google Assistant. Start with text size and contrast, then add magnification and read-aloud. When the built-in maximum font is too small, the free BigFont app raises it up to 500% and adds a camera magnifier that reads printed text aloud.
 H: What low vision means
 P: Low vision is reduced eyesight that glasses, contact lenses or surgery cannot fully correct. Common causes are age-related macular degeneration, cataract, glaucoma and diabetic eye disease. Some people lose sharpness, others lose the centre or the edge of their view, and many are troubled by glare and weak contrast. That is why no single setting fits everyone, and it is worth trying each option below.
 H: 1. Font size
@@ -185,7 +185,7 @@ P: Google Assistant can call, send messages, set alarms and open apps by voice. 
 H: 10. A simpler home screen
 P: Remove the apps you do not use, keep one page of large icons and put the most important contacts on the home screen. Less clutter means less searching.
 H: Go beyond the limits with BigFont
-P: For many people with low vision the largest Android font is still far too small. BigFont sets it anywhere from 100% to 1000% in all apps, free and without root. Its magnifier uses the camera to enlarge letters, labels and bills up to 10x with a flashlight, a freeze button and high contrast, and it can read the printed text aloud.
+P: For many people with low vision the largest Android font is still far too small. BigFont sets it anywhere from 50% to 500% in all apps, free and without root. Its magnifier uses the camera to enlarge letters, labels and bills up to 10x with a flashlight, a freeze button and high contrast, and it can read the printed text aloud.
 S: Install BigFont :: Download it free from Google Play. A family member can also set it up for you.
 S: Choose a size :: Take the 30-second eye test or pick a size on the list, then check the preview.
 S: Tap Apply :: Allow the change of system settings once. All apps use the new size.
@@ -198,13 +198,13 @@ L: Ask the eye doctor about low vision services. They also give advice on device
 H: Frequently asked questions
 Q: What is the best phone setting for low vision? :: Start with the largest font size, bold text and high contrast. Then add magnification and Select to Speak.
 Q: Can a phone read text aloud for me? :: Yes. Select to Speak reads what you tap, TalkBack reads everything, and the BigFont magnifier reads printed text through the camera.
-Q: Is there a font size bigger than the Android maximum? :: Yes. BigFont raises the system font size up to 1000% in all apps.
+Q: Is there a font size bigger than the Android maximum? :: Yes. BigFont raises the system font size up to 500% in all apps.
 Q: Does this work on Samsung and Xiaomi phones? :: Yes. All Android brands have these options. The menu names differ slightly, so search for the name in Settings.
 ''',
 '''
 T: What is the best font size for reading on a phone?
 D: How big should the text on your phone be? A simple test, recommended sizes by age and eyesight, and how to set the right font size on Android, even above the built-in maximum.
-A: The best font size is the smallest one you can read easily with the phone at a relaxed distance of 35 to 40 centimetres, without squinting and without bringing the phone closer. For most adults under 40 that is the default or one step above. Many people over 45 are comfortable at 130% to 200%, and people with low vision may need 300% or more. Android stops at 200%, and the free BigFont app goes up to 1000%.
+A: The best font size is the smallest one you can read easily with the phone at a relaxed distance of 35 to 40 centimetres, without squinting and without bringing the phone closer. For most adults under 40 that is the default or one step above. Many people over 45 are comfortable at 130% to 200%, and people with low vision may need 300% or more. Android stops at 200%, and the free BigFont app goes up to 500%.
 H: There is no single best size
 P: Comfortable text depends on three things: your eyesight, the distance to the screen and the screen itself. A size that is perfect on a large phone held close is too small on a compact phone held at arm's length. Age matters most, because the eye focuses less easily at close range after 40 and needs more contrast and more light.
 H: A simple test you can do now
@@ -230,7 +230,7 @@ L: Distance: a phone held too close tires the eyes even when the text is large.
 H: How to change the font size on Android
 P: Open Settings, go to Display and choose Font size, or Font size and style on Samsung phones. Move the slider and watch the sample text. The built-in range ends at 200% on Android 14 and later and at about 130% on older versions.
 H: When you need more than the maximum
-P: BigFont is a free Android app that sets the system font size from 100% to 1000% in all apps, without root. It suggests a size with a 30-second eye test and shows a preview before you apply.
+P: BigFont is a free Android app that sets the system font size from 50% to 500% in all apps, without root. It suggests a size with a 30-second eye test and shows a preview before you apply.
 S: Install BigFont :: Download it free from Google Play.
 S: Take the eye test :: Hold the phone at your normal reading distance and choose the smallest line you read easily.
 S: Preview and apply :: Check the preview, tap Apply and allow the change of system settings once.
