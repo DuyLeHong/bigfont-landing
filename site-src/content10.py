@@ -104,7 +104,7 @@ D['ru'] = mk(dict(path='ru/', hl='ru', html_lang='ru', dir='ltr', og='ru_RU', sh
  [('Установите BigFont','Скачайте бесплатно в Google Play.'),('Выберите размер','Пройдите проверку зрения или выберите от 100% до 1000%.'),('Примените','Нажмите «Применить» — текст сразу станет крупнее во всех приложениях.')],
  ['Пожилым людям, которым трудно читать мелкий шрифт','Слабовидящим, людям с близорукостью или дальнозоркостью','Семьям, которые настраивают телефон родителям','Всем, кто хочет меньше напрягать глаза'],
  [('BigFont бесплатный?','Да. BigFont можно бесплатно скачать и использовать в Google Play.'),
-  ('Насколько крупным может быть текст?','До 1000% — намного больше максимума в настройках Android. Можно ввести и свой процент.'),
+  ('Насколько крупным может быть текст?','От 50% до 500% — намного больше максимума в настройках Android. Если размер оказался слишком крупным, кнопка «Отменить» вернёт прежний.'),
   ('Нужен ли root?','Нет. BigFont запрашивает только разрешение на изменение системных настроек, которое включается одним переключателем.'),
   ('Зачем BigFont нужна служба специальных возможностей?','Только для необязательной функции размера по приложениям: чтобы знать, какое приложение открыто, и менять размер. BigFont не собирает и не передаёт то, что вы видите или вводите.'),
   ('На каких телефонах работает?','На смартфонах и планшетах Android от Samsung, Xiaomi, Redmi, POCO, HONOR, realme, Google Pixel и других, включая складные.')])
@@ -234,7 +234,7 @@ D['tr'] = mk(dict(path='tr/', hl='tr', html_lang='tr', dir='ltr', og='tr_TR', sh
  [('BigFont’u yükleyin','Google Play’den ücretsiz indirin.'),('Boyutu seçin','Göz testini yapın veya %100 ile %1000 arasından seçin.'),('Uygulayın','Uygula’ya dokunun: Tüm uygulamalarda yazılar anında büyür.')],
  ['Küçük yazıları okumakta zorlanan yaşlılar','Az gören, miyop veya hipermetrop olanlar','Anne babasının telefonunu kuran aileler','Göz yorgunluğunu azaltmak isteyen herkes'],
  [('BigFont ücretsiz mi?','Evet. BigFont’u Google Play’den ücretsiz indirip kullanabilirsiniz.'),
-  ('Yazı ne kadar büyük olabilir?','%1000’e kadar; Android ayarlarındaki en yüksek değerden çok daha büyük. İstediğiniz yüzdeyi de girebilirsiniz.'),
+  ('Yazı ne kadar büyük olabilir?','%50 ile %500 arasında; Android ayarlarındaki en yüksek değerden çok daha büyük. Boyut fazla gelirse Geri Al’a tek dokunuş önceki boyutu geri getirir.'),
   ('Telefonu rootlamam gerekir mi?','Hayır. BigFont yalnızca sistem ayarlarını değiştirme izni ister; bu izin tek bir anahtarla verilir.'),
   ('BigFont neden Erişilebilirlik hizmetini istiyor?','Yalnızca isteğe bağlı uygulamaya özel boyut özelliği için; hangi uygulamanın açık olduğunu anlayıp boyutu değiştirmek amacıyla. BigFont gördüklerinizi veya yazdıklarınızı toplamaz ve paylaşmaz.'),
   ('Hangi telefonlarda çalışır?','Samsung, Xiaomi, Redmi, OPPO, realme, TECNO, Google Pixel ve diğer markaların Android telefon ve tabletlerinde, katlanabilir telefonlar dahil.')])

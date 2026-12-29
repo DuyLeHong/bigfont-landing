@@ -72,3 +72,24 @@ HOME.update({
   desc='Утасны үсэг жижиг, уншихад хэцүү байна уу? BigFont нь Android утасны бүх апп-ын үсгийг 500% хүртэл томруулна: апп бүрийн хэмжээ, 30 секундын хараа шалгалт, текстийг чангаар уншдаг томруулагч. Үнэгүй.',
   kw='том үсэг, үсгийн хэмжээ томруулах, утасны үсэг томруулах, фонтын хэмжээ, томруулагч, ахмад настны утас, big font'),
 })
+
+# ---- English, Eastern Europe, Balkans, Turkey, Greece (thread "English + pictures", 29/12/2026) ----
+HOME.update({
+ 'ru': dict(h1='Крупный шрифт во всех приложениях'),
+ 'uk': dict(h1='Великий шрифт у всіх застосунках',
+  kw='великий шрифт, збільшити шрифт, розмір шрифту android, великий текст, лупа, телефон для літніх людей'),
+ 'pl': dict(h1='Duża czcionka we wszystkich aplikacjach',
+  kw='duża czcionka, powiększ czcionkę, rozmiar czcionki android, większy tekst, lupa, telefon dla seniora'),
+ 'cs': dict(h1='Velké písmo ve všech aplikacích',
+  kw='velké písmo, zvětšit písmo, velikost písma android, větší text, lupa, mobil pro seniory'),
+ 'sk': dict(h1='Veľké písmo vo všetkých aplikáciách',
+  kw='veľké písmo, zväčšiť písmo, veľkosť písma android, väčší text, lupa, mobil pre seniorov'),
+ 'hu': dict(h1='Nagy betűk minden alkalmazásban',
+  kw='nagy betű, betűméret növelése, betűméret android, nagyobb szöveg, nagyító, telefon időseknek'),
+ 'bg': dict(h1='Голям шрифт във всички приложения',
+  kw='голям шрифт, увеличаване на шрифта, размер на шрифта android, по-голям текст, лупа, телефон за възрастни'),
+ 'hr': dict(h1='Veća slova u svim aplikacijama',
+  kw='velika slova, povećanje fonta, veličina fonta android, veći tekst, povećalo, mobitel za starije'),
+ 'sr': dict(kw='велика слова, повећање фонта, величина фонта android, већи текст, лупа, телефон за старије'),
+ 'el': dict(kw='μεγάλα γράμματα, μεγάλη γραμματοσειρά, μέγεθος γραμματοσειράς android, μεγεθυντικός φακός, κινητό για ηλικιωμένους'),
+})

@@ -1,0 +1,62 @@
+{
+"android-accessibility-settings-for-low-vision": {
+"t": "Android vaegnägijale: 10 juurdepääsetavuse seadet"
+},
+"android-read-text-aloud": {
+"t": "Teksti ettelugemine Androidis: kuidas sisse lülitada"
+},
+"best-font-size-for-reading-on-phone": {
+"t": "Milline fondi suurus on telefonis lugemiseks parim?"
+},
+"big-font-change-font-size-alternative": {
+"t": "Tasuta alternatiiv rakendusele Big Font (change font size)"
+},
+"big-launcher-alternative-seniors": {
+"t": "BIG Launcheri alternatiiv: lihtne telefon eakatele"
+},
+"bigger-text-than-android-maximum": {
+"t": "Kuidas teha Androidis tekst maksimumist suuremaks"
+},
+"biggy-5-50-new-design-read-aloud-call-family": {
+"t": "BigFont 5.50: uus välimus, tekst kuni 500%, ettelugemine"
+},
+"dark-mode-or-light-mode-for-eyes": {
+"t": "Tume või hele režiim: kumb on silmadele parem?"
+},
+"different-font-size-for-each-app-android": {
+"t": "Igale rakendusele oma fondi suurus Androidis"
+},
+"font-size-vs-display-size-android": {
+"t": "Fondi suurus ja kuvamissuurus Androidis: mis vahe on?"
+},
+"magnifier-app-alternative-reads-aloud": {
+"t": "Luubirakendus peenikese kirja jaoks, mis loeb ette"
+},
+"make-android-phone-easier-to-read": {
+"t": "Telefoni tekst liiga väike? 9 viisi teksti suurendamiseks"
+},
+"make-web-pages-bigger-android-browser": {
+"t": "Kuidas suurendada teksti Chrome'is Androidis"
+},
+"make-whatsapp-text-bigger": {
+"t": "Kuidas teha WhatsAppi tekst Androidis suuremaks"
+},
+"phone-camera-magnifier-read-aloud": {
+"t": "Luup telefonis, mis suurendab ja loeb teksti ette"
+},
+"phone-eye-strain-20-20-20-rule": {
+"t": "Silmad väsivad telefonist? 20-20-20 reegel"
+},
+"phone-text-size-changed-by-itself-reset": {
+"t": "Telefoni teksti suurus muutus ise? Nii saad selle tagasi"
+},
+"read-phone-screen-in-sunlight": {
+"t": "Ekraan ei paista päikese käes? Mis aitab"
+},
+"set-up-phone-for-elderly-parents": {
+"t": "Telefoni seadistamine eakatele: suur tekst"
+},
+"why-phone-text-is-harder-to-read-after-40": {
+"t": "Miks on pärast 40. eluaastat telefonist raskem lugeda"
+}
+}

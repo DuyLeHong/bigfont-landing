@@ -1,0 +1,62 @@
+{
+"android-accessibility-settings-for-low-vision": {
+"t": "ለዝቅተኛ እይታ 10 የAndroid ተደራሽነት ቅንብሮች"
+},
+"android-read-text-aloud": {
+"t": "የAndroid ስልክ ጽሑፍን ጮክ ብሎ እንዲያነብ ማድረግ"
+},
+"best-font-size-for-reading-on-phone": {
+"t": "በስልክ ላይ ለማንበብ ምርጡ የፊደል መጠን የትኛው ነው?"
+},
+"big-font-change-font-size-alternative": {
+"t": "ለ Big Font (change font size) ነፃ አማራጭ"
+},
+"big-launcher-alternative-seniors": {
+"t": "ለ BIG Launcher አማራጭ፦ ለአረጋውያን ቀላል ስልክ"
+},
+"bigger-text-than-android-maximum": {
+"t": "ጽሑፍን ከAndroid ከፍተኛ መጠን በላይ ማሳደግ"
+},
+"biggy-5-50-new-design-read-aloud-call-family": {
+"t": "BigFont 5.50፦ አዲስ ገጽታ፣ እስከ 500% የሚደርስ ጽሑፍ"
+},
+"dark-mode-or-light-mode-for-eyes": {
+"t": "ጨለማ ሁነታ ወይስ ብርሃን ሁነታ፦ ለዓይን የትኛው ይሻላል?"
+},
+"different-font-size-for-each-app-android": {
+"t": "በAndroid ለእያንዳንዱ መተግበሪያ የተለያየ የፊደል መጠን"
+},
+"font-size-vs-display-size-android": {
+"t": "የፊደል መጠን እና የማሳያ መጠን፦ ልዩነቱ ምንድን ነው?"
+},
+"magnifier-app-alternative-reads-aloud": {
+"t": "ትናንሽ ፊደላትን ጮክ ብሎ የሚያነብ የማጉያ መተግበሪያ"
+},
+"make-android-phone-easier-to-read": {
+"t": "የስልክ ጽሑፍ በጣም ትንሽ ነው? ለማተለቅ 9 መንገዶች"
+},
+"make-web-pages-bigger-android-browser": {
+"t": "በAndroid Chrome ላይ ጽሑፍን እንዴት ማተለቅ ይቻላል"
+},
+"make-whatsapp-text-bigger": {
+"t": "በAndroid ላይ የWhatsApp ጽሑፍን እንዴት ማተለቅ ይቻላል"
+},
+"phone-camera-magnifier-read-aloud": {
+"t": "ስልክን ጽሑፍ ጮክ ብሎ የሚያነብ ማጉያ አድርገው ይጠቀሙ"
+},
+"phone-eye-strain-20-20-20-rule": {
+"t": "ስልክዎ ዓይንዎን ያደክማል? የ20-20-20 ሕግ"
+},
+"phone-text-size-changed-by-itself-reset": {
+"t": "የስልኩ የጽሑፍ መጠን በራሱ ተቀየረ? እንዲህ ይመልሱት"
+},
+"read-phone-screen-in-sunlight": {
+"t": "በፀሐይ ብርሃን የስልክ ማያ ገጽን እንዴት ማንበብ ይቻላል"
+},
+"set-up-phone-for-elderly-parents": {
+"t": "ለአረጋውያን ወላጆች ስልክን እንዴት ማዘጋጀት ይቻላል"
+},
+"why-phone-text-is-harder-to-read-after-40": {
+"t": "ከ40 ዓመት በኋላ በስልክ ማንበብ የሚከብደው ለምንድን ነው"
+}
+}
