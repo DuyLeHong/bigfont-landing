@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
 gl('vi',
 '''
-T: Cỡ chữ và kích thước hiển thị trên Android: khác nhau thế nào và nên chỉnh cái nào?
-D: Cỡ chữ, kích thước hiển thị, chữ đậm và phóng to màn hình đều giúp điện thoại Android dễ đọc hơn, nhưng mỗi thứ làm một việc khác nhau. Bài này giải thích từng cài đặt thay đổi gì, khi nào nên dùng và cách vượt giới hạn có sẵn.
-A: Cỡ chữ chỉ thay đổi phần chữ. Kích thước hiển thị làm mọi thứ to lên: chữ, biểu tượng, nút bấm và hình ảnh. Phóng to màn hình chỉ phóng tạm thời một vùng. Nếu chữ khó đọc, hãy tăng cỡ chữ trước. Nếu nút bấm cũng khó chạm, hãy tăng thêm kích thước hiển thị. Nếu cỡ chữ lớn nhất vẫn còn nhỏ, ứng dụng miễn phí BigFont nâng cỡ chữ lên tới 1000%.
+T: Cỡ chữ và kích thước hiển thị trên Android khác nhau thế nào? Nên chỉnh cái nào
+D: Cỡ chữ, kích thước hiển thị, chữ đậm và phóng to màn hình đều giúp điện thoại Android dễ đọc hơn, nhưng mỗi thứ có tác dụng khác nhau. Xem từng cài đặt thay đổi gì, khi nào nên dùng và làm gì khi đã tăng hết mức mà chữ vẫn nhỏ.
+A: Cỡ chữ chỉ thay đổi phần chữ. Kích thước hiển thị làm mọi thứ to lên: chữ, biểu tượng, nút bấm và hình ảnh. Phóng to màn hình chỉ phóng tạm thời một vùng. Nếu chữ khó đọc, hãy tăng cỡ chữ trước. Nếu nút bấm cũng khó chạm, hãy tăng thêm kích thước hiển thị. Nếu cỡ chữ lớn nhất vẫn còn nhỏ, BigFont, ứng dụng miễn phí, nâng cỡ chữ lên tới 500%.
 H: Cỡ chữ thay đổi những gì
 P: Cỡ chữ là cài đặt mà hầu hết mọi người cần. Nó phóng to chữ trong tin nhắn, danh bạ, email, cài đặt và mọi ứng dụng tuân theo cài đặt hệ thống, còn biểu tượng và hình ảnh giữ nguyên. Vì chỉ có chữ to lên nên bố cục ứng dụng vẫn như cũ, bạn chỉ đọc thoải mái hơn.
 P: Bạn tìm thấy nó trong Cài đặt, mục Màn hình, thường có tên Cỡ chữ hoặc Cỡ và kiểu phông chữ. Thanh trượt dừng ở mức tối đa do Android quy định: 200% trên Android 14 trở lên và khoảng 130% trên các bản cũ hơn. Một số hãng thêm một hai nấc nữa, nhưng với nhiều người mắt kém thì mức trần này vẫn thấp.
@@ -22,11 +22,11 @@ L: Nét chữ mảnh hoặc nhạt: bật chữ đậm và văn bản tương ph
 L: Chỉ cần nhìn kỹ một chi tiết nhỏ: dùng phóng to màn hình.
 L: Cỡ chữ tối đa vẫn chưa đủ: dùng BigFont để vượt qua giới hạn.
 H: Cách vượt qua cỡ chữ tối đa
-P: BigFont là ứng dụng Android miễn phí, đặt cỡ chữ hệ thống ở bất kỳ mức nào từ 100% đến 1000%. Ứng dụng có tác dụng trong mọi ứng dụng, không cần root và cho xem trước khi áp dụng. Ứng dụng còn có bài kiểm tra mắt 30 giây để gợi ý cỡ chữ dễ chịu.
+P: BigFont là ứng dụng Android miễn phí, đặt cỡ chữ hệ thống ở mức từ 50% đến 500%. Ứng dụng có tác dụng trong mọi ứng dụng, không cần root và cho xem trước khi áp dụng. Ứng dụng còn có mục Kiểm tra mắt 30 giây để gợi ý cỡ chữ dễ chịu.
 S: Cài BigFont :: Tải miễn phí từ Google Play rồi mở ứng dụng.
 S: Cho phép thay đổi cài đặt hệ thống :: Android chỉ hỏi một lần. Bật công tắc rồi quay lại ứng dụng.
-S: Chọn cỡ chữ :: Làm bài kiểm tra mắt, chọn một mức trong danh sách hoặc tự nhập số phần trăm, rồi xem phần xem trước.
-S: Nhấn Áp dụng :: Cỡ chữ mới hiện ngay trong mọi ứng dụng tuân theo cỡ chữ hệ thống.
+S: Chọn cỡ chữ :: Kiểm tra mắt hoặc chọn một cỡ trong danh sách, rồi xem phần xem trước.
+S: Chạm Áp dụng :: Cỡ chữ mới hiện ngay trong mọi ứng dụng tuân theo cỡ chữ hệ thống.
 P: Hãy bắt đầu với mức vừa phải như 150% hoặc 200% và dùng thử một ngày. Cỡ chữ quá lớn có thể làm chữ bị cắt ở một số ứng dụng, nên hãy tăng dần và đặt cỡ nhỏ hơn riêng cho những ứng dụng đó.
 H: Câu hỏi thường gặp
 Q: Cỡ chữ có giống kích thước hiển thị không? :: Không. Cỡ chữ chỉ phóng to chữ. Kích thước hiển thị phóng to toàn bộ giao diện, gồm cả biểu tượng và nút bấm.
@@ -35,9 +35,9 @@ Q: Chữ to hơn có làm máy chậm hay tốn pin hơn không? :: Không. Cỡ
 Q: Tôi có thể hoàn tác thay đổi không? :: Có. Kéo thanh trượt trong Cài đặt về lại, hoặc chạm đặt lại trong BigFont để trở về 100% ngay.
 ''',
 '''
-T: Cách đặt cỡ chữ riêng cho từng ứng dụng trên Android
-D: Android chỉ có một cỡ chữ cho cả máy. Bài này hướng dẫn cách cho mỗi ứng dụng một cỡ chữ riêng, ví dụ chữ to trong ứng dụng nhắn tin và chữ thường trong bản đồ, bằng ứng dụng miễn phí BigFont.
-A: Bản thân Android không đặt được cỡ chữ theo từng ứng dụng: cài đặt cỡ chữ của hệ thống áp dụng cho cả máy. Để dùng cỡ khác nhau ở mỗi ứng dụng, hãy cài ứng dụng miễn phí BigFont, bật tính năng cỡ chữ theo ứng dụng và chọn số phần trăm cho từng ứng dụng bạn muốn. Sau đó BigFont tự đổi cỡ chữ mỗi khi bạn mở một trong các ứng dụng đó.
+T: Cách đặt cỡ chữ riêng cho từng ứng dụng trên Android: Zalo chữ to, ứng dụng khác cỡ thường
+D: Bình thường Android chỉ có một cỡ chữ cho cả máy. Hướng dẫn cách cho mỗi ứng dụng một cỡ chữ riêng, ví dụ chữ to trong Zalo và cỡ thường trong Google Maps, bằng BigFont, ứng dụng miễn phí.
+A: Bản thân Android không đặt được cỡ chữ theo từng ứng dụng: cài đặt cỡ chữ của hệ thống áp dụng cho cả máy. Để dùng cỡ khác nhau ở mỗi ứng dụng, hãy cài BigFont, ứng dụng miễn phí, bật mục Cỡ chữ theo ứng dụng và chọn số phần trăm cho từng ứng dụng bạn muốn. Sau đó BigFont tự đổi cỡ chữ mỗi khi bạn mở một trong các ứng dụng đó.
 H: Vì sao một cỡ chữ không hợp với mọi ứng dụng
 P: Các ứng dụng được thiết kế rất khác nhau. Ứng dụng nhắn tin hầu như toàn chữ, nên chữ to giúp đọc dễ chịu. Ứng dụng ngân hàng, bản đồ hay mua sắm lại dồn nhiều con số và nút bấm vào một màn hình, và cũng cỡ chữ lớn đó có thể đẩy chữ ra ngoài mép hoặc che mất nút.
 P: Vì vậy người cần chữ to thường phải chấp nhận thoả hiệp: một cỡ chữ quá nhỏ để đọc tin nhắn, vì to hơn nữa sẽ làm hỏng một hai ứng dụng khác. Cỡ chữ riêng cho từng ứng dụng xoá bỏ sự thoả hiệp đó.
@@ -45,7 +45,7 @@ H: Android có sẵn những gì
 P: Trong Cài đặt, bạn đổi được cỡ chữ và kích thước hiển thị, nhưng cả hai đều áp dụng ở mọi nơi. Các bản Android gần đây cho chọn ngôn ngữ riêng cho từng ứng dụng, nhưng không có tuỳ chọn tương tự cho cỡ chữ. Một số ứng dụng có cài đặt riêng, ví dụ mục cỡ chữ trong WhatsApp hoặc thu phóng văn bản trong trình duyệt Chrome, nhưng mỗi cái chỉ có tác dụng trong chính ứng dụng đó và bạn phải chỉnh từng cái một.
 H: Cách đặt cỡ chữ cho từng ứng dụng bằng BigFont
 S: Cài BigFont :: Tải miễn phí từ Google Play. Ứng dụng chạy trên Android 7.0 trở lên và không cần root.
-S: Chọn cỡ chữ chung :: Chọn cỡ chữ bạn muốn cho cả máy rồi nhấn Áp dụng. Cho phép ứng dụng thay đổi cài đặt hệ thống khi Android hỏi.
+S: Chọn cỡ chữ chung :: Chọn cỡ chữ bạn muốn cho cả máy rồi chạm Áp dụng. Cho phép ứng dụng thay đổi cài đặt hệ thống khi Android hỏi.
 S: Bật cỡ chữ theo ứng dụng :: Mở tính năng theo ứng dụng và bật dịch vụ hỗ trợ tiếp cận của BigFont khi được hỏi. Ứng dụng chỉ dùng dịch vụ này để biết ứng dụng nào đang mở.
 S: Chọn ứng dụng và cỡ chữ :: Chọn một ứng dụng trong danh sách và đặt số phần trăm riêng cho nó. Lặp lại với từng ứng dụng cần cỡ khác.
 S: Dùng điện thoại như bình thường :: Khi bạn mở một trong các ứng dụng đó, chữ đổi sang cỡ của nó. Khi bạn thoát ra, cỡ chữ chung trở lại.
@@ -69,13 +69,13 @@ Q: Có dùng được trên Samsung, Xiaomi, OPPO và các hãng khác không? :
 Q: Bật dịch vụ hỗ trợ tiếp cận có an toàn không? :: BigFont chỉ dùng dịch vụ này để nhận biết ứng dụng đang mở cho tính năng trên và không thu thập hay chia sẻ nội dung màn hình. Bạn có thể tắt bất cứ khi nào.
 ''',
 '''
-T: Chữ trên điện thoại quá nhỏ? 9 cách giúp điện thoại Android dễ đọc hơn
-D: Hướng dẫn đầy đủ để điện thoại Android dịu mắt hơn: chữ to và đậm hơn, nút bấm lớn hơn, tương phản tốt hơn, giao diện tối, thu phóng, đọc to và kính lúp cho chữ in nhỏ.
-A: Để điện thoại Android dễ đọc hơn, trước hết hãy tăng cỡ chữ, sau đó bật chữ đậm và tương phản cao, tăng kích thước hiển thị nếu nút bấm khó chạm, rồi dùng giao diện tối và độ sáng vừa phải để giảm chói. Nếu cỡ chữ lớn nhất có sẵn vẫn còn nhỏ, ứng dụng miễn phí BigFont nâng lên tới 1000% và có thêm kính lúp camera đọc to chữ in.
+T: Chữ trên điện thoại nhỏ quá? 9 cách giúp điện thoại Android dễ đọc hơn
+D: Chữ trên điện thoại nhỏ, đọc mỏi mắt? Tổng hợp 9 cách giúp điện thoại Android dễ đọc hơn: tăng cỡ chữ, chữ đậm, nút bấm lớn hơn, tương phản, giao diện tối, thu phóng, đọc thành tiếng và kính lúp soi chữ in nhỏ.
+A: Để điện thoại Android dễ đọc hơn, trước hết hãy tăng cỡ chữ, sau đó bật chữ đậm và tương phản cao, tăng kích thước hiển thị nếu nút bấm khó chạm, rồi dùng giao diện tối và độ sáng vừa phải để giảm chói. Nếu cỡ chữ lớn nhất có sẵn vẫn còn nhỏ, BigFont, ứng dụng miễn phí, nâng lên tới 500% và có thêm kính lúp camera đọc to chữ in.
 H: 1. Tăng cỡ chữ
 P: Đây là thay đổi có ích nhất. Mở Cài đặt, vào Màn hình và kéo thanh Cỡ chữ sang phải. Chữ trong tin nhắn, danh bạ, email và hầu hết ứng dụng to lên ngay. Android dừng ở 200% trên bản 14 trở lên và khoảng 130% trên các bản cũ hơn.
 H: 2. Vượt qua mức tối đa có sẵn
-P: Nếu nấc cuối của thanh trượt vẫn chưa đủ, hãy cài BigFont từ Google Play. Ứng dụng đặt cỡ chữ ở bất kỳ mức nào từ 100% đến 1000% trong mọi ứng dụng, không cần root, và bài kiểm tra mắt 30 giây gợi ý cỡ chữ hợp với mắt bạn. Nhiều người lớn tuổi và người thị lực kém thấy mức tối đa có sẵn quá nhỏ, và đây là cách đơn giản nhất để vượt qua.
+P: Nếu nấc cuối của thanh trượt vẫn chưa đủ, hãy cài BigFont từ Google Play. Ứng dụng đặt cỡ chữ ở mức từ 50% đến 500% trong mọi ứng dụng, không cần root, và mục Kiểm tra mắt 30 giây gợi ý cỡ chữ hợp với mắt bạn. Nhiều người lớn tuổi và người thị lực kém thấy mức tối đa có sẵn quá nhỏ, và đây là cách đơn giản nhất để vượt qua.
 H: 3. Bật chữ đậm và tương phản cao
 P: Cũng trong mục Màn hình hoặc Hỗ trợ tiếp cận, hãy bật Chữ đậm và Văn bản tương phản cao. Nét chữ dày và đậm màu hơn, rất có ích với chữ xám mảnh trên nền trắng. Các tuỳ chọn này không chiếm thêm diện tích màn hình.
 H: 4. Tăng kích thước hiển thị
@@ -96,8 +96,8 @@ S: Bật chữ đậm :: Cũng trong mục đó, bật chữ đậm và văn b�
 S: Chọn giao diện tối :: Bật giao diện tối và độ sáng tự động.
 S: Thêm lối tắt :: Đặt widget hoặc ô Cài đặt nhanh của BigFont ở chỗ dễ với tới, để đổi cỡ chữ chỉ bằng một lần chạm.
 H: Câu hỏi thường gặp
-Q: Cách nhanh nhất để làm chữ to hơn trên Android là gì? :: Mở Cài đặt, vào Màn hình và tăng cỡ chữ. Muốn hơn mức tối đa, hãy cài BigFont và chọn cỡ chữ tới 1000%.
-Q: Cỡ chữ nào tốt nhất cho người lớn tuổi? :: Còn tuỳ thị lực và kích thước màn hình. Hãy bắt đầu bằng bài kiểm tra mắt trong BigFont và tăng thêm một nấc nếu đọc vẫn còn phải cố.
+Q: Cách nhanh nhất để làm chữ to hơn trên Android là gì? :: Mở Cài đặt, vào Màn hình và tăng cỡ chữ. Muốn hơn mức tối đa, hãy cài BigFont và chọn cỡ chữ tới 500%.
+Q: Cỡ chữ nào tốt nhất cho người lớn tuổi? :: Còn tuỳ thị lực và kích thước màn hình. Hãy bắt đầu bằng mục Kiểm tra mắt trong BigFont và tăng thêm một nấc nếu đọc vẫn còn phải cố.
 Q: Giao diện tối có thật sự tốt cho mắt không? :: Nó giảm chói trong phòng thiếu sáng, và nhiều người thấy dễ chịu hơn. Dưới ánh sáng ban ngày, chữ tối trên nền sáng có thể dễ đọc hơn, nên hãy dùng kiểu bạn thấy thoải mái nhất.
 Q: Các cài đặt này có dùng được trên mọi điện thoại Android không? :: Có, dù tên các mục hơi khác nhau giữa các hãng. Tìm từ khoá cỡ chữ trong ứng dụng Cài đặt sẽ đưa bạn đến đúng chỗ.
 ''')

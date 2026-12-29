@@ -1,33 +1,33 @@
 # -*- coding: utf-8 -*-
 g('vi', 'Hướng dẫn',
-'''Cách phóng to chữ lớn hơn mức tối đa của Android
-|Thanh chỉnh cỡ chữ của Android dừng quá sớm? Đây là cách tăng lên tới 1000% trong mọi ứng dụng bằng ứng dụng miễn phí BigFont, không cần root.
-|Phần cài đặt của Android chỉ cho tăng đến một mức cố định: 200% trên Android 14 trở lên, thấp hơn trên máy đời cũ. Muốn chữ to hơn nữa, hãy cài ứng dụng miễn phí BigFont: ứng dụng tăng cỡ chữ tới 1000% trong mọi ứng dụng, không cần root.
+'''Tăng cỡ chữ hết mức mà vẫn nhỏ? Cách phóng to chữ hơn mức tối đa của Android
+|Đã kéo thanh cỡ chữ của điện thoại hết mức mà chữ vẫn nhỏ? Đây là cách phóng to chữ tới 500% trong mọi ứng dụng bằng BigFont, ứng dụng miễn phí, không cần root.
+|Cài đặt của Android chỉ cho tăng cỡ chữ đến một mức nhất định: 200% trên Android 14 trở lên, thấp hơn trên máy đời cũ. Muốn chữ to hơn nữa, hãy cài BigFont: ứng dụng miễn phí này tăng cỡ chữ tới 500% trong mọi ứng dụng, không cần root.
 |Cài BigFont|Tải miễn phí từ Google Play về điện thoại hoặc máy tính bảng.
 |Cho phép thay đổi cài đặt hệ thống|Android chỉ hỏi một lần. Bật công tắc rồi quay lại ứng dụng.
-|Chọn cỡ chữ|Làm bài kiểm tra mắt 30 giây, chọn một mức từ 100% đến 1000% hoặc tự nhập số phần trăm. Phần xem trước cho bạn thấy chữ sẽ trông thế nào.
-|Nhấn Áp dụng|Chữ to hiện ngay trong tin nhắn, danh bạ, cài đặt và mọi ứng dụng khác.
-|Cỡ chữ quá lớn có thể làm chữ bị cắt ở một số ứng dụng. Hãy đặt cỡ nhỏ hơn riêng cho những ứng dụng đó bằng tính năng cỡ chữ theo từng ứng dụng, hoặc trở về 100% chỉ với một lần chạm.
-|Cỡ chữ tối đa trên Android là bao nhiêu?|Trong cài đặt của Android là 200% trên Android 14 trở lên và khoảng 130% trên các bản cũ hơn. Với BigFont, bạn có thể tăng tới 1000%.
+|Chọn cỡ chữ|Kiểm tra mắt 30 giây hoặc chọn một cỡ trong danh sách. Phần xem trước cho bạn thấy chữ sẽ trông thế nào.
+|Chạm Áp dụng|Chữ to lên ngay trong tin nhắn, danh bạ, cài đặt và mọi ứng dụng khác.
+|Cỡ chữ quá lớn có thể làm chữ bị cắt ở một vài ứng dụng. Hãy đặt cỡ nhỏ hơn cho riêng những ứng dụng đó trong mục Cỡ chữ theo ứng dụng, hoặc trở về 100% chỉ với một lần chạm.
+|Cỡ chữ tối đa trên Android là bao nhiêu?|Trong cài đặt của Android là 200% trên Android 14 trở lên và khoảng 130% trên các bản cũ hơn. Với BigFont, bạn có thể tăng tới 500%.
 |Có cần root máy không?|Không. BigFont chỉ cần quyền thay đổi cài đặt hệ thống, bạn cấp quyền bằng một công tắc.''',
-'''Cách cài điện thoại cho bố mẹ lớn tuổi: chữ to, dễ đọc
-|Cài đặt 4 bước đơn giản cho điện thoại Android của bố mẹ, ông bà: chữ to trong mọi ứng dụng, cỡ chữ phù hợp cho từng ứng dụng và kính lúp để đọc chữ nhỏ.
-|Cách nhanh nhất để điện thoại Android dễ đọc hơn với bố mẹ hoặc ông bà là phóng to chữ trong mọi ứng dụng. Với ứng dụng miễn phí BigFont, bạn làm việc này trên máy của bố mẹ chỉ trong một phút, hoặc chọn cỡ chữ trên máy của bạn rồi gửi cho bố mẹ qua đường link hay mã QR.
+'''Cài điện thoại cho người lớn tuổi: 4 bước để bố mẹ, ông bà đọc chữ to, rõ
+|4 bước đơn giản để cài điện thoại Android cho bố mẹ, ông bà: chữ to trong mọi ứng dụng, cỡ chữ phù hợp cho từng ứng dụng và kính lúp để đọc chữ nhỏ.
+|Cách nhanh nhất để điện thoại Android dễ đọc hơn với bố mẹ hoặc ông bà là phóng to chữ trong mọi ứng dụng. Với BigFont, ứng dụng miễn phí, bạn làm việc này trên máy của bố mẹ chỉ trong một phút, hoặc chọn cỡ chữ trên máy của bạn rồi gửi cho bố mẹ qua đường link hay mã QR.
 |Cài BigFont trên máy của bố mẹ|Ứng dụng miễn phí trên Google Play và chạy trên Android 7.0 trở lên.
-|Tìm cỡ chữ hợp với mắt|Để bố mẹ làm bài kiểm tra mắt 30 giây: chạm vào dòng nhỏ nhất còn đọc thoải mái, ứng dụng sẽ gợi ý cỡ chữ.
-|Hoặc cài đặt từ xa|Trong BigFont trên máy của bạn, chọn mục cài giúp người thân, chọn cỡ chữ rồi gửi link hoặc mã QR. Cỡ chữ sẵn sàng ngay khi bố mẹ mở ứng dụng.
-|Chỉnh các ứng dụng hay dùng nhất|Đặt cỡ chữ riêng cho ứng dụng nhắn tin hoặc trình duyệt, và thêm widget ra màn hình chính để bố mẹ đổi cỡ chữ bằng một lần chạm.
-|Hãy chỉ cho bố mẹ cả kính lúp camera: nó phóng to nhãn thuốc, hoá đơn, thực đơn và có thể đọc to nội dung.
-|Cỡ chữ nào tốt nhất cho người lớn tuổi?|Không có một cỡ chung cho tất cả: còn tuỳ thị lực và màn hình. Hãy bắt đầu bằng bài kiểm tra mắt trong BigFont, rồi tăng thêm một mức nếu bố mẹ vẫn phải nheo mắt.
+|Tìm cỡ chữ hợp với mắt|Để bố mẹ thử mục Kiểm tra mắt 30 giây: chạm vào dòng nhỏ nhất còn đọc thoải mái, ứng dụng sẽ gợi ý cỡ chữ.
+|Hoặc cài từ xa|Mở mục Cài giúp người thân trong BigFont trên máy của bạn, chọn cỡ chữ rồi gửi link hoặc mã QR. Bố mẹ mở ứng dụng là cỡ chữ đã sẵn sàng.
+|Chỉnh các ứng dụng hay dùng nhất|Đặt cỡ chữ riêng cho Zalo hoặc trình duyệt, và thêm widget ra màn hình chính để bố mẹ đổi cỡ chữ bằng một lần chạm.
+|Nhớ chỉ cho bố mẹ cả kính lúp camera: soi nhãn thuốc, hoá đơn điện nước, thực đơn và còn đọc to nội dung.
+|Người lớn tuổi nên để cỡ chữ bao nhiêu?|Không có một cỡ chung cho tất cả: còn tuỳ thị lực và màn hình. Hãy bắt đầu bằng mục Kiểm tra mắt trong BigFont, rồi tăng thêm một mức nếu bố mẹ vẫn phải nheo mắt.
 |Tôi có thể làm mà không cần cầm máy của bố mẹ không?|Có. Gửi cho bố mẹ link hoặc mã QR từ BigFont. Khi bố mẹ cài và mở ứng dụng, cỡ chữ bạn chọn đã sẵn sàng.''',
-'''Cách dùng điện thoại làm kính lúp có đọc to chữ
+'''Dùng điện thoại làm kính lúp: soi chữ nhỏ và nghe đọc thành tiếng
 |Biến điện thoại Android thành kính lúp: phóng to tới 8 lần nhãn thuốc, thực đơn, hoá đơn, thêm đèn và độ tương phản, và nghe đọc to nội dung.
-|Bạn có thể dùng camera của điện thoại Android làm kính lúp. Kính lúp trong ứng dụng miễn phí BigFont phóng to tới 8 lần, soi sáng bằng đèn pin, giữ đứng hình ảnh và đọc to chữ.
+|Bạn có thể dùng camera của điện thoại Android làm kính lúp. Kính lúp trong BigFont, ứng dụng miễn phí, phóng to tới 8 lần, có đèn soi, giữ hình và đọc to chữ.
 |Mở kính lúp|Cài BigFont từ Google Play, mở ứng dụng và chạm vào kính lúp. Cho phép dùng camera khi Android hỏi.
 |Hướng máy và phóng to|Đưa điện thoại lên trên dòng chữ và phóng to tới 8 lần. Bật đèn pin khi thiếu sáng.
-|Giữ đứng hình|Giữ đứng hình ảnh để đọc mà không phải cầm máy thật yên, và bật tương phản cao nếu chữ in mờ.
+|Giữ hình|Giữ hình lại để thong thả đọc mà không phải cầm máy thật yên, và tăng tương phản nếu chữ in mờ.
 |Nghe đọc chữ|Chạm nút đọc to, điện thoại sẽ đọc phần chữ mà nó nhìn thấy.
-|Tiện khi đọc nhãn thuốc, thực đơn nhà hàng, hoá đơn, bảng giá và hướng dẫn sử dụng in chữ nhỏ.
+|Rất tiện khi đọc nhãn thuốc, thực đơn, hoá đơn, bảng giá và tờ hướng dẫn sử dụng in chữ nhỏ.
 |Android có sẵn kính lúp không?|Một số máy có sẵn, ví dụ các dòng Pixel và Samsung gần đây, nhưng nhiều máy không có và không phải lúc nào cũng đọc to được chữ. BigFont chạy trên mọi máy Android 7.0 trở lên.
 |Kính lúp có miễn phí không?|Có. Kính lúp là một phần của BigFont, ứng dụng tải miễn phí.''')
 

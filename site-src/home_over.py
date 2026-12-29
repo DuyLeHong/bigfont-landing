@@ -45,6 +45,33 @@ HOME.update({
   desc='BigFont suurentaa puhelimen tekstin kaikissa sovelluksissa: suuri fontti jopa 500 %, oma koko joka sovellukselle, 30 sekunnin näkötesti ja suurennuslasi, joka lukee tekstin ääneen. Ilmainen Android-sovellus.',
   kw='suuri fontti, isompi teksti, fonttikoko android, tekstin suurentaminen, suurennuslasi ilmainen, puhelin ikäihmiselle'),
 })
+# East and South-East Asia (rest_* languages)
+HOME.update({
+ 'zh-CN': dict(
+  h1='把手机所有应用的字体调大',
+  desc='手机字太小看不清？BigFont 把 Android 手机所有应用的字体放大到最高 500%，每个应用可单独设置字号，还有 30 秒视力测试和可朗读的相机放大镜。免费。',
+  kw='手机字体放大, 字体调大, 大字体, 字体大小, 手机字太小, 老人手机, 老花眼, 放大镜'),
+ 'fil': dict(
+  h1='Palakihin ang font sa lahat ng app',
+  desc='Maliit ang sulat sa phone? Pinapalaki ng BigFont ang font sa lahat ng app sa Android: hanggang 500%, sariling laki bawat app, eye test na 30 segundo at magnifier na nagbabasa nang malakas. Libre.',
+  kw='palakihin ang font, malaking font, laki ng font, palakihin ang sulat sa cellphone, big font, magnifier, phone para sa senior'),
+ 'my': dict(
+  h1='အက်ပ်တိုင်းတွင် ဖုန်းစာလုံးကို ကြီးအောင်လုပ်ပါ',
+  desc='ဖုန်းစာလုံးသေးလို့ ဖတ်ရခက်နေလား။ BigFont က Android ဖုန်းရှိ အက်ပ်တိုင်း၏ စာလုံးကို 500% အထိ ကြီးစေပြီး အက်ပ်အလိုက် စာလုံးဆိုဒ်၊ စက္ကန့် 30 မျက်စိစစ်ဆေးမှုနှင့် စာဖတ်ပြသော မှန်ဘီလူးပါဝင်သည်။ အခမဲ့။',
+  kw='စာလုံးကြီး, ဖောင့်ဆိုဒ်ကြီး, ဖုန်းစာလုံးကြီးအောင်, ဖောင့်အရွယ်အစား, မှန်ဘီလူး, သက်ကြီးရွယ်အိုဖုန်း, big font'),
+ 'km': dict(
+  h1='ពង្រីកអក្សរទូរស័ព្ទក្នុងគ្រប់កម្មវិធី',
+  desc='អក្សរទូរស័ព្ទតូចពេក អានមិនច្បាស់? BigFont ពង្រីកអក្សរក្នុងគ្រប់កម្មវិធីលើ Android រហូតដល់ 500% មានទំហំតាមកម្មវិធី ការពិនិត្យភ្នែក 30 វិនាទី និងកែវពង្រីកដែលអានអត្ថបទឮៗ។ ឥតគិតថ្លៃ។',
+  kw='អក្សរធំ, ពង្រីកអក្សរ, ទំហំអក្សរ, អក្សរទូរស័ព្ទតូច, កែវពង្រីក, ទូរស័ព្ទសម្រាប់មនុស្សចាស់, big font'),
+ 'lo': dict(
+  h1='ຂະຫຍາຍຕົວໜັງສືໂທລະສັບໃນທຸກແອັບ',
+  desc='ຕົວໜັງສືໃນໂທລະສັບນ້ອຍເກີນໄປ ອ່ານຍາກ? BigFont ຂະຫຍາຍຕົວອັກສອນໃນທຸກແອັບເທິງ Android ໄດ້ເຖິງ 500%, ມີຂະໜາດຕາມແອັບ, ກວດສາຍຕາ 30 ວິນາທີ ແລະ ແວ່ນຂະຫຍາຍທີ່ອ່ານອອກສຽງ. ຟຣີ.',
+  kw='ຕົວອັກສອນໃຫຍ່, ຂະຫຍາຍຕົວໜັງສື, ຂະໜາດຕົວອັກສອນ, ຕົວໜັງສືນ້ອຍ, ແວ່ນຂະຫຍາຍ, ໂທລະສັບຜູ້ສູງອາຍຸ, big font'),
+ 'mn': dict(
+  h1='Утасны үсгийг бүх апп-д томруулна',
+  desc='Утасны үсэг жижиг, уншихад хэцүү байна уу? BigFont нь Android утасны бүх апп-ын үсгийг 500% хүртэл томруулна: апп бүрийн хэмжээ, 30 секундын хараа шалгалт, текстийг чангаар уншдаг томруулагч. Үнэгүй.',
+  kw='том үсэг, үсгийн хэмжээ томруулах, утасны үсэг томруулах, фонтын хэмжээ, томруулагч, ахмад настны утас, big font'),
+})
 
 # ---- English, Eastern Europe, Balkans, Turkey, Greece (thread "English + pictures", 29/12/2026) ----
 HOME.update({

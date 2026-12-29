@@ -71,8 +71,10 @@ for k, v in R.items():
     NEWA[k] = dict(about_h=ui[8], about=v['about'], labels=lab, free_word=ui[10], upd=ui[11],
                    faq_extra=[(faq[0], faq[1]), (faq[2], faq[3]), (faq[4], faq[5])])
 # zh-HK: Traditional Chinese content from zh-TW with the HK store title
-hk = copy.deepcopy(C['zh-TW']); hk.update(path='zh-hk/', hl='zh-HK', html_lang='zh-HK', og='zh_HK', app='BigFont – 放大字體')
+import hk_conv
+hk = hk_conv.tree(copy.deepcopy(C['zh-TW'])); hk.update(path='zh-hk/', hl='zh-HK', html_lang='zh-HK', og='zh_HK', app='BigFont – 放大字體', lname=C['zh-TW']['lname'],
+          kw='字體放大, 手機字體放大, 大字體, 字型大小, 手機字太細, 長者手機, 老花, 放大鏡 App')
 hk['title'] = hk['title'].replace(C['zh-TW']['app'], hk['app'])
 # own home page pictures (Hong Kong wording, names and medicine) since 22/12/2026, not the Taiwan ones
-hk.update(shots='zh-HK', shot_alts=['所有應用程式字都變大：使用前與使用後', '字體大小隨你選，最高 500%', '用視力檢查找到最適合的字體', '每個應用程式不同字體大小', '用相機放大鏡看清小字', '最適合爸媽和長者'])
-NEW['zh-HK'] = hk; NEWA['zh-HK'] = copy.deepcopy(A['zh-TW'])
+hk.update(shots='zh-HK', shot_alts=['所有應用程式的字都變大：使用前與使用後', '字體大小隨你選，最高 500%', '用視力測試找到最適合的字體大小', '每個應用程式不同字體大小', '用相機放大鏡看清楚細字', '最適合父母和長者'])
+NEW['zh-HK'] = hk; NEWA['zh-HK'] = hk_conv.tree(copy.deepcopy(A['zh-TW']))

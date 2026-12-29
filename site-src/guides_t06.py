@@ -160,27 +160,27 @@ g('sw', 'Miongozo',
 |Je, kikuzalenzi ni cha bila malipo?|Ndiyo. Ni sehemu ya BigFont, ambayo inapakuliwa bila malipo.''')
 
 g('fil', 'Mga Gabay',
-'''Paano palakihin ang text nang higit sa maximum ng Android
-|Maagang humihinto ang slider ng laki ng font ng Android? Ganito umabot sa 1000% sa lahat ng app gamit ang libreng BigFont app, walang root.
-|Humihinto ang sariling mga setting ng Android sa isang takdang maximum: 200% sa Android 14 at mas bago, mas mababa sa mas lumang telepono. Para lumampas pa, i-install ang libreng BigFont app: pinapalaki nito ang font hanggang 1000% sa lahat ng app, walang root.
+'''Paano palakihin ang font sa cellphone nang higit sa maximum ng Android
+|Maliit pa rin ang sulat kahit naka-maximum na ang laki ng font sa Android? Ganito umabot sa 500% sa lahat ng app gamit ang libreng BigFont app, walang root.
+|Humihinto ang sariling mga setting ng Android sa isang takdang maximum: 200% sa Android 14 at mas bago, mas mababa sa mas lumang telepono. Para lumampas pa, i-install ang libreng BigFont app: pinapalaki nito ang font hanggang 500% sa lahat ng app, walang root.
 |I-install ang BigFont|I-download ito nang libre mula sa Google Play sa telepono o tablet.
 |Payagan itong baguhin ang mga setting ng system|Isang beses lang magtatanong ang Android. I-on ang switch at bumalik sa app.
-|Pumili ng laki|Gawin ang 30-segundong eye test, pumili ng laki mula 100% hanggang 1000%, o i-type ang sarili mong porsyento. Ipinapakita ng preview kung ano ang magiging hitsura ng text.
+|Pumili ng laki|Gawin ang 30-segundong eye test o pumili ng laki mula sa listahan. Ipinapakita ng preview kung ano ang magiging hitsura ng text.
 |I-tap ang Ilapat|Agad lalabas ang mas malaking text sa mga mensahe, contact, setting at lahat ng iba pang app.
-|Sa sobrang laking size, maaaring maputol ang text sa ilang app. Bigyan ang mga app na iyon ng sarili nilang mas maliit na laki gamit ang setting na para sa bawat app, o bumalik sa 100% sa isang tap.
-|Ano ang maximum na laki ng font sa Android?|Sa mga setting ng Android, 200% ito sa Android 14 at mas bago at humigit-kumulang 130% sa mas lumang bersyon. Sa BigFont, maaari kang umabot sa 1000%.
+|Sa sobrang laking size, maaaring maputol ang text sa ilang app. Bigyan ang mga app na iyon ng sarili nilang mas maliit na laki gamit ang “Laki bawat app”, o bumalik sa 100% sa isang tap.
+|Ano ang maximum na laki ng font sa Android?|Sa mga setting ng Android, 200% ito sa Android 14 at mas bago at humigit-kumulang 130% sa mas lumang bersyon. Sa BigFont, maaari kang umabot sa 500%.
 |Kailangan ko bang i-root ang telepono?|Hindi. Ang kailangan lang ng BigFont ay pahintulot na baguhin ang mga setting ng system, na ibinibigay mo sa isang switch.''',
-'''Paano i-set up ang telepono para sa matatandang magulang: malaking text na madaling basahin
+'''Paano i-set up ang cellphone nina nanay, tatay, lolo at lola: malaking sulat na madaling basahin
 |Simpleng 4 na hakbang na setup para sa Android phone ng magulang o lolo at lola: mas malaking text sa bawat app, tamang laki para sa bawat app at magnifier para sa maliliit na letra.
 |Ang pinakamabilis na paraan para maging madaling basahin ang Android phone ng magulang o lolo at lola ay palakihin ang text sa lahat ng app. Gamit ang libreng BigFont app, magagawa mo ito sa telepono nila sa loob ng isang minuto, o pumili ng laki sa sarili mong telepono at ipadala ito sa kanila bilang link o QR code.
 |I-install ang BigFont sa telepono nila|Libre ito sa Google Play at gumagana sa Android 7.0 at mas bago.
 |Hanapin ang laking bagay sa mga mata nila|Ipagawa sa kanila ang 30-segundong eye test: ita-tap nila ang pinakamaliit na linyang komportable nilang nababasa at magmumungkahi ang app ng laki.
-|O i-set up mula sa malayo|Sa BigFont sa sarili mong telepono, piliin ang opsyong mag-set up para sa kamag-anak, pumili ng laki at ipadala ang link o QR code. Handa na ang laki sa sandaling buksan nila ang app.
+|O i-set up mula sa malayo|Sa BigFont sa sarili mong telepono, piliin ang “I-set up para sa kapamilya”, pumili ng laki at ipadala ang link o QR code. Handa na ang laki sa sandaling buksan nila ang app.
 |Ayusin ang mga app na pinakamadalas nilang gamitin|Bigyan ng sariling laki ang messaging app o ang browser, at idagdag ang widget sa home screen para mapalitan nila ang laki sa isang tap.
 |Ipakita rin sa kanila ang camera magnifier: pinapalaki nito ang mga label ng gamot, bill at menu at kaya nitong basahin nang malakas ang text.
 |Ano ang pinakamainam na laki ng font para sa mga senior?|Walang iisang laki para sa lahat: depende ito sa paningin nila at sa screen. Magsimula sa eye test sa BigFont, pagkatapos ay itaas ng isang antas kung kailangan pa rin nilang sumingkit.
 |Magagawa ko ba ito nang hindi hawak ang telepono nila?|Oo. Ipadala sa kanila ang link o QR code mula sa BigFont. Kapag na-install at binuksan nila ang app, handa na ang laking pinili mo.''',
-'''Paano gamitin ang telepono bilang magnifying glass na nagbabasa ng text nang malakas
+'''Paano gawing magnifying glass ang cellphone na nagbabasa pa ng text nang malakas
 |Gawing magnifier ang Android phone: mag-zoom hanggang 8x sa mga label ng gamot, menu at bill, magdagdag ng ilaw at contrast, at iparinig ang text nang malakas.
 |Magagamit mo ang camera ng Android phone bilang magnifying glass. Ang magnifier sa libreng BigFont app ay nagzu-zoom hanggang 8x, iniilawan ang pahina gamit ang flashlight, pini-freeze ang larawan at binabasa nang malakas ang text.
 |Buksan ang magnifier|I-install ang BigFont mula sa Google Play, buksan ito at i-tap ang magnifier. Payagan ang access sa camera kapag nagtanong ang Android.

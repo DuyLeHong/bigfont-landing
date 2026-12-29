@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
 gl('ms',
 '''
-T: Saiz fon dan saiz paparan pada Android: apa bezanya dan yang mana patut diubah?
+T: Saiz fon dan saiz paparan pada Android: apa bezanya dan yang mana perlu diubah?
 D: Saiz fon, saiz paparan, teks tebal dan pembesaran semuanya menjadikan telefon Android lebih mudah dibaca, tetapi setiap satu berfungsi secara berbeza. Panduan ini menerangkan apa yang diubah oleh setiap tetapan, bila menggunakannya dan cara melepasi had terbina dalam.
-A: Saiz fon hanya mengubah teks. Saiz paparan membesarkan semuanya: teks, ikon, butang dan imej. Pembesaran mengezum sebahagian skrin buat seketika. Jika perkataan sukar dibaca, naikkan saiz fon dahulu. Jika butang juga sukar diketik, naikkan saiz paparan juga. Jika saiz fon terbesar masih terlalu kecil, aplikasi percuma BigFont menaikkannya sehingga 1000%.
+A: Saiz fon hanya mengubah teks. Saiz paparan membesarkan semuanya: teks, ikon, butang dan imej. Pembesaran mengezum sebahagian skrin buat seketika. Jika perkataan sukar dibaca, naikkan saiz fon dahulu. Jika butang juga sukar diketik, naikkan saiz paparan juga. Jika saiz fon terbesar masih terlalu kecil, BigFont, aplikasi percuma, menaikkannya sehingga 500%.
 H: Apa yang diubah oleh saiz fon
 P: Saiz fon ialah tetapan yang diperlukan oleh kebanyakan orang. Ia membesarkan huruf dalam mesej, kenalan, e-mel, tetapan dan semua aplikasi yang mematuhi tetapan sistem, manakala ikon dan imej kekal sama. Oleh sebab hanya teks yang membesar, susun atur aplikasi kekal sama, cuma lebih selesa dibaca.
 P: Anda boleh menemuinya dalam Tetapan, di bawah Paparan, biasanya dinamakan Saiz fon atau Saiz dan gaya fon. Peluncurnya berhenti pada had maksimum yang ditetapkan oleh Android: 200% pada Android 14 dan lebih baharu, dan kira-kira 130% pada versi lama. Sesetengah pengeluar menambah satu atau dua tahap, tetapi bagi ramai orang yang rabun, had itu masih rendah.
@@ -22,11 +22,11 @@ L: Huruf kelihatan nipis atau pudar: hidupkan teks tebal dan teks kontras tinggi
 L: Anda hanya perlu melihat butiran kecil: gunakan pembesaran.
 L: Saiz fon maksimum tidak mencukupi: gunakan BigFont untuk melepasi had.
 H: Cara melepasi saiz fon maksimum
-P: BigFont ialah aplikasi Android percuma yang menetapkan saiz fon sistem pada sebarang nilai antara 100% hingga 1000%. Ia berfungsi dalam semua aplikasi, tidak memerlukan root dan menunjukkan pratonton sebelum digunakan. Ia juga mempunyai ujian mata 30 saat yang mencadangkan saiz yang selesa.
+P: BigFont ialah aplikasi Android percuma yang menetapkan saiz fon sistem dari 50% hingga 500%. Ia berfungsi dalam semua aplikasi, tidak memerlukan root dan menunjukkan pratonton sebelum digunakan. Ia juga mempunyai ujian mata 30 saat yang mencadangkan saiz yang selesa.
 S: Pasang BigFont :: Muat turun secara percuma dari Google Play dan bukanya.
 S: Benarkan pengubahsuaian tetapan sistem :: Android hanya bertanya sekali. Hidupkan suis dan kembali ke aplikasi.
-S: Pilih saiz :: Ambil ujian mata, pilih tahap daripada senarai atau taip peratusan anda sendiri, kemudian lihat pratonton.
-S: Ketik Guna :: Saiz baharu muncul serta-merta dalam semua aplikasi yang mematuhi saiz fon sistem.
+S: Pilih saiz :: Buat ujian mata atau pilih saiz daripada senarai, kemudian lihat pratonton.
+S: Ketik Mohon :: Saiz baharu muncul serta-merta dalam semua aplikasi yang mematuhi saiz fon sistem.
 P: Mulakan dengan nilai sederhana seperti 150% atau 200% dan gunakannya selama sehari. Saiz yang sangat besar boleh memotong teks dalam sesetengah aplikasi, jadi naikkan sedikit demi sedikit dan tetapkan saiz lebih kecil untuk aplikasi itu sahaja.
 H: Soalan lazim
 Q: Adakah saiz fon sama dengan saiz paparan? :: Tidak. Saiz fon hanya mengubah skala teks. Saiz paparan mengubah skala seluruh antara muka, termasuk ikon dan butang.
@@ -35,9 +35,9 @@ Q: Adakah fon lebih besar melambatkan telefon atau menggunakan lebih banyak bate
 Q: Bolehkah saya membatalkan perubahan? :: Boleh. Gerakkan semula peluncur dalam Tetapan, atau ketik tetap semula dalam BigFont untuk kembali ke 100% serta-merta.
 ''',
 '''
-T: Cara menetapkan saiz fon berbeza untuk setiap aplikasi pada Android
-D: Android hanya mempunyai satu saiz fon untuk seluruh telefon. Panduan ini menunjukkan cara memberi setiap aplikasi saiznya sendiri, contohnya teks besar dalam aplikasi mesej dan teks biasa dalam peta, dengan aplikasi percuma BigFont.
-A: Android sendiri tidak dapat menetapkan saiz fon bagi setiap aplikasi: tetapan saiz fon sistem digunakan untuk seluruh telefon. Untuk menggunakan saiz berbeza, pasang aplikasi percuma BigFont, hidupkan ciri saiz ikut aplikasi dan pilih peratusan untuk setiap aplikasi yang anda mahu. Selepas itu BigFont menukar saiz secara automatik setiap kali anda membuka salah satu aplikasi itu.
+T: Cara tetapkan saiz tulisan berbeza untuk setiap aplikasi pada Android: WhatsApp besar, aplikasi lain biasa
+D: Android hanya mempunyai satu saiz fon untuk seluruh telefon. Begini cara memberi setiap aplikasi saiznya sendiri, contohnya tulisan besar dalam WhatsApp dan saiz biasa dalam Google Maps, dengan BigFont, aplikasi percuma.
+A: Android sendiri tidak dapat menetapkan saiz fon bagi setiap aplikasi: tetapan saiz fon sistem digunakan untuk seluruh telefon. Untuk menggunakan saiz berbeza, pasang BigFont, aplikasi percuma,, hidupkan Saiz mengikut aplikasi dan pilih peratusan untuk setiap aplikasi yang anda mahu. Selepas itu BigFont menukar saiz secara automatik setiap kali anda membuka salah satu aplikasi itu.
 H: Mengapa satu saiz tidak sesuai untuk semua aplikasi
 P: Aplikasi direka dengan cara yang sangat berbeza. Aplikasi mesej hampir keseluruhannya teks, jadi fon besar menjadikan bacaan selesa. Aplikasi perbankan, peta atau beli-belah memuatkan banyak nombor dan butang dalam satu skrin, dan fon besar yang sama boleh menolak teks keluar dari tepi atau menyembunyikan butang.
 P: Sebab itulah orang yang memerlukan teks besar sering terpaksa berkompromi: fon yang terlalu kecil untuk membaca mesej, kerana fon yang lebih besar merosakkan satu atau dua aplikasi. Saiz tersendiri untuk setiap aplikasi menghapuskan kompromi itu.
@@ -45,7 +45,7 @@ H: Apa yang ditawarkan oleh Android sendiri
 P: Dalam Tetapan anda boleh menukar saiz fon dan saiz paparan, tetapi kedua-duanya digunakan di semua tempat. Versi Android terkini membenarkan anda memilih bahasa bagi setiap aplikasi, tetapi tiada pilihan setara untuk saiz teks. Sesetengah aplikasi mempunyai tetapan sendiri, seperti saiz fon dalam WhatsApp atau zum teks dalam Chrome, tetapi setiap satu hanya berfungsi dalam aplikasi itu dan perlu ditetapkan satu demi satu.
 H: Cara menetapkan saiz ikut aplikasi dengan BigFont
 S: Pasang BigFont :: Muat turun secara percuma dari Google Play. Ia berfungsi pada Android 7.0 dan lebih baharu serta tidak memerlukan root.
-S: Pilih saiz umum anda :: Pilih saiz fon yang anda mahu untuk seluruh telefon dan ketik Guna. Benarkan aplikasi mengubah suai tetapan sistem apabila Android bertanya.
+S: Pilih saiz umum anda :: Pilih saiz fon yang anda mahu untuk seluruh telefon dan ketik Mohon. Benarkan aplikasi mengubah suai tetapan sistem apabila Android bertanya.
 S: Hidupkan saiz ikut aplikasi :: Buka ciri ikut aplikasi dan dayakan perkhidmatan kebolehaksesan BigFont apabila diminta. Aplikasi menggunakannya hanya untuk mengetahui aplikasi mana yang sedang dibuka.
 S: Pilih aplikasi dan saiz :: Pilih satu aplikasi daripada senarai dan tetapkan peratusannya sendiri. Ulang untuk setiap aplikasi yang memerlukan saiz berbeza.
 S: Gunakan telefon seperti biasa :: Apabila anda membuka salah satu aplikasi itu, teks bertukar kepada saiznya. Apabila anda keluar, saiz umum anda kembali.
@@ -64,18 +64,18 @@ L: Jika satu skrin dalam aplikasi kelihatan rosak, turunkan saiz untuk aplikasi 
 L: Untuk kembali kepada satu saiz, matikan ciri ikut aplikasi. Saiz umum anda dikekalkan.
 H: Soalan lazim
 Q: Bolehkah Android menetapkan saiz fon ikut aplikasi tanpa aplikasi tambahan? :: Tidak. Saiz fon sistem digunakan untuk semua aplikasi. Hanya sesetengah aplikasi mempunyai tetapan teks sendiri.
-Q: Adakah ciri saiz ikut aplikasi percuma? :: Ya. Ia sebahagian daripada BigFont, yang percuma dimuat turun.
+Q: Adakah Saiz mengikut aplikasi percuma? :: Ya. Ia sebahagian daripada BigFont, yang percuma dimuat turun.
 Q: Adakah ia berfungsi pada Samsung, Xiaomi, OPPO dan jenama lain? :: Ya. Ia berfungsi pada telefon dan tablet Android daripada jenama utama, termasuk telefon boleh lipat, dengan Android 7.0 atau lebih baharu.
 Q: Adakah selamat untuk mendayakan perkhidmatan kebolehaksesan? :: BigFont menggunakan perkhidmatan itu hanya untuk mengesan aplikasi yang dibuka bagi ciri ini dan tidak mengumpul atau berkongsi kandungan skrin. Anda boleh mematikannya pada bila-bila masa.
 ''',
 '''
-T: Teks telefon terlalu kecil? 9 cara menjadikan telefon Android lebih mudah dibaca
-D: Panduan lengkap untuk menjadikan telefon Android lebih selesa pada mata: teks lebih besar dan tebal, butang lebih besar, kontras lebih baik, tema gelap, zum, bacaan lantang dan kanta pembesar untuk tulisan cetak yang kecil.
-A: Untuk menjadikan telefon Android lebih mudah dibaca, naikkan saiz fon dahulu, kemudian hidupkan teks tebal dan kontras tinggi, naikkan saiz paparan jika butang sukar diketik, dan gunakan tema gelap dengan kecerahan yang selesa untuk mengurangkan silau. Jika saiz fon terbina dalam yang terbesar masih terlalu kecil, aplikasi percuma BigFont menaikkannya sehingga 1000% dan menambah kanta pembesar kamera yang membaca teks bercetak dengan lantang.
+T: Tulisan telefon terlalu kecil? 9 cara menjadikan telefon Android lebih mudah dibaca
+D: Tulisan di telefon terlalu kecil dan mata cepat penat? Ini 9 cara menjadikan telefon Android lebih selesa dibaca: besarkan tulisan, teks tebal, butang lebih besar, kontras, tema gelap, zum, bacaan kuat dan kanta pembesar untuk tulisan cetak yang kecil.
+A: Untuk menjadikan telefon Android lebih mudah dibaca, naikkan saiz fon dahulu, kemudian hidupkan teks tebal dan kontras tinggi, naikkan saiz paparan jika butang sukar diketik, dan gunakan tema gelap dengan kecerahan yang selesa untuk mengurangkan silau. Jika saiz fon terbina dalam yang terbesar masih terlalu kecil, BigFont, aplikasi percuma, menaikkannya sehingga 500% dan menambah kanta pembesar kamera yang membaca teks bercetak dengan lantang.
 H: 1. Naikkan saiz fon
 P: Inilah perubahan yang paling membantu. Buka Tetapan, pergi ke Paparan dan gerakkan peluncur Saiz fon ke kanan. Teks dalam mesej, kenalan, e-mel dan kebanyakan aplikasi membesar serta-merta. Android berhenti pada 200% pada versi 14 dan lebih baharu, dan kira-kira 130% pada versi lama.
 H: 2. Lepasi had maksimum terbina dalam
-P: Jika tahap terakhir peluncur tidak mencukupi, pasang BigFont dari Google Play. Ia menetapkan saiz fon pada sebarang nilai dari 100% hingga 1000% dalam semua aplikasi tanpa root, dan ujian mata 30 saatnya mencadangkan saiz yang sesuai dengan mata anda. Ramai warga emas dan orang yang rabun mendapati had terbina dalam terlalu kecil, dan inilah cara paling mudah untuk melepasinya.
+P: Jika tahap terakhir peluncur tidak mencukupi, pasang BigFont dari Google Play. Ia menetapkan saiz fon dari 50% hingga 500% dalam semua aplikasi tanpa root, dan ujian mata 30 saatnya mencadangkan saiz yang sesuai dengan mata anda. Ramai warga emas dan orang yang rabun mendapati had terbina dalam terlalu kecil, dan inilah cara paling mudah untuk melepasinya.
 H: 3. Hidupkan teks tebal dan kontras tinggi
 P: Dalam menu Paparan atau Kebolehaksesan yang sama, hidupkan Teks tebal dan Teks kontras tinggi. Huruf menjadi lebih tebal dan gelap, yang sangat membantu untuk teks kelabu nipis pada latar putih. Pilihan ini tidak mengambil ruang skrin tambahan.
 H: 4. Naikkan saiz paparan
@@ -83,7 +83,7 @@ P: Saiz paparan, atau Zum skrin pada Samsung, membesarkan ikon, butang dan papan
 H: 5. Kurangkan silau dengan tema gelap dan kecerahan
 P: Skrin putih yang terang memenatkan mata, terutamanya pada waktu malam. Tema gelap memaparkan teks cerah pada latar gelap, dan ramai orang yang bermata sensitif mendapatinya lebih lembut. Biarkan kecerahan boleh suai hidup supaya skrin menyesuaikan diri dengan cahaya bilik, dan cuba mod cahaya malam atau keselesaan mata selepas gelap.
 H: 6. Beri setiap aplikasi saiznya sendiri
-P: Saiz yang sempurna dalam aplikasi mesej mungkin terlalu besar untuk peta atau perbankan. Dengan ciri saiz ikut aplikasi dalam BigFont, anda boleh membaca mesej pada 180% dan mengekalkan yang lain pada 120%. Aplikasi bertukar sendiri apabila anda membuka setiap satu.
+P: Saiz yang sempurna dalam aplikasi mesej mungkin terlalu besar untuk peta atau perbankan. Dengan Saiz mengikut aplikasi dalam BigFont, anda boleh membaca mesej pada 180% dan mengekalkan yang lain pada 120%. Aplikasi bertukar sendiri apabila anda membuka setiap satu.
 H: 7. Zum masuk apabila perlu melihat dengan lebih dekat
 P: Hidupkan Pembesaran dalam Tetapan, di bawah Kebolehaksesan. Pintasan atau tiga ketikan mengezum mana-mana bahagian skrin, yang berguna untuk foto, peta atau aplikasi yang mengabaikan saiz fon. Dalam pelayar, anda juga boleh mencubit untuk mengezum atau menaikkan zum teks dalam tetapannya.
 H: 8. Biarkan telefon membacakan untuk anda
@@ -94,9 +94,9 @@ H: Persediaan pantas dalam dua minit
 S: Naikkan saiz fon :: Dalam Tetapan, di bawah Paparan, naikkan peluncur saiz fon, atau gunakan BigFont jika anda memerlukan lebih daripada had maksimum.
 S: Hidupkan teks tebal :: Dalam menu yang sama, hidupkan teks tebal dan teks kontras tinggi.
 S: Pilih tema gelap :: Hidupkan tema gelap dan kecerahan boleh suai.
-S: Tambah pintasan :: Letakkan widget atau jubin Tetapan Pantas BigFont di tempat yang mudah dicapai, supaya anda boleh menukar saiz dengan satu ketikan.
+S: Tambah pintasan :: Letakkan widget atau butang Tetapan Pantas BigFont di tempat yang mudah dicapai, supaya anda boleh menukar saiz dengan satu ketikan.
 H: Soalan lazim
-Q: Apakah cara terpantas untuk membesarkan teks pada Android? :: Buka Tetapan, pergi ke Paparan dan naikkan saiz fon. Untuk melebihi had maksimum, pasang BigFont dan pilih saiz sehingga 1000%.
+Q: Apakah cara terpantas untuk membesarkan teks pada Android? :: Buka Tetapan, pergi ke Paparan dan naikkan saiz fon. Untuk melebihi had maksimum, pasang BigFont dan pilih saiz sehingga 500%.
 Q: Saiz fon manakah yang terbaik untuk warga emas? :: Ia bergantung pada penglihatan dan saiz skrin. Mulakan dengan ujian mata dalam BigFont dan naik satu tahap jika membaca masih memerlukan usaha.
 Q: Adakah tema gelap benar-benar lebih baik untuk mata? :: Ia mengurangkan silau dalam bilik yang malap, dan ramai orang mendapatinya lebih selesa. Pada waktu siang, teks gelap pada latar cerah mungkin lebih mudah dibaca, jadi gunakan yang paling selesa bagi anda.
 Q: Adakah tetapan ini berfungsi pada setiap telefon Android? :: Ya, walaupun nama menu berbeza sedikit antara jenama. Mencari saiz fon dalam aplikasi Tetapan akan membawa anda ke tempat yang betul.
