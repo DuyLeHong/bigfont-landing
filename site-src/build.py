@@ -629,3 +629,6 @@ subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__f
 
 # "About the developer: HDP Solutions Group" section above the footer of every page, 74 languages; see postbuild_hdp.py
 import postbuild_hdp; print('hdp-dev:', postbuild_hdp.run(OUT), 'pages')
+
+# keep the articles of some languages out of Google (pages stay online); must run last; see postbuild_noindex.py
+import postbuild_noindex; print('hidden from Google:', postbuild_noindex.run(OUT), 'pages')
