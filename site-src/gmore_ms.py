@@ -6,7 +6,7 @@ L: 180% hingga 200%: anda menjauhkan telefon atau mencari cermin mata untuk memb
 L: 250% hingga 300%: dengan cermin mata pun huruf kecil masih kabur.
 L: 400% hingga 500%: penglihatan anda lemah dan anda lebih suka beberapa perkataan yang sangat besar pada skrin.
 H: Lihat pratonton, kemudian mohon
-P: Buka Saiz tersuai dalam BigFont dan gerakkan peluncur atau ketik tambah dan tolak. Contoh sembang turut membesar dan mengecil, jadi anda nampak hasilnya sebelum apa-apa berubah pada telefon. Selepas anda mengetik Mohon, butang Buat asal kekal pada skrin. Jika teks terlalu besar, satu ketikan mengembalikan saiz sebelumnya.
+P: Buka Saiz tersuai dalam BigFont dan gerakkan peluncur atau ketik tambah dan tolak. Contoh sembang turut membesar dan mengecil, jadi anda nampak hasilnya sebelum apa-apa berubah pada telefon. Selepas anda mengetik Gunakan, butang Buat asal kekal pada skrin. Jika teks terlalu besar, satu ketikan mengembalikan saiz sebelumnya.
 H: Jika satu aplikasi kelihatan tidak kemas
 P: Teks tiga kali lebih besar memerlukan ruang tiga kali lebih luas, dan bukan semua aplikasi bersedia. Butang mungkin terpotong atau baris tamat terlalu awal. Anda tidak perlu mengecilkan teks seluruh telefon kerana itu. Buka saiz mengikut aplikasi dalam tab Alat, pilih aplikasi dan beri saiz yang lebih kecil. BigFont menukarnya apabila aplikasi dibuka dan kembali kepada teks besar apabila anda keluar.
 H: Kekalkan saiz dan tukar dengan cepat
@@ -31,7 +31,7 @@ L: Skrin utama hanya ada aplikasi yang mereka gunakan, dengan telefon dan mesej 
 L: Nombor anda yang pertama dalam Telefon keluarga.
 P: Ubah beberapa perkara sahaja dalam sehari. Butang yang berpindah tempat lebih mengelirukan daripada teks kecil. Datang semula selepas seminggu, tanya apa yang masih sukar dan baiki satu demi satu.
 Q: Teks pada telefon ibu saya kecil semula. Apa yang berlaku? :: Sesetengah telefon menetapkan semula saiz teks selepas dimulakan semula atau dikemas kini. Buka tetapan BigFont dan hidupkan Kekalkan saiz teks saya supaya saiznya dikembalikan.
-Q: Bolehkah mereka menukar saiz secara tidak sengaja? :: Saiz hanya berubah apabila seseorang mengetik Mohon atau widget. Jika itu berlaku, gunakan Buat asal atau ketik saiz biasa dalam senarai.
+Q: Bolehkah mereka menukar saiz secara tidak sengaja? :: Saiz hanya berubah apabila seseorang mengetik Gunakan atau widget. Jika itu berlaku, gunakan Buat asal atau ketik saiz biasa dalam senarai.
 Q: Perlukah telefon khas untuk warga emas? :: Biasanya tidak. Telefon Android biasa dengan teks besar, ikon yang sedikit dan panggilan keluarga satu ketikan sudah cukup bagi kebanyakan orang, dan mereka kekal dengan aplikasi yang digunakan ahli keluarga lain.
 ''', '''
 H: Kanta pembesar, Baca kertas atau Baca skrin: yang mana anda perlukan?

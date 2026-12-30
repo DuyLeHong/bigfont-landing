@@ -17,7 +17,7 @@ H: Dlula umkhawulo we-Android nge-BigFont
 P: Uma usadinga ukusondeza ifoni ebusweni ukuze ufunde umyalezo, izinhlamvu zincane kakhulu kuwe. I-BigFont isetha usayizi wombhalo wefoni yonke kusukela ku-50% kuya ku-500%, mahhala futhi ngaphandle kwe-root.
 S: Faka i-BigFont :: Yithole mahhala ku-Google Play ngenkinobho ekuleli khasi.
 S: Vula Usayizi wangokwezifiso :: Hambisa isilayida ubuke ingxoxo eyisibonelo. Imiyalezo yakho izoba mikhulu kanje.
-S: Thepha Faka isicelo :: Vumela i-BigFont kanye ukuthi ishintshe izilungiselelo zesistimu. Usayizi omusha uvela kuwo wonke ama-app.
+S: Thepha Sebenzisa :: Vumela i-BigFont kanye ukuthi ishintshe izilungiselelo zesistimu. Usayizi omusha uvela kuwo wonke ama-app.
 S: Vula ingxoxo yangempela :: Funda umyalezo omude. Uma ungalungile, thepha Hlehlisa ku-BigFont uzame olandelayo.
 H: Izingxoxo ezinkulu, konke okunye njengenjwayelo
 P: Mhlawumbe ufuna izinhlamvu ezinkulu kuphela uma uxoxa. Vula Usayizi we-app kuthebhu ethi Amathuluzi ku-BigFont, khetha i-WhatsApp uyinike usayizi wayo osuka ku-100% uye ku-200%. I-BigFont iyashintsha uma uvula ingxoxo, ibuyele emuva uma uphuma. Kusebenza nakuma-Messenger, Telegram ne-SMS.
@@ -52,7 +52,7 @@ L: Kwizithombe, amathebula namamephu sebenzisa isenzo sokukhulisa se-Android.
 H: Usayizi ofanayo efonini yonke
 P: Kuyacasula uma isayithi likhulu kodwa ibha yekheli, imiyalezo nezilungiselelo kuhlala kukuncane. Qala ukhulise umbhalo wefoni, bese ulungisa isiphequluli. I-Android ima ku-200% kusukela enguqulweni 14, nacishe ku-130% kwezindala. I-BigFont isebenza kusukela ku-50% kuya ku-500%.
 S: Faka i-BigFont :: Yithole mahhala ku-Google Play.
-S: Khetha usayizi :: Thepha Faka isicelo eduze kosayizi osohlwini noma uvule Usayizi wangokwezifiso.
+S: Khetha usayizi :: Thepha Sebenzisa eduze kosayizi osohlwini noma uvule Usayizi wangokwezifiso.
 S: Vula isayithi olithandayo :: Funda imigqa embalwa ukude njengenjwayelo. Uma kukukhulu kakhulu, nciphisa ukusondeza kwesiphequluli.
 S: Nika isiphequluli usayizi waso :: Uma iwebhu kuphela idinga omunye usayizi, wusethe ku-Usayizi we-app kuthebhu ethi Amathuluzi.
 H: Vumela ifoni ikufundele izihloko ezinde
@@ -116,7 +116,7 @@ H: Setha kabusha nge-BigFont ngokuthepha okuthathu
 P: I-BigFont ibonisa usayizi wamanje phezulu esikrinini sokuqala, ngakho inkinga uyibona ngokushesha. Ukuze uthole okujwayelekile khetha u-100% ohlwini, noma omunye kusukela ku-50% kuya ku-500%.
 S: Vula i-BigFont :: Uma ungakabi nayo, yifake mahhala ku-Google Play.
 S: Thola u-100% ohlwini :: Umugqa oyisibonelo eduze kosayizi ngamunye ubonisa ukuthi izinhlamvu zizoba zinkulu kangakanani.
-S: Thepha Faka isicelo :: Ifoni yonke ishintsha ngokushesha.
+S: Thepha Sebenzisa :: Ifoni yonke ishintsha ngokushesha.
 S: Uma ushintsha umqondo, thepha Hlehlisa :: Ukuthepha kanye kubuyisa usayizi wangaphambili.
 H: Gcina usayizi wakho ngemva kokuqalisa kabusha
 P: Amanye amafoni akhohlwa usayizi wombhalo njalo uma evulwa. Vula izilungiselelo ze-BigFont uvule Gcina usayizi wami wombhalo. Uma usayizi wakho ungekho lapho ifoni ivuka, i-BigFont iyawubuyisela. Lapho ungangeza nenkinobho Kuzilungiselelo Ezisheshayo eshintsha phakathi kombhalo ojwayelekile nomkhulu.
@@ -148,7 +148,7 @@ H: Usayizi wezinhlamvu ubaluleke kunombala
 P: Izinhlamvu ezincane nezizacile kunzima ukuzifunda nganoma yimuphi umbala. Kumodi emnyama nakakhulu, ngoba imigqa ekhanyayo ibukeka sengathi iyanabuka. Uma uthanda imodi emnyama, khulisa umbhalo ngesinyathelo esisodwa uvule nombhalo ogqamile.
 S: Faka i-BigFont :: Yithole mahhala ku-Google Play.
 S: Yenza ukuhlolwa kwamehlo :: Bamba ifoni ukude njengenjwayelo uthole umugqa omncane kakhulu owufunda kalula.
-S: Thepha Faka isicelo :: Usayizi osuka ku-50% uye ku-500% usebenza kuwo wonke ama-app, kumodi ekhanyayo nemnyama.
+S: Thepha Sebenzisa :: Usayizi osuka ku-50% uye ku-500% usebenza kuwo wonke ama-app, kumodi ekhanyayo nemnyama.
 S: Qhathanisa izimodi ezimbili :: Funda umyalezo ofanayo kuzo zombili ugcine leyo ekhathaza kancane.
 H: Ukuyisetha kanjani ku-Android
 L: Vula Izilungiselelo, bese uvula Isibonisi, uvule noma uvale itimu emnyama.

@@ -6,7 +6,7 @@ g('zh-TW', '使用教學',
 |安裝 BigFont|在手機或平板上從 Google Play 免費下載。
 |允許修改系統設定|Android 只會問一次。把開關打開，再回到 BigFont。
 |選擇大小|做 30 秒視力測試，或從清單選一個大小，預覽會顯示文字實際的樣子。
-|點「應用」|訊息、聯絡人、設定和其他所有 App 的文字會立刻變大。
+|點「套用」|訊息、聯絡人、設定和其他所有 App 的文字會立刻變大。
 |用「獨立應用程式字型」可以幫個別 App 設定自己的大小，也可以點一下就回到 100%。
 |Android 手機字體最大可以調到多少？|在手機的設定裡，Android 14 以上最大 200%，舊版本大約 130%。用 BigFont 最高可以到 500%。
 |需要 Root 手機嗎？|不需要。BigFont 只需要修改系統設定的權限，開啟一個開關即可授權。''',
@@ -198,7 +198,7 @@ g('ms', 'Panduan',
 |Pasang BigFont|Muat turun secara percuma dari Google Play pada telefon atau tablet.
 |Benarkan pengubahan tetapan sistem|Android hanya bertanya sekali. Hidupkan suis dan kembali ke aplikasi.
 |Pilih saiz|Buat ujian mata 30 saat atau pilih saiz daripada senarai. Pratonton menunjukkan rupa teks nanti.
-|Ketik Mohon|Teks yang lebih besar terus muncul dalam mesej, kenalan, tetapan dan semua aplikasi lain.
+|Ketik Gunakan|Teks yang lebih besar terus muncul dalam mesej, kenalan, tetapan dan semua aplikasi lain.
 |Dengan “Saiz mengikut aplikasi”, setiap aplikasi boleh ada saiznya sendiri, dan sekali ketik mengembalikan ke 100%.
 |Berapakah saiz fon maksimum pada Android?|Dalam tetapan Android, 200% pada Android 14 dan ke atas dan kira-kira 130% pada versi lama. Dengan BigFont, anda boleh mencapai 500%.
 |Perlukah telefon di-root?|Tidak. BigFont hanya memerlukan kebenaran mengubah tetapan sistem, yang anda berikan dengan satu suis.''',

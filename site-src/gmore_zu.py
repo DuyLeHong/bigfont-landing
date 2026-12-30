@@ -6,7 +6,7 @@ L: 180% kuya ku-200%: ubambela ifoni kude noma ufune izibuko ukuze ufunde umyale
 L: 250% kuya ku-300%: noma ufake izibuko, izinhlamvu ezincane zilufifi.
 L: 400% kuya ku-500%: ubona kancane futhi ukhetha amagama ambalwa amakhulu kakhulu esikrinini.
 H: Buka kuqala, bese ufaka
-P: Vula Usayizi wangokwezifiso ku-BigFont uhambise isilayida noma uthephe u-plus no-minus. Ingxoxo eyisibonelo iyakhula futhi iyancipha kanye kanye, ngakho ubona umphumela ngaphambi kokuthi kushintshe noma yini efonini. Ngemva kokuthepha Faka isicelo, inkinobho ethi Hlehlisa ihlala esikrinini. Uma umbhalo umkhulu kakhulu, ukuthepha kanye kubuyisa usayizi wangaphambili.
+P: Vula Usayizi wangokwezifiso ku-BigFont uhambise isilayida noma uthephe u-plus no-minus. Ingxoxo eyisibonelo iyakhula futhi iyancipha kanye kanye, ngakho ubona umphumela ngaphambi kokuthi kushintshe noma yini efonini. Ngemva kokuthepha Sebenzisa, inkinobho ethi Hlehlisa ihlala esikrinini. Uma umbhalo umkhulu kakhulu, ukuthepha kanye kubuyisa usayizi wangaphambili.
 H: Uma i-app eyodwa ibukeka kabi
 P: Umbhalo omkhulu ngokuphindwe kathathu udinga isikhala esiphindwe kathathu, futhi akuwona wonke ama-app akulungele lokho. Inkinobho ingase inqamuke noma umugqa uphele masinyane. Akudingeki unciphise umbhalo wefoni yonke ngenxa yalokho. Vula Usayizi we-app kuthebhu ethi Amathuluzi, khetha i-app uyinike usayizi omncane. I-BigFont iyashintsha uma uyivula, ibuyele embhalweni omkhulu uma uphuma.
 H: Gcina usayizi futhi uwushintshe ngokushesha
@@ -31,7 +31,7 @@ L: Esikrinini sasekhaya kunama-app abawasebenzisayo kuphela, ucingo nemiyalezo k
 L: Inombolo yakho ingeyokuqala kokuthi Shayela umndeni.
 P: Shintsha izinto ezimbalwa kuphela ngosuku. Inkinobho eshintshwe indawo idida ukwedlula umbhalo omncane. Buya ngemva kwesonto, ubuze ukuthi yini esenzima, bese ulungisa into eyodwa ngesikhathi.
 Q: Umbhalo usubuye waba mncane efonini kamama. Kwenzekeni? :: Amanye amafoni asetha kabusha usayizi wombhalo ngemva kokuqalisa kabusha noma kokubuyekeza. Vula izilungiselelo ze-BigFont uvule okuthi Gcina usayizi wami wombhalo ukuze ubuyiselwe.
-Q: Bangawushintsha yini usayizi ngephutha? :: Usayizi ushintsha kuphela uma umuntu ethepha Faka isicelo noma iwijethi. Uma kwenzeka, thepha Hlehlisa noma usayizi ojwayelekile ohlwini.
+Q: Bangawushintsha yini usayizi ngephutha? :: Usayizi ushintsha kuphela uma umuntu ethepha Sebenzisa noma iwijethi. Uma kwenzeka, thepha Hlehlisa noma usayizi ojwayelekile ohlwini.
 Q: Ingabe abantu abadala badinga ifoni ekhethekile? :: Ngokuvamile cha. Ifoni ye-Android ejwayelekile enombhalo omkhulu, izithonjana ezimbalwa nokushayela umndeni ngokuthepha kanye yanele kwabaningi, futhi bagcina ama-app asetshenziswa umndeni wonke.
 ''', '''
 H: Isikhulisi, Funda amaphepha noma Funda isikrini: udinga yiphi?

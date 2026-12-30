@@ -17,7 +17,7 @@ H: Melebihi had Android dengan BigFont
 P: Jika anda masih mendekatkan telefon ke muka untuk membaca mesej, tulisan itu terlalu kecil untuk anda. BigFont menetapkan saiz teks seluruh telefon dari 50% hingga 500%, percuma dan tanpa root.
 S: Pasang BigFont :: Dapatkannya secara percuma daripada Google Play dengan butang di halaman ini.
 S: Buka Saiz tersuai :: Gerakkan peluncur dan lihat contoh sembang. Sebesar itulah mesej anda nanti.
-S: Ketik Mohon :: Benarkan BigFont mengubah tetapan sistem sekali. Saiz baharu muncul dalam semua aplikasi.
+S: Ketik Gunakan :: Benarkan BigFont mengubah tetapan sistem sekali. Saiz baharu muncul dalam semua aplikasi.
 S: Buka sembang sebenar :: Baca satu mesej panjang. Jika tidak sesuai, ketik Buat asal dalam BigFont dan cuba saiz seterusnya.
 H: Sembang besar, yang lain biasa
 P: Mungkin anda mahu huruf besar semasa bersembang sahaja. Dalam tab Alat BigFont, buka saiz mengikut aplikasi, pilih WhatsApp dan beri saiznya sendiri dari 100% hingga 200%. BigFont menukar saiz apabila anda membuka sembang dan mengembalikannya apabila anda keluar. Caranya sama untuk Telegram, Messenger, WeChat dan SMS.
@@ -52,7 +52,7 @@ L: Guna gerak isyarat pembesaran Android untuk gambar, jadual dan peta.
 H: Samakan saiz seluruh telefon
 P: Mata cepat penat apabila laman web besar tetapi bar alamat, mesej dan tetapan kekal kecil. Besarkan teks telefon dahulu, kemudian laraskan pelayar. Android berhenti pada 200% mulai versi 14 dan sekitar 130% pada versi lama. BigFont berfungsi dari 50% hingga 500%.
 S: Pasang BigFont :: Dapatkannya secara percuma daripada Google Play.
-S: Pilih saiz :: Ketik Mohon di sebelah saiz dalam senarai, atau buka Saiz tersuai.
+S: Pilih saiz :: Ketik Gunakan di sebelah saiz dalam senarai, atau buka Saiz tersuai.
 S: Buka laman kegemaran anda :: Baca beberapa baris dari jarak biasa. Jika terlalu besar, kurangkan zum pelayar.
 S: Beri pelayar saiznya sendiri :: Jika hanya laman web memerlukan saiz lain, tetapkan dalam saiz mengikut aplikasi pada tab Alat.
 H: Biar telefon membacakan artikel panjang
@@ -116,7 +116,7 @@ H: Tetapkan semula dengan BigFont dalam tiga ketikan
 P: BigFont memaparkan saiz semasa di bahagian atas skrin pertama, jadi anda nampak masalahnya dengan segera. Untuk saiz normal, pilih 100% dalam senarai, atau mana-mana saiz lain dari 50% hingga 500%.
 S: Buka BigFont :: Jika belum ada, pasang secara percuma daripada Google Play.
 S: Cari 100% dalam senarai :: Baris contoh di sebelah setiap saiz menunjukkan sebesar mana huruf nanti.
-S: Ketik Mohon :: Seluruh telefon berubah serta-merta.
+S: Ketik Gunakan :: Seluruh telefon berubah serta-merta.
 S: Ketik Buat asal jika berubah fikiran :: Satu ketikan mengembalikan saiz sebelumnya.
 H: Kekalkan saiz selepas dimulakan semula
 P: Sesetengah telefon lupa saiz teks setiap kali dihidupkan. Buka tetapan BigFont dan hidupkan Kekalkan saiz teks saya. Jika saiz anda hilang semasa telefon dihidupkan, BigFont menetapkannya semula. Di situ juga anda boleh menambah butang pada Tetapan Pantas yang bertukar antara teks biasa dan besar.
@@ -148,7 +148,7 @@ H: Saiz huruf lebih penting daripada warna
 P: Huruf kecil dan nipis sukar dibaca dalam apa-apa warna. Dalam mod gelap lebih sukar, kerana garisan cerah kelihatan berserak. Jika anda suka mod gelap, besarkan teks satu tahap dan hidupkan teks tebal.
 S: Pasang BigFont :: Dapatkannya secara percuma daripada Google Play.
 S: Buat ujian mata :: Pegang telefon pada jarak biasa dan cari baris terkecil yang selesa dibaca.
-S: Ketik Mohon :: Saiz dari 50% hingga 500% berfungsi dalam semua aplikasi, sama ada mod cerah atau gelap.
+S: Ketik Gunakan :: Saiz dari 50% hingga 500% berfungsi dalam semua aplikasi, sama ada mod cerah atau gelap.
 S: Bandingkan kedua-dua mod :: Baca mesej yang sama dalam kedua-duanya dan kekalkan yang kurang memenatkan.
 H: Cara menetapkannya di Android
 L: Buka Tetapan, kemudian Paparan, dan hidupkan atau matikan tema gelap.

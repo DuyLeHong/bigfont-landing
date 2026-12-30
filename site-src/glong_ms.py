@@ -26,7 +26,7 @@ P: BigFont ialah aplikasi Android percuma yang menetapkan saiz fon sistem dari 5
 S: Pasang BigFont :: Muat turun secara percuma dari Google Play dan bukanya.
 S: Benarkan pengubahsuaian tetapan sistem :: Android hanya bertanya sekali. Hidupkan suis dan kembali ke aplikasi.
 S: Pilih saiz :: Buat ujian mata atau pilih saiz daripada senarai, kemudian lihat pratonton.
-S: Ketik Mohon :: Saiz baharu muncul serta-merta dalam semua aplikasi yang mematuhi saiz fon sistem.
+S: Ketik Gunakan :: Saiz baharu muncul serta-merta dalam semua aplikasi yang mematuhi saiz fon sistem.
 P: Mulakan dengan nilai sederhana seperti 150% atau 200% dan gunakannya selama sehari. Selepas itu naikkan sedikit demi sedikit, dan beri aplikasi tertentu saiznya sendiri jika perlu.
 H: Soalan lazim
 Q: Adakah saiz fon sama dengan saiz paparan? :: Tidak. Saiz fon hanya mengubah skala teks. Saiz paparan mengubah skala seluruh antara muka, termasuk ikon dan butang.
@@ -45,7 +45,7 @@ H: Apa yang ditawarkan oleh Android sendiri
 P: Dalam Tetapan anda boleh menukar saiz fon dan saiz paparan, tetapi kedua-duanya digunakan di semua tempat. Versi Android terkini membenarkan anda memilih bahasa bagi setiap aplikasi, tetapi tiada pilihan setara untuk saiz teks. Sesetengah aplikasi mempunyai tetapan sendiri, seperti saiz fon dalam WhatsApp atau zum teks dalam Chrome, tetapi setiap satu hanya berfungsi dalam aplikasi itu dan perlu ditetapkan satu demi satu.
 H: Cara menetapkan saiz ikut aplikasi dengan BigFont
 S: Pasang BigFont :: Muat turun secara percuma dari Google Play. Ia berfungsi pada Android 7.0 dan lebih baharu serta tidak memerlukan root.
-S: Pilih saiz umum anda :: Pilih saiz fon yang anda mahu untuk seluruh telefon dan ketik Mohon. Benarkan aplikasi mengubah suai tetapan sistem apabila Android bertanya.
+S: Pilih saiz umum anda :: Pilih saiz fon yang anda mahu untuk seluruh telefon dan ketik Gunakan. Benarkan aplikasi mengubah suai tetapan sistem apabila Android bertanya.
 S: Hidupkan saiz ikut aplikasi :: Buka ciri ikut aplikasi dan dayakan perkhidmatan kebolehaksesan BigFont apabila diminta. Aplikasi menggunakannya hanya untuk mengetahui aplikasi mana yang sedang dibuka.
 S: Pilih aplikasi dan saiz :: Pilih satu aplikasi daripada senarai dan tetapkan peratusannya sendiri. Ulang untuk setiap aplikasi yang memerlukan saiz berbeza.
 S: Gunakan telefon seperti biasa :: Apabila anda membuka salah satu aplikasi itu, teks bertukar kepada saiznya. Apabila anda keluar, saiz umum anda kembali.

@@ -153,7 +153,7 @@ D['ms'] = mk(dict(path='ms/', hl='ms', html_lang='ms', dir='ltr', og='ms_MY', sh
  'Tukar atau set semula saiz teks dari skrin utama, panel Tetapan Pantas atau bar pemberitahuan.',
  'Antara muka jelas dengan butang besar, saiz muat turun kecil, tanpa root.'])),
  ['Teks lebih besar dalam semua apl: sebelum dan selepas','Pilih saiz tulisan yang anda suka','Cari saiz sesuai dengan ujian mata','Saiz fon berbeza untuk setiap apl','Baca tulisan kecil dengan kanta pembesar kamera','Sesuai untuk ibu bapa'],
- [('Pasang apl','Muat turun percuma dari Google Play.'),('Pilih saiz','Buat ujian mata atau pilih saiz dari 50% hingga 500%.'),('Ketik Mohon','Ketik Mohon: tulisan terus membesar dalam semua apl.')],
+ [('Pasang apl','Muat turun percuma dari Google Play.'),('Pilih saiz','Buat ujian mata atau pilih saiz dari 50% hingga 500%.'),('Ketik Gunakan','Ketik Gunakan: tulisan terus membesar dalam semua apl.')],
  ['Warga emas yang sukar membaca tulisan kecil','Orang yang rabun dekat, rabun jauh atau kurang penglihatan','Anak yang mahu menyediakan telefon untuk ibu bapa','Sesiapa yang matanya cepat penat apabila melihat telefon'],
  [('Adakah apl ini percuma?','Ya. Apl ini percuma untuk dimuat turun dan digunakan di Google Play.'),
   ('Sebesar mana teks boleh dibuat?','Sehingga 500%. Tetapan Android hanya sampai 200%, dan telefon lama kira-kira 130%. Anda juga boleh melaraskannya sedikit demi sedikit dalam Saiz tersuai.'),
