@@ -11,6 +11,7 @@ EN_TM = LX.TM['en']
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from guides_blog import BLOG_SLUGS as BLOG
 from guides_tips import TIPS_SLUGS as TIPS
+import postbuild_noindex as NI
 from guides_market import MARKET_SLUGS as MARKET, MARKET_LANGS
 
 class Data(unittest.TestCase):
@@ -117,6 +118,10 @@ class Built(unittest.TestCase):
             if slug:  # a blog article links only the languages it is translated into (+ x-default)
                 want = sum(1 for q in self.pages if '/guides/' + slug + '/' in q) + 1
             if any('/guides/' + x + '/' in p for x in MARKET): want = len(MARKET_LANGS)  # no English version, so no x-default
+            m = re.search(r'/([a-z-]+)/(guides/[^/]+|text-size-test)/index\.html$', p)
+            tail = m and m.group(2)
+            if tail and not brand: want -= sum(f'{SITE}/{l}/{tail}/index.html' in self.pages for l in NI.HIDDEN)  # hidden from Google: not in the group
+            if tail and m.group(1) in NI.HIDDEN: want = 0
             self.assertEqual(len(re.findall(r'<link rel="alternate" hreflang=', s)), 2 if brand else want, p)
     def test_market_articles(self):
         for l in MARKET_LANGS:

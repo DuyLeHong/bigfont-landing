@@ -11,3 +11,7 @@ Build the site, serve it, then run (from site-src/):
 # Localisation tests
 
     SITE=/tmp/site python3 -I tests/test_l10n.py   # trademark line, number/percent/digit formats, a picture in every guide, no English screenshots, RTL, per-language 404
+
+# Pages kept out of Google
+
+    SITE=/tmp/site python3 -I tests/test_noindex.py   # googlebot noindex only on the articles of the languages in postbuild_noindex.py, sitemap + hreflang without them
