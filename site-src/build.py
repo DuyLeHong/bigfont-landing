@@ -54,7 +54,7 @@ def vld(name,desc,lang):
 import re
 import datetime
 HDP_ORG = {"@type":"Organization","name":"HDP Solutions Group","url":"https://hdpsolutions.com/"}  # app studio that makes BigFont (Duy, 21/12/2026)
-APPVER = '5.54'   # version live on Google Play (checked 29/12/2026; 5.55 is in review): update when a new one is released
+APPVER = '5.55'   # version live on Google Play since 30/12/2026: update when a new one is released
 TODAY = os.environ.get('BUILD_DATE') or datetime.date.today().isoformat()
 RX = re.compile(r'4\s*[.,٫]\s*4|৪\.৪|४\.४|۴٫۴|٤[.,٫]٤|３\.６|\b3[.,\u00a0\u202f ]?6\d\d')
 def unrate(k, s):

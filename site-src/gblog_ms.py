@@ -29,7 +29,7 @@ P: Peluncur saiz fon Android berhenti pada 200% pada Android 14 dan lebih baharu
 S: Pasang BigFont :: Muat turun secara percuma dari Google Play dan buka.
 S: Buat ujian mata 30 saat :: Baca baris contoh pada jarak sepanjang lengan, dan aplikasi akan mencadangkan saiz yang sesuai dengan mata anda.
 S: Lihat pratonton :: Lihat rupa mesej dan menu sebelum apa-apa berubah.
-S: Ketik Mohon :: Benarkan aplikasi mengubah suai tetapan sistem sekali sahaja. Saiz baharu terus muncul dalam semua aplikasi.
+S: Ketik Gunakan :: Benarkan aplikasi mengubah suai tetapan sistem sekali sahaja. Saiz baharu terus muncul dalam semua aplikasi.
 P: Anda juga boleh memberi setiap aplikasi saiznya sendiri, contohnya teks sangat besar dalam sembang dan teks biasa dalam peta, serta menggunakan kanta pembesar kamera terbina dalam untuk menu dan label ubat apabila cermin mata tertinggal di bilik lain.
 H: Soalan lazim
 Q: Pada umur berapakah presbiopia bermula? :: Biasanya antara 40 hingga 45 tahun. Ia bertambah perlahan-lahan sehingga sekitar umur 65.
@@ -72,7 +72,7 @@ H: Besarkan teks mengikut keperluan anda dengan BigFont
 P: Jika pada saiz fon terbesar pun anda masih mendekatkan muka ke skrin, teks itu terlalu kecil untuk anda. BigFont menetapkan saiz fon Android daripada 100% hingga 500% dalam semua aplikasi, percuma dan tanpa root, supaya anda boleh membaca sambil memegang telefon pada jarak yang selesa.
 S: Pasang BigFont :: Dapatkannya secara percuma dari Google Play.
 S: Cari saiz anda :: Buat ujian mata 30 saat atau pilih saiz daripada senarai.
-S: Gunakan :: Benarkan pengubahsuaian tetapan sistem sekali sahaja dan ketik Mohon.
+S: Gunakan :: Benarkan pengubahsuaian tetapan sistem sekali sahaja dan ketik Gunakan.
 S: Laraskan setiap aplikasi :: Beri saiz lebih besar kepada aplikasi membaca dan kekalkan saiz lebih kecil untuk peta atau aplikasi bank.
 H: Soalan lazim
 Q: Apakah peraturan 20-20-20? :: Setiap 20 minit, pandang sesuatu sejauh kira-kira 6 meter (20 kaki) selama 20 saat untuk merehatkan mata.
@@ -105,7 +105,7 @@ P: Silau menghilangkan kontras, dan mata memerlukan lebih banyak kontras untuk m
 P: Android berhenti pada saiz fon 200% pada versi 14 dan lebih baharu, dan pada kira-kira 130% pada versi lama. BigFont mencapai 500% dalam semua aplikasi, jadi anda boleh menyediakan saiz besar untuk di luar dan kembali kepada saiz biasa di rumah.
 S: Pasang BigFont :: Muat turun secara percuma dari Google Play.
 S: Pilih saiz untuk di luar :: Cuba 150% hingga 200% dahulu dan lihat pratonton.
-S: Ketik Mohon :: Benarkan aplikasi mengubah suai tetapan sistem sekali sahaja. Teks membesar dalam semua aplikasi.
+S: Ketik Gunakan :: Benarkan aplikasi mengubah suai tetapan sistem sekali sahaja. Teks membesar dalam semua aplikasi.
 S: Tambah butang Tetapan Pantas atau widget :: Letakkan butang Tetapan Pantas atau widget BigFont di tempat yang mudah dicapai untuk menukar saiz dengan satu ketikan apabila anda keluar.
 H: Awasi haba dan bateri
 P: Kecerahan penuh menggunakan lebih banyak bateri, dan telefon di bawah matahari cepat panas. Apabila terlalu panas, ia memalapkan skrin sendiri untuk melindungi paparan dan bateri. Simpan telefon di tempat teduh, turunkan semula kecerahan apabila masuk ke dalam, dan jangan tinggalkannya di atas papan pemuka kereta.
@@ -145,7 +145,7 @@ H: Melangkaui had dengan BigFont
 P: Bagi ramai orang berpenglihatan terhad, fon terbesar Android masih terlalu kecil. BigFont menetapkannya dari 50% hingga 500% dalam semua aplikasi, percuma dan tanpa root. Kanta pembesarnya menggunakan kamera untuk membesarkan surat, label dan bil sehingga 10x, dengan lampu suluh, butang bekukan dan kontras tinggi, serta boleh membaca teks bercetak dengan lantang.
 S: Pasang BigFont :: Muat turun secara percuma dari Google Play. Ahli keluarga juga boleh menyediakannya untuk anda.
 S: Pilih saiz :: Buat ujian mata 30 saat atau laraskan sendiri dalam Saiz tersuai, kemudian lihat pratonton.
-S: Ketik Mohon :: Benarkan pengubahsuaian tetapan sistem sekali sahaja. Semua aplikasi menggunakan saiz baharu.
+S: Ketik Gunakan :: Benarkan pengubahsuaian tetapan sistem sekali sahaja. Semua aplikasi menggunakan saiz baharu.
 S: Buka kanta pembesar :: Halakan kamera pada teks bercetak, zum masuk, bekukan imej atau biarkan aplikasi membacanya dengan lantang.
 H: Petua untuk ahli keluarga
 L: Ubah satu perkara pada satu masa dan biarkan orang itu menggunakannya selama sehari.
@@ -190,7 +190,7 @@ H: Apabila anda memerlukan lebih daripada maksimum
 P: BigFont ialah aplikasi Android percuma yang menetapkan saiz fon sistem daripada 100% hingga 500% dalam semua aplikasi, tanpa root. Ia mencadangkan saiz melalui ujian mata 30 saat dan menunjukkan pratonton sebelum digunakan.
 S: Pasang BigFont :: Muat turun secara percuma dari Google Play.
 S: Buat ujian mata :: Pegang telefon pada jarak membaca biasa anda dan pilih baris paling kecil yang anda boleh baca dengan mudah.
-S: Pratonton dan gunakan :: Semak pratonton, ketik Mohon dan benarkan pengubahsuaian tetapan sistem sekali sahaja.
+S: Pratonton dan gunakan :: Semak pratonton, ketik Gunakan dan benarkan pengubahsuaian tetapan sistem sekali sahaja.
 S: Tetapkan saiz setiap aplikasi :: Gunakan saiz lebih besar untuk aplikasi sembang dan membaca, dan saiz lebih kecil untuk peta dan perbankan.
 H: Soalan lazim
 Q: Apakah saiz fon lalai pada Android? :: Lalainya ialah 100%. Peluncur dalam Tetapan mencapai 200% pada Android 14 dan lebih baharu, dan kira-kira 130% pada versi lama.

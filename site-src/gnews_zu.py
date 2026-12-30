@@ -12,7 +12,7 @@ L: Funda isikrini: inkinobho eyindilinga ifunda amagama akunoma yisiphi isikrini
 L: Shayela umndeni: shayela abantu obashayela kakhulu ngokuthepha kanye.
 L: Gcina usayizi wami wombhalo: usayizi wakho uyabuya ngemva kokuba ifoni iqale kabusha.
 H: Isikrini esilula esinezinkinobho ezinkulu
-P: I-BigFont manje inamathebhu amabili kuphela. Ithebhu ethi Usayizi wombhalo ikhombisa usayizi owusebenzisayo manje nohlu lwamasayizi alungile, ngalinye linomugqa wesibonelo, ngakho ubona ukuthi umbhalo uzoba mkhulu kangakanani ngaphambi kokuthepha Faka isicelo. Ithebhu ethi Amathuluzi iphethe konke okunye. Izinkinobho zinkulu, amagama mafushane, futhi i-app ihlala kulula ukuyisebenzisa noma umbhalo wefoni umkhulu kakhulu.
+P: I-BigFont manje inamathebhu amabili kuphela. Ithebhu ethi Usayizi wombhalo ikhombisa usayizi owusebenzisayo manje nohlu lwamasayizi alungile, ngalinye linomugqa wesibonelo, ngakho ubona ukuthi umbhalo uzoba mkhulu kangakanani ngaphambi kokuthepha Sebenzisa. Ithebhu ethi Amathuluzi iphethe konke okunye. Izinkinobho zinkulu, amagama mafushane, futhi i-app ihlala kulula ukuyisebenzisa noma umbhalo wefoni umkhulu kakhulu.
 H: Noma yimuphi usayizi kusuka ku-50% kuya ku-500%, nokuthepha kanye ukuze uhlehlise
 P: Esikrinini esithi Usayizi wangokwezifiso uhambisa isilayida noma uthepha u-plus no-minus, bese ingxoxo yesibonelo ikhombisa umphumela ngaso leso sikhathi. I-Android ngokwayo ima ku-200% kumafoni amasha nacishe ku-130% kumafoni amadala. I-BigFont ifika ku-500% kuwo wonke ama-app alandela usayizi wombhalo wesistimu, futhi ayidingi i-root.
 P: Ngemva kokusebenzisa usayizi, i-BigFont ikutshela usayizi omusha futhi ikhombise inkinobho ethi Hlehlisa. Uma umbhalo umkhulu kakhulu noma umncane kakhulu, ukuthepha kanye kubuyisa usayizi wangaphambili.
@@ -27,7 +27,7 @@ P: Ku-Izilungiselelo ungakhetha imibala ekhanyayo, imibala emnyama noma okuzenza
 H: Ungasithola kanjani isibuyekezo
 S: Vula i-Google Play :: Sesha i-BigFont, noma usebenzise inkinobho ye-Google Play ekuleli khasi.
 S: Thepha Buyekeza :: Uma ubona Vula esikhundleni sokuthi Buyekeza, usuvele unenguqulo entsha noma izofika efonini yakho ezinsukwini ezimbalwa.
-S: Khetha usayizi wakho :: Vula i-BigFont, ukhethe usayizi ohlwini noma usebenzise Usayizi wangokwezifiso, bese uthepha Faka isicelo.
+S: Khetha usayizi wakho :: Vula i-BigFont, ukhethe usayizi ohlwini noma usebenzise Usayizi wangokwezifiso, bese uthepha Sebenzisa.
 S: Zama amathuluzi amasha :: Vula ithebhu ethi Amathuluzi bese uzama Funda amaphepha, Funda isikrini noShayela umndeni.
 H: Imibuzo evame ukubuzwa
 Q: Ingabe i-BigFont 5.50 imahhala? :: Yebo. I-BigFont imahhala ukuyilanda nokuyisebenzisa.

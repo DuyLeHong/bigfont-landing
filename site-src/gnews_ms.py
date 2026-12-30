@@ -12,7 +12,7 @@ L: Baca skrin: butang bulat membacakan perkataan pada mana-mana skrin.
 L: Telefon keluarga: sekali ketik untuk menghubungi orang yang paling kerap anda telefon.
 L: Kekalkan saiz teks saya: saiz anda kembali selepas telefon dimulakan semula.
 H: Skrin lebih ringkas dengan butang besar
-P: BigFont kini hanya mempunyai dua tab. Saiz teks menunjukkan saiz yang anda gunakan sekarang dan senarai saiz sedia ada, setiap satu dengan sebaris contoh, supaya anda nampak betapa besarnya sebelum mengetik Mohon. Alat mengandungi semua yang lain. Butangnya besar, perkataannya pendek, dan aplikasi kekal mudah digunakan walaupun teks telefon sangat besar.
+P: BigFont kini hanya mempunyai dua tab. Saiz teks menunjukkan saiz yang anda gunakan sekarang dan senarai saiz sedia ada, setiap satu dengan sebaris contoh, supaya anda nampak betapa besarnya sebelum mengetik Gunakan. Alat mengandungi semua yang lain. Butangnya besar, perkataannya pendek, dan aplikasi kekal mudah digunakan walaupun teks telefon sangat besar.
 H: Sebarang saiz dari 50% hingga 500%, dan sekali ketik untuk buat asal
 P: Pada skrin Saiz tersuai, anda menggerakkan peluncur atau mengetik tambah dan tolak, dan contoh sembang terus menunjukkan hasilnya. Android sendiri berhenti pada 200% bagi telefon baharu dan kira-kira 130% bagi telefon lama. BigFont mencapai 500% dalam semua aplikasi yang mengikut saiz teks sistem, dan tidak memerlukan root.
 P: Selepas anda menggunakan sesuatu saiz, BigFont memberitahu saiz baharu dan memaparkan butang Buat asal. Jika teks terlalu besar atau terlalu kecil, sekali ketik mengembalikan saiz sebelumnya. Anda juga sentiasa boleh kembali ke saiz biasa.
@@ -27,7 +27,7 @@ P: Dalam Tetapan, anda memilih warna cerah, warna gelap atau automatik. Kekalkan
 H: Cara mendapatkan kemas kini
 S: Buka Google Play :: Cari BigFont, atau gunakan butang Google Play di halaman ini.
 S: Ketik Kemas kini :: Jika anda nampak Buka dan bukan Kemas kini, anda sudah mempunyai versi baharu, atau ia akan sampai ke telefon anda dalam beberapa hari.
-S: Pilih saiz anda :: Buka BigFont, pilih saiz dalam senarai atau gunakan Saiz tersuai, kemudian ketik Mohon.
+S: Pilih saiz anda :: Buka BigFont, pilih saiz dalam senarai atau gunakan Saiz tersuai, kemudian ketik Gunakan.
 S: Cuba alat baharu :: Buka tab Alat dan cuba Baca kertas, Baca skrin dan Telefon keluarga.
 H: Soalan lazim
 Q: Adakah BigFont 5.50 percuma? :: Ya. BigFont percuma untuk dimuat turun dan digunakan.
